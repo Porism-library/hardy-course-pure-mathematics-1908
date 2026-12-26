@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: hardy-course-pure-mathematics-1908
+scan: {provider: internet-archive, provider_id: "acoursepuremath00hardgoog", sha256: 4dfe71825c97c39d72bf127bf1875b76a2889946c91d4473cb7693de05ed0c82}

@@ -1,0 +1,18 @@
+# Transcription conventions: A Course of Pure Mathematics
+
+One reading of every glyph for the whole book, so that entries transcribed separately agree.
+Started from the survey's glyph census; reviewers add rules and settle open ones here.
+
+The places in the scan these rules were read from are pictured in the catalog: `surveys/hardy-course-pure-mathematics-1908-glyphs.png`.
+
+## Glyphs
+
+- **a / α**: At this scan's resolution the italic a and α look almost the same (both a round bowl with a tail at lower right); α is a touch rounder and has no upstroke above the bowl, but this cannot be relied on. Decide from the words: α is introduced as an angle or paired with β ('the point (α, β)', 'semi-vertical angle α'); a is the ordinary constant/abscissa. Write: `a, \alpha`. (see PDF 49, 78) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **v / ν**: Italic v is rounded at the bottom with a curl at the top right; ν (used as an index, mostly as a subscript) has a pointed bottom and a straight left stroke. Write: `v, \nu`. (see PDF 233, 293)
+- **≧ / ≥ and ≦ / ≤**: The book's 'greater than or equal' and 'less than or equal' signs have two horizontal bars under the angle (≧, ≦). The OCR reads them as Z and S ('n Z n0', '0 S r S 1'). Write \geqq and \leqq so that the printed form is kept. Write: `\geqq, \leqq`. (see PDF 139, 293)
+- **ε (epsilon)**: Epsilon is the lunate form ϵ, not the looped ε; ∈ (membership) does not occur in the book. Write: `\epsilon`. (see PDF 33)
+- **ϕ (phi)**: Phi is the closed circle with a vertical stroke (ϕ), not the open looped φ. Write: `\phi`. (see PDF 139)
+- **old-style surd**: √ followed by a parenthesised argument and no vinculum: √(u² − 2uv cos ω + v²). Write it as printed with \surd and parentheses, not \sqrt{...}; simple surds like √2 may use \sqrt{2}. Write: `\surd(u^2 - 2uv\cos\omega + v^2)`. (see PDF 233)
+- **∼ (difference sign)**: A tilde between two quantities, 'av ∼ bu', means the positive difference of the two quantities. Write \sim. Write: `\sim`. (see PDF 233)
+- **raised decimal point**: Decimals have a centred point: ·01, ·0001. Write \cdot in mathematics or the middle dot in prose. Write: `\cdot 01`. (see PDF 33)
+- **l / 1**: Italic l is the book's usual letter for a limit ('tend to the limit l', 'lim φ(x) = l', '|φ(n) − l|'). On the image it is a slanted stroke with a turned foot; the digit 1 is upright with a flag and a serif base. The OCR often reads l as '1' or '/' (PDF 179, 178). Write l for the limit, never 1, and keep the digit only where 1 is printed (e.g. 'Definition 1'). Write: `l, 1`. (see PDF 138, 179)

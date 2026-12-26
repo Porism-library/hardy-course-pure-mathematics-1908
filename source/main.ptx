@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: G. H. Hardy, A Course of Pure Mathematics, Cambridge, Cambridge University Press, 1908. -->
+<!-- Catalog record: books/hardy-course-pure-mathematics-1908.yml.  Scan: internet-archive acoursepuremath00hardgoog. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-hardy-course-pure-mathematics-1908">
+        <title>A Course of Pure Mathematics</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-x -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Real variables, printed pages 1-24 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Functions of real variables, printed pages 25-65 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Complex numbers, printed pages 66-107 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Limits of functions of a positive integral variable, printed pages 108-158 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Limits of functions of a continuous variable. Continuous and discontinuous functions, printed pages 159-184 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Derivatives and integrals (A first chapter in the differential and integral calculus), printed pages 185-250 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Additional theorems in the differential and integral calculus, printed pages 251-295 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. The convergence of infinite series and infinite integrals, printed pages 296-340 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. The logarithmic and exponential functions of a real variable, printed pages 341-375 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. The general theory of the logarithmic, exponential, and circular functions, printed pages 376-414 -->
+        <xi:include href="entries/ch10.ptx"/>
+
+        <backmatter>
+            <!-- Original: I. The proof that every equation has a root, printed pages 415-419 -->
+            <xi:include href="entries/appendix-1.ptx"/>
+            <!-- Original: II. A note on double limit problems, printed pages 420-422 -->
+            <xi:include href="entries/appendix-2.ptx"/>
+            <!-- Original: Index, printed pages 423-425 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>

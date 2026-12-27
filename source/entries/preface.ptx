@@ -1,7 +1,252 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page v (PDF 9) -->
     <p>
-        Not yet transcribed (printed pages v-x).
+        This book has been designed primarily for the use of first
+        year students at the Universities whose abilities reach or
+        approach something like what is usually described as <sq>scholarship
+        standard</sq>. I hope that it may be useful to other classes of
+        readers, but it is this class whose wants I have considered first.
+        It is in any case a book for mathematicians: I have nowhere
+        made any attempt to meet the needs of students of engineering
+        or indeed any class of students whose interests are not primarily
+        mathematical.
+    </p>
+    <p>
+        A considerable space is occupied with the discussion and
+        application of the fundamental ideas of the Infinitesimal Calculus,
+        Differential and Integral. But the general range of the book is a
+        good deal wider than is usual in English treatises on the Calculus.
+        There is at present hardly room for a new <em>Calculus</em> of an orthodox
+        pattern. It is indeed not many years since there was urgent
+        need of such a book, but the want has been met by the excellent
+        treatises of Professors Gibson, Lamb, and Osgood, to all of which, I
+        need hardly say, I am greatly indebted. And so I have included
+        in this volume a good deal of matter that would find a place
+        in any <em>Traité d'Analyse</em>, though in English books it is usually
+        separated from the Calculus and classed as <sq>Higher Algebra</sq> or
+        <sq>Trigonometry</sq>.
+    </p>
+    <p>
+        In the <xref ref="ch1" text="custom">first chapter</xref> I have discussed in some detail the various
+        classes of numbers included in the arithmetical continuum. I have
+        not attempted to include any account of any purely arithmetical
+        theory of irrational number, since I believe all such theories to be
+        entirely unsuitable for elementary teaching. My aim in this
+        chapter is a more modest one: I take the <sq>linear continuum</sq> for
+        granted and assume the existence of a definite number corresponding
+        to each of its points; and all that I attempt to do is to
+        <!-- page vi (PDF 10) -->
+        analyse and distinguish the various classes of numbers whose
+        existence these assumptions involve.
+    </p>
+    <p>
+        Chapters <xref ref="ch2" text="custom">II</xref> and <xref ref="ch3" text="custom">III</xref> probably do not present many points of
+        novelty. The account given in Chapter <xref ref="ch2" text="custom">II</xref> of the most important
+        classes of functions of <m>x</m> is more systematic and illustrated with
+        much greater detail than is usual in English books. I have
+        included, mainly for the sake of completeness, a certain amount
+        of the elements of coordinate geometry of two and three dimensions:
+        but I have, here and throughout the book, kept geometry
+        in a strictly subordinate position and used it merely for purposes
+        of illustration. I have also avoided any wealth of detail in
+        connexion with the purely formal consequences of De Moivre's
+        Theorem, and have devoted the space thus saved to the inclusion
+        of a good deal of matter concerning vector analysis, bilinear transformation,
+        and so on, which seemed to me likely to be more
+        interesting and more useful as a preparation for Chapter <xref ref="ch10" text="custom">X</xref>.
+    </p>
+    <p>
+        I have endeavoured to make Chapter <xref ref="ch4" text="custom">IV</xref> one of the principal
+        features of the book. The notion of a limit is one that has
+        always presented grave difficulties to mathematical students even
+        of great ability. It has been my good fortune during the last
+        eight or nine years to have a share in the teaching of a good
+        many of the ablest candidates for the Mathematical Tripos; and
+        it is very rarely indeed that I have encountered a pupil who could
+        face the simplest problem involving the ideas of infinity, limit, or
+        continuity, with a vestige of the confidence with which he would
+        deal with questions of a different character and of far greater
+        intrinsic difficulty. I have indeed in an examination asked a
+        dozen candidates, including several future Senior Wranglers, to sum
+        the series <m>1 + x + x^2 + \dots</m>, and not received a single answer that
+        was not practically worthless<mdash/>and this from men quite capable
+        of solving difficult problems connected with the curvature and
+        torsion of twisted curves.
+    </p>
+    <p>
+        I cannot believe that this is due solely to the nature of the
+        subject. There are difficulties in these ideas, no doubt: but they
+        are not so great as many other difficulties inherent in mathematics
+        that every young mathematician completely overcomes. The fault
+        is not that of the subject or of the student, but of the text-book
+        and the teacher. It is not enough for the latter, if he wishes to
+        drive sound ideas on these points well into the mind of his pupils,
+        <!-- page vii (PDF 11) -->
+        to be careful and exact himself. He must be prepared not merely
+        to tell the truth, but to tell it elaborately and ostentatiously. He
+        must drill his pupils in <sq>infinity</sq> and <sq>continuity</sq>, with an
+        abundance of written exercises and examples, as he drills them at
+        present in poles and polars or symmetric functions or the consequences
+        of De Moivre's theorem. Then and only then he may
+        hope that accurate thought in connexion with these matters will
+        become an integral part of their ordinary mathematical habit of
+        mind. It is this conviction that has led me to devote so much
+        space to the most elementary ideas of all connected with limits, to
+        be purposely diffuse about fundamental points, to illustrate them by
+        so elaborate a system of examples, and to write a chapter of fifty
+        pages without advancing beyond the ordinary geometrical series.
+    </p>
+    <p>
+        It is not necessary for me to say much about the general plan
+        of the next four chapters. The two chapters on the Calculus are
+        no doubt more difficult than the rest of the book. I have perhaps
+        been inconsistent in the standards that I have adopted: but I
+        have been influenced by the feeling that I shall have few readers
+        who will not already have acquired some familiarity with the
+        technique of the Calculus from other sources. I felt this particularly
+        when I was writing the sections on integration. I also
+        felt that the student is apt to carry away from the books in general
+        use the quite mistaken impression that all methods of integration
+        are essentially of a tentative and haphazard character. I have
+        therefore deliberately given an account of the theory more
+        systematic and general than would be suitable for a normal first
+        course in the Calculus.
+    </p>
+    <p>
+        Chapters <xref ref="ch9" text="custom">IX</xref> and <xref ref="ch10" text="custom">X</xref> are devoted to the theory of the logarithm
+        and exponential, starting from the definition of the logarithm as
+        an integral. It was the desire to write an elementary account of
+        this theory that originally led me to begin the book, and I have
+        generally decided my choice of what was to be included in the
+        earlier chapters by a consideration of what theorems would be
+        wanted in the last two.
+    </p>
+    <p>
+        I regard the book as being really elementary. There are
+        plenty of hard examples (mainly at the ends of the chapters): to
+        these I have added, wherever space permitted, an outline of the
+        solution. But I have done my best to avoid the inclusion of anything
+        that involves really difficult ideas. For instance, I make no
+        <!-- page viii (PDF 12) -->
+        use of the <sq>principle of convergence</sq>: uniform convergence, double
+        series, infinite products, are never alluded to: and I prove no general
+        theorems whatever concerning the inversion of limit-operations<mdash/>I
+        never even define <m>\dfrac{d^2 f}{dx\, dy}</m> and <m>\dfrac{d^2 f}{dy\, dx}</m>. In the last two chapters
+        I have occasion once or twice to integrate a power-series, but I
+        have confined myself to the very simplest cases and given a special
+        discussion in each instance. Anyone who has read this book will
+        be in a position to read with profit Mr Bromwich's <pubtitle>Infinite Series</pubtitle>,
+        where a full and adequate discussion of all these points will be
+        found.
+    </p>
+    <p>
+        It will be found that certain classes of theorems and examples
+        that are prominent in many English books are here conspicuous
+        by their absence. I may refer particularly to the standard theorems
+        concerning the expression of the trigonometrical functions as infinite
+        products or series of partial fractions, and to that familiar type of
+        example the gist of which lies in the <sq>picking out of coefficients</sq>
+        from some combination of infinite series. The proofs of these
+        results depend upon general theorems that seemed to me intrinsically
+        too difficult to be included in a book professing to be
+        at the same time rigorous and elementary: and I am on the whole
+        of opinion that, if any proposition is too difficult to be proved
+        properly, its statement and application had better be postponed.
+        I am well aware that there is much to be said on the opposite
+        side. A very plausible case can be made out for the habitual
+        exercise of the student in the application of results whose proof is
+        too difficult for his full comprehension. But I have found that I
+        cannot myself write a book on those lines: nor am I fully convinced
+        that such exercise is either necessary or desirable. After all there
+        are plenty of theorems which are <em>not</em> too difficult to prove: and, if
+        anyone believes that a sufficient variety of analytical training cannot
+        be based upon them, I hope that my collections of Miscellaneous
+        Examples may do something to convince him. I may say that
+        it is only in these collections that examples of the character of
+        <sq>problems</sq> will be found. The sets of examples inside each
+        chapter consist either of perfectly straightforward applications of
+        the preceding <sq>book-work</sq>, or of summaries of parts of the theory
+        for which there was no room in the text. They include many
+        important theorems, some indeed to which reference is frequently
+        <!-- page ix (PDF 13) -->
+        made later in the book. No one can be more convinced than
+        I am of the value of <sq>examples</sq> designed merely to train the
+        student's memory and powers of manipulation: but I see no reason
+        why all examples should necessarily be trivial. I trust, however,
+        that readers will not find it irritating to be referred back from
+        the middle of a section in large type to an example in an earlier
+        chapter. My decision as to whether a result should appear in the
+        text or in the examples has always been based upon the relation
+        that it bears to the general theorems in connexion with which it
+        is first proved rather than upon the amount of use that is made
+        of it later on.
+    </p>
+    <p>
+        I have throughout laid particular stress upon points that do
+        not seem to me to be emphasized sufficiently in the text-books in
+        general use, and passed rapidly over others that are of equal
+        importance but stand in no such danger of neglect. Here again
+        I have been influenced by the consideration that this book is
+        likely to be used in conjunction with others rather than as a first
+        text-book in any particular subject.
+    </p>
+    <p>
+        There are two respects in which I have diverged from the
+        usually accepted notation and that seem of sufficient importance
+        to be noticed here. I have entirely rejected the index notation
+        for inverse functions (<m>\cos^{-1} x</m>, <m>\cosh^{-1} x</m>) in favour of the usual
+        Continental notation (<m>\arc\cos x</m>, <m>\arg\cosh x</m> or <m>\arg\operatorname{ch} x</m>). And I
+        have followed Mr Leathem and Mr Bromwich in always writing
+        <!-- The arrows under lim are printed as heavy arrows; written \to. -->
+        <md>
+            <mrow>\lim_{n \to \infty}, \qquad \lim_{x \to \infty}, \qquad \lim_{x \to a}</mrow>
+        </md>
+        and not <m>\lim\limits_{n = \infty}</m>, <m>\lim\limits_{x = \infty}</m>, <m>\lim\limits_{x = a}</m>. This last change seems to me one of
+        considerable importance, especially when <sq><m>\infty</m></sq> is the <sq>limiting
+        value</sq>. I believe that to write <sq><m>n = \infty</m>, <m>x = \infty</m></sq> (as if anything
+        ever were <sq>equal to infinity</sq>), however convenient it may be at a
+        later stage, is in the early stages of mathematical training to go
+        out of one's way to encourage incoherence and confusion of
+        thought concerning the fundamental ideas of analysis.
+    </p>
+    <p>
+        The word <sq>quantity</sq> occurs occasionally in the earlier chapters.
+        It should be in each case altered to <sq>number</sq>. Unfortunately
+        I arrived at the decision never to use the term <sq>quantity</sq> only
+        after the earlier sheets had been passed for press.
+    </p>
+    <p>
+        The books to which I am most indebted (besides the treatises
+        on the Calculus already mentioned) are Mr Bromwich's <pubtitle>Infinite
+        <!-- page x (PDF 14) -->
+        Series</pubtitle> and M. J. Tannery's <pubtitle>Leçons d'Algèbre et d'Analyse</pubtitle>. I must
+        also acknowledge my obligations to a number of friends who have
+        been kind enough to assist me in the preparation of the book.
+        Mr Bromwich has read the whole of it (except Chapter <xref ref="ch3" text="custom">III</xref>) either
+        in manuscript or in proof, and a good deal of it twice; and I am
+        indebted to him for corrections and suggestions on almost every
+        page. Mr Berry read Chapters <xref ref="ch1" text="custom">I</xref>, <xref ref="ch2" text="custom">II</xref>, <xref ref="ch3" text="custom">III</xref>, <xref ref="ch9" text="custom">IX</xref> and <xref ref="ch10" text="custom">X</xref> in manuscript,
+        Professor J. E. Wright Chapters <xref ref="ch1" text="custom">I</xref>, <xref ref="ch2" text="custom">II</xref>, and <xref ref="ch3" text="custom">III</xref>, and Dr Whitehead
+        Chapters <xref ref="ch1" text="custom">I</xref> and <xref ref="ch4" text="custom">IV</xref>, and all gave me much valuable advice. In
+        particular the earlier part of Chapter <xref ref="ch4" text="custom">IV</xref> has been practically
+        rewritten in consequence of Dr Whitehead's suggestions. I have
+        also changed a good deal of Chapter <xref ref="ch6" text="custom">VI</xref> in consequence of suggestions
+        received from Dr Askwith. My thanks are also due to
+        Messrs H. W. Turnbull and E. H. Neville, of Trinity College, who
+        have between them read all the proofs and verified the examples:
+        to the latter I am additionally indebted for the figures that
+        appear in the Miscellaneous Examples to Chapter <xref ref="ch10" text="custom">X</xref>. Finally
+        I must express my gratitude to the readers and officials of the
+        University Press for their close attention and unfailing courtesy.
+    </p>
+    <!-- Signature: name set right in capitals; place in small capitals and date (month in italic) set at the left below it. -->
+    <p>
+        G. H. HARDY.
+    </p>
+    <p>
+        Trinity College, Cambridge,
+        <em>September</em> 1908.
     </p>
 </preface>

@@ -2359,7 +2359,8 @@
         </exercise>
         <exercise xml:id="ch2-misc-21">
             <p>
-                The equation of the circle described on the line joining <m>(x', y')</m> and <m>(x'', y'')</m> as diameter is <m>(x-x')(x-x'')+(y-y')(y-y'')=0</m>.
+                The equation of the circle described on the line joining <m>(x, y)</m> and <m>(x', y')</m> as diameter is <m>(x-x')(x-x'')+(y-y')(y-y'')=0</m>.
+                <!-- As printed: "(x, y) and (x', y')" (zoom p81-m21b); the equation needs the end-points (x', y') and (x'', y''). -->
             </p>
         </exercise>
         <exercise xml:id="ch2-misc-22">

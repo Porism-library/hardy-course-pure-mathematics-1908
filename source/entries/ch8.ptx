@@ -1,8 +1,3101 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VIII. The convergence of infinite series and infinite integrals -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 296 (PDF 316) -->
+    <!-- The heading prints "CHAPTER VIII." and "THE CONVERGENCE OF INFINITE SERIES AND INFINITE INTEGRALS." in capitals. -->
     <title>The convergence of infinite series and infinite integrals</title>
-    <p>
-        Not yet transcribed (printed pages 296-340).
-    </p>
+
+    <!-- Original: § 148 (no title printed) -->
+    <section xml:id="ch8-art-148">
+        <title/>
+
+        <p>
+            In <xref ref="ch4" text="custom">Ch. IV</xref> we explained what was meant by saying that an infinite series is <em>convergent</em>, <em>divergent</em>, or <em>oscillatory</em>, and illustrated our definitions by a few simple examples, mainly derived from the geometrical series
+            <md>
+                1+x+x^2+\dots
+            </md>
+            and other series closely connected with it.
+            In this chapter we shall pursue the subject in a more systematic manner, and prove a number of theorems which enable us to determine when the simplest series which commonly occur in analysis are convergent.
+        </p>
+    </section>
+
+    <!-- Original: § 149 -->
+    <section xml:id="ch8-art-149">
+        <title>Series of Positive Terms</title>
+
+        <p>
+            We pointed out in <xref ref="ch4" text="custom">Ch. IV</xref> (<xref ref="ch4-art-70" text="custom">§ 70</xref>) that the easiest type of series to consider from the point of view of its convergence is that in which all the terms are <em>positive</em> (using positive to include zero).
+            We shall consider such series first, not only because they are the easiest to deal with, but also because the discussion of the convergence of a series containing negative or complex terms can often be made to depend upon a similar discussion for a series of positive terms only.
+        </p>
+
+        <p>
+            When we are discussing the convergence or divergence of any series we may disregard any finite number of terms.
+            Thus if a series contains a finite number only of negative or complex terms, we may omit them, and apply the theorems which follow to the remainder.
+        </p>
+    </section>
+
+    <!-- Original: § 150 (no title printed) -->
+    <section xml:id="ch8-art-150">
+        <title/>
+
+        <p>
+            It will be well to recall the following fundamental theorems established in <xref ref="ch4-art-70" text="custom">§ 70</xref>.
+        </p>
+
+        <!-- Original: theorem A of § 150 (headed "A." in roman type), page 296 -->
+        <theorem xml:id="ch8-art-150-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    A series of positive terms must be convergent or diverge to <m>+\infty</m>, and cannot oscillate.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 297 (PDF 317) -->
+        <!-- Original: theorem B of § 150, page 297 -->
+        <theorem xml:id="ch8-art-150-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    The necessary and sufficient condition that <m>\Sigma u_n</m> should be convergent is that there should be a number <m>G</m> such that
+                    <md>
+                        u_0+u_1+\dots+u_n \lt G
+                    </md>
+                    for all values of <m>n</m><!-- Original: footnote * on page 297 --><fn xml:id="ch8-fn-1">It is of course a matter of indifference whether we denote our series by <m>u_1+u_2+\dots</m> (as in <xref ref="ch4" text="custom">Ch. IV</xref>) or by <m>u_0+u_1+\dots</m> (as here). Later in this chapter we shall be concerned with series of the type <m>a_0+a_1x+a_2x^2+\dots</m>; for these the latter notation is clearly more convenient.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: theorem C of § 150 (headed "C. The comparison theorem.", the name in bold), page 297 -->
+        <theorem xml:id="ch8-art-150-C">
+            <title>C. The comparison theorem</title>
+            <statement>
+                <p>
+                    If <m>\Sigma u_n</m> is convergent, and <m>v_n \leqq u_n</m> for all values of <m>n</m>, then <m>\Sigma v_n</m> is convergent, and <m>\Sigma v_n \leqq \Sigma u_n</m>.
+                    More generally<!-- Original: footnote † on page 297 --><fn xml:id="ch8-fn-2">Only the first part of this theorem was actually stated in <xref ref="ch4-art-70" text="custom">§ 70</xref>. The reader will be able to supply the proof of the second part.</fn>, if <m>v_n \leqq Ku_n</m>, where <m>K</m> is a constant, <m>\Sigma v_n</m> is convergent and <m>\Sigma v_n \leqq K\Sigma u_n</m>.
+                    And if <m>\Sigma u_n</m> is divergent, and <m>v_n \geqq Ku_n</m>, then <m>\Sigma v_n</m> is divergent.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Moreover, in inferring the convergence or divergence of <m>\Sigma v_n</m> by means of one of these tests, it is sufficient to know that the test is satisfied for <em>sufficiently large</em> values of <m>n</m> (i.e. for all values of <m>n</m> greater than a definite value <m>n_0</m>).
+            But of course the conclusion that <m>\Sigma v_n \leqq K\Sigma u_n</m> does not necessarily hold in this case.
+        </p>
+
+        <p>
+            A particularly useful case of this theorem is
+        </p>
+
+        <!-- Original: theorem D of § 150, page 297 -->
+        <theorem xml:id="ch8-art-150-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    If <m>\Sigma u_n</m> is convergent (divergent) and <m>u_n/v_n</m> tends to a limit (other than zero) as <m>n\to\infty</m>, then <m>\Sigma v_n</m> is convergent (divergent).
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 151 -->
+    <section xml:id="ch8-art-151">
+        <title>First applications of these tests</title>
+
+        <p>
+            The one important fact which we know at present, as regards the convergence of any special class of series, is that <m>\Sigma r^n</m> is convergent if <m>r \lt 1</m> and divergent if <m>r \geqq 1</m>.
+            It is therefore natural to try to apply <xref ref="ch8-art-150-C" text="custom">Theorem C</xref>, taking <m>u_n=r^n</m>.
+            We at once find
+        </p>
+
+        <!-- Original: result 1 of § 151 (numbered "1.", statement in italics, no heading), page 297 -->
+        <proposition xml:id="ch8-art-151-1">
+            <statement>
+                <p>
+                    The series <m>\Sigma v_n</m> is convergent if <m>v_n \leqq Kr^n</m>, where <m>r \lt 1</m>, for all sufficiently large values of <m>n</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            If <m>K=1</m>, this condition may be written in the form <m>{v_n}^{1/n} \leqq r</m>.
+            Hence we obtain what is known as <term>Cauchy's test</term> for the convergence of a series of positive terms; viz.
+        </p>
+
+        <!-- Original: result 2 of § 151, page 297 -->
+        <proposition xml:id="ch8-art-151-2">
+            <statement>
+                <p>
+                    The series <m>\Sigma v_n</m> is convergent if <m>{v_n}^{1/n} \leqq r</m>, where <m>r \lt 1</m>, for all sufficiently large values of <m>n</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            There is a corresponding test for divergence, viz.
+        </p>
+
+        <!-- page 298 (PDF 318) -->
+        <!-- Original: result 2a of § 151 (numbered "2 a."), page 298 -->
+        <proposition xml:id="ch8-art-151-2a">
+            <statement>
+                <p>
+                    The series <m>\Sigma v_n</m> is divergent if <m>{v_n}^{1/n} \geqq 1</m> for an infinity of values of <m>n</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            This hardly requires proof, for <m>{v_n}^{1/n} \geqq 1</m> involves <m>v_n \geqq 1</m>.
+            The two theorems <xref ref="ch8-art-151-2" text="custom">2</xref> and <xref ref="ch8-art-151-2a" text="custom">2 <m>a</m></xref> are of very wide application, but for some purposes it is more convenient to use a different test of convergence, viz.
+        </p>
+
+        <!-- Original: result 3 of § 151, page 298 -->
+        <proposition xml:id="ch8-art-151-3">
+            <statement>
+                <p>
+                    The series <m>\Sigma v_n</m> is convergent if <m>v_{n+1}/v_n \leqq r</m>, where <m>r \lt 1</m>, for all sufficiently large values of <m>n</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            To prove this we observe that if <m>v_{n+1}/v_n \leqq r</m> for <m>n \geqq n_0</m>, then
+            <md>
+                v_n=\frac{v_n}{v_{n-1}}\,\frac{v_{n-1}}{v_{n-2}}\dots\frac{v_{n_0+1}}{v_{n_0}}\,v_{n_0} \leqq r^{n-n_0}v_{n_0};
+            </md>
+            and the result follows by comparison with the convergent series <m>\Sigma r^n</m>.
+        </p>
+
+        <p>
+            This is known as <term>d'Alembert's test</term>.
+            We shall see later that it is less general, theoretically, than Cauchy's, in that Cauchy's test can be applied whenever d'Alembert's can, and sometimes when the latter cannot.
+            Moreover the test for divergence which corresponds to d'Alembert's test for convergence is much less general than the test given by <xref ref="ch8-art-151-2a" text="custom">Theorem 2 <m>a</m></xref>.
+            It is true, as the reader will easily prove for himself, that if <m>v_{n+1}/v_n \geqq r \gt 1</m> for <em>all</em> values of <m>n</m>, or all sufficiently large values, then <m>\Sigma v_n</m> is divergent.
+            But it is not true (see <xref ref="ch8-ex-LXIX-10" text="custom">Ex. LXIX. 10</xref>) that this is so if only <m>v_{n+1}/v_n \geqq r \gt 1</m> for <em>an infinity of values of <m>n</m></em>, whereas in <xref ref="ch8-art-151-2a" text="custom">Theorem 2 <m>a</m></xref> our test had only to be satisfied for such an infinity of values.
+            None the less d'Alembert's test is very useful in practice, because when <m>v_n</m> is a complicated function <m>v_{n+1}/v_n</m> is often much less complicated, and so easier to work with.
+        </p>
+
+        <p>
+            In the simplest cases which occur in analysis it often happens that <m>v_{n+1}/v_n</m> or <m>{v_n}^{1/n}</m> tends to a limit as <m>n\to\infty</m><!-- Original: footnote * on page 298 --><fn xml:id="ch8-fn-3">It will be proved in <xref ref="ch9" text="custom">Ch. IX</xref> (Ex. LXXXIX. 33<!-- XREF: ch9, Ex. LXXXIX. 33 -->) that if <m>v_{n+1}/v_n\to l</m>, then <m>{v_n}^{1/n}\to l</m>, but that the converse is not true.</fn>.
+            If this limit is less than 1 it is evident that the Theorems <xref ref="ch8-art-151-2" text="custom">2</xref> or <xref ref="ch8-art-151-3" text="custom">3</xref> above are satisfied.
+            Thus
+        </p>
+
+        <!-- Original: result 4 of § 151, page 298 -->
+        <proposition xml:id="ch8-art-151-4">
+            <statement>
+                <p>
+                    If <m>{v_n}^{1/n}</m> or <m>v_{n+1}/v_n</m> tends to a limit less than unity as <m>n\to\infty</m>, the series <m>\Sigma v_n</m> is convergent.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            It is almost obvious that if either function tend to a limit greater than unity, then <m>\Sigma v_n</m> is divergent.
+            We leave the formal proof of this as an exercise to the reader.
+            But when <m>{v_n}^{1/n}</m> or <m>v_{n+1}/v_n</m> tends to 1 all these tests fail completely, and they fail
+            <!-- page 299 (PDF 319) -->
+            also when <m>{v_n}^{1/n}</m> or <m>v_{n+1}/v_n</m> oscillates in such a way that, while always less than 1, it assumes for an infinity of values of <m>n</m> values approaching indefinitely near to 1.
+            And the tests which involve <m>v_{n+1}/v_n</m> fail even when that ratio oscillates so as to be sometimes less than and sometimes greater than 1.
+            When <m>{v_n}^{1/n}</m> behaves in this way <xref ref="ch8-art-151-2a" text="custom">Theorem 2 <m>a</m></xref> is sufficient to prove the divergence of the series.
+            But it is clear that there is a wide margin of cases in which some more subtle tests will be needed.
+        </p>
+
+        <!-- Original: Examples LXIX. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXIX">
+            <title>Examples LXIX</title>
+            <exercise xml:id="ch8-ex-LXIX-1">
+                <p>
+                    Apply Cauchy's and d'Alembert's tests (as specialised in <xref ref="ch8-art-151-4" text="custom">Theorem 4</xref> above) to the series <m>\Sigma nr^n</m>.
+                </p>
+                <p>
+                    [Here <m>v_{n+1}/v_n=\{(n+1)/n\}r\to r</m>, so that d'Alembert's test shows at once that the series is convergent if <m>r \lt 1</m>, divergent if <m>r \gt 1</m>.
+                    The test fails if <m>r=1</m>: but the series is then obviously divergent.
+                    Since <m>\lim n^{1/n}=1</m> (<xref ref="ch4-ex-XXX-11" text="custom">Ex. XXX. 11</xref>) Cauchy's test leads at once to the same conclusions.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-2">
+                <p>
+                    Apply these tests to <m>\Sigma n^2r^n</m>, <m>\Sigma r^n/n</m>, <m>\Sigma r^n/n^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-3">
+                <p>
+                    Consider the series <m>\Sigma(An^k+Bn^{k-1}+\dots+K)r^n</m>.
+                </p>
+                <p>
+                    [Let the coefficient of <m>r^n</m> be denoted by <m>P(n)</m>.
+                    Then if <m>A</m> is positive, as we may suppose, <m>P(n)</m> is positive for all sufficiently large values of <m>n</m>; and since
+                    <md>
+                        \lim\{P(n+1)/P(n)\}=1
+                    </md>
+                    (<xref ref="ch4-ex-XXIX-4" text="custom">Ex. XXIX. 4</xref>), d'Alembert's test gives convergence or divergence according as <m>r \lt 1</m> or <m>r \gt 1</m>.
+                    When <m>r=1</m> the series is obviously divergent.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-4">
+                <p>
+                    Consider
+                    <md>
+                        \Sigma\frac{An^k+Bn^{k-1}+\dots+K}{\alpha n^l+\beta n^{l-1}+\dots+\lambda}r^n.
+                    </md>
+                </p>
+                <p>
+                    <!-- The page prints the old not-equal sign (= with a vertical stroke), set as \neq. -->
+                    [D'Alembert's test gives the same results as in <xref ref="ch8-ex-LXIX-3" text="custom">Ex. 3</xref>, when <m>r\neq 1</m>.
+                    The case in which <m>r=1</m> requires further consideration.
+                    It is evident that the series is divergent if <m>r=1</m> and <m>k \geqq l</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-5">
+                <p>
+                    We have seen (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-18" text="custom">Misc. Ex. 18</xref>) that the series
+                    <md>
+                        \Sigma 1/\{n(n+1)\},\quad \Sigma 1/\{n(n+1)\dots(n+p)\}
+                    </md>
+                    are convergent.
+                    Show that Cauchy's and d'Alembert's tests both fail when applied to them.
+                    [For <m>\lim {u_n}^{1/n}=\lim(u_{n+1}/u_n)=1</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-6">
+                <p>
+                    Show that the series <m>\Sigma n^{-p}</m>, where <m>p</m> is an integer not less than 2, is convergent.
+                </p>
+                <p>
+                    [Since <m>\lim\{n(n+1)\dots(n+p-1)\}/n^p=1</m>, this follows from the convergence of the series considered in <xref ref="ch8-ex-LXIX-5" text="custom">Ex. 5</xref>.
+                    It has already been shown (<xref ref="ch4-art-70" text="custom">§ 70</xref>) that the series is divergent if <m>p=1</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-7">
+                <p>
+                    Show that the series
+                    <md>
+                        \Sigma\frac{An^k+Bn^{k-1}+\dots+K}{\alpha n^l+\beta n^{l-1}+\dots+\lambda},
+                    </md>
+                    is convergent if <m>l \geqq k+2</m>, but divergent if <m>l=k+1</m>.
+                    [If <m>v_n</m> is the general term of the series, <m>\lim n^{l-k}v_n=A/\alpha</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-8">
+                <p>
+                    <!-- page 300 (PDF 320) -->
+                    If <m>m_n</m> is a positive integer, and <m>m_{n+1} \gt m_n</m>, the series <m>\Sigma r^{m_n}</m> is convergent if <m>r \lt 1</m>, divergent if <m>r \geqq 1</m>.
+                    For example the series <m>1+r+r^4+r^9+\dots</m> is convergent if <m>r \lt 1</m>, divergent if <m>r \geqq 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-9">
+                <p>
+                    <!-- The digits of the sum were counted on a 300-dpi zoom: 24 decimal places, agreeing with the sum of the first five terms. -->
+                    Sum the series <m>1+2q+2q^4+\dots</m> to 24 places of decimals when <m>q=\cdot 1</m> and to 2 places when <m>q=\cdot 9</m>.
+                    [If <m>q=\cdot 1</m> the first 5 terms give the sum <m>1\cdot 200200002000000200000000</m> and the error is
+                    <md>
+                        2q^{25}+2q^{36}+\dots \lt 2q^{25}+2q^{36}+2q^{47}+\dots=2q^{25}/(1-q^{11}) \lt 3/10^{25}.
+                    </md>
+                    If <m>q=\cdot 9</m> the first 8 terms give the sum <m>5\cdot 458\dots</m>, and the error is less than <m>2q^{64}/(1-q^{17}) \lt \cdot 003</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-10">
+                <p>
+                    If <m>0 \lt a \lt b \lt 1</m>, the series <m>a+b+a^2+b^2+a^3+\dots</m> is convergent.
+                    Show that Cauchy's test may be applied to this series, but that d'Alembert's test fails.
+                    [For
+                    <md>
+                        v_{2n+1}/v_{2n}=(b/a)^{n+1}\to+\infty,\quad v_{2n+2}/v_{2n+1}=b(a/b)^{n+2}\to 0.]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-11">
+                <p>
+                    The series <m>1+x+\dfrac{x^2}{2\,!}+\dfrac{x^3}{3\,!}+\dots</m> and <m>1+x+\dfrac{x^2}{2^2}+\dfrac{x^3}{3^3}+\dots</m> are convergent for all positive values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-12">
+                <p>
+                    If <m>\Sigma u_n</m> is convergent so is <m>\Sigma u_n/(1+u_n)</m>: and <m>\Sigma u_n/(1-u_n)</m> is also convergent if <m>u_n \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-13">
+                <p>
+                    If <m>\Sigma u_n</m> is convergent so is <m>\Sigma {u_n}^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-14">
+                <p>
+                    If <m>\Sigma {u_n}^2</m> is convergent so is <m>\Sigma u_n/n</m>.
+                    [For <m>{u_n}^2+(1/n^2) \geqq 2u_n/n</m> and <m>\Sigma(1/n^2)</m> is convergent.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-15">
+                <p>
+                    Show that <m>1+\dfrac{1}{3^2}+\dfrac{1}{5^2}+\dots=\dfrac{3}{4}\left(1+\dfrac{1}{2^2}+\dfrac{1}{3^2}+\dots\right)</m> and
+                    <md>
+                        1+\frac{1}{2^2}+\frac{1}{3^2}+\frac{1}{5^2}+\frac{1}{6^2}+\frac{1}{7^2}+\frac{1}{9^2}+\dots=\frac{15}{16}\left(1+\frac{1}{2^2}+\frac{1}{3^2}+\dots\right).
+                    </md>
+                </p>
+                <p>
+                    [To prove the first result we note that
+                    <md>
+                        <mrow>1+\frac{1}{2^2}+\frac{1}{3^2}+\dots \amp =\left(1+\frac{1}{2^2}\right)+\left(\frac{1}{3^2}+\frac{1}{4^2}\right)+\dots</mrow>
+                        <mrow>\amp =1+\frac{1}{3^2}+\frac{1}{5^2}+\dots+\frac{1}{2^2}\left(1+\frac{1}{2^2}+\frac{1}{3^2}+\dots\right),</mrow>
+                    </md>
+                    by Theorems (8) and (6) of <xref ref="ch4-art-70" text="custom">§ 70</xref><!-- XREF: ch4, § 70, theorems (8) and (6) -->.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXIX-16">
+                <p>
+                    Prove by a <em>reductio ad absurdum</em> that <m>\Sigma(1/n)</m> is divergent.
+                    [If the series were convergent we should have, by the argument used in <xref ref="ch8-ex-LXIX-15" text="custom">Ex. 15</xref>,
+                    <md>
+                        1+\tfrac{1}{2}+\tfrac{1}{3}+\dots=(1+\tfrac{1}{3}+\tfrac{1}{5}+\dots)+\tfrac{1}{2}(1+\tfrac{1}{2}+\tfrac{1}{3}+\dots),
+                    </md>
+                    or
+                    <md>
+                        \tfrac{1}{2}+\tfrac{1}{4}+\tfrac{1}{6}+\dots=1+\tfrac{1}{3}+\tfrac{1}{5}+\dots
+                    </md>
+                    which is obviously absurd, since every term of the first series is less than the corresponding term of the second.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 152 (no title printed) -->
+    <section xml:id="ch8-art-152">
+        <title/>
+
+        <p>
+            Before proceeding further in the investigation of tests of convergence and divergence, we shall prove an important general theorem concerning series of positive terms.
+        </p>
+
+        <!-- page 301 (PDF 321) -->
+        <!-- Original: Dirichlet's Theorem (headed "Dirichlet's Theorem*." in bold, with a footnote on the heading; the footnote is hung on the first words of the statement, since PreTeXt allows no footnote in a title), page 301 -->
+        <theorem xml:id="ch8-thm-dirichlet">
+            <title>Dirichlet's Theorem</title>
+            <statement>
+                <p>
+                    The sum<!-- Original: footnote * on page 301, marked on the heading "Dirichlet's Theorem" --><fn xml:id="ch8-fn-4">This theorem seems to have first been stated explicitly by Dirichlet in 1837. It was no doubt known to earlier writers, in particular to Cauchy.</fn> of a series of positive terms is the same in whatever order the terms are taken.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem asserts that if we have a convergent series of positive terms, <m>u_0+u_1+u_2+\dots</m> say, and form any other series
+            <md>
+                v_0+v_1+v_2+\dots
+            </md>
+            out of <em>the same terms</em>, by taking them in any new order, the second series is convergent and has the same sum as the first.
+            Of course no terms must be omitted: i.e. every <m>u</m> must come somewhere among the <m>v</m>'s, and <em>vice versa</em>.
+        </p>
+
+        <p>
+            The proof is extremely simple.
+            Let <m>s</m> be the sum of the series of <m>u</m>'s.
+            Then the sum of any number of terms, selected from the <m>u</m>'s, is not greater than <m>s</m>.
+            But every <m>v</m> is a <m>u</m>, and therefore the sum of any number of terms selected from the <m>v</m>'s is not greater than <m>s</m>.
+            Hence <m>\Sigma v_n</m> is convergent, and its sum <m>t</m> is not greater than <m>s</m>.
+            But we can show in exactly the same way that <m>s \leqq t</m>.
+            Thus <m>s=t</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 153 -->
+    <section xml:id="ch8-art-153">
+        <title>Multiplication of Series of Positive Terms</title>
+
+        <p>
+            An immediate corollary from <xref ref="ch8-thm-dirichlet" text="custom">Dirichlet's Theorem</xref> is the following theorem:
+        </p>
+
+        <!-- Original: the theorem of § 153 (no heading; the statement runs on in italics after "the following theorem:"), page 301 -->
+        <theorem xml:id="ch8-art-153-thm">
+            <statement>
+                <p>
+                    if <m>u_0+u_1+u_2+\dots</m> and <m>v_0+v_1+v_2+\dots</m> are two convergent series of positive terms, and <m>s</m>, <m>t</m> are their respective sums, then the series
+                    <md>
+                        u_0v_0+(u_1v_0+u_0v_1)+(u_2v_0+u_1v_1+u_0v_2)+\dots
+                    </md>
+                    is convergent and has the sum <m>st</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- The page draws the rectangles of the array with rules: each row k (k = 0, 1, 2, 3) is underlined as far as the column k, and a vertical rule follows the column k in the rows 0 to k. They are approximated here by underlines and bars on the cells. -->
+        <p xml:id="ch8-art-153-array">
+            Arrange all the possible products of pairs <m>u_mv_n</m> in the form of a doubly infinite array
+            <md>
+                \begin{array}{lllll}
+                \underline{u_0v_0}\,\vert \amp u_1v_0\,\vert \amp u_2v_0\,\vert \amp u_3v_0\,\vert \amp \dots\\
+                \underline{u_0v_1} \amp \underline{u_1v_1}\,\vert \amp u_2v_1\,\vert \amp u_3v_1\,\vert \amp \dots\\
+                \underline{u_0v_2} \amp \underline{u_1v_2} \amp \underline{u_2v_2}\,\vert \amp u_3v_2\,\vert \amp \dots\\
+                \underline{u_0v_3} \amp \underline{u_1v_3} \amp \underline{u_2v_3} \amp \underline{u_3v_3}\,\vert \amp \dots\\
+                \dots \amp \dots \amp \dots \amp \dots \amp \dots
+                \end{array}
+            </md>
+            We can arrange these terms in the form of a simply infinite series in a variety of ways.
+            Among these are the following.
+        </p>
+
+        <p>
+            (1) We begin with the single term <m>u_0v_0</m> for which <m>m+n=0</m>; then we take the two terms <m>u_1v_0</m>, <m>u_0v_1</m> for which <m>m+n=1</m>; then
+            <!-- page 302 (PDF 322) -->
+            the three terms <m>u_2v_0</m>, <m>u_1v_1</m>, <m>u_0v_2</m> for which <m>m+n=2</m>; and so on.
+            We thus obtain the series
+            <md>
+                u_0v_0+(u_1v_0+u_0v_1)+(u_2v_0+u_1v_1+u_0v_2)+\dots
+            </md>
+            of the theorem.
+        </p>
+
+        <p>
+            (2) We begin with the single term <m>u_0v_0</m> for which both suffixes are zero; then we take the terms <m>u_1v_0</m>, <m>u_1v_1</m>, <m>u_0v_1</m> which involve a suffix 1 but no higher suffix; then the terms <m>u_2v_0</m>, <m>u_2v_1</m>, <m>u_2v_2</m>, <m>u_1v_2</m>, <m>u_0v_2</m> which involve a suffix 2, but no higher suffix; and so on.
+            The sums of these groups of terms are respectively equal to
+            <!-- The page prints "(u_0+u_1)(u_0+u_2)" as the last product (checked at 300 dpi); kept as printed. -->
+            <md>
+                <mrow>\amp u_0v_0,\quad (u_0+u_1)(v_0+v_1)-u_0v_0,</mrow>
+                <mrow>\amp \qquad\qquad (u_0+u_1+u_2)(v_0+v_1+v_2)-(u_0+u_1)(u_0+u_2),\ \dots</mrow>
+            </md>
+            and the sum of the first <m>n+1</m> groups is
+            <md>
+                (u_0+u_1+\dots+u_n)(v_0+v_1+\dots+v_n),
+            </md>
+            and tends to <m>st</m> as <m>n\to\infty</m>.
+            When the sum of the series is formed in this manner the sum of the first one, two, three, <m>\dots</m> groups comprises all the terms in the first, second, third, <m>\dots</m> rectangles indicated in the diagram on <xref ref="ch8-art-153-array" text="custom">p. 301</xref>.
+        </p>
+
+        <p>
+            The sum of the series formed in the second manner is <m>st</m>.
+            But the two series are rearrangements of one another; and therefore, by <xref ref="ch8-thm-dirichlet" text="custom">Dirichlet's Theorem</xref>, the sum of the first series is also <m>st</m>.
+            Thus the theorem is proved.
+        </p>
+
+        <!-- Original: Examples LXX. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXX">
+            <title>Examples LXX</title>
+            <exercise xml:id="ch8-ex-LXX-1">
+                <p>
+                    Verify that if <m>r \lt 1</m>
+                    <md>
+                        1+r^2+r+r^4+r^6+r^3+\dots=1+r+r^3+r^2+r^5+r^7+\dots=1/(1-r).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXX-2">
+                <p>
+                    If either of the series <m>u_0+u_1+\dots</m>, <m>v_0+v_1+\dots</m> is divergent, so is the series <m>u_0v_0+(u_1v_0+u_0v_1)+(u_2v_0+u_1v_1+u_0v_2)+\dots</m>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXX-3">
+                <p>
+                    If the series <m>u_0+u_1+\dots</m>, <m>v_0+v_1+\dots</m>, <m>w_0+w_1+\dots</m> (all of whose terms are positive) converge to sums <m>r</m>, <m>s</m>, <m>t</m>, the series <m>\sum\limits_{k=0}^{\infty}\lambda_k</m>, where <m>\lambda_k=\Sigma u_mv_nw_p</m>, the summation being extended to all sets of values of <m>m</m>, <m>n</m>, <m>p</m> such that <m>m+n+p=k</m>, converges to the sum <m>rst</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 154 -->
+    <section xml:id="ch8-art-154">
+        <title>Further tests for convergence and divergence</title>
+
+        <p>
+            The examples which precede will suffice to show how many simple and interesting types of series of positive terms cannot be dealt with by the general tests of <xref ref="ch8-art-151" text="custom">§ 151</xref>.
+            In fact, if we consider the simplest type of series, in which <m>u_{n+1}/u_n</m> tends to a limit as <m>n\to\infty</m>, <em>the tests of <xref ref="ch8-art-151" text="custom">§ 151</xref> fail completely when this limit is</em> 1.
+            Thus in <xref ref="ch8-ex-LXIX-6" text="custom">Ex. LXIX. 6</xref>, <xref ref="ch8-ex-LXIX-7" text="custom">7</xref> these tests failed, and we had to fall back upon a special device, which was in essence that of using
+            <!-- page 303 (PDF 323) -->
+            the series <m>\Sigma 1/\{n(n+1)\dots(n+p)\}</m> as our comparison series, instead of the geometric series.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The fact is that the geometric series, by comparison with which the tests of <xref ref="ch8-art-151" text="custom">§ 151</xref> were obtained, is not only convergent but <em>very rapidly</em> convergent, far more rapidly than is necessary in order to ensure convergence.
+            The tests derived from comparison with it are therefore naturally very crude, and far more delicate tests are often wanted.
+        </p>
+
+        <p>
+            It was proved in <xref ref="ch4-ex-XXX-7" text="custom">Ex. XXX. 7</xref> that <m>n^kr^n\to 0</m> as <m>n\to\infty</m>, provided <m>r \lt 1</m>, whatever value <m>k</m> may have; we saw indeed in <xref ref="ch8-ex-LXIX-3" text="custom">Ex. LXIX. 3</xref> that not only does <m>n^kr^n</m> tend to zero but the series <m>\Sigma n^kr^n</m> is convergent.
+            It follows that the sequence <m>1, r, r^2, \dots, r^n, \dots</m>, where <m>r \lt 1</m>, diminishes more rapidly than the sequence <m>1, 2^{-k}, 3^{-k}, \dots, n^{-k}, \dots</m>.
+            This seems at first paradoxical if <m>r</m> is not much less than unity, and <m>k</m> is large.
+            Thus of the two sequences
+            <md>
+                \tfrac{2}{3},\ \tfrac{4}{9},\ \tfrac{8}{27},\ \tfrac{16}{81},\ \dots;\quad 1,\ \tfrac{1}{4096},\ \tfrac{1}{531441},\ \dots
+            </md>
+            whose general terms are <m>(\frac{2}{3})^n</m> and <m>n^{-12}</m>, the second seems at first sight to decrease far more rapidly.
+            But this is far from being the case; if only we go far enough into the sequences we shall find the terms of the first sequence very much the smaller.
+            Thus
+            <md>
+                (2/3)^4=16/81 \lt 1/5,\quad (2/3)^{12} \lt (1/5)^3 \lt (1/10)^2,\quad (2/3)^{1000} \lt (1/10)^{166},
+            </md>
+            while
+            <md>
+                1000^{-12}=10^{-36}.
+            </md>
+            Thus the 1000th term of the first sequence is less than the <m>10^{130}</m>th part of the corresponding term of the second sequence, and so the series <m>\Sigma(2/3)^n</m> is far more rapidly convergent than the series <m>\Sigma n^{-12}</m>, and even this series is very much more rapidly convergent than <m>\Sigma n^{-2}</m><!-- Original: footnote * on page 303 --><fn xml:id="ch8-fn-5">Five terms suffice to give the sum of <m>\Sigma n^{-12}</m> correctly to 7 places of decimals, whereas some 10,000,000 are needed to give an equally good approximation to <m>\Sigma n^{-2}</m>.</fn>.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 155 (no title printed; the names of the two tests are set in bold in the first sentence) -->
+    <section xml:id="ch8-art-155">
+        <title/>
+
+        <p>
+            We shall proceed to establish two further tests for the convergence or divergence of series of positive terms, <term>Maclaurin's (or Cauchy's) Integral Test</term> and <term>Cauchy's Condensation Test</term>, which, though very far from being completely general, are sufficiently general for our needs in this chapter.
+        </p>
+
+        <p>
+            In applying either of these tests we make a further assumption as to the nature of the function <m>u_n</m>, about which we have so far assumed only that it is positive.
+            We assume that <m>u_n</m> <em>decreases with <m>n</m></em>: i.e. <m>u_{n+1} \leqq u_n</m> for all values of <m>n</m> (or at any rate all sufficiently large values).
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            This condition is satisfied in all the most important cases.
+            From one point of view it may be regarded as no restriction at all, so long as we are dealing with series of positive terms<mdash/>for in virtue of <xref ref="ch8-thm-dirichlet" text="custom">Dirichlet's theorem</xref> above we may rearrange the terms without affecting the question of convergence or divergence: and there is nothing to prevent us rearranging the
+            <!-- page 304 (PDF 324) -->
+            terms in <em>descending order of magnitude</em>, and applying our tests to the series of decreasing terms thus obtained.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            But before we proceed to the statement of these two tests, we shall state and prove a very simple and important theorem, <term>Pringsheim's Theorem</term>.
+            This is a <em>one-sided</em> theorem in that it gives a sufficient test for divergence only and not for convergence, but it is essentially of a more elementary character than the two theorems mentioned above.
+        </p>
+    </section>
+
+    <!-- Original: § 156 (the heading "Pringsheim's Theorem." runs on into the italic statement) -->
+    <section xml:id="ch8-art-156">
+        <title>Pringsheim's Theorem</title>
+
+        <!-- Original: the theorem of § 156 (no heading beyond the article's), page 304 -->
+        <theorem xml:id="ch8-thm-pringsheim">
+            <statement>
+                <p>
+                    If <m>\Sigma u_n</m> is a convergent series of positive and decreasing terms, then <m>\lim nu_n=0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is easily proved by a <em>reductio ad absurdum</em>.
+            To say that <m>nu_n\to 0</m> is the same thing as to say that, given any positive number <m>\delta</m>, however small, we can find <m>n_0</m> so that <m>nu_n \lt \delta</m> for <m>n \geqq n_0</m>.
+            If this is not the case there must be <em>some</em> such positive number <m>\delta</m> for which <em>no</em> choice of <m>n_0</m> will ensure the satisfaction of this inequality; i.e. such that there is an infinite sequence of values of <m>n</m> for which <m>nu_n \geqq \delta</m>.
+            Let <m>n_1</m> be the first such value of <m>n</m>; <m>n_2</m> the next such value of <m>n</m> which is more than twice as large as <m>n_1</m>; <m>n_3</m> the next such value of <m>n</m> which is more than twice as large as <m>n_2</m>; and so on.
+            Then we have a sequence of numbers <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, <m>\dots</m> such that <m>n_2 \gt 2n_1</m>, <m>n_3 \gt 2n_2</m>, <m>\dots</m> and so <m>n_2-n_1 \gt \frac{1}{2}n_2</m>, <m>n_3-n_1 \gt \frac{1}{2}n_3</m>, <m>\dots</m>; and also
+            <!-- The page prints "n_3 − n_1 > ½n_3" (checked at 300 dpi); kept as printed. -->
+            <md>
+                n_1u_{n_1} \geqq \delta,\quad n_2u_{n_2} \geqq \delta,\quad \dots.
+            </md>
+            But since <m>u_n</m> decreases as <m>n</m> increases
+            <md>
+                <mrow>u_0+u_1+\dots+u_{n_1-1} \amp \geqq n_1u_{n_1} \geqq \delta,</mrow>
+                <mrow>u_{n_1}+\dots+u_{n_2-1} \amp \geqq (n_2-n_1)u_{n_2} \gt \tfrac{1}{2}n_2u_{n_2} \gt \tfrac{1}{2}\delta,</mrow>
+                <mrow>u_{n_2}+\dots+u_{n_3-1} \amp \geqq (n_3-n_2)u_{n_3} \gt \tfrac{1}{2}n_3u_{n_3} \gt \tfrac{1}{2}\delta,</mrow>
+            </md>
+            and so on; and we can bracket the terms of the series <m>\Sigma u_n</m> so as to obtain a new series whose terms are severally greater than those of the divergent series
+            <md>
+                \delta+\tfrac{1}{2}\delta+\tfrac{1}{2}\delta+\dots:
+            </md>
+            and therefore <m>\Sigma u_n</m> is divergent.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            An alternative proof is as follows.
+            Since <m>u_0+u_1+\dots+u_n</m> tends to a limit <m>s</m>, we can choose <m>n_0</m> so that
+            <md>
+                s-\delta \lt u_0+u_1+\dots+u_n \leqq s
+            </md>
+            for <m>n \geqq n_0</m>, however small be the positive number <m>\delta</m>.
+            Hence
+            <md>
+                u_{n+1}+u_{n+2}+\dots \lt \delta,
+            </md>
+            <!-- page 305 (PDF 325) -->
+            and <em>a fortiori</em>
+            <md>
+                u_{n+1}+u_{n+2}+\dots+u_{2n} \lt \delta;
+            </md>
+            and still more <m>nu_{2n} \lt \delta</m>, for <m>n \geqq n_0</m>.
+            Therefore <m>nu_{2n}\to 0</m>, and therefore <m>2nu_{2n}\to 0</m>.
+            And since
+            <md>
+                (2n+1)u_{2n+1} \lt (2n+1)u_{2n} \lt \{(2n+1)/2n\}2nu_{2n},
+            </md>
+            it is clear also that <m>(2n+1)u_{2n+1}\to 0</m>.
+            Hence <m>nu_n\to 0</m> as <m>n\to\infty</m> through either odd or even values, and therefore as <m>n\to\infty</m> in any manner.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXI. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXI">
+            <title>Examples LXXI</title>
+            <exercise xml:id="ch8-ex-LXXI-1">
+                <p>
+                    Use Pringsheim's theorem to show that <m>\Sigma(1/n)</m> and <m>\Sigma\{1/(an+b)\}</m> are divergent.
+                    [Here <m>nu_n\to 1</m> or <m>1/a</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXI-2">
+                <p>
+                    Show that <m>\Sigma(1/n^s)</m> is divergent if <m>s \leqq 1</m>.
+                    [Compare with <m>\Sigma(1/n)</m>: or use Pringsheim's theorem directly.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXI-3">
+                <p>
+                    Show that Pringsheim's theorem is not true if we omit the condition that <m>u_n</m> decreases as <m>n</m> increases.
+                    [The series
+                    <md>
+                        1+\frac{1}{2^2}+\frac{1}{3^2}+\frac{1}{4}+\frac{1}{5^2}+\frac{1}{6^2}+\frac{1}{7^2}+\frac{1}{9}+\frac{1}{10^2}+\dots,
+                    </md>
+                    in which <m>u_n=1/n</m> or <m>1/n^2</m>, according as <m>n</m> is or is not a perfect square, is convergent, since it may be rearranged in the form
+                    <md>
+                        \frac{1}{2^2}+\frac{1}{3^2}+\frac{1}{5^2}+\frac{1}{6^2}+\frac{1}{7^2}+\frac{1}{8^2}+\frac{1}{10^2}+\dots+\left(1+\frac{1}{4}+\frac{1}{9}+\dots\right),
+                    </md>
+                    and each of these series is convergent.
+                    But since <m>nu_n=1</m> whenever <m>n</m> is a perfect square, it is clearly not true that <m>nu_n\to 0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXI-4">
+                <p>
+                    <em>The converse of Pringsheim's theorem is not true</em>, i.e. it is not true that, if <m>u_n</m> decreases with <m>n</m> and <m>\lim nu_n=0</m>, then <m>\Sigma u_n</m> is convergent.
+                </p>
+                <p>
+                    [Take the series <m>\Sigma(1/n)</m> and multiply the first term by 1, the second by <m>\frac{1}{2}</m>, the next two by <m>\frac{1}{3}</m>, the next four by <m>\frac{1}{4}</m>, the next eight by <m>\frac{1}{5}</m>, and so on.
+                    On grouping in brackets the terms of the new series thus formed we obtain
+                    <md>
+                        1+\tfrac{1}{2}\cdot\tfrac{1}{2}+\tfrac{1}{3}(\tfrac{1}{3}+\tfrac{1}{4})+\tfrac{1}{4}(\tfrac{1}{5}+\tfrac{1}{6}+\tfrac{1}{7}+\tfrac{1}{8})+\dots;
+                    </md>
+                    and this series is divergent, since its terms are greater than those of
+                    <md>
+                        1+\tfrac{1}{2}\cdot\tfrac{1}{2}+\tfrac{1}{3}\cdot\tfrac{1}{2}+\tfrac{1}{4}\cdot\tfrac{1}{2}+\dots,
+                    </md>
+                    which is divergent.
+                    But it is easy to see that, in the series
+                    <md>
+                        1+\tfrac{1}{2}\cdot\tfrac{1}{2}+\tfrac{1}{3}\cdot\tfrac{1}{3}+\tfrac{1}{3}\cdot\tfrac{1}{4}+\tfrac{1}{4}\cdot\tfrac{1}{5}+\tfrac{1}{4}\cdot\tfrac{1}{6}+\dots,
+                    </md>
+                    <m>nu_n\to 0</m>.
+                    In fact <m>nu_n=1/\nu</m> if <m>2^\nu \lt n \leqq 2^{\nu+1}</m>, and <m>\nu\to\infty</m> with <m>n</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 157 (the heading "Maclaurin's (or Cauchy's) Integral Test*." carries a footnote, hung here on the first words of the article, since PreTeXt allows no footnote in a title) -->
+    <section xml:id="ch8-art-157">
+        <title>Maclaurin's (or Cauchy's) Integral Test</title>
+
+        <p>
+            If <m>u_n</m><!-- Original: footnote * on page 305, marked on the heading --><fn xml:id="ch8-fn-6">The test was discovered by Maclaurin but forgotten, and rediscovered by Cauchy, to whom it is usually attributed.</fn> decreases as <m>n</m> increases, we can write <m>u_n=\phi(n)</m>, and can suppose that <m>\phi(n)</m> is the value assumed when <m>x=n</m> by a continuous and decreasing function <m>\phi(x)</m> of the continuous variable <m>x</m>.
+            Then
+            <md>
+                <mrow>\phi(1) \amp \geqq \int_1^2\phi(x)\,dx \geqq \phi(2),</mrow>
+                <!-- page 306 (PDF 326) -->
+                <mrow>\phi(2) \amp \geqq \int_2^3\phi(x)\,dx \geqq \phi(3),</mrow>
+                <mrow>\amp \dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots</mrow>
+                <mrow>\phi(n-1) \amp \geqq \int_{n-1}^n\phi(x)\,dx \geqq \phi(n),</mrow>
+            </md>
+            since <m>\phi(n-1)</m> is the greatest and <m>\phi(n)</m> the least of the values assumed by <m>\phi(x)</m> in the interval <m>(n-1, n)</m>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            We have to use the sign <m>\geqq</m>, and not simply the sign <m>\gt</m>, in the inequalities above, because <m>\phi(\nu)</m> may be equal to <m>\phi(\nu+1)</m> for some values of <m>\nu</m>, in which case <m>\phi(x)</m> will obviously be constant in the interval <m>(\nu, \nu+1)</m>.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            Hence by addition
+            <md>
+                <mrow>\phi(1)+\phi(2)+\dots+\phi(n-1) \amp \geqq \int_1^n\phi(x)\,dx</mrow>
+                <mrow>\amp \geqq \phi(2)+\phi(3)+\dots+\phi(n).</mrow>
+            </md>
+            Let us write
+            <md>
+                \Phi(\xi)=\int_1^\xi\phi(x)\,dx.
+            </md>
+            Then, since <m>\phi(x) \geqq 0</m>, <m>\Phi(\xi)</m> is an increasing function of <m>\xi</m>, and so either (i) <m>\Phi(\xi)</m> tends to a limit <m>l</m> as <m>\xi\to+\infty</m>, or (ii) <m>\Phi(\xi)\to+\infty</m>.
+        </p>
+
+        <p>
+            In the first case
+            <md>
+                \phi(2)+\phi(3)+\dots+\phi(n) \leqq l
+            </md>
+            and so <m>\phi(2)+\phi(3)+\dots</m> converges to a sum not exceeding <m>l</m>; and therefore <m>\phi(1)+\phi(2)+\dots</m> converges to a sum not exceeding <m>\phi(1)+l</m>.
+        </p>
+
+        <p>
+            In the second case, since
+            <md>
+                \phi(1)+\phi(2)+\dots+\phi(n-1) \geqq \Phi(n),
+            </md>
+            it is evident that the series is divergent.
+            Hence
+        </p>
+
+        <!-- Original: the conclusion of § 157 (no heading; set in italics after "Hence"), page 306 -->
+        <theorem xml:id="ch8-thm-integral-test">
+            <statement>
+                <p>
+                    if <m>\phi(x)</m> is a function of <m>x</m> which is positive and continuous for all values of <m>x</m> greater than unity, and steadily decreases as <m>x</m> increases, the series
+                    <md>
+                        \phi(1)+\phi(2)+\dots
+                    </md>
+                    will or will not converge according as
+                    <md>
+                        \Phi(\xi)=\int_1^\xi\phi(x)\,dx
+                    </md>
+                    does or does not tend to a limit <m>l</m> as <m>\xi\to+\infty</m>: and, in the first case, the sum of the series will be not greater than <m>\phi(1)+l</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 307 (PDF 327) -->
+        <!-- Original: Examples LXXII. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXII">
+            <title>Examples LXXII</title>
+            <exercise xml:id="ch8-ex-LXXII-1">
+                <p>
+                    This argument may be put in a geometrical form.
+                    In <xref ref="ch8-figure-64" text="custom">the figure</xref> <m>\Phi(n)</m> is the area <m>PpqQ</m>: while <m>\phi(1)+\phi(2)+\dots+\phi(n-1)</m> is the sum of the exterior rectangles (bounded by a thick line) and <m>\phi(2)+\phi(3)+\dots+\phi(n)</m> is the sum of the interior rectangles (shaded).
+                    The inequalities used above follow from a glance at the figure.
+                </p>
+                <!-- Original: Fig. 64 (no caption beyond the label), page 307 -->
+                <figure xml:id="ch8-figure-64">
+                    <caption/>
+                    <image source="ch8-figure-64" width="70%">
+                        <description><p>Axes OX and OY. A decreasing curve runs from P above the abscissa 1 down to Q above the abscissa n, with the points p and q on the axis below P and Q. Over each unit interval from 1 to 2, 2 to 3, and so on (with a gap in the middle of the figure, up to the interval from n minus 1 to n) stand two rectangles: an exterior one, bounded by a thick line, whose height is the value of the curve at the left end of the interval, and a shaded interior one whose height is its value at the right end.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXII-2">
+                <p>
+                    The convergence of either of the series
+                    <md>
+                        \phi(1)+\phi(3)+\phi(5)+\dots,\quad \phi(2)+\phi(4)+\phi(6)+\dots
+                    </md>
+                    is a necessary and sufficient condition for that of <m>\phi(1)+\phi(2)+\phi(3)+\dots</m>.
+                </p>
+                <p>
+                    [By using <m>(1, 3)</m>, <m>(3, 5)</m>, <m>\dots</m> as intervals of integration we can show as above that <m>\phi(1)+\phi(3)+\dots</m> will or will not converge according as <m>\Phi(\xi)\to l</m> or <m>\Phi(\xi)\to+\infty</m>.
+                    Or we may use the inequalities
+                    <md>
+                        2\phi(1) \gt \phi(1)+\phi(2),\quad \phi(2)+\phi(3) \gt 2\phi(3) \gt \phi(3)+\phi(4),\ \dots.
+                    </md>
+                    For a more general result see <xref ref="ch8-ex-LXXVI-3" text="custom">Ex. LXXVI. 3</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXII-3">
+                <p>
+                    Prove that
+                    <md>
+                        \sum_1^\infty\frac{1}{n^2+1} \lt 1+\tfrac{1}{4}\pi.
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 158 -->
+    <section xml:id="ch8-art-158">
+        <title>The series <m>\Sigma n^{-s}</m></title>
+
+        <p>
+            By far the most important application of the Integral Test is to the series
+            <md>
+                1^{-s}+2^{-s}+3^{-s}+\dots+n^{-s}+\dots,
+            </md>
+            where <m>s</m> is any rational number.
+        </p>
+
+        <p>
+            If <m>s \leqq 0</m> it is obvious that the series is divergent.
+            If <m>s \gt 0</m> <m>u_n</m> decreases as <m>n</m> increases, and we can apply the test.
+            Here (unless <m>s=1</m>)
+            <md>
+                \Phi(\xi)=\int_1^\xi\frac{dx}{x^s}=\frac{\xi^{1-s}-1}{1-s}.
+            </md>
+            <!-- page 308 (PDF 328) -->
+            <!-- The page prints "with x" in the next sentence, not "with ξ" (checked at 300 dpi); kept as printed. -->
+            If <m>s \gt 1</m>, <m>\xi^{1-s}\to 0</m> as <m>\xi\to+\infty</m>, and <m>\Phi(\xi)\to 1/(s-1)=l</m>, say.
+            But if <m>s \lt 1</m>, <m>\xi^{1-s}\to+\infty</m> with <m>x</m>, and so <m>\Phi(\xi)\to+\infty</m>.
+            Hence we derive the result
+        </p>
+
+        <!-- Original: the result of § 158 (no heading; set in italics), page 308 -->
+        <theorem xml:id="ch8-art-158-thm">
+            <statement>
+                <p>
+                    The series <m>\Sigma n^{-s}</m> is convergent if <m>s \gt 1</m>, divergent if <m>s \lt 1</m>: if <m>s \gt 1</m> its sum is less than <m>s/(s-1)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            So far as the divergence for <m>s \lt 1</m> is concerned, this result might (as in <xref ref="ch8-ex-LXXI-2" text="custom">Ex. LXXI. 2</xref>) have been derived at once from comparison with <m>\Sigma(1/n)</m>, which we already know to be divergent.
+        </p>
+
+        <p>
+            It is however interesting to see how the Integral Test may be applied to the series <m>\Sigma(1/n)</m> (when the preceding work fails).
+            In this case
+            <md>
+                \Phi(\xi)=\int_1^\xi\frac{dx}{x},
+            </md>
+            and it is easy to see that <m>\Phi(\xi)\to+\infty</m> with <m>\xi</m>.
+            For, if <m>\xi \gt 2^n</m>, then
+            <md>
+                \Phi(\xi) \gt \int_1^{2^n}\frac{dx}{x}=\int_1^2\frac{dx}{x}+\int_2^4\frac{dx}{x}+\dots+\int_{2^{n-1}}^{2^n}\frac{dx}{x};
+            </md>
+            and since (putting <m>x=2^ru</m>)
+            <md>
+                \int_{2^r}^{2^{r+1}}\frac{dx}{x}=\int_1^2\frac{du}{u},
+            </md>
+            we obtain <m>\Phi(\xi) \gt n\displaystyle\int_1^2\frac{du}{u}</m>, which shows that <m>\Phi(\xi)\to+\infty</m> with <m>\xi</m>.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXIII. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXIII">
+            <title>Examples LXXIII</title>
+            <exercise xml:id="ch8-ex-LXXIII-1">
+                <p>
+                    Prove by an argument similar to that used above, and without integration, that <m>\Phi(\xi)=\displaystyle\int_1^\xi\frac{dx}{x^s}</m>, where <m>s \lt 1</m>, tends to <m>+\infty</m> with <m>\xi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIII-2">
+                <p>
+                    The series <m>\Sigma n^{-2}</m>, <m>\Sigma n^{-3/2}</m>, <m>\Sigma n^{-11/10}</m> are convergent, and their sums are not greater than 2, 3, 11 respectively.
+                    The series <m>\Sigma n^{-1/2}</m>, <m>\Sigma n^{-10/11}</m> are divergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIII-3">
+                <p>
+                    The series <m>\Sigma n^s/(n^t+a)</m>, where <m>a \gt 0</m>, is convergent or divergent according as <m>t \gt 1+s</m> or <m>t \leqq 1+s</m>.
+                    [Compare with <m>\Sigma n^{s-t}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIII-4">
+                <p>
+                    Discuss the convergence or divergence of the series
+                    <md>
+                        \Sigma(a_1n^{s_1}+a_2n^{s_2}+\dots+a_kn^{s_k})/(b_1n^{t_1}+b_2n^{t_2}+\dots+b_ln^{t_l}),
+                    </md>
+                    where all the letters denote positive numbers and the <m>s</m>'s and <m>t</m>'s are arranged in descending order of magnitude.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIII-5">
+                <p>
+                    If <m>\phi(n)\to l \gt 1</m> the series <m>\Sigma n^{-\phi(n)}</m> is convergent.
+                    If <m>\phi(n)\to l \lt 1</m> it is divergent.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 159 (the heading "Cauchy's Condensation Test." runs on into the text) -->
+    <section xml:id="ch8-art-159">
+        <title>Cauchy's Condensation Test</title>
+
+        <p>
+            The second of the two tests mentioned in <xref ref="ch8-art-155" text="custom">§ 155</xref> is as follows:
+        </p>
+
+        <!-- Original: the theorem of § 159 (no heading; set in italics after "is as follows:"), page 308 -->
+        <theorem xml:id="ch8-thm-condensation">
+            <statement>
+                <p>
+                    if <m>u_n=\phi(n)</m> is a decreasing function of <m>n</m>, the series <m>\Sigma\phi(n)</m> converges or diverges according as <m>\Sigma 2^n\phi(2^n)</m> converges or diverges.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- page 309 (PDF 329) -->
+            We can prove this by an argument which we have already used (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-art-70" text="custom">§ 70</xref>) in the special case of the series <m>\Sigma(1/n)</m>.
+        </p>
+
+        <p>
+            In the first place
+            <md>
+                <mrow>\phi(3)+\phi(4) \amp \geqq 2\phi(4),</mrow>
+                <mrow>\phi(5)+\phi(6)+\dots+\phi(8) \amp \geqq 4\phi(8),</mrow>
+                <mrow>\amp \dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\dots</mrow>
+                <mrow>\phi(2^n+1)+\phi(2^n+2)+\dots+\phi(2^{n+1}) \amp \geqq 2^n\phi(2^{n+1}),</mrow>
+            </md>
+            inequalities which make it obvious that if <m>\Sigma 2^n\phi(2^{n+1})</m> or, what is the same thing, <m>\Sigma 2^{n+1}\phi(2^{n+1})</m> or <m>\Sigma 2^n\phi(2^n)</m> diverges so does <m>\Sigma\phi(n)</m>.
+        </p>
+
+        <p>
+            On the other hand
+            <md>
+                \phi(2)+\phi(3) \leqq 2\phi(2),\quad \phi(4)+\phi(5)+\dots+\phi(7) \leqq 4\phi(4),
+            </md>
+            and so on.
+            And from this set of inequalities it follows that if <m>\Sigma 2^n\phi(2^n)</m> converges, so does <m>\Sigma\phi(n)</m>.
+            Thus the theorem is established.
+        </p>
+
+        <p>
+            For our present purposes the field of application of this test is practically the same as that of the Integral Test.
+            It enables us to discuss the series <m>\Sigma n^{-s}</m> with equal ease.
+            For <m>\Sigma n^{-s}</m> will converge or diverge according as <m>\Sigma 2^n2^{-ns}</m> converges or diverges: i.e. according as <m>s \gt 1</m> or <m>s \leqq 1</m>.
+        </p>
+
+        <!-- Original: Examples LXXIV. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXIV">
+            <title>Examples LXXIV</title>
+            <exercise xml:id="ch8-ex-LXXIV-1">
+                <p>
+                    Show that if <m>a</m> is any positive integer greater than 1, the series <m>\Sigma\phi(n)</m> converges or diverges with <m>\Sigma a^n\phi(a^n)</m>.
+                    [Use the same arguments as above, taking groups of <m>a</m>, <m>a^2</m>, <m>a^3</m>, <m>\dots</m> terms.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIV-2">
+                <p>
+                    If <m>\Sigma\phi(n)</m> converges it is obvious that <m>\lim 2^n\phi(2^n)=0</m>.
+                    Hence deduce Pringsheim's Theorem.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 160 -->
+    <section xml:id="ch8-art-160">
+        <title>Infinite Integrals</title>
+
+        <p>
+            The Integral Test of <xref ref="ch8-art-157" text="custom">§ 157</xref> shows that if <m>\phi(x)</m> is a positive and decreasing function of <m>x</m>, the series <m>\Sigma\phi(n)</m> is convergent or divergent according as the integral function <m>\Phi(x)</m> does or does not tend to a limit as <m>x\to+\infty</m>.
+            Let us suppose that it does tend to a limit, and that
+            <md>
+                \lim_{x\to+\infty}\int_1^x\phi(t)\,dt=l.
+            </md>
+            Then we shall say that <em>the integral</em>
+            <md>
+                \int_1^\infty\phi(t)\,dt
+            </md>
+            <em>is</em> <term>convergent</term>, <em>and has the value <m>l</m></em>; and we shall call the integral an <term>infinite integral</term>.
+        </p>
+
+        <p>
+            <!-- page 310 (PDF 330) -->
+            So far we have supposed <m>\phi(t)</m> positive and decreasing.
+            But it is natural to extend our definition to other cases.
+            Nor is there any special point in supposing the lower limit to be unity.
+            We are accordingly led to formulate the following definition:
+        </p>
+
+        <!-- Original: the definition of § 160 (no heading; set in italics), page 310 -->
+        <definition xml:id="ch8-def-infinite-integral">
+            <statement>
+                <p>
+                    If <m>\phi(t)</m> is a function of <m>t</m> which satisfies the conditions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em> throughout the interval <m>(a, x)</m>, where <m>x</m> is any number greater than or equal to <m>a</m>, and if
+                    <md>
+                        \lim_{x\to+\infty}\int_a^x\phi(t)\,dt=l,
+                    </md>
+                    we shall say that the infinite integral
+                    <md>
+                        <mrow xml:id="ch8-art-160-eq-1">\int_a^\infty\phi(t)\,dt \tag{1}</mrow>
+                    </md>
+                    is convergent and has the value <m>l</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The ordinary integral between limits <m>a</m> and <m>A</m>, as defined in <xref ref="ch7" text="custom">Ch. VII</xref>, we shall sometimes in contrast call a <term>finite</term> integral.
+        </p>
+
+        <p>
+            On the other hand when
+            <md>
+                \int_a^x\phi(t)\,dt\to+\infty
+            </md>
+            we shall say that the integral <em>diverges</em> to <m>+\infty</m>.
+            Similarly we define divergence to <m>-\infty</m>.
+            Finally, when none of these alternatives occur, we shall say that as <m>x\to+\infty</m> the integral <em>oscillates</em> (finitely or infinitely).
+            The following remarks suggest themselves.
+        </p>
+
+        <!-- small type begins -->
+        <p xml:id="ch8-art-160-i">
+            (i) If we write
+            <md>
+                \int_a^x\phi(t)\,dt=\Phi(x),
+            </md>
+            the definitions of convergence, divergence, and oscillation of the integral are precisely the same as those already formulated (<xref ref="ch5" text="custom">Ch. V</xref>, § 77<!-- XREF: ch5, § 77 -->) for the behaviour of <m>\Phi(x)</m> as <m>x\to+\infty</m>.
+        </p>
+
+        <p xml:id="ch8-art-160-ii">
+            (ii) In the special case in which <m>\phi(t)</m> is always positive (or zero) it is clear that <m>\Phi(x)</m> is an increasing function of <m>x</m>.
+            Hence the only alternatives are convergence and divergence to <m>+\infty</m>.
+        </p>
+
+        <p>
+            (iii) The integral <xref ref="ch8-art-160-eq-1" text="custom">(1)</xref> of course depends on <m>a</m>, but is quite independent of <m>t</m>, and is in no way altered by the substitution of any other letter for <m>t</m>.
+            In this respect the infinite integral only resembles the finite integral (cf. <xref ref="ch7" text="custom">Ch. VII</xref>, § 142<!-- XREF: ch7, § 142 -->).
+        </p>
+
+        <p>
+            (iv) Of course the reader will not be puzzled by the use of the term <em>infinite integral</em> to denote something whose value is a definite number such as 2 or <m>\frac{1}{2}\pi</m>.
+            The word <em>infinite</em> is used to distinguish the infinite integral, in which the variable of integration ranges through all values greater than <m>a</m>
+            <!-- page 311 (PDF 331) -->
+            or, as it is often expressed, whose <sq>upper limit is infinite,</sq> from the finite integral, just as it is used to distinguish an infinite series from a finite series: no one supposes that an infinite series is necessarily divergent.
+        </p>
+
+        <p xml:id="ch8-art-160-v">
+            (v) The integral <m>\displaystyle\int_a^x\phi(t)\,dt</m> was defined in <xref ref="ch7" text="custom">Ch. VII</xref>, § 139<!-- XREF: ch7, § 139 -->, as a <em>simple limit</em>, the limit of a finite sum <m>\Sigma f(x_\nu)(x_{\nu+1}-x_\nu)</m>.
+            The infinite integral is therefore <em>the limit of a limit</em>, or what is known as a <em>repeated limit</em>.
+            The notion of the infinite integral is in fact an essentially more complex notion than that of the finite integral, of which it is a development.
+        </p>
+
+        <p>
+            (vi) The Integral Test of <xref ref="ch8-art-157" text="custom">§ 157</xref> may now be stated in the form: <em>if <m>\phi(x)</m> is positive and steadily decreases as <m>x</m> increases, the infinite series <m>\Sigma\phi(n)</m> and the infinite integral <m>\displaystyle\int_1^\infty\phi(x)\,dx</m> converge or diverge together.</em>
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 161 -->
+    <section xml:id="ch8-art-161">
+        <title>The case in which <m>\phi(x)</m> is positive</title>
+
+        <p>
+            It is natural to consider what are the general theorems concerning the convergence or divergence of the infinite integral <xref ref="ch8-art-160-eq-1" text="custom">(1)</xref> and analogous to theorems <xref ref="ch8-art-150-A" text="custom">A</xref><mdash/><xref ref="ch8-art-150-D" text="custom">D</xref> (<xref ref="ch8-art-150" text="custom">§ 150</xref> above).
+            That <xref ref="ch8-art-150-A" text="custom">A</xref> is true of integrals as well as of series we have already seen (<xref ref="ch8-art-160-ii" text="custom">§ 160 (ii)</xref>).
+            Corresponding to <xref ref="ch8-art-150-B" text="custom">B</xref> we obviously have the theorem that <em>the necessary and sufficient condition for the convergence of the integral</em> <xref ref="ch8-art-160-eq-1" text="custom">(1)</xref> <em>is that it should be possible to find a constant <m>K</m> such that</em>
+            <md>
+                \int_a^x\phi(x)\,dx \lt K
+            </md>
+            <em>for all values of <m>x</m> greater than <m>a</m>.</em>
+        </p>
+
+        <p>
+            Similarly, corresponding to <xref ref="ch8-art-150-C" text="custom">C</xref>, we have the theorem: <em>if <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent, and <m>\psi(x) \leqq K\phi(x)</m> for all values of <m>x</m> greater than <m>a</m>, then <m>\displaystyle\int_a^\infty\psi(x)\,dx</m> is convergent, and</em>
+            <md>
+                \int_a^\infty\psi(x)\,dx \leqq K\int_a^\infty\phi(x)\,dx.
+            </md>
+            We leave it to the reader to formulate the corresponding test for divergence.
+        </p>
+
+        <p>
+            We may observe that D'Alembert's test (<xref ref="ch8-art-151-3" text="custom">§ 151, 3</xref>), depending as it does on the notion of successive terms, has no analogue for integrals: and the analogue of Cauchy's test (<xref ref="ch8-art-151-1" text="custom">§ 151, 1</xref>) is not of much importance, and in any case could only be formulated when we have investigated in greater detail the theory of the function
+            <!-- page 312 (PDF 332) -->
+            <m>\phi(x)=r^x</m>, as we shall do in <xref ref="ch9" text="custom">Ch. IX</xref>.
+            And the most important particular tests are the following, which are derived at once by comparison with the integral
+            <md>
+                \int_a^\infty\frac{dx}{x^s}\quad (a \gt 0)
+            </md>
+            (whose convergence or divergence we have investigated in <xref ref="ch8-art-158" text="custom">§ 158</xref>): viz.
+        </p>
+
+        <!-- Original: the tests of § 161 (no heading; set in italics after "viz."), page 312 -->
+        <theorem xml:id="ch8-art-161-thm">
+            <statement>
+                <p>
+                    If, for <m>x \geqq a</m>, <m>\phi(x) \lt Kx^{-s}</m>, where <m>s \gt 1</m>, then <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent: if on the other hand, for <m>x \geqq a</m>, <m>\phi(x) \gt Kx^{-s}</m>, where <m>s \leqq 1</m>, the integral is divergent.
+                    In particular, if <m>\lim x^s\phi(x)=l</m>, where <m>l \gt 0</m>, the integral is convergent or divergent according as <m>s \gt 1</m> or <m>s \leqq 1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            There is one exceedingly fundamental and important property of a convergent infinite series, the obvious analogue of which is not necessarily true of a convergent infinite integral.
+            If <m>\Sigma\phi(n)</m> is convergent then <m>\phi(n)\to 0</m>; but it is <em>not</em> always true, even when <m>\phi(x)</m> is always positive, that if <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent then <m>\phi(x)\to 0</m>.
+        </p>
+
+        <p>
+            Consider for example the function <m>\phi(x)</m> whose graph is indicated by the thick line in <xref ref="ch8-figure-65" text="custom">the figure</xref>.
+            Here the height of the peaks corresponding to the points <m>x=1, 2, 3, \dots</m> is in each case unity, and the breadth of the peak corresponding to <m>x=n</m> is <m>2/(n+1)^2</m>.
+            The area of the peak is <m>1/(n+1)^2</m>, and it is evident that, for any value of <m>\xi</m>,
+            <md>
+                \int_0^\xi\phi(x)\,dx \lt \sum_0^\infty\frac{1}{(n+1)^2},
+            </md>
+            and so <m>\displaystyle\int_0^\infty\phi(x)\,dx</m> is convergent; but it is not true that <m>\phi(x)\to 0</m>.
+        </p>
+
+        <!-- Original: Fig. 65 (no caption beyond the label), page 312; printed between "corresponding to the" and "points x = 1, 2, 3, ..." -->
+        <figure xml:id="ch8-figure-65">
+            <caption/>
+            <image source="ch8-figure-65" width="45%">
+                <description><p>Axes OX and OY, with 0, 1, 2 and 3 marked on OX. The graph, drawn with a thick line, lies along the axis except for three narrow triangular peaks, each of height unity, standing on the points 1, 2 and 3, and growing narrower from one to the next. A dashed horizontal line is drawn at the height of the peaks.</p></description>
+            </image>
+        </figure>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXV. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXV">
+            <title>Examples LXXV</title>
+            <exercise xml:id="ch8-ex-LXXV-1">
+                <p>
+                    If <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent then <m>\displaystyle\int_A^\infty\phi(x)\,dx</m> is convergent for any value of <m>A</m> greater than <m>a</m>, and
+                    <md>
+                        \int_a^\infty\phi(x)\,dx=\int_a^A\phi(x)\,dx+\int_A^\infty\phi(x)\,dx.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-2">
+                <p>
+                    <!-- page 313 (PDF 333) -->
+                    The integral
+                    <md>
+                        \int_a^\infty\frac{\alpha x^r+\beta x^{r-1}+\dots+\lambda}{Ax^s+Bx^{s-1}+\dots+L}\,dx,
+                    </md>
+                    where <m>\alpha</m> and <m>A</m> are positive and <m>a</m> is greater than the greatest root of the denominator, is convergent if <m>s \gt r+1</m> and otherwise divergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-3">
+                <p>
+                    Which of the integrals
+                    <!-- The first letter of the last denominator is printed as an a (with a hook at the top, checked at 600 dpi), although it stands with β and γ; transcribed as a. -->
+                    <!-- The page sets the six integrals on one line; they are broken into two rows here so that the line does not overrun the page. -->
+                    <md>
+                        <mrow>\int_a^\infty\frac{dx}{\surd x},\quad \int_a^\infty\frac{dx}{x\sqrt[3]{x}},\quad \int_a^\infty\frac{dx}{c^2+x^2},</mrow>
+                        <mrow>\int_a^\infty\frac{x\,dx}{c^2+x^2},\quad \int_a^\infty\frac{x^2\,dx}{c^2+x^2},\quad \int_a^\infty\frac{x^2\,dx}{a+2\beta x^2+\gamma x^4},</mrow>
+                    </md>
+                    are convergent?
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-4">
+                <p>
+                    The integrals
+                    <md>
+                        \int_a^\xi\cos x\,dx,\quad \int_a^\xi\sin x\,dx,\quad \int_a^\xi\cos(\alpha x+\beta)\,dx,
+                    </md>
+                    oscillate finitely as <m>\xi\to+\infty</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-5">
+                <p>
+                    The integrals
+                    <md>
+                        \int_a^\xi x\cos x\,dx,\quad \int_a^\xi x^2\sin x\,dx,\quad \int_a^\xi x^n\cos(\alpha x+\beta)\,dx
+                    </md>
+                    (where <m>n</m> is any positive integer) oscillate infinitely as <m>\xi\to+\infty</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-6">
+                <title>Integrals to <m>-\infty</m></title>
+                <p>
+                    If <m>\displaystyle\int_\xi^a\phi(x)\,dx</m> tends to a limit <m>l</m> as <m>\xi\to-\infty</m>, we say <m>\displaystyle\int_{-\infty}^a\phi(x)\,dx</m> is convergent and equal to <m>l</m>.
+                    Such integrals possess properties in every respect analogous to those of the integrals discussed in the preceding sections: the reader will find no difficulty in formulating them.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-7">
+                <title>Integrals from <m>-\infty</m> to <m>+\infty</m></title>
+                <p>
+                    If the integrals
+                    <md>
+                        \int_{-\infty}^a\phi(x)\,dx,\quad \int_a^\infty\phi(x)\,dx,
+                    </md>
+                    are both convergent, and have the values <m>k</m>, <m>l</m> respectively, we say that
+                    <md>
+                        \int_{-\infty}^\infty\phi(x)\,dx
+                    </md>
+                    is convergent and has the value <m>k+l</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-8">
+                <p>
+                    Prove that
+                    <md>
+                        \int_{-\infty}^0\frac{dx}{1+x^2}=\int_0^\infty\frac{dx}{1+x^2}=\frac{1}{2}\int_{-\infty}^\infty\frac{dx}{1+x^2}=\frac{1}{2}\pi.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-9">
+                <p>
+                    Prove generally that
+                    <md>
+                        \int_{-\infty}^\infty\phi(x^2)\,dx=2\int_0^\infty\phi(x^2)\,dx,
+                    </md>
+                    provided the integral <m>\displaystyle\int_0^\infty\phi(x^2)\,dx</m> is convergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-10">
+                <p>
+                    Prove that if <m>\displaystyle\int_0^\infty x\phi(x^2)\,dx</m> is convergent, then <m>\displaystyle\int_{-\infty}^\infty x\phi(x^2)\,dx=0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-11">
+                <!-- page 314 (PDF 334) -->
+                <title>Analogue of Pringsheim's Theorem</title>
+                <p>
+                    <em>If <m>\phi(x)</m> is positive and steadily decreases, and <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent, then <m>x\phi(x)\to 0</m>.</em>
+                    Prove this (<m>a</m>) by means of Pringsheim's Theorem and the Integral Test, (<m>b</m>) directly, by arguments analogous to those of <xref ref="ch8-art-156" text="custom">§ 156</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXV-12">
+                <p>
+                    If <m>a=x_0 \lt x_1 \lt x_2 \lt \dots</m> and <m>x_n\to+\infty</m>, and <m>u_n=\displaystyle\int_{x_n}^{x_{n+1}}\phi(x)\,dx</m>, then the convergence of <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> involves that of <m>\Sigma u_n</m>.
+                    If <m>\phi(x)</m> is always positive the converse statement is also true.
+                    [That the converse is not true in general is shown by the example in which <m>\phi(x)=\cos x</m>, <m>x_n=n\pi</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 162 -->
+    <section xml:id="ch8-art-162">
+        <title>Application to infinite integrals of the rules for substitution and integration by parts</title>
+
+        <introduction>
+            <p>
+                The rules for the transformation of a definite integral which were discussed in § 145<!-- XREF: ch7, § 145 --> may be extended so as to apply to infinite integrals.
+            </p>
+        </introduction>
+
+        <!-- Original: part (1) of § 162, headed "(1) Transformation by substitution." in bold, run on into the text. The parts (1) and (2) are subsections here because Examples LXXVI stands between them, and an exercises division must close the division that holds it; PreTeXt numbers them in place of the printed (1), (2). -->
+        <subsection xml:id="ch8-art-162-1">
+            <title>Transformation by substitution</title>
+
+            <p>
+                Suppose that
+                <md>
+                    <mrow xml:id="ch8-art-162-eq-1">\int_a^\infty\phi(x)\,dx \tag{1}</mrow>
+                </md>
+                is convergent.
+                Further suppose that, for any value of <m>\xi</m> greater than <m>a</m>, we have, as in § 145<!-- XREF: ch7, § 145 -->,
+                <!-- The page prints a comma after the label: "(2)," -->
+                <md>
+                    <mrow xml:id="ch8-art-162-eq-2">\int_a^\xi\phi(x)\,dx=\int_b^\tau\phi\{f(t)\}f'(t)\,dt \tag{2}</mrow>
+                </md>
+                where <m>a=f(b)</m>, <m>\xi=f(\tau)</m>.
+                Finally suppose that the functional relation <m>x=f(t)</m> is such that <m>t\to+\infty</m> with <m>x</m>.
+                Then, making <m>\xi</m> and so <m>\tau</m> tend to <m>+\infty</m> in <xref ref="ch8-art-162-eq-2" text="custom">(2)</xref> we see that the integral
+                <md>
+                    <mrow xml:id="ch8-art-162-eq-3">\int_b^\infty\phi\{f(t)\}f'(t)\,dt \tag{3}</mrow>
+                </md>
+                is convergent and has the same value as <xref ref="ch8-art-162-eq-1" text="custom">(1)</xref>.
+            </p>
+
+            <p>
+                On the other hand it may happen that as <m>\xi\to+\infty</m>, <m>\tau\to c</m> or <m>\tau\to-\infty</m>.
+                In these cases we have the equations
+                <md>
+                    <mrow>\int_a^\infty\phi(x)\,dx=\int_b^c\phi\{f(t)\}f'(t)\,dt,</mrow>
+                    <mrow>\int_a^\infty\phi(x)\,dx=\int_b^{-\infty}\phi\{f(t)\}f'(t)\,dt=-\int_{-\infty}^b\phi\{f(t)\}f'(t)\,dt.</mrow>
+                </md>
+            </p>
+
+            <p>
+                In the first of these two cases we observe that the method of substitution transforms an infinite into a finite integral.
+                There are of course corresponding results for the integrals
+                <md>
+                    \int_{-\infty}^a\phi(x)\,dx,\quad \int_{-\infty}^\infty\phi(x)\,dx,
+                </md>
+                <!-- page 315 (PDF 335) -->
+                which it is not worth while to set out in detail: the reader will be able to formulate them for himself.
+            </p>
+
+            <!-- Original: Examples LXXVI. (set in small type) -->
+            <exercises xml:id="ch8-examples-LXXVI">
+                <title>Examples LXXVI</title>
+                <exercise xml:id="ch8-ex-LXXVI-1">
+                    <p>
+                        Show, by means of the substitution <m>x=t^\alpha</m>, that if <m>s \gt 1</m> and <m>\alpha \gt 0</m> then
+                        <md>
+                            \int_1^\infty x^{-s}\,dx=\alpha\int_1^\infty t^{\alpha(1-s)-1}\,dt;
+                        </md>
+                        and verify the result by actually calculating the value of each side.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-2">
+                    <p>
+                        <!-- The letter in the arguments "φ(at+β)" is printed as an italic a (with a hook), unlike the bold round α outside them (checked at 500 dpi); transcribed as printed. Likewise in Ex. 3. -->
+                        If <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent, it is equal to one or other of the integrals
+                        <md>
+                            \alpha\int_{(a-\beta)/\alpha}^\infty\phi(at+\beta)\,dt,\quad -\alpha\int_{-\infty}^{(a-\beta)/\alpha}\phi(at+\beta)\,dt,
+                        </md>
+                        according as <m>\alpha</m> is positive or negative.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-3">
+                    <p>
+                        If <m>\phi(x)</m> is positive for all positive values of <m>x</m>, and <m>\alpha</m> and <m>\beta</m> are any positive numbers, the convergence of the series <m>\Sigma\phi(n)</m> involves and is involved by that of the series <m>\Sigma\phi(an+\beta)</m>.
+                    </p>
+                    <p>
+                        <!-- The lower limit of the second integral is printed "(a−β)/α", as in Ex. 2, although the first integral is taken from 0 (checked at 300 dpi); kept as printed. -->
+                        [It follows at once, on making the substitution <m>x=at+\beta</m>, that the integrals
+                        <md>
+                            \int_0^\infty\phi(x)\,dx,\quad \int_{(a-\beta)/\alpha}^\infty\phi(at+\beta)\,dt
+                        </md>
+                        converge or diverge together.
+                        Now use the Integral Test.]
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-4">
+                    <p>
+                        Show that <m>\displaystyle\int_1^\infty\frac{dx}{(1+x)\surd x}=\tfrac{1}{2}\pi</m>.
+                        [Put <m>x=t^2</m>.]
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-5">
+                    <p>
+                        Show, by means of the substitution <m>x=t/(1-t)</m>, that if <m>l</m> and <m>m</m> are both positive then
+                        <md>
+                            \int_0^\infty\frac{x^{l-1}}{(1+x)^{l+m}}\,dx=\int_0^1 t^{l-1}(1-t)^{m-1}\,dt.
+                        </md>
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-6">
+                    <p>
+                        Show by means of the substitution <m>x=pt/(p+1-t)</m>, that if <m>a</m>, <m>b</m>, and <m>p</m> are positive then
+                        <md>
+                            \int_0^1 x^{a-1}(1-x)^{b-1}\frac{dx}{(x+p)^{a+b}}=\frac{1}{(1+p)^ap^b}\int_0^1 t^{a-1}(1-t)^{b-1}\,dt.
+                        </md>
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVI-7">
+                    <p>
+                        If <m>\phi(x)\to h</m> as <m>x\to+\infty</m> and <m>\phi(x)\to k</m> as <m>x\to-\infty</m>, then
+                        <md>
+                            \int_{-\infty}^\infty\{\phi(x-a)-\phi(x-b)\}\,dx=-(a-b)(h-k).
+                        </md>
+                    </p>
+                    <p>
+                        [For
+                        <md>
+                            <mrow>\int_{-\xi'}^\xi\{\phi(x-a)-\phi(x-b)\}\,dx \amp =\int_{-\xi'}^\xi\phi(x-a)\,dx-\int_{-\xi'}^\xi\phi(x-b)\,dx</mrow>
+                            <mrow>\amp =\int_{-\xi'-a}^{\xi-a}\phi(t)\,dt-\int_{-\xi'-b}^{\xi-b}\phi(t)\,dt=\int_{-\xi'-a}^{-\xi'-b}\phi(t)\,dt-\int_{\xi-a}^{\xi-b}\phi(t)\,dt.</mrow>
+                        </md>
+                        The first of these two integrals may be expressed in the form
+                        <md>
+                            (a-b)k+\int_{-\xi'-a}^{-\xi'-b}\rho\,dt,
+                        </md>
+                        <!-- page 316 (PDF 336) -->
+                        where <m>\rho\to 0</m> as <m>\xi'\to+\infty</m>, and the modulus of the last integral is less than or equal to <m>|a-b|\kappa</m>, where <m>\kappa</m> is the greatest value of <m>\rho</m> throughout the interval <m>(-\xi'-a, -\xi'-b)</m>.
+                        Hence <m>\displaystyle\int_{-\xi'-a}^{-\xi'-b}\phi(t)\,dt\to(a-b)k</m>.
+                        Similarly for the second integral.]
+                    </p>
+                </exercise>
+            </exercises>
+        </subsection>
+
+        <!-- Original: part (2) of § 162, headed "(2) Integration by parts." in bold, run on into the text -->
+        <subsection xml:id="ch8-art-162-2">
+            <title>Integration by parts</title>
+
+            <p>
+                The formula for integration by parts (§ 145<!-- XREF: ch7, § 145 -->) is
+                <md>
+                    \int_a^\xi f(x)\phi'(x)\,dx=f(\xi)\phi(\xi)-f(a)\phi(a)-\int_a^\xi f'(x)\phi(x)\,dx.
+                </md>
+            </p>
+
+            <p>
+                Suppose now that <m>\xi\to+\infty</m>.
+                Then if any two of the three terms in the above equation which involve <m>\xi</m> tend to limits, so does the third, and we obtain the result
+                <md>
+                    \int_a^\infty f(x)\phi'(x)\,dx=\lim_{\xi\to+\infty}f(\xi)\phi(\xi)-f(a)\phi(a)-\int_a^\infty f'(x)\phi(x)\,dx.
+                </md>
+            </p>
+
+            <p>
+                There are of course similar results for integrals to <m>-\infty</m>, or from <m>-\infty</m> to <m>+\infty</m>.
+            </p>
+
+            <!-- Original: Examples LXXVII. (set in small type) -->
+            <exercises xml:id="ch8-examples-LXXVII">
+                <title>Examples LXXVII</title>
+                <exercise xml:id="ch8-ex-LXXVII-1">
+                    <p>
+                        Show that <m>\displaystyle\int_0^\infty\frac{x}{(1+x)^3}\,dx=\frac{1}{2}\int_0^\infty\frac{dx}{(1+x)^2}=\frac{1}{2}</m>.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVII-2">
+                    <p>
+                        <m>\displaystyle\int_0^\infty\frac{x^2}{(1+x)^4}\,dx=\frac{2}{3}\int_0^\infty\frac{x}{(1+x)^3}\,dx=\frac{1}{3}</m>.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVII-3">
+                    <p>
+                        If <m>m</m> and <m>n</m> are positive integers and <m>I_{m,n}=\displaystyle\int_0^\infty\frac{x^m\,dx}{(1+x)^{m+n}}</m>, then <m>I_{m,n}=\{m/(m+n-1)\}I_{m-1,n}</m>.
+                        Hence prove that <m>I_{m,n}=m\,!\,(n-2)\,!/(m+n-1)\,!</m>.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch8-ex-LXXVII-4">
+                    <p>
+                        Show similarly that if <m>I_{m,n}=\displaystyle\int_0^\infty\frac{x^{2m+1}\,dx}{(1+x^2)^{m+n}}</m>, then
+                        <md>
+                            I_{m,n}=\{m/(m+n-1)\}I_{m-1,n},\quad 2I_{m,n}=m\,!\,(n-2)\,!/(m+n-1)\,!.
+                        </md>
+                        Verify the result by applying the substitution <m>x=t^2</m> to the result of <xref ref="ch8-ex-LXXVII-3" text="custom">Ex. 3</xref>.
+                    </p>
+                </exercise>
+            </exercises>
+        </subsection>
+    </section>
+
+    <!-- Original: § 163 -->
+    <section xml:id="ch8-art-163">
+        <title>Other types of infinite integrals</title>
+
+        <p>
+            It was assumed, in the definition of the ordinary or finite integral given in <xref ref="ch7" text="custom">Ch. VII</xref>, that (1) the range of integration was finite, (2) the subject of integration was continuous.
+        </p>
+
+        <p>
+            It is possible so to modify this definition that it applies to many cases in which these conditions are not satisfied.
+            But this can only be done by introducing considerations of a somewhat more advanced character than those used in <xref ref="ch7" text="custom">Ch. VII</xref>.
+            And as a matter of fact, when condition (2) is satisfied, but not condition (1), as was the case with the infinite integrals of the preceding sections, we found it best not to attempt to give a direct definition
+            <!-- page 317 (PDF 337) -->
+            on the lines of <xref ref="ch7" text="custom">Ch. VII</xref>, but to adhere to that definition and, so to say, superimpose another on it; and (as was pointed out in <xref ref="ch8-art-160-v" text="custom">§ 160, (v)</xref>) to define the infinite integral not as a simple limit but as a repeated limit.
+        </p>
+
+        <p>
+            We shall now suppose that it is the second of the conditions (1), (2), that is not satisfied.
+            It is natural to try to obtain definitions which enable us to extend the notion of an integral to some such cases.
+            There is only one such case which we shall consider here.
+            We shall suppose that <m>\phi(x)</m> is continuous throughout the range of integration <m>(a, A)</m> except for a finite number of values of <m>x</m>, <m>x=\xi_1, \xi_2, \dots</m>, but that <m>\phi(x)\to+\infty</m> (or <m>-\infty</m>) as <m>x\to\xi_r</m> from either side.
+        </p>
+
+        <p>
+            It is evident that we need only consider the case in which <m>(a, A)</m> contains <em>one</em> such point <m>\xi</m>.
+            If there is more than one such point we can divide up <m>(a, A)</m> into a finite number of sub-intervals each of which contains only one; and if the value of the integral over each of these sub-intervals has been defined we naturally define the value of the integral over the whole interval as being the sum of the integrals over each sub-interval.
+            Further, we can suppose that the one point <m>\xi</m> in <m>(a, A)</m> comes at one or other of the limits <m>a</m>, <m>A</m>.
+            For if it comes between <m>a</m> and <m>A</m> we naturally define <m>\displaystyle\int_a^A\phi(x)\,dx</m> as
+            <md>
+                \int_a^\xi\phi(x)\,dx+\int_\xi^A\phi(x)\,dx,
+            </md>
+            assuming these integrals to have been satisfactorily defined.
+            We shall suppose, then, that <m>\xi=a</m>; it is evident that the definitions to which we are led will apply, with trifling changes, to the case in which <m>\xi=A</m>.
+        </p>
+
+        <p>
+            Let us then suppose <m>\phi(x)</m> to be continuous throughout <m>(a, A)</m> except for <m>x=a</m>, while <m>\phi(x)\to+\infty</m> as <m>x\to a</m> through values greater than <m>a</m>.
+            A typical example of such a function is given by
+            <md>
+                \phi(x)=(x-a)^{-s}\quad (s \gt 0),
+            </md>
+            or, in particular, if <m>a=0</m>, by <m>\phi(x)=x^{-s}</m> <m>(s \gt 0)</m>.
+            Let us therefore consider how we can define
+            <!-- The page prints a full stop after the label: "(1)." -->
+            <md>
+                <mrow xml:id="ch8-art-163-eq-1">\int_0^A\frac{dx}{x^s}\quad (s \gt 0) \tag{1}</mrow>
+            </md>
+        </p>
+
+        <!-- page 318 (PDF 338) -->
+        <!-- small type begins -->
+        <p>
+            The integral <m>\displaystyle\int_{1/A}^\infty y^{s-2}\,dy</m> is convergent if <m>s \lt 1</m> (<xref ref="ch8-art-158" text="custom">§ 158</xref>) and means <m>\displaystyle\lim_{\eta\to+\infty}\int_{1/A}^\eta y^{s-2}\,dy</m>.
+            But if we make the substitution <m>y=1/x</m>, we obtain
+            <md>
+                \int_{1/A}^\eta y^{s-2}\,dy=\int_{1/\eta}^A x^{-s}\,dx.
+            </md>
+            Thus <m>\displaystyle\lim_{\eta\to+\infty}\int_{1/\eta}^A x^{-s}\,dx</m>, or, what is the same thing, <m>\displaystyle\lim_{\epsilon\to+0}\int_\epsilon^A x^{-s}\,dx</m> exists provided <m>s \lt 1</m>; and it is natural to define the value of the integral <xref ref="ch8-art-163-eq-1" text="custom">(1)</xref> as being equal to this limit.
+            Similar considerations lead us to define <m>\displaystyle\int_a^A(x-a)^{-s}\,dx</m> by the equation
+            <md>
+                \int_a^A(x-a)^{-s}\,dx=\lim_{\epsilon\to+0}\int_{a+\epsilon}^A(x-a)^{-s}\,dx.
+            </md>
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            We are thus led to the following general definition:
+        </p>
+
+        <!-- Original: the definition of § 163 (no heading; set in italics after "the following general definition:"), page 318 -->
+        <definition xml:id="ch8-def-second-kind">
+            <statement>
+                <p>
+                    if the integral
+                    <md>
+                        \int_{a+\epsilon}^A\phi(x)\,dx
+                    </md>
+                    tends to a limit <m>l</m> as <m>\epsilon\to+0</m>, we shall say that the integral
+                    <md>
+                        \int_a^A\phi(x)\,dx
+                    </md>
+                    is convergent, and has the value <m>l</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Similarly, of course, we should define <m>\displaystyle\int_a^A\phi(x)\,dx</m>, if <m>\phi(x)\to+\infty</m> as <m>x</m> tends to the upper limit <m>A</m>, as being
+            <md>
+                \lim_{\epsilon\to+0}\int_a^{A-\epsilon}\phi(x)\,dx:
+            </md>
+            and then, as explained above, we can extend our definitions to cover the case in which the interval <m>(a, A)</m> contains any finite number of points near which <m>\phi(x)\to+\infty</m> or <m>-\infty</m>.
+        </p>
+
+        <p>
+            An integral in which the subject of integration tends to <m>+\infty</m> or <m>-\infty</m> as <m>x</m> tends to some value or values included in the range of integration will be called an <em>infinite integral of the second kind</em>: the <em>first kind</em> of infinite integrals being the class discussed in <xref ref="ch8-art-160" text="custom">§ 160</xref> <em>et seq.</em>
+        </p>
+
+        <!-- Original: Examples LXXVIII. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXVIII">
+            <title>Examples LXXVIII</title>
+            <exercise xml:id="ch8-ex-LXXVIII-1">
+                <p>
+                    If <m>\phi(x)</m> is continuous except for <m>x=a</m>, while, as <m>x\to a</m>, <m>\phi(x)\to+\infty</m>, the necessary and sufficient condition that <m>\displaystyle\int_a^A\phi(x)\,dx</m> should be convergent is that we can find a constant <m>K</m> such that
+                    <md>
+                        \int_{a+\epsilon}^A\phi(x)\,dx \lt K
+                    </md>
+                    for all values of <m>\epsilon</m>, however small (compare <xref ref="ch8-art-161" text="custom">§ 161</xref>).
+                </p>
+                <p>
+                    <!-- page 319 (PDF 339) -->
+                    It is clear that we can choose a number <m>A'</m> between <m>a</m> and <m>A</m>, such that <m>\phi(x)</m> is positive in <m>(a, A')</m>.
+                    If <m>\phi(x)</m> is positive in the whole interval <m>(a, A)</m> we can of course identify <m>A'</m> and <m>A</m>.
+                    Then
+                    <!-- The page prints "a − ε" as the lower limits in this display and in the next paragraph, not "a + ε" (checked at 300 dpi); kept as printed. -->
+                    <md>
+                        \int_{a-\epsilon}^A\phi(x)\,dx=\int_{a-\epsilon}^{A'}\phi(x)\,dx+\int_{A'}^A\phi(x)\,dx.
+                    </md>
+                </p>
+                <p>
+                    The first integral on the right-hand side of the above equation increases as <m>\epsilon</m> decreases, and therefore tends to a limit or to <m>+\infty</m>; and the truth of the result stated becomes evident.
+                </p>
+                <p>
+                    If the condition is not satisfied, <m>\displaystyle\int_{a-\epsilon}^A\phi(x)\,dx\to+\infty</m>.
+                    We shall then say that the integral <m>\displaystyle\int_a^A\phi(x)\,dx</m> <term>diverges</term> to <m>+\infty</m>.
+                    It is clear that, if <m>\phi(x)\to+\infty</m> as <m>x\to a+0</m>, convergence and divergence to <m>+\infty</m> are the only alternatives for the integral.
+                    Similarly we may discuss the case in which <m>\phi(x)\to-\infty</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-2">
+                <p>
+                    Prove directly from the definition that
+                    <md>
+                        \int_a^A(x-a)^{-s}\,dx=(A-a)^{1-s}/(1-s)
+                    </md>
+                    if <m>s \lt 1</m>, while the integral is divergent if <m>s \geqq 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-3">
+                <p>
+                    If <m>\phi(x)\to+\infty</m> as <m>x\to a+0</m> and <m>\phi(x) \lt K(x-a)^{-s}</m>, where <m>s \lt 1</m>, then <m>\displaystyle\int_a^A\phi(x)\,dx</m> is convergent: but if <m>\phi(x) \gt K(x-a)^{-s}</m>, where <m>s \geqq 1</m>, the integral is divergent.
+                    [This is merely a particular case of a general comparison theorem analogous to that stated in <xref ref="ch8-art-161" text="custom">§ 161</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-4">
+                <p>
+                    Are the integrals
+                    <md>
+                        <mrow>\int_a^A\frac{dx}{\surd(x-a)},\quad \int_a^A\frac{dx}{{}^3\!\surd(A-x)},\quad \int_a^A\frac{dx}{(x-a)\surd(x-a)},\quad \int_a^A\frac{dx}{(A-x)\,{}^3\!\surd(A-x)},</mrow>
+                        <mrow>\int_a^A\frac{dx}{\surd\{(x-a)(A-x)\}},\quad \int_a^A\frac{dx}{(x-a)\surd(A-x)},\quad \int_a^A\frac{dx}{(A-x)\,{}^3\!\surd(x-a)},</mrow>
+                        <mrow>\int_a^A\frac{dx}{\surd(x^2-a^2)},\quad \int_a^A\frac{dx}{{}^3\!\surd(A^3-x^3)},\quad \int_a^A\frac{dx}{x^2-a^2},\quad \int_a^A\frac{dx}{A^3-x^3}</mrow>
+                    </md>
+                    convergent or divergent?
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-5">
+                <p>
+                    The integrals <m>\displaystyle\int_{-1}^1\frac{dx}{\sqrt[3]{x}}</m>, <m>\displaystyle\int_{a-1}^{a+1}\frac{dx}{{}^3\!\surd(x-a)}</m> are convergent, and the value of each is zero.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-6">
+                <p>
+                    The integral <m>\displaystyle\int_0^\pi\frac{dx}{\surd(\sin x)}</m> is convergent.
+                    [The subject of integration tends to <m>+\infty</m> as <m>x</m> tends to either limit: like <m>1/\surd x</m> as <m>x\to 0</m>, and like <m>1/\surd(\pi-x)</m> as <m>x\to\pi</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-7">
+                <p>
+                    The integral <m>\displaystyle\int_0^\pi\frac{dx}{(\sin x)^s}</m> is convergent if and only if <m>s \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-8">
+                <p>
+                    The integral <m>\displaystyle\int_0^{\frac{1}{2}\pi}\frac{x^s}{(\sin x)^t}\,dx</m> is convergent if <m>t \lt s+1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-9">
+                <p>
+                    <!-- page 320 (PDF 340) -->
+                    The integral <m>\displaystyle\int_0^{\frac{1}{2}\pi}(\cos x)^l(\sin x)^m\,dx</m> is convergent if and only if <m>l \gt -1</m>, <m>m \gt -1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-10">
+                <p>
+                    Such an integral as <m>\displaystyle\int_0^\infty\frac{x^{s-1}\,dx}{1+x}</m> does not fall directly under any of our previous definitions, if <m>s \lt 1</m>.
+                    For the range of integration is infinite, and the subject of integration tends to <m>+\infty</m> as <m>x\to+0</m>.
+                    It is natural to define it as equal to the sum
+                    <md>
+                        \int_0^1\frac{x^{s-1}\,dx}{1+x}+\int_1^\infty\frac{x^{s-1}\,dx}{1+x},
+                    </md>
+                    provided these two integrals are both convergent.
+                </p>
+                <p>
+                    The first integral is a convergent infinite integral of the second kind if <m>0 \lt s \lt 1</m>.
+                    The second is a convergent infinite integral of the first kind if <m>s \lt 1</m>.
+                    It should be noted that if <m>s \gt 1</m> the first integral is an ordinary finite integral: but then the second is divergent.
+                    Thus the integral from 0 to <m>\infty</m> is convergent if and only if <m>0 \lt s \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-11">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\infty\frac{x^{s-1}}{1+x^t}\,dx</m> is convergent if and only if <m>0 \lt s \lt t</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-12">
+                <p>
+                    The integral <m>\displaystyle\int_0^\infty\frac{x^{s-1}-x^{t-1}}{1-x}\,dx</m> is convergent if and only if <m>0 \lt s \lt 1</m>, <m>0 \lt t \lt 1</m>.
+                    [It should be noticed that the subject of integration is undefined for <m>x=1</m>; but <m>(x^{s-1}-x^{t-1})/(1-x)\to t-s</m> as <m>x\to 1</m> from either side; so that if we agree to regard the subject of integration as being equal to <m>t-s</m> for <m>x=1</m>, it becomes a continuous function of <m>x</m>, and there is no difficulty as regards its behaviour for <m>x=1</m>.
+                </p>
+                <p>
+                    It often happens that the subject of integration has a discontinuity which is due simply to a failure in its definition at a particular point in the range of integration, and can be removed by attaching a particular value to it at that point.
+                    In this case it is usual to suppose the definition of the subject of integration completed in this way.
+                    Thus the integrals
+                    <md>
+                        \int_0^{\frac{1}{2}\pi}\frac{\sin mx}{x}\,dx,\quad \int_0^{\frac{1}{2}\pi}\frac{\sin mx}{\sin x}\,dx
+                    </md>
+                    are ordinary finite integrals, the subjects of integration being regarded as having for <m>x=0</m> the value <m>m</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-13">
+                <title>Substitution and integration by parts</title>
+                <p>
+                    The formulae for transformation by substitution and integration by parts may of course be extended to infinite integrals of the second as well as of the first kind.
+                    The reader should formulate the general theorems for himself, on the lines of <xref ref="ch8-art-162" text="custom">§ 162</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-14">
+                <p>
+                    If <m>s \gt 0</m>, <m>t \gt 1</m>, prove by integration by parts that
+                    <md>
+                        \int_0^1 x^{s-1}(1-x)^{t-1}\,dx=\frac{t-1}{s}\int_0^1 x^s(1-x)^{t-2}\,dx.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-15">
+                <p>
+                    If <m>s \gt 0</m>, <m>\displaystyle\int_0^1\frac{x^{s-1}\,dx}{1+x}=\int_1^\infty\frac{t^{-s}\,dt}{1+t}</m>.
+                    [Put <m>x=1/t</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-16">
+                <p>
+                    <!-- page 321 (PDF 341) -->
+                    If <m>0 \lt s \lt 1</m>, then <m>\displaystyle\int_0^1\frac{x^{s-1}+x^{-s}}{1+x}\,dx=\int_0^\infty\frac{t^{-s}\,dt}{1+t}=\int_0^\infty\frac{t^{s-1}\,dt}{1+t}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-17">
+                <p>
+                    <m>\displaystyle\int_0^1\frac{dx}{(1+x)\surd x}=\tfrac{1}{2}\pi</m>, <m>\displaystyle\int_0^\infty\frac{dx}{(1+x)\surd x}=\pi</m>.
+                    [Put <m>x=t^2</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-18">
+                <p>
+                    Prove that <m>\displaystyle\int_a^b\frac{dx}{\surd\{(x-a)(b-x)\}}=\pi</m> and <m>\displaystyle\int_a^b\frac{x\,dx}{\surd\{(x-a)(b-x)\}}=\tfrac{1}{2}\pi(a+b)</m>, (i) by means of the substitution <m>x=a+(b-a)t^2</m>, (ii) by means of the substitution <m>(b-x)/(x-a)=t</m>, and (iii) by means of the substitution <m>x=a\cos^2t+b\sin^2t</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-19">
+                <p>
+                    If <m>s \gt -1</m>, then
+                    <md>
+                        \int_0^{\frac{1}{2}\pi}(\sin\theta)^s\,d\theta=\int_0^1\frac{x^s\,dx}{\surd(1-x^2)}=\frac{1}{2}\int_0^1\frac{x^{\frac{1}{2}(s-1)}\,dx}{\surd(1-x)}=\frac{1}{2}\int_0^1(1-x)^{\frac{1}{2}(s-1)}\frac{dx}{\surd x}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXVIII-20">
+                <p>
+                    Establish the formulae
+                    <md>
+                        <mrow>\int_0^1\frac{f(x)\,dx}{\surd(1-x^2)} \amp =\int_0^{\frac{1}{2}\pi}f(\sin\theta)\,d\theta,</mrow>
+                        <mrow>\int_a^b\frac{f(x)\,dx}{\surd\{(x-a)(b-x)\}} \amp =2\int_0^{\frac{1}{2}\pi}f(a\cos^2\theta+b\sin^2\theta)\,d\theta,</mrow>
+                        <mrow>\int_{-a}^a f\left\{\surd\left(\frac{a-x}{a+x}\right)\right\}dx \amp =4a\int_0^{\frac{1}{2}\pi}f(\tan\theta)\sin\theta\cos\theta\,d\theta.</mrow>
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 164 (no title printed; the whole article is set in small type) -->
+    <section xml:id="ch8-art-164">
+        <title/>
+
+        <!-- small type begins -->
+        <p>
+            Some care has occasionally to be exercised in applying the rule for transformation by substitution.
+            The following example affords a good illustration of this.
+        </p>
+
+        <p>
+            Let
+            <md>
+                J=\int_1^7(x^2-6x+13)\,dx.
+            </md>
+            By direct integration we find that <m>J=48</m>.
+            Now let us apply the substitution
+            <md>
+                y=x^2-6x+13,\quad x=3\pm\surd(y-4).
+            </md>
+            Since <m>y=8</m> when <m>x=1</m> and <m>y=20</m> when <m>x=7</m>, we appear to be led to the result
+            <md>
+                J=\int_8^{20}y\frac{dx}{dy}\,dy=\pm\frac{1}{2}\int_8^{20}\frac{y\,dy}{\surd(y-4)}=\pm\left[\tfrac{1}{3}(y-4)^{3/2}+4(y-4)^{1/2}\right]_8^{20}=\pm\tfrac{80}{3},
+            </md>
+            which is certainly untrue whichever sign we choose.
+        </p>
+
+        <p>
+            The explanation is to be found in a closer consideration of the relation between <m>x</m> and <m>y</m>.
+            The function <m>x^2-6x+13</m> has a minimum for <m>x=3</m>, when <m>y=4</m>.
+            As <m>x</m> increases from 1 to 3, <m>y</m> decreases from 8 to 4, and <m>dx/dy</m> is negative, so that
+            <md>
+                \frac{dx}{dy}=-\frac{1}{2\surd(y-4)}.
+            </md>
+            As <m>x</m> increases from 3 to 7, <m>y</m> increases from 4 to 20, and the other sign must be chosen.
+            Thus
+            <md>
+                <mrow>J=\int_1^7 y\,dx \amp =\int_8^4\left\{-\frac{y}{2\surd(y-4)}\right\}dy+\int_4^{20}\frac{y}{2\surd(y-4)}\,dy</mrow>
+                <mrow>\amp =\left[\tfrac{1}{3}(y-4)^{3/2}+4(y-4)^{1/2}\right]_4^8+\left[\tfrac{1}{3}(y-4)^{3/2}+4(y-4)^{1/2}\right]_4^{20}</mrow>
+                <mrow>\amp =\tfrac{144}{3}=48.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 322 (PDF 342) -->
+            Similarly, if we wish to transform the integral <m>\displaystyle\int_0^\pi dx=\pi</m> by the substitution <m>x=\arc\sin y</m>, we must observe that <m>dx/dy=1/\surd(1-y^2)</m> or <m>-1/\surd(1-y^2)</m> according as <m>0 \leqq x \lt \frac{1}{2}\pi</m> or <m>\frac{1}{2}\pi \lt x \leqq \pi</m>.
+        </p>
+
+        <!-- Original: Example (headed "Example." in italics, unnumbered), page 322 -->
+        <example xml:id="ch8-example-164">
+            <p>
+                Verify the results of transforming the integrals
+                <md>
+                    \int_0^1(4x^2-x+\tfrac{1}{16})\,dx,\quad \int_0^\pi\cos^2x\,dx
+                </md>
+                by the substitutions <m>4x^2-x+\frac{1}{16}=y</m>, <m>x=\arc\sin y</m> respectively.
+            </p>
+        </example>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 165 -->
+    <section xml:id="ch8-art-165">
+        <title>Series of positive and negative terms</title>
+
+        <p>
+            Our definitions of the sum of an infinite series, and the value of an infinite integral, whether of the first or the second kind, apply to series of terms or integrals of functions whose values may be either positive or negative.
+            But the special tests for convergence or divergence which we have established in this chapter, and the examples by which we have illustrated them, have had reference almost entirely to the case in which all these values are positive.
+            Of course the case in which they are all negative is not essentially different, as it can be reduced to the former by merely changing <m>u_n</m> into <m>-u_n</m> or <m>\phi(x)</m> into <m>-\phi(x)</m>.
+        </p>
+
+        <p>
+            In the case of a series it has always been explicitly or tacitly assumed that any conditions imposed upon <m>u_n</m> may be violated for a finite number of terms: all that is necessary is that such a condition (e.g. that all the terms are positive) should be satisfied <em>from some definite term onwards</em>.
+            Similarly in the case of an infinite integral the conditions have been supposed to be satisfied for <em>all values of <m>x</m> greater than some definite value</em> or for all values of <m>x</m> within some definite interval <m>(a, a+\delta)</m> which includes the value <m>a</m> near which the subject of integration tends to <m>+\infty</m>.
+            Thus our tests apply to such a series as <m>\Sigma(n^2-10)/n^4</m>, since <m>n^2-10 \gt 0</m> if <m>n \geqq 4</m>, and to such integrals as
+            <md>
+                \int_1^\infty\frac{3x-7}{(x+1)^3}\,dx,\quad \int_0^1\frac{1-2x}{\surd x}\,dx,
+            </md>
+            since <m>3x-7 \gt 0</m> if <m>x \gt \frac{7}{3}</m>, and <m>1-2x \gt 0</m> if <m>0 \lt x \lt \frac{1}{2}</m>.
+        </p>
+
+        <p>
+            But when the changes of sign of <m>u_n</m> <em>persist throughout the series</em>, i.e. when the number of both positive and negative terms is infinite (as in the series <m>1-\frac{1}{2}+\frac{1}{3}-\frac{1}{4}+\dots</m>)<mdash/>or when <m>\phi(x)</m> continually changes sign as <m>x\to+\infty</m>, as in the integral
+            <md>
+                \int_1^\infty\frac{\sin x}{x^s}\,dx,
+            </md>
+            <!-- page 323 (PDF 343) -->
+            or as <m>x\to a</m>, where <m>a</m> is a point of discontinuity of <m>\phi(x)</m>, as in the integral
+            <md>
+                \int_a^A\sin\left(\frac{1}{x-a}\right)\frac{dx}{x-a},
+            </md>
+            <mdash/>the problem of discussing convergence or divergence becomes more difficult.
+            For now we have to consider the possibility of oscillation as well as of convergence or divergence.
+        </p>
+
+        <p>
+            We shall not, in this volume, have to consider the more general problem for integrals.
+            But we shall, in the ensuing chapters, have to consider certain simple examples of series containing an infinite number of both positive and negative terms.
+        </p>
+    </section>
+
+    <!-- Original: § 166 -->
+    <section xml:id="ch8-art-166">
+        <title>Absolutely Convergent Series</title>
+
+        <p>
+            Let us then consider a series <m>\Sigma u_n</m> in which any term may be either positive or negative.
+            Let
+            <md>
+                |u_n|=\alpha_n,
+            </md>
+            so that <m>\alpha_n=u_n</m> if <m>u_n</m> is positive and <m>\alpha_n=-u_n</m> if <m>u_n</m> is negative.
+            Further let <m>v_n=u_n</m> or 0, according as <m>u_n</m> is positive or negative, and <m>w_n=-u_n</m> or 0, according as <m>u_n</m> is negative or positive; or, what is the same thing, let <m>v_n</m> or <m>w_n</m> be equal to <m>\alpha_n</m> according as <m>u_n</m> is positive or negative, the other being in either case equal to zero.
+            Then it is evident that <m>v_n</m> and <m>w_n</m> are always positive, and
+            <md>
+                u_n=v_n-w_n,\quad \alpha_n=v_n+w_n.
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            <!-- The page prints "a_n" here with an italic a (checked at 320 dpi), where the text above has α_n; transcribed as printed. -->
+            If, for example, our series is <m>1-(1/2^2)+(1/3^2)-\dots</m>, <m>u_n=(-1)^n/(n+1)^2</m> and <m>a_n=1/(n+1)^2</m>, while <m>v_n=1/(n+1)^2</m> or 0 according as <m>n</m> is even or odd, and <m>w_n=1/(n+1)^2</m> or 0 according as <m>n</m> is odd or even.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            We can now distinguish two cases.
+        </p>
+
+        <p xml:id="ch8-art-166-A">
+            A. Suppose that the series <m>\Sigma\alpha_n</m> is convergent.
+            This is the case, for instance, in the example above, where <m>\Sigma\alpha_n</m> is
+            <md>
+                1+(1/2^2)+(1/3^2)+\dots.
+            </md>
+            Then both <m>\Sigma v_n</m> and <m>\Sigma w_n</m> are convergent: for (<xref ref="ch4-ex-XXXII-18" text="custom">Ex. XXXII. 18</xref>) any series selected from the terms of a convergent series of positive terms is convergent.
+            And hence (<xref ref="ch4-art-70" text="custom">§ 70</xref>) <m>\Sigma u_n</m> or <m>\Sigma(v_n-w_n)</m> is convergent and equal to <m>\Sigma v_n-\Sigma w_n</m>.
+        </p>
+
+        <p>
+            We are thus led to formulate the following definition.
+        </p>
+
+        <!-- Original: Definition (headed "Definition." in small capitals), page 323 -->
+        <definition xml:id="ch8-def-absolute">
+            <statement>
+                <p>
+                    When <m>\Sigma\alpha_n</m> or <m>\Sigma|u_n|</m> is convergent the series <m>\Sigma u_n</m> is said to be <term>absolutely convergent</term>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            And what we have proved above amounts to this:
+        </p>
+
+        <!-- Original: the result of § 166 (no heading; set in italics after "amounts to this:"), pages 323-324 -->
+        <theorem xml:id="ch8-art-166-thm">
+            <statement>
+                <p>
+                    if <m>\Sigma u_n</m> is absolutely convergent it is convergent: so are the series formed
+                    <!-- page 324 (PDF 344) -->
+                    by its positive and negative terms taken separately: and the sum of the series is equal to the sum of the positive terms plus the sum of the negative terms.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            The reader should carefully guard himself against supposing that the statement <sq><em>an absolutely convergent series is convergent</em></sq> is a mere tautology.
+            When we say that <m>\Sigma u_n</m> is <sq>absolutely convergent</sq> we do <em>not</em> directly assert the convergence of <m>\Sigma u_n</m>: we assert the convergence of <em>another</em> series <m>\Sigma|u_n|</m>, and it is by no means evident <em>a priori</em> that convergence of <m>\Sigma|u_n|</m> and oscillation of <m>\Sigma u_n</m> might not go together.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 167 -->
+    <section xml:id="ch8-art-167">
+        <title>Extension of Dirichlet's Theorem to absolutely convergent series</title>
+
+        <p>
+            <xref ref="ch8-thm-dirichlet" text="custom">Dirichlet's Theorem</xref> (<xref ref="ch8-art-152" text="custom">§ 152</xref>) shows that the terms of a series of positive terms may be rearranged in any way without affecting its sum.
+            It is now easy to see that any absolutely convergent series has the same property.
+            For let <m>\Sigma u_n</m> be so rearranged as to become <m>\Sigma u_n'</m>, and let <m>\alpha_n'</m>, <m>v_n'</m>, <m>w_n'</m> be formed from <m>u_n'</m> as <m>\alpha_n</m>, <m>v_n</m>, <m>w_n</m> were formed from <m>u_n</m>.
+            Then <m>\Sigma\alpha_n'</m> is convergent, as it is a rearrangement of <m>\Sigma\alpha_n</m>, and so are <m>\Sigma v_n'</m>, <m>\Sigma w_n'</m>, which are rearrangements of <m>\Sigma v_n</m>, <m>\Sigma w_n</m>.
+            Also, by Dirichlet's Theorem, <m>\Sigma v_n'=\Sigma v_n</m> and <m>\Sigma w_n'=\Sigma w_n</m>, and so
+            <md>
+                \Sigma u_n'=\Sigma v_n'-\Sigma w_n'=\Sigma v_n-\Sigma w_n=\Sigma u_n.
+            </md>
+        </p>
+
+        <!-- Original: Examples LXXIX. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXIX">
+            <title>Examples LXXIX</title>
+            <exercise xml:id="ch8-ex-LXXIX-1">
+                <p>
+                    Verify that if <m>0 \lt r \lt 1</m> then
+                    <md>
+                        <mrow>1-r+r^2-r^3+\dots \amp =1+r^2-r+r^4+r^6-r^3+r^8+r^{10}-r^5+\dots</mrow>
+                        <mrow>\amp =1+r^2+r^4+\dots-r-r^3-\dots.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIX-2">
+                <p>
+                    If <m>\Sigma a_n</m> is a convergent series of positive terms, and <m>|b_n| \leqq Ka_n</m>, then <m>\Sigma b_n</m> is absolutely convergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIX-3">
+                <p>
+                    If <m>\Sigma a_n</m> is a convergent series of positive terms, the series <m>\Sigma a_nr^n</m> is absolutely convergent for <m>-1 \leqq r \leqq 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIX-4">
+                <p>
+                    If <m>\Sigma a_n</m> is a convergent series of positive terms, the series <m>\Sigma a_n\cos n\theta</m>, <m>\Sigma a_n\sin n\theta</m> are absolutely convergent for all values of <m>\theta</m>.
+                    [Examples are afforded by the series <m>\Sigma r^n\cos n\theta</m>, <m>\Sigma r^n\sin n\theta</m> of <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-art-76" text="custom">§ 76</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIX-5">
+                <p>
+                    Any series selected from the terms of an absolutely convergent series is absolutely convergent.
+                    [For the series of the moduli of its terms is a selection from the series of the moduli of the terms of the original series.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXIX-6">
+                <p>
+                    Prove that if <m>\Sigma|u_n|</m> is convergent then
+                    <md>
+                        |\Sigma u_n| \leqq \Sigma|u_n|,
+                    </md>
+                    and that the only case to which the sign of equality can apply is that in which every term is positive.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 168 -->
+    <section xml:id="ch8-art-168">
+        <title>Conditionally convergent series</title>
+
+        <p>
+            B. We have now to consider the second case indicated above, viz. that in which the series of moduli <m>\Sigma\alpha_n</m> diverges to <m>+\infty</m> (this being of course the only alternative to its convergence, as <m>\alpha_n</m> is positive).
+        </p>
+
+        <!-- page 325 (PDF 345) -->
+        <!-- Original: Definition (headed "Definition." in small capitals), page 325 -->
+        <definition xml:id="ch8-def-conditional">
+            <statement>
+                <p>
+                    If <m>\Sigma u_n</m> is convergent, but <m>\Sigma|u_n|</m> divergent, the original series is said to be <term>conditionally convergent</term>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            In the first place we note that, if <m>\Sigma u_n</m> is conditionally convergent, the series <m>\Sigma v_n</m>, <m>\Sigma w_n</m> of <xref ref="ch8-art-166" text="custom">§ 166</xref> must both diverge to <m>+\infty</m>.
+            For they obviously cannot both converge, as this would involve the convergence of <m>\Sigma(v_n+w_n)</m> or <m>\Sigma\alpha_n</m>.
+            But if one of them, say <m>\Sigma w_n</m> were convergent, and <m>\Sigma v_n</m> divergent, then since
+            <!-- The page prints a comma after the label: "(1)," -->
+            <md>
+                <mrow xml:id="ch8-art-168-eq-1">\sum_0^N u_n=\sum_0^N v_n-\sum_0^N w_n \tag{1}</mrow>
+            </md>
+            the left-hand side would tend to <m>+\infty</m> with <m>N</m>, which is contrary to the hypothesis that <m>\Sigma u_n</m> is convergent.
+        </p>
+
+        <p>
+            Hence <m>\Sigma v_n</m>, <m>\Sigma w_n</m> are both divergent.
+            It is clear from equation <xref ref="ch8-art-168-eq-1" text="custom">(1)</xref> above that the sum of a conditionally convergent series is the limit of the difference of two functions each of which tends to <m>+\infty</m> with <m>n</m>.
+            It is obvious too that <m>\Sigma u_n</m> no longer possesses the property of convergent series of positive terms (<xref ref="ch4-ex-XXXII-18" text="custom">Ex. XXXII. 18</xref>) and all absolutely convergent series (<xref ref="ch8-ex-LXXIX-5" text="custom">Ex. LXXIX. 5</xref>) that any selection from the terms itself forms a convergent series.
+            And it seems more than likely that the property prescribed by Dirichlet's Theorem will not be possessed by conditionally convergent series; at any rate the proof of <xref ref="ch8-art-167" text="custom">§ 167</xref> fails completely, as it depended essentially on the convergence of <m>\Sigma v_n</m> and <m>\Sigma w_n</m> separately.
+            We shall see in a moment that this conjecture is well founded, and that the theorem is not true for series such as we are now considering.
+        </p>
+    </section>
+
+    <!-- Original: § 169 -->
+    <section xml:id="ch8-art-169">
+        <title>Tests of convergence for conditionally convergent series</title>
+
+        <p>
+            It is not to be expected that we should be able to find tests for conditional convergence as simple and general as those of <xref ref="ch8-art-150" text="custom">§§ 150</xref> <em>et seq.</em>
+            It is naturally a much more difficult matter to formulate tests of convergence for series whose convergence, as is shown by equation <xref ref="ch8-art-168-eq-1" text="custom">(1)</xref> above, depends essentially on the cancelling of the positive by the negative terms.
+            In the first instance <em>there are no comparison tests for convergence of conditionally convergent series</em>.
+        </p>
+
+        <p>
+            For suppose we wished to infer the convergence of <m>\Sigma v_n</m> from that of <m>\Sigma u_n</m>.
+            We have to compare
+            <md>
+                v_0+v_1+\dots+v_n,\quad u_0+u_1+\dots+u_n.
+            </md>
+            <!-- page 326 (PDF 346) -->
+            If every <m>u</m> and every <m>v</m> were positive and every <m>v</m> less than the corresponding <m>u</m>, we could at once infer that
+            <md>
+                v_0+v_1+\dots+v_n \lt u_0+\dots+u_n,
+            </md>
+            and so the convergence of <m>\Sigma v_n</m>.
+            If the <m>u</m>'s only were positive and every <m>v</m> <em>numerically</em> less than the corresponding <m>u</m>, we could infer that
+            <md>
+                |v_0|+|v_1|+\dots+|v_n| \lt u_0+\dots+u_n,
+            </md>
+            and so the absolute convergence of <m>\Sigma v_n</m>.
+            But in the general case, when the <m>u</m>'s and <m>v</m>'s are both unrestricted as to sign, all that we can infer is that
+            <md>
+                |v_0|+|v_1|+\dots+|v_n| \lt |u_0|+\dots+|u_n|.
+            </md>
+            This would enable us to infer the absolute convergence of <m>\Sigma v_n</m> from the absolute convergence of <m>\Sigma u_n</m>: but if <m>\Sigma u_n</m> is only conditionally convergent we can draw no inference at all.
+        </p>
+
+        <!-- small type begins -->
+        <!-- Original: Example (headed "Example." in italics, unnumbered), page 326 -->
+        <example xml:id="ch8-example-169">
+            <p>
+                We shall see shortly that the series <m>1-\frac{1}{2}+\frac{1}{3}-\frac{1}{4}+\dots</m> is convergent.
+                But the series <m>\frac{1}{2}+\frac{1}{3}+\frac{1}{4}+\frac{1}{5}+\dots</m> is divergent, although each of its terms is numerically less than the corresponding term of the former series.
+            </p>
+        </example>
+        <!-- small type ends -->
+
+        <p>
+            It is therefore only natural that such tests as we can obtain should be of a much more special character than those given in the early part of this chapter.
+        </p>
+    </section>
+
+    <!-- Original: § 170 -->
+    <section xml:id="ch8-art-170">
+        <title>Alternating Series</title>
+
+        <p>
+            The simplest and most common conditionally convergent series are what is known as <em>alternating series</em>, series whose terms are alternately positive and negative.
+            The convergence of the most important series of this type is established by the following theorem.
+        </p>
+
+        <!-- Original: the theorem of § 170 (no heading; set in italics, the word "steadily" in bold), page 326 -->
+        <theorem xml:id="ch8-thm-alternating">
+            <statement>
+                <p>
+                    If <m>\phi(n)</m> is a positive function of <m>n</m> which tends <alert>steadily</alert> to zero as <m>n\to\infty</m>, the series
+                    <md>
+                        \phi(0)-\phi(1)+\phi(2)-\dots
+                    </md>
+                    is convergent, and its sum lies between <m>\phi(0)</m> and <m>\phi(0)-\phi(1)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let us write <m>\phi_0, \phi_1, \dots</m> for <m>\phi(0), \phi(1); \dots</m> and let
+            <md>
+                s_n=\phi_0-\phi_1+\phi_2-\dots+(-1)^n\phi_n.
+            </md>
+            Then
+            <md>
+                s_{2n+1}-s_{2n-1}=\phi_{2n}-\phi_{2n+1} \geqq 0,\quad s_{2n}-s_{2n-2}=-(\phi_{2n-1}-\phi_{2n}) \leqq 0.
+            </md>
+            Hence <m>s_0, s_2, s_4, \dots, s_{2n}, \dots</m> is a decreasing sequence, and therefore tends to a limit or to <m>-\infty</m>, and <m>s_1, s_3, s_5, \dots, s_{2n+1}, \dots</m> is an increasing sequence, and therefore tends to a limit or to <m>+\infty</m>.
+            But
+            <!-- page 327 (PDF 347) -->
+            since <m>\lim(s_{2n+1}-s_{2n})=\lim(-1)^{2n+1}\phi_{2n+1}=0</m>, it is obvious that both sequences must tend to limits, and that the two limits must be the same.
+            That is to say, the sequence <m>s_0, s_1, \dots, s_n, \dots</m> tends to a limit.
+            Since <m>s_0=\phi_0</m>, <m>s_1=\phi_0-\phi_1</m>, it is clear that this limit lies between <m>\phi_0</m> and <m>\phi_0-\phi_1</m>.
+        </p>
+
+        <!-- Original: Examples LXXX. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXX">
+            <title>Examples LXXX</title>
+            <exercise xml:id="ch8-ex-LXXX-1">
+                <p>
+                    The series
+                    <md>
+                        <mrow>1-\tfrac{1}{2}+\tfrac{1}{3}-\tfrac{1}{4}+\dots,\quad 1-\frac{1}{\surd 2}+\frac{1}{\surd 3}-\frac{1}{\surd 4}+\dots,</mrow>
+                        <mrow>\Sigma(-1)^n/(n+a),\quad \Sigma(-1)^n/\surd(n+a),\quad \Sigma(-1)^n/(\surd n+\surd a),\quad \Sigma(-1)^n/(\surd n+\surd a)^2,</mrow>
+                    </md>
+                    where <m>a \gt 0</m>, are conditionally convergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-2">
+                <p>
+                    The series <m>\Sigma(-1)^n/(n+a)^s</m> <m>(a \gt 0)</m> is absolutely convergent if <m>s \gt 1</m>, conditionally convergent if <m>0 \lt s \leqq 1</m>, oscillatory if <m>s \leqq 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-3">
+                <p>
+                    The sum of the series of <xref ref="ch8-art-170" text="custom">§ 170</xref> lies between <m>s_n</m> and <m>s_{n+1}</m> for all values of <m>n</m>; and the error committed by taking the sum of the first <m>n</m> terms instead of the sum of the whole series is numerically not greater than the modulus of the <m>(n+1)</m>th term.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-4">
+                <p>
+                    Consider the series <m>\Sigma(-1)^n/\{\surd n+(-1)^n\}</m>, which we suppose to begin with the term for which <m>n=2</m>, to avoid any difficulty as to the definitions of the first few terms.
+                    This series may be written in the form
+                    <md>
+                        \Sigma\left[\left\{\frac{(-1)^n}{\surd n+(-1)^n}-\frac{(-1)^n}{\surd n}\right\}+\frac{(-1)^n}{\surd n}\right]
+                    </md>
+                    or
+                    <md>
+                        \Sigma\left\{\frac{(-1)^n}{\surd n}-\frac{1}{n+(-1)^n\surd n}\right\}.
+                    </md>
+                    The series <m>\Sigma(-1)^n/\surd n</m> is convergent; but <m>\Sigma 1/\{n+(-1)^n\surd n\}</m> is divergent, as all its terms are positive, and <m>\lim n/\{n+(-1)^n\surd n\}=1</m>.
+                    Hence the original series is divergent, although it is of the form <m>\phi(2)-\phi(3)+\phi(4)-\dots</m> where <m>\phi(n)\to 0</m>.
+                    This example shows that the condition that <m>\phi(n)</m> should tend <em>steadily</em> to zero is essential to the theorem.
+                    The reader will easily verify that <m>\surd(2n+1)-1 \lt \surd(2n)+1</m>, so that this condition is not satisfied.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-5">
+                <p>
+                    If the conditions of <xref ref="ch8-art-170" text="custom">§ 170</xref> are satisfied except that <m>\phi(n)</m> tends steadily to a positive limit <m>l</m>, then the series <m>\Sigma(-1)^n\phi(n)</m> oscillates finitely.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-6">
+                <title>Alteration of the sum of a conditionally convergent series by rearrangement of the terms</title>
+                <p>
+                    Let <m>s</m> be the sum of the series <m>1-\frac{1}{2}+\frac{1}{3}-\frac{1}{4}+\dots</m>, and <m>s_{2n}</m> the sum of its first <m>2n</m> terms, so that <m>\lim s_{2n}=s</m>.
+                </p>
+                <p>
+                    Now consider the series
+                    <md>
+                        <mrow xml:id="ch8-ex-LXXX-6-eq-1">1+\tfrac{1}{3}-\tfrac{1}{2}+\tfrac{1}{5}+\tfrac{1}{7}-\tfrac{1}{4}+\dots \tag{1}</mrow>
+                    </md>
+                    in which two positive terms are followed by one negative term.
+                    And let <m>t_{3n}</m> denote the sum of the first <m>3n</m> terms.
+                    Then
+                    <md>
+                        <mrow>t_{3n} \amp =1+\frac{1}{3}+\dots+\frac{1}{4n-1}-\frac{1}{2}-\frac{1}{4}-\dots-\frac{1}{2n}</mrow>
+                        <mrow>\amp =s_{2n}+\frac{1}{2n+1}+\frac{1}{2n+3}+\dots+\frac{1}{4n-1}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    <!-- page 328 (PDF 348) -->
+                    Now
+                    <md>
+                        \lim\left[\frac{1}{2n+1}-\frac{1}{2n+2}+\frac{1}{2n+3}-\dots+\frac{1}{4n-1}-\frac{1}{4n}\right]=0,
+                    </md>
+                    since the sum of the terms inside the bracket is clearly less than <m>n/(2n+1)(2n+2)</m>; and
+                    <md>
+                        \lim\left(\frac{1}{2n+2}+\frac{1}{2n+4}+\dots+\frac{1}{4n}\right)=\frac{1}{2}\lim\frac{1}{n}\sum_{r=1}^n\frac{1}{1+(r/n)}=\frac{1}{2}\int_1^2\frac{dx}{x},
+                    </md>
+                    by § 138<!-- XREF: ch7, § 138 -->.
+                    Hence <m>\lim t_{3n}=s+\frac{1}{2}\displaystyle\int_1^2\frac{dx}{x}</m>, and it follows that the sum of the series <xref ref="ch8-ex-LXXX-6-eq-1" text="custom">(1)</xref> is not <m>s</m>, but the right-hand side of the last equation.
+                    Later on (§ 195<!-- XREF: ch9, § 195 -->) we shall give the actual values of the sums of the two series.
+                </p>
+                <p>
+                    It can indeed be proved that a conditionally convergent series can always be so rearranged as to converge to <em>any sum whatever</em>, or to diverge to <m>+\infty</m> or to <m>-\infty</m>.
+                    For a proof we may refer to Bromwich's <pubtitle>Infinite Series</pubtitle>, p. 68.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXX-7">
+                <p>
+                    The series <m>1+\dfrac{1}{\surd 3}-\dfrac{1}{\surd 2}+\dfrac{1}{\surd 5}+\dfrac{1}{\surd 7}-\dfrac{1}{\surd 4}+\dots</m> diverges to <m>+\infty</m>.
+                    [Here
+                    <md>
+                        t_{3n}=s_{2n}+\frac{1}{\surd(2n+1)}+\frac{1}{\surd(2n+3)}+\dots+\frac{1}{\surd(4n-1)} \gt s_{2n}+\frac{n}{\surd(4n-1)},
+                    </md>
+                    where <m>s_{2n}=1-\dfrac{1}{\surd 2}+\dots-\dfrac{1}{\surd 2n}</m>, which tends to a limit as <m>n\to\infty</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 171 (the whole article is set in small type) -->
+    <section xml:id="ch8-art-171">
+        <title>Abel's and Dirichlet's Tests of Convergence</title>
+
+        <!-- small type begins -->
+        <p>
+            A more general test, which includes the test of <xref ref="ch8-art-170" text="custom">§ 170</xref> as a particular test case, is the following.
+        </p>
+
+        <!-- Original: Dirichlet's Test (headed "Dirichlet's Test." in bold; the words "converges or oscillates finitely" in the statement are bold too), page 328 -->
+        <theorem xml:id="ch8-thm-dirichlet-test">
+            <title>Dirichlet's Test</title>
+            <statement>
+                <p>
+                    If <m>\phi_n</m> satisfies the same conditions as in <xref ref="ch8-art-170" text="custom">§ 170</xref>, and <m>\Sigma a_n</m> is a series which <alert>converges or oscillates finitely</alert>, then the series
+                    <md>
+                        a_0\phi_0+a_1\phi_1+a_2\phi_2+\dots
+                    </md>
+                    is convergent.
+                </p>
+            </statement>
+        </theorem>
+
+        <p xml:id="ch8-art-171-identity">
+            The reader will easily verify the identity
+            <md>
+                a_0\phi_0+a_1\phi_1+\dots+a_n\phi_n=s_0(\phi_0-\phi_1)+s_1(\phi_1-\phi_2)+\dots+s_{n-1}(\phi_{n-1}-\phi_n)+s_n\phi_n,
+            </md>
+            where <m>s_n=a_0+a_1+\dots+a_n</m>.
+            Now the series <m>(\phi_0-\phi_1)+(\phi_1-\phi_2)+\dots</m> is convergent, since the sum to <m>n</m> terms is <m>\phi_0-\phi_n</m> and <m>\lim\phi_n=0</m>; and all its terms are positive.
+            Also since <m>\Sigma a_n</m>, if not actually convergent, at any rate oscillates finitely, we can determine a constant <m>K</m> so that <m>|s_\nu| \lt K</m> for all values of <m>\nu</m>.
+            Hence the series
+            <md>
+                \Sigma s_\nu(\phi_\nu-\phi_{\nu+1})
+            </md>
+            is absolutely convergent, and so
+            <md>
+                s_0(\phi_0-\phi_1)+s_1(\phi_1-\phi_2)+\dots+s_{n-1}(\phi_{n-1}-\phi_n)
+            </md>
+            tends to a limit as <m>n\to\infty</m>.
+            Also <m>\phi_n</m>, and therefore <m>s_n\phi_n</m>, tends to zero.
+            And therefore
+            <md>
+                a_0\phi_0+a_1\phi_1+\dots+a_n\phi_n
+            </md>
+            tends to a limit, i.e. the series <m>\Sigma a_\nu\phi_\nu</m> is convergent.
+        </p>
+
+        <p>
+            The most important case of this theorem is obtained by supposing <m>a_n=\cos n\theta</m> or <m>\sin n\theta</m>, in which case <m>\Sigma a_n</m> oscillates finitely (<xref ref="ch4-ex-XXXIV-1" text="custom">Exs. XXXIV. 1</xref>, <xref ref="ch4-ex-XXXIV-2" text="custom">2</xref>)
+            <!-- page 329 (PDF 349) -->
+            except when <m>\theta=0</m> or a multiple of <m>2\pi</m>.
+            It follows that <em>if <m>\phi(n)</m> is a positive function of <m>n</m> which tends steadily to zero as <m>n\to\infty</m>, the series</em>
+            <md>
+                \Sigma\phi(n)\cos n\theta,\quad \Sigma\phi(n)\sin n\theta
+            </md>
+            <em>are convergent</em>, except perhaps the first series when <m>\theta=0</m> or a multiple of <m>2\pi</m>.
+            In this case the first series reduces to <m>\Sigma\phi(n)</m>, which may or may not be convergent: the second series vanishes identically.
+            If <m>\Sigma\phi(n)</m> is convergent, both series are absolutely convergent (<xref ref="ch8-ex-LXXIX-4" text="custom">Ex. LXXIX. 4</xref>) for all values of <m>\theta</m>, and the whole interest of Dirichlet's Test lies in its application to the case in which <m>\Sigma\phi(n)</m> is divergent.
+            And in this case the series above written are conditionally and <em>not</em> absolutely convergent, as will be proved in <xref ref="ch8-ex-LXXXI-6" text="custom">Ex. LXXXI. 6</xref> below.
+        </p>
+
+        <p>
+            If we put <m>\theta=\pi</m> in the cosine series we are led back to the result of <xref ref="ch8-art-170" text="custom">§ 170</xref>, since <m>\cos n\pi=(-1)^n</m>.
+        </p>
+
+        <!-- Original: Abel's Test (run-in heading "Abel's Test." in bold; its statement follows two paragraphs later, after "Then we have the theorem:") -->
+        <paragraphs xml:id="ch8-art-171-abel">
+            <title>Abel's Test</title>
+            <p>
+                There is another test, due to Abel, which, though of less frequent application than Dirichlet's, is sometimes useful.
+            </p>
+            <p>
+                Suppose that <m>\phi_n</m>, as in Dirichlet's Test, is a positive and decreasing function of <m>n</m>, but that its limit as <m>n\to\infty</m> is not necessarily zero.
+                Thus we postulate less about <m>\phi_n</m>, but to make up for this we postulate more about <m>\Sigma a_n</m>, viz. that it is <em>convergent</em>.
+                Then we have the theorem:
+            </p>
+        </paragraphs>
+
+        <!-- Original: the statement of Abel's Test (no heading; set in italics after "Then we have the theorem:"), page 329 -->
+        <theorem xml:id="ch8-thm-abel-test">
+            <statement>
+                <p>
+                    if <m>\phi_n</m> is a positive and decreasing function of <m>n</m>, and <m>\Sigma a_n</m> is convergent, then <m>\Sigma a_n\phi_n</m> is convergent.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For <m>\phi_n</m> has a limit as <m>n\to\infty</m>, say <m>l</m>: and <m>\lim(\phi_n-l)=0</m>.
+            Hence, by Dirichlet's Test, <m>\Sigma a_n(\phi_n-l)</m> is convergent; and as <m>\Sigma a_n</m> is convergent it follows that <m>\Sigma a_n\phi_n</m> is convergent.
+        </p>
+
+        <p>
+            This theorem may be stated as follows: <em>a convergent series remains convergent if we multiply its terms by any sequence of positive and decreasing factors.</em>
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXXI. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXXI">
+            <title>Examples LXXXI</title>
+            <exercise xml:id="ch8-ex-LXXXI-1">
+                <p>
+                    Show that a convergent series remains convergent if we multiply the <m>n</m>th term by <m>\phi_n</m>, where <m>\phi_n</m> is an <em>increasing</em> function of <m>n</m> which tends to a limit <m>l</m> as <m>n\to\infty</m>.
+                    [Write <m>\psi_n=l-\phi_n</m> and consider the series <m>\Sigma a_n\psi_n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXI-2">
+                <p>
+                    Deduce Abel's Test directly from the identity of <xref ref="ch8-art-171-identity" text="custom">p. 328</xref>, in a manner similar to that in which we deduced Dirichlet's Test.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXI-3">
+                <p>
+                    The series <m>\Sigma(\cos n\theta)/n^s</m>, <m>\Sigma(\sin n\theta)/n^s</m> are convergent if <m>s \gt 0</m>, unless (in the case of the first series) <m>\theta=0</m> or a multiple of <m>2\pi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXI-4">
+                <p>
+                    The series of <xref ref="ch8-ex-LXXXI-3" text="custom">Ex. 3</xref> are in general absolutely convergent if <m>s \gt 1</m>, conditionally convergent if <m>0 \lt s \leqq 1</m>, and oscillatory if <m>s \leqq 0</m> (finitely if <m>s=0</m> and infinitely if <m>s \lt 0</m>).
+                    Mention any exceptional cases.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXI-5">
+                <p>
+                    If <m>\Sigma a_nn^{-s}</m> is convergent, <m>\Sigma a_nn^{-t}</m> is convergent for <m>t \gt s</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXI-6">
+                <p>
+                    If <m>\phi_n</m> is a positive function of <m>n</m> which tends steadily to 0 as <m>n\to\infty</m>, and <m>\Sigma\phi_n</m> is divergent, the series <m>\Sigma\phi_n\cos n\theta</m>, <m>\Sigma\phi_n\sin n\theta</m> are <em>not</em> absolutely convergent, except the sine-series when <m>\theta=0</m> or a multiple of <m>\pi</m>.
+                    [For suppose,
+                    <!-- page 330 (PDF 350) -->
+                    e.g., that <m>\Sigma\phi_n|\cos n\theta|</m> were convergent.
+                    Since <m>\cos^2n\theta \leqq |\cos n\theta|</m> it follows that <m>\Sigma\phi_n\cos^2n\theta</m> or
+                    <md>
+                        \tfrac{1}{2}\Sigma\phi_n(1+\cos 2n\theta)
+                    </md>
+                    would be convergent.
+                    But this is impossible, since <m>\Sigma\phi_n</m> is divergent and <m>\Sigma\phi_n\cos 2n\theta</m>, by Dirichlet's Test, convergent, unless <m>\theta</m> is a multiple of <m>\pi</m>.
+                    And in this case it is obvious that <m>\Sigma\phi_n|\cos n\theta|</m> is divergent.
+                    The reader should write out the corresponding argument for the sine-series, noting where it fails if <m>\theta</m> is a multiple of <m>\pi</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 172 -->
+    <section xml:id="ch8-art-172">
+        <title>Series of complex terms</title>
+
+        <p>
+            So far we have confined ourselves to series all of whose terms are real.
+            We shall now consider the series
+            <md>
+                \Sigma u_n\equiv\Sigma(v_n+iw_n),
+            </md>
+            where <m>v_n</m> and <m>w_n</m> are real.
+            The consideration of such series does not, of course, introduce anything really novel.
+            The series is convergent if, and only if, the series
+            <md>
+                \Sigma v_n,\quad \Sigma w_n
+            </md>
+            are separately convergent.
+            There is however one class of such series so important as to require special treatment.
+            Accordingly we give the following definition.
+            This definition is an obvious extension of that of <xref ref="ch8-art-166" text="custom">§ 166</xref>.
+        </p>
+
+        <!-- Original: Definition (headed "Definition." in small capitals), page 330 -->
+        <definition xml:id="ch8-def-absolute-complex">
+            <statement>
+                <p>
+                    The series <m>\Sigma u_n</m>, where <m>u_n=v_n+iw_n</m>, is said to be <term>absolutely convergent</term> if the series <m>\Sigma v_n</m> and <m>\Sigma w_n</m> are absolutely convergent (<xref ref="ch8-art-166" text="custom">§ 166</xref>).
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Theorem (headed "Theorem." in small capitals, unnumbered), page 330 -->
+        <theorem xml:id="ch8-art-172-thm">
+            <statement>
+                <p>
+                    The necessary and sufficient condition for the absolute convergence of <m>\Sigma u_n</m> is the convergence of <m>\Sigma|u_n|</m> or <m>\Sigma\surd(v_n^2+w_n^2)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- The page shows a broken mark like a small superscript beside the subscript in "Σ|v_n|" and in "Σ|u_n|" below (checked at 320 dpi); read as the plain moduli. -->
+            For if <m>\Sigma u_n</m> is absolutely convergent, both of the series <m>\Sigma|v_n|</m>, <m>\Sigma|w_n|</m> are convergent, and so <m>\Sigma\{|v_n|+|w_n|\}</m> is convergent: but
+            <md>
+                \surd(v_n^2+w_n^2) \leqq |v_n|+|w_n|
+            </md>
+            and therefore <m>\Sigma|u_n|</m> is convergent.
+            And conversely, since
+            <md>
+                |v_n| \leqq \surd(v_n^2+w_n^2),\quad |w_n| \leqq \surd(v_n^2+w_n^2),
+            </md>
+            <m>\Sigma|v_n|</m> and <m>\Sigma|w_n|</m> are convergent if <m>\Sigma|u_n|</m> is convergent.
+        </p>
+
+        <p>
+            It is obvious that <em>an absolutely convergent series is convergent</em>, since its real and imaginary parts converge separately.
+            And Dirichlet's Theorem (<xref ref="ch8-art-152" text="custom">§§ 152</xref>, <xref ref="ch8-art-167" text="custom">167</xref>) may obviously be extended to absolutely convergent complex series, since it is true of the separate series <m>\Sigma v_n</m> and <m>\Sigma w_n</m>.
+        </p>
+    </section>
+
+    <!-- page 331 (PDF 351) -->
+    <!-- Original: § 173 -->
+    <section xml:id="ch8-art-173">
+        <title>Power Series</title>
+
+        <p>
+            One of the most important parts of the theory of the ordinary functions which occur in elementary analysis (such as the sine and cosine, and the logarithm and exponential, which will be discussed in the next two chapters) is that which is concerned with their expansion in series of the form <m>\Sigma a_nx^n</m>.
+            Such a series is called a <term>power series</term>.
+            We have already, in <xref ref="ch7" text="custom">Ch. VII</xref>, in connection with Taylor's and Maclaurin's series, come across some cases of expansion in series of this kind.
+            There, however, we were concerned only with <em>real</em> values of <m>x</m>.
+            We shall now consider a few general properties of power series in <m>x</m>, where <m>x</m> is not restricted to be real, which will be useful in Chapters <xref ref="ch9" text="custom">IX</xref> and <xref ref="ch10" text="custom">X</xref>.
+        </p>
+
+        <!-- Original: theorem A of § 173 (headed "A." in roman type), page 331 -->
+        <theorem xml:id="ch8-art-173-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    A power series may be convergent for all values of <m>x</m>, for a certain region of values, or for no values except <m>x=0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It is sufficient to give an example of each possibility.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            1. <em>The series <m>\Sigma(x^n/n\,!)</m> is convergent for all values of <m>x</m>.</em>
+            For if <m>u_n=x^n/n\,!</m>, then
+            <md>
+                |u_{n+1}|/|u_n|=|x|/(n+1)\to 0
+            </md>
+            as <m>n\to\infty</m>, whatever value <m>x</m> may have.
+            Hence, by d'Alembert's test, <m>\Sigma|u_n|</m> is convergent for all values of <m>x</m>, and the original series is absolutely convergent for all values of <m>x</m>.
+            We shall see later on that a power series, when convergent, is <em>generally</em> absolutely convergent.
+        </p>
+
+        <p>
+            2. <em>The series <m>\Sigma n\,!\,x^n</m> is not convergent for any value of <m>x</m> except <m>x=0</m>.</em>
+            For if <m>u_n=n\,!\,x^n</m>, <m>|u_{n+1}|/|u_n|=(n+1)|x|</m>, which tends to <m>+\infty</m> with <m>n</m>, unless <m>x=0</m>.
+            Hence (<xref ref="ch4-ex-XXX-1" text="custom">Exs. XXX. 1</xref>, <xref ref="ch4-ex-XXX-2" text="custom">2</xref>) the modulus of the <m>n</m>th term tends to <m>+\infty</m> with <m>n</m>; and so the series cannot converge, except when <m>x=0</m>.
+            It is obvious that any power series converges for <m>x=0</m>.
+        </p>
+
+        <p>
+            3. <em>The series <m>\Sigma x^n</m> converges if <m>|x| \lt 1</m>, and not if <m>|x| \geqq 1</m></em>, by <xref ref="ch4-art-76" text="custom">§ 76</xref>.
+            Thus we have an actual example of each of the three possibilities.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 174 (no title printed; the article opens with theorem "B.") -->
+    <section xml:id="ch8-art-174">
+        <title/>
+
+        <!-- Original: theorem B (headed "B." in roman type), page 331 -->
+        <theorem xml:id="ch8-art-174-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    If a power series <m>\Sigma a_nx^n</m> is convergent for a particular value of <m>x</m>, say <m>x_1=r_1(\cos\theta_1+i\sin\theta_1)</m>, it is absolutely convergent for all values of <m>x</m> such that <m>|x| \lt r_1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For since <m>\Sigma a_nx_1^n</m> is convergent, <m>\lim a_nx_1^n=0</m>, and we can certainly find a constant <m>K</m> such that <m>|a_nx_1^n| \lt K</m> for all values of <m>n</m>.
+            But, if <m>|x|=r \lt r_1</m>,
+            <md>
+                |a_nx^n|=|a_nx_1^n|\left(\frac{r}{r_1}\right)^n \lt K\left(\frac{r}{r_1}\right)^n;
+            </md>
+            and the result follows at once by comparison with the convergent geometrical series <m>\Sigma(r/r_1)^n</m>.
+        </p>
+
+        <p>
+            <!-- page 332 (PDF 352) -->
+            In other words, if the series converges at <m>P</m>, <em>it converges absolutely at all points nearer to the origin than <m>P</m></em>.
+        </p>
+
+        <!-- small type begins -->
+        <!-- Original: Example (headed "Example." in italics, unnumbered), page 332 -->
+        <example xml:id="ch8-example-174">
+            <p>
+                Show that the result is true even if the series oscillates finitely for <m>x=x_1</m>.
+                [If <m>s_n=a_0+a_1x_1+\dots+a_nx_1^n</m>, we can find <m>K</m> so that <m>|s_n| \lt K</m> for all values of <m>n</m>.
+                But <m>|a_nx_1^n|=|s_n-s_{n-1}| \leqq |s_{n-1}|+|s_n| \lt 2K</m>, and the argument can be completed as before.]
+            </p>
+        </example>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 175 -->
+    <section xml:id="ch8-art-175">
+        <title>The region of convergence of a power series. The circle of convergence</title>
+
+        <p>
+            Let <m>x=r_1</m> be any point on the positive real axis.
+            If the power series converges when <m>x=r_1</m> it converges absolutely for all points inside the circle <m>|x|=r_1</m>.
+            In particular it converges for all real values of <m>x</m> less than <m>r_1</m>.
+        </p>
+
+        <p>
+            Now let us divide the points <m>r_1</m> of the positive real axis into two classes, the class for which the series converges and the class for which it does not.
+            The first class must contain at least the one point <m>x=0</m>.
+            The second class, on the other hand, need not exist, as the series may converge for all values of <m>x</m>.
+            Suppose however that it does exist: and that the first class of points does include points besides <m>x=0</m>.
+            Then it is clear that every point of the first class lies to the left of every point of the second class.
+            Hence there is a point <m>A</m> (<m>x=R</m>, say) which divides the two classes, and may itself belong to either one or the other.
+            <em>Then the series is absolutely convergent at all points inside the circle <m>|x|=R</m>.</em>
+        </p>
+
+        <p>
+            For let <m>P</m> be any such point.
+            We can draw a circle, whose centre is <m>O</m> and whose radius is less than <m>R</m>, so as to include <m>P</m> inside it.
+            Let this circle cut <m>OA</m> in <m>Q</m>.
+            Then the series is convergent at <m>Q</m>, and therefore, by <xref ref="ch8-art-174-B" text="custom">Theorem B</xref>, absolutely convergent at <m>P</m>.
+        </p>
+
+        <!-- Original: Fig. 66 (no caption beyond the label), page 332; set beside the text at the right -->
+        <figure xml:id="ch8-figure-66">
+            <caption/>
+            <image source="ch8-figure-66" width="35%">
+                <description><p>A horizontal line OX. A circular arc drawn in a full line, centred at O, cuts OX at A. Inside it a dashed arc through P cuts OX at Q; outside it a dashed arc through P prime cuts OX at Q prime.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            <!-- The page prints "nearer to O than P:" with no prime on P (checked at 320 dpi); kept as printed. -->
+            On the other hand the series cannot converge at any point <m>P'</m> <em>outside</em> the circle.
+            For if it converged at <m>P'</m> it would converge absolutely at all points nearer to <m>O</m> than <m>P</m>: and this is absurd, as it does not converge at any point between <m>A</m> and <m>Q'</m> (<xref ref="ch8-figure-66" text="custom">Fig. 66</xref>).
+        </p>
+
+        <p>
+            So far we have excepted the cases in which the power series (1) does not converge at any point on the positive real axis
+            <!-- page 333 (PDF 353) -->
+            except <m>x=0</m>, or (2) converges for all points on the positive real axis.
+            It is clear that in case (1) the power series converges nowhere except for <m>x=0</m>, and in case (2) it is everywhere absolutely convergent.
+            Thus we obtain the following result:
+        </p>
+
+        <!-- Original: the result of § 175 (no heading; set in italics after "the following result:", with the cases (1)-(3) indented), page 333 -->
+        <theorem xml:id="ch8-art-175-thm">
+            <statement>
+                <p>
+                    a power series either
+                    <ol marker="(1)">
+                        <li>converges for <m>x=0</m> and for no other value of <m>x</m>; or</li>
+                        <li>converges absolutely for all values of <m>x</m>; or</li>
+                        <li xml:id="ch8-art-175-case-3">converges absolutely for all values of <m>x</m> within a certain circle of radius <m>R</m>, and does not converge for any value of <m>x</m> outside this circle.</li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In case (3) the circle is called the <term>circle of convergence</term> and its radius the <term>radius of convergence</term> of the power series.
+        </p>
+
+        <p>
+            It should be observed that this general result gives absolutely no information about the behaviour of the series <em>on</em> the circle of convergence.
+            The examples which follow show that as a matter of fact there are very diverse possibilities as to this.
+        </p>
+
+        <!-- Original: Examples LXXXII. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXXII">
+            <title>Examples LXXXII</title>
+            <exercise xml:id="ch8-ex-LXXXII-1">
+                <p>
+                    The series <m>1+ax+a^2x^2+\dots</m> <m>(a \gt 0)</m> has a radius of convergence equal to <m>1/a</m>.
+                    It does not converge anywhere on its circle of convergence, diverging for <m>x=1/a</m> and oscillating for all other points on the circle.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXII-2">
+                <p>
+                    The series <m>\dfrac{x}{1^2}+\dfrac{x^2}{2^2}+\dfrac{x^3}{3^2}+\dots</m> has its radius of convergence equal to 1; it converges absolutely at all points on its circle of convergence.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXII-3">
+                <p>
+                    <!-- The page prints "= λx" at the end of the display, not "λ|x|" (checked at 300 dpi); kept as printed. -->
+                    Generally if <m>|a_{n+1}|/|a_n|\to\lambda</m> or <m>|a_n|^{1/n}\to\lambda</m> as <m>n\to\infty</m>, the series <m>a_0+a_1x+a_2x^2+\dots</m> has <m>1/\lambda</m> as its radius of convergence.
+                    For in the first case
+                    <md>
+                        \lim|a_{n+1}x^{n+1}|/|a_nx^n|=\lambda x
+                    </md>
+                    which is less or greater than unity according as <m>|x|</m> is less or greater than <m>1/\lambda</m>, so that we can use D'Alembert's Test (<xref ref="ch8-art-151-3" text="custom">§ 151. 3</xref>).
+                    In the second case we can use Cauchy's Test (<xref ref="ch8-art-151-1" text="custom">§ 151. 1</xref>) similarly.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXII-4">
+                <p>
+                    The series <m>x-\frac{1}{2}x^2+\frac{1}{3}x^3-\dots</m> has its radius of convergence equal to unity.
+                    It diverges for <m>x=-1</m>, but is convergent (though not absolutely) for all other points on the circle of convergence, since its real and imaginary parts are <m>\cos\theta-\frac{1}{2}\cos 2\theta+\dots</m>, <m>\sin\theta-\frac{1}{2}\sin 2\theta+\dots</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 176 (the whole article is set in small type) -->
+    <section xml:id="ch8-art-176">
+        <title>Uniqueness of a power series</title>
+
+        <!-- small type begins -->
+        <p>
+            If <m>\Sigma a_nx^n</m> is a power series which is convergent for some values of <m>x</m> at any rate besides <m>x=0</m>, and <m>f(x)</m> is its sum, it is easy to see that <m>f(x)</m> can be expressed in the form
+            <md>
+                a_0+a_1x+a_2x^2+\dots+(a_n+\epsilon_x)x^n,
+            </md>
+            where <m>\epsilon_x\to 0</m> with <m>x</m>.
+            For if <m>\mu</m> is any number less than the radius of convergence of the series, and <m>|x| \lt \mu</m>, we have
+            <!-- The page prints the upper limit of the sum as n, with ν elsewhere in the display (checked at 300 dpi); kept as printed. -->
+            <md>
+                \left|f(x)-\sum_0^n a_\nu x^\nu\right| \lt |x|^{\nu+1}(|a_{\nu+1}|+|a_{\nu+2}|\mu+|a_{\nu+3}|\mu^2+\dots) \lt K|x|^{\nu+1},
+            </md>
+            <!-- page 334 (PDF 354) -->
+            where <m>K</m> is a number independent of <m>x</m>.
+            It follows (cf. Ex. LVII. 15<!-- XREF: probably ch7, Ex. LVII. 15 -->) that if <m>\Sigma a_nx^n=\Sigma b_nx^n</m>, for all real values of <m>x</m> whose modulus is less than some fixed number, then <m>a_n=b_n</m> for all values of <m>n</m>.
+            This result is capable of considerable generalisations into which we cannot enter now.
+            It shows that <em>the same function <m>f(x)</m> cannot be represented by two different power series.</em>
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 177 -->
+    <section xml:id="ch8-art-177">
+        <title>Multiplication of Series</title>
+
+        <p>
+            We saw in <xref ref="ch8-art-153" text="custom">§ 153</xref> that if <m>\Sigma u_n</m> and <m>\Sigma v_n</m> are two convergent series of positive terms, then <m>\Sigma u_n\times\Sigma v_n=\Sigma w_n</m>, where
+            <md>
+                w_n=u_0v_n+u_1v_{n-1}+\dots+u_nv_0.
+            </md>
+            We can now extend this result to all cases in which <m>\Sigma u_n</m> and <m>\Sigma v_n</m> are <em>absolutely</em> convergent; for our proof was merely a simple application of Dirichlet's theorem, which we have already extended to all absolutely convergent series.
+        </p>
+
+        <!-- Original: Examples LXXXIII. (set in small type) -->
+        <exercises xml:id="ch8-examples-LXXXIII">
+            <title>Examples LXXXIII</title>
+            <exercise xml:id="ch8-ex-LXXXIII-1">
+                <p>
+                    If <m>|x|</m> is less than the radius of convergence of either of the series <m>\Sigma a_nx^n</m>, <m>\Sigma b_nx^n</m>, then the product of the two series is <m>\Sigma c_nx^n</m>, where <m>c_n=a_0b_n+a_1b_{n-1}+\dots+a_nb_0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-2">
+                <p>
+                    If the radius of convergence of <m>\Sigma a_nx^n</m> is <m>r</m>, and <m>f(x)</m> is the sum of the series when <m>|x| \lt r</m>, and <m>|x|</m> is less than either <m>r</m> or unity, then <m>f(x)/(1-x)=\Sigma s_nx^n</m>, where <m>s_n=a_0+a_1+\dots+a_n</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-3">
+                <p>
+                    Prove by squaring the series for <m>1/(1-x)</m> that <m>1/(1-x)^2=1+2x+3x^2+\dots</m> if <m>|x| \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-4">
+                <p>
+                    Prove similarly that <m>1/(1-x)^3=1+3x+6x^2+\dots</m>, the general term being <m>\frac{1}{2}(n+1)(n+2)x^n</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-5">
+                <title>The Binomial Theorem for a negative integral exponent</title>
+                <p>
+                    If <m>|x| \lt 1</m> and <m>n</m> is a positive integer, then
+                    <!-- The page prints "n²" in the third term, not "x²" (checked at 320 dpi); kept as printed. -->
+                    <md>
+                        \frac{1}{(1-x)^n}=1+nx+\frac{n(n+1)}{1\,.\,2}n^2+\dots+\frac{n(n+1)\dots(n+r-1)}{1\,.\,2\dots r}x^r+\dots
+                    </md>
+                </p>
+                <p>
+                    [Assume the truth of the theorem for all indices up to <m>n</m>.
+                    Then, by <xref ref="ch8-ex-LXXXIII-2" text="custom">Ex. 2</xref>, <m>1/(1-x)^{n+1}=\Sigma s_rx^r</m>, where
+                    <md>
+                        s_r=1+n+\frac{n(n+1)}{1\,.\,2}+\dots+\frac{n(n+1)\dots(n+r-1)}{1\,.\,2\dots r}=\frac{(n+1)(n+2)\dots(n+r)}{1\,.\,2\dots r}.
+                    </md>
+                    The last identity is easily proved by induction.
+                    We leave it to the reader to supply the details.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-6">
+                <p>
+                    If <m>f(m, x)=1+\dbinom{m}{1}x+\dbinom{m}{2}x^2+\dots</m>, prove by multiplication of series that, when <m>|x| \lt 1</m>, <m>f(m, x)f(n, x)=f(m+n, x)</m>.
+                    [This equation forms the basis of Euler's proof of the Binomial Theorem.
+                    The coefficient of <m>x^k</m> in the product series is
+                    <md>
+                        \binom{n}{k}+\binom{m}{1}\binom{n}{k-1}+\binom{m}{2}\binom{n}{k-2}+\dots+\binom{m}{k-1}\binom{n}{1}+\binom{m}{k}.
+                    </md>
+                </p>
+                <p>
+                    <!-- page 335 (PDF 355) -->
+                    This is a polynomial in <m>m</m> and <m>n</m>: but when <m>m</m> and <m>n</m> are positive integers this polynomial must reduce to <m>\dbinom{m+n}{k}</m>, in virtue of the Binomial Theorem for a positive integral exponent.
+                    And it is easy to see that if two such polynomials are equal for all positive integral values of <m>m</m> and <m>n</m> they must be identically equal.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-7">
+                <p>
+                    If <m>f(x)=1+x+\dfrac{x^2}{2\,!}+\dots</m> then <m>f(x)f(y)=f(x+y)</m>.
+                    [For the series for <m>f(x)</m> is absolutely convergent for all values of <m>x</m>: and if <m>u_n=x^n/n\,!</m>, <m>v_n=y^n/n\,!</m> it is easy to see that <m>w_n=(x+y)^n/n\,!</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-8">
+                <p>
+                    If
+                    <md>
+                        C(x)=1-\frac{x^2}{2\,!}+\frac{x^4}{4\,!}-\dots,\quad S(x)=x-\frac{x^3}{3\,!}+\frac{x^5}{5\,!}-\dots,
+                    </md>
+                    then
+                    <md>
+                        C(x+y)=C(x)C(y)-S(x)S(y),\quad S(x+y)=S(x)C(y)+C(x)S(y),
+                    </md>
+                    and
+                    <md>
+                        \{C(x)\}^2+\{S(x)\}^2=1.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch8-ex-LXXXIII-9">
+                <title>Failure of the Multiplication Theorem</title>
+                <p>
+                    That the theorem is not always true when <m>\Sigma u_n</m> and <m>\Sigma v_n</m> are not <em>absolutely</em> convergent may be seen by considering the case in which <m>u_n=v_n=(-1)^n/\surd(n+1)</m>.
+                    Then
+                    <md>
+                        w_n=(-1)^n\sum_{r=0}^n\frac{1}{\surd\{(r+1)(n+1-r)\}}.
+                    </md>
+                    But <m>\surd\{(r+1)(n+1-r)\} \leqq \frac{1}{2}(n+2)</m>, and so <m>|w_n| \gt (2n+2)/(n+2)</m>, which shows that <m>\Sigma w_n</m> is not convergent.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter VIII. (from page 335; set in small type) -->
+    <exercises xml:id="ch8-misc-examples">
+        <title>Miscellaneous Examples on Chapter VIII</title>
+        <exercise xml:id="ch8-misc-1">
+            <p>
+                Discuss the convergence of the series <m>\Sigma n^k\{\surd(n+1)-2\surd n+\surd(n-1)\}</m>, where <m>k</m> is real.
+                (<em>Math. Trip.</em> 1890.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-2">
+            <p>
+                Show that the series
+                <md>
+                    1-\frac{1}{1+x}+\frac{1}{2}-\frac{1}{2+x}+\frac{1}{3}-\frac{1}{3+x}+\dots
+                </md>
+                is convergent provided <m>x</m> is not a negative integer.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-3">
+            <p>
+                Investigate the convergence or divergence of the series
+                <md>
+                    \Sigma\sin\frac{a}{n},\quad \Sigma\frac{1}{n}\sin\frac{a}{n},\quad \Sigma(-1)^n\sin\frac{a}{n},\quad \Sigma\left(1-\cos\frac{a}{n}\right),\quad \Sigma(-1)^nn\left(1-\cos\frac{a}{n}\right),
+                </md>
+                where <m>a</m> is real.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-4">
+            <p>
+                Discuss the convergence of the series
+                <md>
+                    \sum_1^\infty\left(1+\frac{1}{2}+\frac{1}{3}+\dots+\frac{1}{n}\right)\frac{\sin(n\theta+a)}{n},
+                </md>
+                where <m>\theta</m> and <m>a</m> are real.
+                (<em>Math. Trip.</em> 1899.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-5">
+            <p>
+                Show that, if <m>R(n)</m> is any rational function of <m>n</m>, we can determine a polynomial <m>P(n)</m> and a constant <m>A</m> such that <m>\Sigma\{R(n)-P(n)-(A/n)\}</m> is convergent.
+                Consider in particular the cases in which <m>R(n)</m> is one of the functions <m>1/(an+b)</m>, <m>(an^2+2bn+c)/(\alpha n^2+2\beta n+\gamma)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-6">
+            <p>
+                <!-- page 336 (PDF 356) -->
+                If <m>u_1, u_2, u_3, \dots</m> is a decreasing sequence of positive numbers whose limit is zero, the series
+                <md>
+                    u_1-\tfrac{1}{2}(u_1+u_2)+\tfrac{1}{3}(u_1+u_2+u_3)-\dots,\quad u_1-\tfrac{1}{3}(u_1+u_3)+\tfrac{1}{5}(u_1+u_3+u_5)-\dots
+                </md>
+                are convergent.
+                [For if <m>(u_1+u_2+\dots+u_n)/n=v_n</m>, then <m>v_1, v_2, v_3, \dots</m> is also a decreasing sequence whose limit is zero (see <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-9" text="custom">Misc. Ex. 9</xref>).
+                This shows that the first series is convergent; the second we leave to the reader.
+                In particular the series
+                <md>
+                    1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{3})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
+                </md>
+                are convergent.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-7">
+            <p>
+                The series <m>\Sigma\cos n\theta</m>, <m>\Sigma\sin n\theta</m> oscillate finitely, the sum of the first <m>n</m> terms of either series always lying between <m>-\operatorname{cosec}\frac{1}{2}\theta</m> and <m>\operatorname{cosec}\frac{1}{2}\theta</m>, while we can find values of <m>n</m>, as large as we please, and for which the sum lies as near as we please to either of these limits, or to any number which lies between them.
+            </p>
+            <p>
+                If <m>a_n</m> increases or decreases steadily to a limit which is not equal to zero, the series <m>\Sigma a_n\cos n\theta</m>, <m>\Sigma a_n\sin n\theta</m> also oscillate finitely.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-8">
+            <p>
+                Find the sums of the series
+                <md>
+                    \frac{x}{1+x}+\frac{2x^2}{1+x^2}+\frac{4x^4}{1+x^4}+\dots,\quad \frac{x}{1-x^2}+\frac{x^2}{1-x^4}+\frac{x^4}{1-x^8}+\dots
+                </md>
+                (in which all the indices are powers of 2), whenever they are convergent.
+                [The first series converges only if <m>|x| \lt 1</m>, its sum then being <m>x/(1-x)</m>; the second series converges to <m>x/(1-x)</m> if <m>|x| \lt 1</m> and to <m>1/(1-x)</m> if <m>|x| \gt 1</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-9">
+            <p>
+                Find the sum of the series <m>\sum\limits_1^\infty u_n</m>, where
+                <md>
+                    u_n=\frac{x^n-x^{-n-1}}{(x^n+x^{-n})(x^{n+1}+x^{-n-1})}=\frac{1}{x-1}\left(\frac{1}{x^n+x^{-n}}-\frac{1}{x^{n+1}+x^{-n-1}}\right),
+                </md>
+                for all real values of <m>x</m> for which the series is convergent.
+                (<em>Math. Trip.</em> 1901.)
+            </p>
+            <p>
+                [If <m>|x|</m> is not equal to unity, the series has the sum <m>x/\{(x-1)(x^2+1)\}</m>.
+                If <m>x=1</m>, then <m>u_n=0</m> and the sum is 0.
+                If <m>x=-1</m>, then <m>u_n=\frac{1}{2}(-1)^{n+1}</m> and the series oscillates finitely.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-10">
+            <p>
+                If <m>u_0+u_1+u_2+\dots</m> is a divergent series of positive and decreasing terms, then
+                <md>
+                    (u_0+u_2+\dots+u_{2n})/(u_1+u_3+\dots+u_{2n+1})\to 1.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-11">
+            <p>
+                If <m>|a_n| \leqq 1</m> for all values of <m>n</m>, and <m>1+a_1x+a_2x^2+\dots</m> is a finite series, or an infinite series convergent for <m>|x| \lt 1</m>, the equation <m>0=1+a_1x+a_2x^2+\dots</m> cannot have a root whose modulus is less than <m>\frac{1}{2}</m>, and the only case in which it can have a root whose modulus is equal to <m>\frac{1}{2}</m> is that in which <m>a_n=-\operatorname{Cis}(n\theta)</m>, when <m>x=\frac{1}{2}\operatorname{Cis}(-\theta)</m> is a root.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-12">
+            <p>
+                Prove that, if <m>\alpha \gt 0</m>, then <m>\displaystyle\lim_{p\to\infty}\sum_{n=0}^\infty\frac{1}{(p+n)^{1+\alpha}}=0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-13">
+            <p>
+                <!-- The hint has no closing bracket on the page (checked at 300 dpi); kept as printed. -->
+                Prove that <m>\displaystyle\lim_{\alpha\to+0}\alpha\sum_1^\infty\frac{1}{n^{1+\alpha}}=1</m>.
+                [Use the inequalities of <xref ref="ch8-art-157" text="custom">§§ 157</xref><ndash/><xref ref="ch8-art-158" text="custom">8</xref> to show that the sum of the series lies between <m>1/\alpha</m> and <m>(1+\alpha)/\alpha</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-14">
+            <!-- page 337 (PDF 357) -->
+            <title>Recurring Series</title>
+            <p>
+                A power series <m>\Sigma a_nx^n</m> is said to be a <em>recurring series</em> if its coefficients satisfy a relation of the type
+                <!-- The page prints a comma after the label: "(1)," -->
+                <md>
+                    <mrow xml:id="ch8-misc-14-eq-1">a_n+p_1a_{n-1}+p_2a_{n-2}+\dots+p_ka_{n-k}=0 \tag{1}</mrow>
+                </md>
+                where <m>n \geqq k</m> and <m>p_1, p_2, \dots, p_k</m> are independent of <m>n</m>.
+                Any recurring series is the expansion of a rational function of <m>x</m>.
+                To prove this we observe in the first place that the series is certainly convergent for sufficiently small values of <m>x</m>.
+                For let <m>G</m> be the greater of the two numbers
+                <md>
+                    1,\quad |p_1|+|p_2|+\dots+|p_k|.
+                </md>
+                Then it follows from the equation <xref ref="ch8-misc-14-eq-1" text="custom">(1)</xref> that <m>|a_n| \leqq G\alpha_n</m>, where <m>\alpha_n</m> is the modulus of the numerically greatest of the preceding coefficients; and from this that <m>|a_n| \lt KG^n</m>, where <m>K</m> is independent of <m>n</m>.
+                Thus the recurring series is certainly convergent for values of <m>x</m> numerically less than <m>1/G</m>.
+            </p>
+            <p>
+                But if we multiply the series <m>f(x)=\Sigma a_nx^n</m> by <m>p_1x</m>, <m>p_2x^2</m>, <m>\dots</m> <m>p_kx^k</m>, and add the results, we obtain a new series in which all the coefficients after the <m>(k-1)</m>th vanish in virtue of the relation <xref ref="ch8-misc-14-eq-1" text="custom">(1)</xref>, so that
+                <md>
+                    (1+p_1x+p_2x^2+\dots+p_kx^k)f(x)=P_0+P_1x+\dots+P_{k-1}x^{k-1},
+                </md>
+                where <m>P_0, P_1, \dots, P_{k-1}</m> are constants.
+                The polynomial <m>1+p_1x+p_2x^2+\dots+p_kx^k</m> is called the <em>scale of relation</em> of the series.
+            </p>
+            <p>
+                Conversely, it follows from the known results as to the expression of any rational function as the sum of a polynomial and certain partial fractions of the type <m>A/(x-a)^p</m>, and from the Binomial Theorem for a negative integral exponent, that any rational function whose denominator is not divisible by <m>x</m> can be expanded in a power series convergent for sufficiently small values of <m>x</m>, in fact for <m>|x| \lt \rho</m>, where <m>\rho</m> is the least of the moduli of the roots of the denominator (cf. <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-19" text="custom">Misc. Exs. 19</xref> <em>et seq.</em>).
+                And it is easy to see, by reversing the argument above, that the series is a recurring series.
+                Thus <em>the necessary and sufficient condition that a power series should be a recurring series is that it should be the expansion of such a rational function of <m>x</m></em>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-15">
+            <title>Solution of Difference-Equations</title>
+            <p>
+                A relation of the type of <xref ref="ch8-misc-14-eq-1" text="custom">(1)</xref> in <xref ref="ch8-misc-14" text="custom">Ex. 14</xref> is called a <em>linear difference-equation in <m>a_n</m> with constant coefficients.</em>
+                Such equations may be solved by a method which will be sufficiently explained by an example.
+                Let the equation be
+                <md>
+                    a_n-a_{n-1}-8a_{n-2}+12a_{n-3}=0.
+                </md>
+                Consider the recurring power series <m>\Sigma a_nx^n</m>.
+                We find, as in <xref ref="ch8-misc-14" text="custom">Ex. 14</xref>, that its sum is
+                <md>
+                    \frac{a_0+(a_1-a_0)x+(a_2-a_1-8a_0)x^2}{1-x-8x^2+12x^3}=\frac{A_1}{1-2x}+\frac{A_2}{(1-2x)^2}+\frac{B}{1+3x},
+                </md>
+                where <m>A_1</m>, <m>A_2</m>, <m>B</m> are numbers easily expressible in terms of <m>a_0</m>, <m>a_1</m>, and <m>a_2</m>.
+                Expanding each fraction separately we see that the coefficient of <m>x^n</m> is
+                <md>
+                    a_n=2^n\{A_1+(n+1)A_2\}+(-3)^nB.
+                </md>
+                The values of <m>A_1</m>, <m>A_2</m>, <m>B</m> depend upon the first three coefficients <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, which may of course be chosen arbitrarily.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-16">
+            <p>
+                <!-- page 338 (PDF 358) -->
+                The solution of the difference-equation <m>u_n-2\cos\theta\,u_{n-1}+u_{n-2}=0</m> is <m>u_n=A\cos n\theta+B\sin n\theta</m>, where <m>A</m> and <m>B</m> are arbitrary constants.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-17">
+            <p>
+                If <m>u_n</m> is a polynomial in <m>n</m> of degree <m>r</m>, <m>\Sigma u_nx^n</m> is a recurring series whose scale of relation is <m>(1-x)^{r+1}</m>.
+                (<em>Math. Trip.</em> 1904.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-18">
+            <p>
+                If <m>f(n)</m> is the coefficient of <m>x^n</m> in the expansion of <m>x/(1+x+x^2)</m> in powers of <m>x</m>, prove that
+                <md>
+                    (1)\ f(n)+f(n-1)+f(n-2)=0,\quad (2)\ f(n)=(\omega_3^n-\omega_3^{2n})/(\omega_3-\omega_3^2),
+                </md>
+                where <m>\omega_3</m> (<xref ref="ch3" text="custom">Ch. III</xref>, <xref ref="ch3-art-41" text="custom">§ 41</xref>) is a complex cube root of unity.
+                Deduce that <m>f(n)=0</m> or 1 or <m>-1</m> according as <m>n</m> is of the form <m>3k</m> or <m>3k+1</m> or <m>3k+2</m>, and verify this by means of the identity <m>x/(1+x+x^2)=x(1-x)/(1-x^3)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-19">
+            <p>
+                A player tossing a coin is to score one point for every head he turns up and two for every tail, and is to play on until his score reaches or passes a total <m>n</m>.
+                Show that his chance of making exactly the total <m>n</m> is <m>\frac{1}{3}\{2+(-\frac{1}{2})^n\}</m>.
+                (<em>Math. Trip.</em> 1898.)
+            </p>
+            <p>
+                [If <m>p_n</m> is the probability, <m>p_n=\frac{1}{2}(p_{n-1}+p_{n-2})</m>: also <m>p_0=1</m>, <m>p_1=\frac{1}{2}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-20">
+            <p>
+                If <m>v_n=(-1)^{n-1}(u_1+u_2+\dots+u_n)</m> and <m>s_n=v_1+v_2+\dots+v_n</m>, then
+                <md>
+                    \lim(s_1+s_2+\dots+s_n)/n=\tfrac{1}{2}(u_1-u_2+u_3-\dots),
+                </md>
+                whenever the series is convergent.
+            </p>
+            <p>
+                [It is easy to verify that
+                <md>
+                    <mrow>s_{2n-1}=u_1+u_3+\dots+u_{2n-1},\quad s_{2n}=-u_2-u_4-\dots-u_{2n},</mrow>
+                    <mrow>s_{2\nu-1}+s_{2\nu}=u_1-u_2+u_3-u_4+\dots+u_{2\nu-1}-u_{2\nu},</mrow>
+                </md>
+                so that <m>s_{2\nu-1}+s_{2\nu}\to u</m>, where <m>u</m> is the sum of the series on the right-hand side when continued to infinity.
+                Hence (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-28" text="custom">Misc. Ex. 28</xref>)
+                <md>
+                    \lim\{(s_1+s_2)+(s_3+s_4)+\dots+(s_{2\nu-1}+s_{2\nu})\}/\nu=u,
+                </md>
+                which proves the result when <m>n\to\infty</m> through even values.
+                Also, since <m>u_{2n}\to 0</m>, <m>s_{2n}/n\to 0</m>, and so the result is true when <m>n\to\infty</m> in any way.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-21">
+            <p>
+                Prove that
+                <md>
+                    \frac{1}{a+1}+\frac{1}{a+2}+\dots+\frac{1}{a+n}=\binom{n}{1}\frac{1}{a+1}-\binom{n}{2}\frac{1\,!}{(a+1)(a+2)}+\dots
+                </md>
+                if <m>n</m> is a positive integer and <m>a</m> is not one of the numbers <m>-1, -2, \dots, -n</m>.
+                [This follows from splitting up each term on the right-hand side into partial fractions.
+                If <m>a \gt -1</m> it may be proved very simply from the equation
+                <md>
+                    \int_0^1 x^a\frac{1-x^n}{1-x}\,dx=\int_0^1(1-x)^a\{1-(1-x)^n\}\frac{dx}{x}
+                </md>
+                by expanding <m>(1-x^n)/(1-x)</m> and <m>1-(1-x)^n</m> in powers of <m>x</m> and integrating each term separately.
+                The result, being merely an algebraical identity, must be true for all values of <m>a</m> save <m>-1, -2, \dots, -n</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-22">
+            <p>
+                Prove by multiplication of series that
+                <md>
+                    \sum_0^\infty\frac{x^n}{n\,!}\sum_1^\infty\frac{(-1)^{n-1}x^n}{n\,.\,n\,!}=\sum_1^\infty\left(1+\frac{1}{2}+\frac{1}{3}+\dots+\frac{1}{n}\right)\frac{x^n}{n\,!}.
+                </md>
+            </p>
+            <p>
+                <!-- page 339 (PDF 359) -->
+                [The coefficient of <m>x^n</m> will be found to be
+                <md>
+                    \frac{1}{n\,!}\left\{\binom{n}{1}-\frac{1}{2}\binom{n}{2}+\frac{1}{3}\binom{n}{3}-\dots\right\}.
+                </md>
+                Now use <xref ref="ch8-misc-21" text="custom">Ex. 21</xref>, putting <m>a=0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-23">
+            <p>
+                If <m>A_n\to A</m> and <m>B_n\to B</m> as <m>n\to\infty</m>, then
+                <md>
+                    (A_1B_n+A_2B_{n-1}+\dots+A_nB_1)/n\to AB.
+                </md>
+            </p>
+            <p>
+                [Let <m>A_n=A+\epsilon_n</m>.
+                Then the expression given is equal to
+                <md>
+                    A\frac{B_1+B_2+\dots+B_n}{n}+\frac{\epsilon_1B_n+\epsilon_2B_{n-1}+\dots+\epsilon_nB_1}{n}.
+                </md>
+            </p>
+            <p>
+                The first term tends to <m>AB</m> (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-28" text="custom">Misc. Ex. 28</xref>).
+                The modulus of the second is less than <m>\beta\{|\epsilon_1|+|\epsilon_2|+\dots+|\epsilon_n|\}/n</m>, where <m>\beta</m> is any number greater than the greatest value of <m>|B_\nu|</m>: and the last expression tends to zero.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-24">
+            <p>
+                If <m>c_n=a_1b_n+a_2b_{n-1}+\dots+a_nb_1</m> and
+                <md>
+                    A_n=a_1+a_2+\dots+a_n,\quad B_n=b_1+b_2+\dots+b_n,\quad C_n=c_1+c_2+\dots+c_n,
+                </md>
+                prove that
+                <md>
+                    C_n=a_1B_n+a_2B_{n-1}+\dots+a_nB_1=b_1A_n+b_2A_{n-1}+\dots+b_nA_1
+                </md>
+                and
+                <md>
+                    C_1+C_2+\dots+C_n=A_1B_n+A_2B_{n-1}+\dots+A_nB_1.
+                </md>
+            </p>
+            <p>
+                Hence prove that if the series <m>\Sigma a_n</m>, <m>\Sigma b_n</m> are convergent and have the sums <m>A</m>, <m>B</m>, so that <m>A_n\to A</m>, <m>B_n\to B</m>, then
+                <md>
+                    (C_1+C_2+\dots+C_n)/n\to AB.
+                </md>
+                Deduce that <em>if</em> <m>\Sigma c_n</m> is convergent, its sum is <m>AB</m>.
+                This result is known as <term>Abel's Theorem on the multiplication of Series</term>.
+                We have already seen that we can multiply the series <m>\Sigma a_n</m>, <m>\Sigma b_n</m> in this way if both series are <em>absolutely</em> convergent: Abel's Theorem shows that we can do so even if one or both are not absolutely convergent, <em>provided only the product series is convergent</em>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-25">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\tfrac{1}{2}(1-\tfrac{1}{2}+\tfrac{1}{3}-\dots)^2=\tfrac{1}{2}-\tfrac{1}{3}(1+\tfrac{1}{2})+\tfrac{1}{4}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots</mrow>
+                    <mrow>\tfrac{1}{2}(1-\tfrac{1}{3}+\tfrac{1}{5}-\dots)^2=\tfrac{1}{2}-\tfrac{1}{4}(1+\tfrac{1}{3})+\tfrac{1}{6}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots.</mrow>
+                </md>
+                [Use <xref ref="ch8-misc-6" text="custom">Ex. 6</xref> to establish the convergence of the series.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-26">
+            <p>
+                For what values of <m>m</m> and <m>n</m> has the integral <m>\displaystyle\int_0^\pi(\sin x)^m(1-\cos x)^n\,dx</m> a meaning?
+                [It has a meaning if <m>m+1</m> and <m>m+2n+1</m> are positive.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-27">
+            <p>
+                Prove that, if <m>a \gt 1</m>, then
+                <md>
+                    \int_0^1\frac{dx}{(a-x)\surd(1-x^2)}=\frac{\pi}{\surd(a^2-1)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-28">
+            <p>
+                <!-- page 340 (PDF 360) -->
+                Establish the formulae
+                <md>
+                    <mrow>\int_0^\infty F\{\surd(x^2+1)+x\}\,dx \amp =\tfrac{1}{2}\int_1^\infty\left(1+\frac{1}{y^2}\right)F(y)\,dy,</mrow>
+                    <mrow>\int_0^\infty F\{\surd(x^2+1)-x\}\,dx \amp =\tfrac{1}{2}\int_0^1\left(1+\frac{1}{y^2}\right)F(y)\,dy,</mrow>
+                </md>
+                where <m>F</m> is such a function that the integrals have a meaning.
+                In particular, prove that if <m>n \gt 1</m> then
+                <md>
+                    \int_0^\infty\frac{dx}{\{\surd(x^2+1)+x\}^n}=\int_0^\infty\{\surd(x^2+1)-x\}^n\,dx=\frac{n}{n^2-1}.
+                </md>
+                [First put <m>x=\sinh u</m> and then <m>e^u=y</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-29">
+            <p>
+                Show that if <m>2y=ax-(b/x)</m>, where <m>a</m> and <m>b</m> are positive, <m>y</m> increases steadily from <m>-\infty</m> to <m>+\infty</m> as <m>x</m> increases from 0 to <m>+\infty</m>.
+                Hence show that
+                <md>
+                    <mrow>\int_0^\infty f\left\{\tfrac{1}{2}\left(ax+\frac{b}{x}\right)\right\}dx \amp =\frac{1}{a}\int_{-\infty}^\infty f\{\surd(y^2+ab)\}\left\{1+\frac{y}{\surd(y^2+ab)}\right\}dy</mrow>
+                    <mrow>\amp =\frac{2}{a}\int_0^\infty f\{\surd(y^2+ab)\}\,dy.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-30">
+            <p>
+                Show that if <m>2y=ax+(b/x)</m>, where <m>a</m> and <m>b</m> are positive, two values of <m>x</m> correspond to any value of <m>y</m> greater than <m>\surd(ab)</m>.
+                Denoting the greater of these by <m>x_1</m> and the less by <m>x_2</m>, show that, as <m>y</m> increases from <m>\surd(ab)</m> towards <m>\infty</m>, <m>x_1</m> increases from <m>\surd(b/a)</m> towards <m>\infty</m>, and <m>x_2</m> decreases from <m>\surd(b/a)</m> to 0.
+                Hence show that
+                <md>
+                    <mrow>\int_{\surd(b/a)}^\infty f(y)\,dx_1 \amp =\frac{1}{a}\int_{\surd(ab)}^\infty f(y)\left\{\frac{y}{\surd(y^2-ab)}+1\right\}dy,</mrow>
+                    <mrow>\int_0^{\surd(b/a)}f(y)\,dx_2 \amp =\frac{1}{a}\int_{\surd(ab)}^\infty f(y)\left\{\frac{y}{\surd(y^2-ab)}-1\right\}dy,</mrow>
+                </md>
+                and that
+                <md>
+                    \int_0^\infty f\left\{\tfrac{1}{2}\left(ax+\frac{b}{x}\right)\right\}dx=\frac{2}{a}\int_{\surd(ab)}^\infty\frac{yf(y)}{\surd(y^2-ab)}\,dy=\frac{2}{a}\int_0^\infty f\{\surd(z^2+ab)\}\,dz,
+                </md>
+                <m>f</m> denoting any function such that these integrals have a meaning in accordance with the definitions of <xref ref="ch8-art-160" text="custom">§§ 160</xref> <em>et seq.</em>
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-31">
+            <p>
+                Prove the formula
+                <md>
+                    \int_0^\pi f(\sec\tfrac{1}{2}x+\tan\tfrac{1}{2}x)\frac{dx}{\surd(\sin x)}=2\int_0^\pi f(\operatorname{cosec}x)\frac{dx}{\surd(\sin x)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch8-misc-32">
+            <p>
+                If <m>a</m> and <m>b</m> are positive, then
+                <md>
+                    \int_0^\infty\frac{dx}{(x^2+a^2)(x^2+b^2)}=\frac{\pi}{2ab(a+b)},\quad \int_0^\infty\frac{x^2\,dx}{(x^2+a^2)(x^2+b^2)}=\frac{\pi}{2(a+b)}.
+                </md>
+                <!-- The first coefficient is printed as an italic a in this example (checked at 540 dpi), although it stands with β and γ; transcribed as a. -->
+                Deduce that if <m>a</m>, <m>\beta</m>, and <m>\gamma</m> are positive, and <m>\beta^2 \geqq a\gamma</m>, then
+                <md>
+                    \int_0^\infty\frac{dx}{ax^4+2\beta x^2+\gamma}=\frac{\pi}{2\surd(2\gamma A)},\quad \int_0^\infty\frac{x^2\,dx}{ax^4+2\beta x^2+\gamma}=\frac{\pi}{2\surd(2aA)},
+                </md>
+                where <m>A=\beta+\surd(a\gamma)</m>.
+                Also deduce the last result from <xref ref="ch8-misc-29" text="custom">Ex. 29</xref>, by putting <m>f(y)=1/(c^2+y^2)</m>.
+                The last two results remain true when <m>\beta^2 \lt a\gamma</m>, but their proof is then not quite so simple.
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

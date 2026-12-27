@@ -1,0 +1,17 @@
+entry: ch3
+decisions:
+  - pdf_page: 91
+    where: "§ 27, Ex. 1, bracketed remark: 'follow with equal ease from the definitions'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'with equal ease from the definitions'; 'ease' is the right word, not OCR damage for 'case'."
+  - pdf_page: 127
+    where: "Misc. Ex. 52, first display, denominator of the second sum"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "At 300 dpi the letters in the two denominators can't be told apart from those in the numerators, in 'cot pα' or in the hint's 'cos 2α − i sin 2α'. The letter is an angle (the argument of sin and cos) and is the same quantity throughout, so the conventions' a/α rule (read α where shape and sense agree, and don't flag each occurrence) keeps α everywhere. The comments at Ex. XXIII.17 and elsewhere are for places where the glyphs clearly differ, which isn't the case here."
+summary: "I checked both findings on the scan and rejected both. 'Equal ease' on p. 91 is what the book prints, and the α in Misc. Ex. 52 is right by the a/α convention, since the glyphs look alike and the letter is an angle. ch3.ptx is unchanged."

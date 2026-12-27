@@ -1,8 +1,2822 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Complex numbers -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 66 (PDF 86) -->
+    <!-- The heading prints "CHAPTER III." and "COMPLEX NUMBERS." in capitals. -->
     <title>Complex numbers</title>
-    <p>
-        Not yet transcribed (printed pages 66-107).
-    </p>
+
+    <!-- Original: § 25 -->
+    <section xml:id="ch3-art-25">
+        <title>Displacements along a line and in a plane</title>
+
+        <p>
+            The <sq>real number</sq> <m>x</m>, with which we have been concerned in the two preceding chapters, may be regarded from a considerable number of different points of view.
+            It may be regarded as a <em>pure number</em>, destitute of geometrical significance, or a geometrical significance may be attached to it in at least three different ways.
+            It may be regarded as <em>the measure of a length</em>, viz. the length <m>A_0P</m> along the line <m>L</m> of <xref ref="ch1" text="custom">Chap. I</xref>.
+            It may be regarded as <em>the mark of a point</em>, viz. the point <m>P</m> whose distance from <m>A_0</m> is <m>x</m>.
+            Or it may be regarded as <em>the measure of a displacement</em> or <em>change of position</em> on the line <m>L</m>.
+            It is on this last point of view that we shall now concentrate our attention.
+        </p>
+
+        <p>
+            Let a small particle be placed at <m>P</m> on the line <m>L</m> and then displaced to <m>Q</m>.
+            We shall call the displacement or change of position which is needed to transfer the particle from <m>P</m> to <m>Q</m> <em>the displacement <m>\overline{PQ}</m></em>.
+            To completely specify a displacement three things are needed, its <em>magnitude</em>, its <em>sense</em> (forwards or backwards along the line), and what may be called its <em>point of application</em>, i.e. the original position <m>P</m> of the particle.
+            But, when we are thinking merely of the change of position produced by the displacement, it is natural to disregard the point of application and to consider all displacements as equivalent whose lengths and senses are the same.
+            Then the displacement is completely specified by the length <m>PQ = x</m>, the sense of the displacement being fixed by the sign of <m>x</m>.
+            We may therefore, without ambiguity, speak of <em>the displacement</em> <m>[x]</m>, and we may write
+            <md>
+                \overline{PQ} = [x].
+            </md>
+        </p>
+
+        <p>
+            <!-- page 67 (PDF 87) -->
+            We use the square bracket to distinguish the displacement <m>[x]</m> from the length or number <m>x</m><!-- Original: footnote * on page 67 --><fn xml:id="ch3-fn-1">Strictly speaking we ought, by some similar difference of notation, to distinguish the actual length <m>x</m> from the number <m>x</m> which measures it. The reader will perhaps be inclined to consider such distinctions futile and pedantic. But increasing experience of mathematics will reveal to him the great importance of distinguishing clearly between things which, however intimately connected, are <em>not the same</em>. If cricket were a mathematical science it would be very important to distinguish between the <em>motion</em> of the batsman between the wickets, the <em>run</em> which he scores, and the <em>mark</em> which is put down in the score-book.</fn>.
+            If the coordinate of <m>P</m> is <m>a</m>, that of <m>Q</m> will be <m>a + x</m>; the displacement <m>[x]</m> therefore transfers a particle from the point <m>x</m><!-- As printed: "the point x" (the sense requires a); confirmed at 300 dpi. --> to the point <m>a + x</m>.
+        </p>
+
+        <p>
+            We come now to consider <em>displacements in a plane</em>.
+            We may define the displacement <m>\overline{PQ}</m> as before.
+            But now more data are required in order to specify it completely.
+            We require to know: (i) the <em>magnitude</em> of the displacement, i.e. the length of the straight line <m>PQ</m>; (ii) the <em>direction</em> of the displacement, which is determined by the angle which <m>PQ</m> makes with some fixed line in the plane; (iii) the <em>sense</em> of the displacement; and (iv) its <em>point of application</em>.
+            Of these requirements we may disregard the fourth, if we consider two displacements as equivalent if they are the same in magnitude, direction, and sense.
+            In other words, if <m>PQ</m> and <m>RS</m> are equal and parallel, and the sense of motion from <m>P</m> to <m>Q</m> is the same as that of motion from <m>R</m> to <m>S</m>, we regard the displacements <m>\overline{PQ}</m> and <m>\overline{RS}</m> as equivalent, and write
+            <md>
+                \overline{PQ} = \overline{RS}.
+            </md>
+        </p>
+
+        <p>
+            Now let us take any pair of coordinate axes in the plane (such as <m>OX</m>, <m>OY</m> in <xref ref="ch3-figure-25" text="custom">Fig. 25</xref>).
+            Draw a line <m>OA</m> equal and parallel
+            <!-- page 68 (PDF 88) -->
+            to <m>PQ</m>, the sense of motion from <m>O</m> to <m>A</m> being the same as that from <m>P</m> to <m>Q</m>.
+            Then <m>\overline{PQ}</m> and <m>\overline{OA}</m> are equivalent displacements.
+            Let <m>x</m> and <m>y</m> be the coordinates of <m>A</m>.
+            Then it is evident that <m>\overline{OA}</m> is completely specified if <m>x</m> and <m>y</m> are given.
+            We call <m>\overline{OA}</m> <em>the displacement</em> <m>[x, y]</m> and write
+            <md>
+                \overline{OA} = \overline{PQ} = \overline{RS} = [x, y].
+            </md>
+        </p>
+
+        <!-- Original: Fig. 25 (no caption printed), PDF 87, printed between "in the plane" and "(such as OX, OY in Fig. 25)" -->
+        <figure xml:id="ch3-figure-25">
+            <caption/>
+            <image source="ch3-figure-25" width="60%">
+                <description><p>Coordinate axes OX and OY meeting at O. Three equal parallel segments, each with an arrow pointing up and to the right: PQ, with P on the axis OY; RS, to the right of it; and OA, starting at O. A shorter segment OB runs from O down and to the left, with its arrow pointing towards B.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 26 -->
+    <section xml:id="ch3-art-26">
+        <title>Equivalence of displacements. Multiplication of displacements by numbers</title>
+
+        <p>
+            If <m>\xi</m> and <m>\eta</m> are the coordinates of <m>P</m>, <m>\xi'</m> and <m>\eta'</m> those of <m>Q</m>, it is evident that
+            <md>
+                x = \xi' - \xi,\quad y = \eta' - \eta.
+            </md>
+        </p>
+
+        <p>
+            The displacement from <m>(\xi, \eta)</m> to <m>(\xi', \eta')</m> is therefore
+            <md>
+                [\xi' - \xi,\ \eta' - \eta].
+            </md>
+        </p>
+
+        <p>
+            It is evident that two displacements <m>[x, y]</m>, <m>[x', y']</m> are equivalent if, and only if, <m>x = x'</m>, <m>y = y'</m>.
+            Thus <m>[x, y] = [x', y']</m> if
+            <md>
+                <mrow xml:id="ch3-art-26-eq-1">x = x',\quad y = y' \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            The reverse displacement <m>\overline{QP}</m> would be <m>[\xi - \xi',\ \eta - \eta']</m>, and it is natural to agree that
+            <md>
+                <mrow>[\xi - \xi',\ \eta - \eta'] = -[\xi' - \xi,\ \eta' - \eta],</mrow>
+                <mrow>\overline{QP} = -\overline{PQ},</mrow>
+            </md>
+            these equations being really definitions of the meaning of the symbols <m>-[\xi' - \xi,\ \eta' - \eta]</m>, <m>-\overline{PQ}</m>.
+        </p>
+
+        <p>
+            Having thus agreed that
+            <md>
+                -[x, y] = [-x, -y],
+            </md>
+            it is natural to agree further that
+            <md>
+                <mrow xml:id="ch3-art-26-eq-2">\alpha [x, y] = [\alpha x, \alpha y] \tag{2}</mrow>
+            </md>
+            where <m>\alpha</m> is any real number, positive or negative.
+            Thus (<xref ref="ch3-figure-25" text="custom">Fig. 25</xref>) if <m>OB = -\frac{1}{2} OA</m>,
+            <md>
+                \overline{OB} = -\tfrac{1}{2}\overline{OA} = -\tfrac{1}{2}[x, y] = [-\tfrac{1}{2}x, -\tfrac{1}{2}y].
+            </md>
+        </p>
+
+        <p>
+            The equations <xref ref="ch3-art-26-eq-1" text="custom">(1)</xref> and <xref ref="ch3-art-26-eq-2" text="custom">(2)</xref> define the first two important ideas connected with displacements, viz. <em>equivalence</em> of displacements, and <em>multiplication of displacements by numbers</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 27 -->
+    <section xml:id="ch3-art-27">
+        <title>Addition of displacements</title>
+
+        <p>
+            <!-- page 69 (PDF 89) -->
+            We have not yet given any definition which enables us to attach any meaning to the expressions
+            <md>
+                \overline{PQ} + \overline{P'Q'},\quad [x, y] + [x', y'].
+            </md>
+        </p>
+
+        <p>
+            Common sense at once suggests that we should define the sum of two displacements as the displacement which is the result of the successive application of the two given displacements.
+            In other words, it suggests that if <m>QQ_1</m> be drawn equal and parallel to <m>P'Q'</m>, so that the result of successive displacements <m>\overline{PQ}</m>, <m>\overline{P'Q'}</m> on a particle at <m>P</m> is to transfer it first to <m>Q</m> and then to <m>Q_1</m>, we should define the sum of <m>\overline{PQ}</m> and <m>\overline{P'Q'}</m> as being <m>\overline{PQ_1}</m>.
+            Or, if we draw <m>OB</m> equal and parallel to <m>P'Q'</m>, and complete the parallelogram <m>OACB</m>,
+            <md>
+                \overline{PQ} + \overline{P'Q'} = \overline{OA} + \overline{OB} = \overline{OC} = \overline{PQ_1}.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 26 (no caption printed), PDF 89, printed between "the result" and "of the successive application" -->
+        <figure xml:id="ch3-figure-26">
+            <caption/>
+            <image source="ch3-figure-26" width="60%">
+                <description><p>Axes meeting at O. Arrows PQ and OA are equal and parallel, pointing up and to the right; arrows QQ sub 1, P prime Q prime and OB are equal and parallel, pointing down and to the right. Dotted lines complete the parallelogram O A C B and join P to Q sub 2 and Q sub 2 to Q sub 1, so that P Q Q sub 1 Q sub 2 is a parallelogram too.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Let us consider the consequences of adopting this definition.
+            If the coordinates of <m>B</m> are <m>x'</m>, <m>y'</m>, those of the middle point of <m>AB</m> are <m>\frac{1}{2}(x + x')</m>, <m>\frac{1}{2}(y + y')</m>, and those of <m>C</m> are <m>x + x'</m>, <m>y + y'</m>.
+            Hence
+            <md>
+                <mrow xml:id="ch3-art-27-eq-3">[x, y] + [x', y'] = [x + x', y + y'] \tag{3}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(3)," -->
+            which may be regarded as the symbolic definition of <em>addition of displacements</em>.
+            We observe that
+            <md>
+                <mrow>[x', y'] + [x, y] \amp = [x' + x,\ y' + y]</mrow>
+                <mrow>\amp = [x + x',\ y + y'] = [x, y] + [x', y'].</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 70 (PDF 90) -->
+            In other words, <em>addition of displacements obeys the commutative law</em> expressed in ordinary algebra by the equation <m>a + b = b + a</m>.
+        </p>
+
+        <p>
+            Looked at geometrically, this expresses the obvious fact that if we move from <m>P</m> <em>first</em> through a distance <m>PQ_2</m> equal and parallel to <m>P'Q'</m>, and then through a distance equal and parallel to <m>PQ</m>, we shall arrive at the same point <m>Q_1</m> as before.
+            Again, since
+            <md>
+                [x, y] + [x, y] = [2x, 2y] = 2[x, y],
+            </md>
+            our definition of addition agrees with that previously adopted for multiplication by a number.
+        </p>
+
+        <p>
+            In particular
+            <md>
+                <mrow xml:id="ch3-art-27-eq-4">[x, y] = [x, 0] + [0, y] \tag{4}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(4)." -->
+        </p>
+
+        <p>
+            Here <m>[x, 0]</m> denotes a displacement through a distance <m>x</m> in a direction parallel to <m>OX</m>.
+            It is in fact what we previously denoted by <m>[x]</m>, when we were considering only displacements along a line.
+            We call <m>[y, 0]</m><!-- As printed, apparently: the letter is struck through in ink by a reader, who has written x beneath it; what can be seen of the printed glyph (its tail below the line) is an italic y. The sense requires x. See the notes. --> and <m>[0, y]</m> the <em>components</em> of <m>[x, y]</m>, and <m>[x, y]</m> their <em>resultant</em>.
+        </p>
+
+        <p>
+            When we have once defined addition of two displacements there is no further difficulty in the way of defining addition of any number.
+            Thus (by definition)
+            <md>
+                <mrow>\amp [x, y] + [x', y'] + [x'', y''] = ([x, y] + [x', y']) + [x'', y'']</mrow>
+                <mrow>\amp = [x + x', y + y'] + [x'', y''] = [x + x' + x'', y + y' + y''].</mrow>
+            </md>
+        </p>
+
+        <p>
+            We define <em>subtraction</em> of displacements by the equation
+            <md>
+                <mrow xml:id="ch3-art-27-eq-5">[x, y] - [x', y'] = [x, y] + (-[x', y']) \tag{5}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(5)," -->
+            which is the same thing as <m>[x, y] + [-x', -y']</m> or as <m>[x - x', y - y']</m>.
+        </p>
+
+        <p>
+            In particular
+            <md>
+                [x, y] - [x, y] = [0, 0].
+            </md>
+        </p>
+
+        <p>
+            The displacement <m>[0, 0]</m> <em>leaves the particle where it was</em>; it is the <em>zero displacement</em>, and we agree to write <m>[0, 0] = 0</m>.
+        </p>
+
+        <!-- Original: Examples XXII. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch3-examples-XXII">
+            <title>Examples XXII</title>
+            <exercise xml:id="ch3-ex-XXII-1">
+                <p>
+                    Addition of displacements, and multiplication of displacements by numbers, obey all the ordinary laws of algebra, expressed by the equations,
+                    <md>
+                        <mrow>\text{(i)}\amp\quad \alpha[\beta x, \beta y] = \beta[\alpha x, \alpha y] = [\alpha\beta x, \alpha\beta y],</mrow>
+                        <mrow>\text{(ii)}\amp\quad ([x, y] + [x', y']) + [x'', y''] = [x, y] + ([x', y'] + [x'', y'']),</mrow>
+                        <mrow>\text{(iii)}\amp\quad [x, y] + [x', y'] = [x', y'] + [x, y],</mrow>
+                        <mrow>\text{(iv)}\amp\quad (\alpha + \beta)[x, y] = \alpha[x, y] + \beta[x, y],</mrow>
+                        <mrow>\text{(v)}\amp\quad \alpha\{[x, y] + [x', y']\} = \alpha[x, y] + \alpha[x', y'].</mrow>
+                    </md>
+                </p>
+                <p>
+                    <!-- page 71 (PDF 91) -->
+                    [We have already proved (iii).
+                    The remaining equations follow with equal ease from the definitions.
+                    The reader should in each case consider the geometrical significance of the equation, as we did above in the case of (iii).]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-2">
+                <p>
+                    If <m>M</m> is the middle point of <m>PQ</m>, <m>\overline{OM} = \frac{1}{2}(\overline{OP} + \overline{OQ})</m>.
+                    More generally if <m>M</m> divides <m>PQ</m> in the ratio <m>\mu : \lambda</m>
+                    <md>
+                        \overline{OM} = \frac{\lambda}{\lambda + \mu}\overline{OP} + \frac{\mu}{\lambda + \mu}\overline{OQ}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-3">
+                <p>
+                    If <m>G</m> is the centre of mass of equal particles at <m>P_1</m>, <m>P_2</m>, ..., <m>P_n</m>
+                    <md>
+                        \overline{OG} = (\overline{OP_1} + \overline{OP_2} + \dots + \overline{OP_n})/n.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-4">
+                <p>
+                    If <m>P</m>, <m>Q</m>, <m>R</m> are collinear points in the plane, it is possible to find real numbers <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, not all zero, and such that
+                    <md>
+                        \alpha\,.\,\overline{OP} + \beta\,.\,\overline{OQ} + \gamma\,.\,\overline{OR} = 0;
+                    </md>
+                    and conversely.
+                    [This is really only another way of stating <xref ref="ch3-ex-XXII-2" text="custom">Ex. 2</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-5">
+                <p>
+                    If <m>\overline{AB}</m> and <m>\overline{AD}</m> are two displacements not in the same straight line, and
+                    <md>
+                        \alpha\,.\,\overline{AB} + \beta\,.\,\overline{AD} = \gamma\,.\,\overline{AB} + \delta\,.\,\overline{AD},
+                    </md>
+                    then <m>\alpha = \gamma</m> and <m>\beta = \delta</m>.
+                </p>
+                <p>
+                    [Take <m>AB_1 = \alpha\,.\,AB</m>, <m>AD_1 = \beta\,.\,AD</m>.
+                    Complete the parallelogram <m>AB_1P_1D_1</m>.
+                    Then <m>\overline{AP_1} = \alpha\,.\,\overline{AB} + \beta\,.\,\overline{AD}</m>.
+                    It is evident that <m>\overline{AP_1}</m> can only be expressed in this form in one way, whence the theorem follows.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-6">
+                <p>
+                    <m>ABCD</m> is a parallelogram.
+                    Through <m>Q</m>, a point inside the parallelogram, <m>RQS</m> and <m>TQU</m> are drawn parallel to the sides.
+                    Show that <m>RU</m>, <m>TS</m> intersect on <m>AC</m>.
+                </p>
+                <!-- Original: Fig. 27 (no caption printed), PDF 91, set at the right of the exercise and the first lines of its hint -->
+                <figure xml:id="ch3-figure-27">
+                    <caption/>
+                    <image source="ch3-figure-27" width="45%">
+                        <description><p>Parallelogram ABCD, with A at lower left, B at lower right, C at upper right and D at upper left, and the diagonal AC. Through an inside point Q, the line RQS runs parallel to AB, with R on AD and S on BC, and the line TQU runs parallel to AD, with T on AB and U on DC.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    [Let the ratios <m>AT : AB</m>, <m>AR : AD</m> be denoted by <m>\alpha</m>, <m>\beta</m>.
+                    Then
+                    <md>
+                        <mrow>\overline{AT} = \alpha\,.\,\overline{AB},\quad \overline{AR} = \beta\,.\,\overline{AD},</mrow>
+                        <mrow>\overline{AU} = \alpha\,.\,\overline{AB} + \overline{AD},\quad \overline{AS} = \overline{AB} + \beta\,.\,\overline{AD}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Let <m>RU</m> meet <m>AC</m> in <m>P</m>.
+                    Then, since <m>R</m>, <m>U</m>, <m>P</m> are collinear
+                    <md>
+                        \overline{AP} = \frac{\lambda}{\lambda + \mu}\overline{AR} + \frac{\mu}{\lambda + \mu}\overline{AU},
+                    </md>
+                    where <m>\mu/\lambda</m> is the ratio in which <m>P</m> divides <m>RU</m>.
+                    That is to say
+                    <md>
+                        \overline{AP} = \frac{\alpha\mu}{\lambda + \mu}\overline{AB} + \frac{\beta\lambda + \mu}{\lambda + \mu}\overline{AD}.
+                    </md>
+                </p>
+                <p>
+                    But since <m>P</m> lies on <m>AC</m>, <m>\overline{AP}</m> is a numerical multiple of <m>\overline{AC}</m>; say
+                    <md>
+                        \overline{AP} = k\,.\,\overline{AC} = k\,.\,\overline{AB} + k\,.\,\overline{AD}.
+                    </md>
+                </p>
+                <p>
+                    Hence (<xref ref="ch3-ex-XXII-5" text="custom">Ex. 5</xref>) <m>\alpha\mu = \beta\lambda + \mu = (\lambda + \mu)k</m>, from which we deduce
+                    <md>
+                        k = \alpha\beta/(\alpha + \beta - 1).
+                    </md>
+                    <!-- page 72 (PDF 92) -->
+                    The symmetry of this result shows that a similar argument would also give
+                    <md>
+                        \overline{AP'} = \frac{\alpha\beta}{\alpha + \beta - 1}\overline{AC},
+                    </md>
+                    if <m>P'</m> is the point where <m>TS</m> meets <m>AC</m>.
+                    Hence <m>P</m> and <m>P'</m> are the same point.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXII-7">
+                <p>
+                    <m>ABCD</m> is a parallelogram, and <m>M</m> the middle point of <m>AB</m>.
+                    Show that <m>DM</m> trisects and is trisected by <m>AC</m><!-- Original: footnote * on page 72 --><fn xml:id="ch3-fn-2">The two preceding examples are taken from Willard Gibbs' <pubtitle>Vector Analysis</pubtitle>.</fn>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 28 -->
+    <section xml:id="ch3-art-28">
+        <title>Multiplication of displacements</title>
+
+        <p>
+            So far we have made no attempt to attach any meaning whatever to the notion of the <em>product</em> of two displacements.
+            The only kind of multiplication which we have considered is that in which a displacement is multiplied by <em>a mere number</em>.
+            The expression
+            <md>
+                [x, y] \times [x', y']
+            </md>
+            so far means nothing, and we are at liberty to define it to mean anything we like.
+            It is, however, fairly clear that if any definition of such a product is to be of any use, the product of two displacements <em>must itself be a displacement</em>.
+        </p>
+
+        <p>
+            We might, for example, define it as being equal to
+            <md>
+                [x + x', y + y'];
+            </md>
+            in other words, we might agree that the product of two displacements was to be always equal to their sum.
+            But there would be two serious objections to such a definition.
+            In the first place our definition would be futile.
+            We should only be introducing a new method of expressing something which we can perfectly well express without it.
+            In the second place our definition would be inconvenient and misleading for the following reasons.
+            If <m>\alpha</m> is a real number, we have already defined <m>\alpha[x, y]</m> as <m>[\alpha x, \alpha y]</m>.
+            Now, as we saw in <xref ref="ch3-art-25" text="custom">§ 25</xref>, the real number <m>\alpha</m> may itself from one point of view be regarded as a displacement, viz. the displacement <m>[\alpha]</m> along the axis <m>OX</m>, or, in our later notation, the displacement <m>[\alpha, 0]</m>.
+            It is therefore, if not absolutely necessary, at any rate most desirable, that our definition should be such that
+            <md>
+                [\alpha, 0]\,[x, y] = [\alpha x, \alpha y],
+            </md>
+            and the suggested definition does not give this result.
+        </p>
+
+        <p>
+            A more reasonable definition might appear to be
+            <md>
+                [x, y]\,[x', y'] = [xx', yy'].
+            </md>
+            <!-- page 73 (PDF 93) -->
+            But this would give
+            <md>
+                [\alpha, 0]\,[x, y] = [\alpha x, 0],
+            </md>
+            and so this also would be open to the second objection.
+        </p>
+
+        <p>
+            In fact, it is by no means obvious what is the best meaning to attach to the product <m>[x, y]\,[x', y']</m>.
+            All that is clear is (1) that, if our definition is to be of any use, this product must itself be a displacement whose coordinates depend on <m>x</m> and <m>y</m>, or in other words that we must have
+            <md>
+                [x, y]\,[x', y'] = [X, Y],
+            </md>
+            where <m>X</m> and <m>Y</m> are functions of <m>x</m>, <m>y</m>, <m>x'</m>, and <m>y'</m>; (2) that the definition must be such as to agree with the equation
+            <md>
+                [x, 0]\,[x', y'] = [xx', xy'],
+            </md>
+            and (3) that the definition must obey the ordinary commutative, distributive, and associative laws of multiplication, so that
+            <md>
+                <mrow>[x, y]\,[x', y'] = [x', y']\,[x, y],</mrow>
+                <mrow>([x, y] + [x', y'])\,[x'', y''] = [x, y]\,[x'', y''] + [x', y']\,[x'', y''],</mrow>
+                <mrow>[x, y]\,([x', y'] + [x'', y'']) = [x, y]\,[x', y'] + [x, y]\,[x'', y''],</mrow>
+                <mrow>\text{and}\quad [x, y]\,([x', y']\,[x'', y'']) = ([x, y]\,[x', y'])\,[x'', y''].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 29 (no title printed) -->
+    <section xml:id="ch3-art-29">
+        <title/>
+
+        <p>
+            The right definition to take is suggested as follows.
+            We know that, if <m>OAB</m>, <m>OCD</m> are two similar triangles, the angles corresponding in the order in which they are written, then
+            <md>
+                OB/OA = OD/OC,
+            </md>
+            <!-- page 74 (PDF 94) -->
+            or <m>OB\,.\,OC = OA\,.\,OD</m>.
+            This suggests that we should try to define multiplication and division of displacements in such a way that
+            <md>
+                \overline{OB}/\overline{OA} = \overline{OD}/\overline{OC},\quad \overline{OB}\,.\,\overline{OC} = \overline{OA}\,.\,\overline{OD}.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 28 (no caption printed), PDF 93, at the foot of the page after "OB/OA = OD/OC," -->
+        <figure xml:id="ch3-figure-28">
+            <caption/>
+            <image source="ch3-figure-28" width="60%">
+                <description><p>Two triangles with a common vertex O at lower left. Triangle OAB has OA along the horizontal and B far to the right and a little higher. Triangle OCD, similar to it, has OC rising to the right at about forty-five degrees and D high above C. Arrows mark OA, OB, OC and OD. A dotted line from C runs to D prime, level with C, and a dotted line joins O to D prime, giving the second triangle OCD prime.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Now let
+            <md>
+                \overline{OB} = [x, y],\quad \overline{OC} = [x', y'],\quad \overline{OD} = [X, Y],
+            </md>
+            and suppose that <m>A</m> is the point <m>(1, 0)</m>, so that <m>\overline{OA} = [1, 0]</m>.
+            Then
+            <md>
+                <mrow>\overline{OA}\,.\,\overline{OD} = [1, 0]\,[X, Y] = [X, Y],</mrow>
+                <mrow>\text{and so}\quad [x, y]\,[x', y'] = [X, Y].</mrow>
+            </md>
+        </p>
+
+        <p>
+            The product <m>\overline{OB}\,.\,\overline{OC}</m> is therefore to be defined as <m>\overline{OD}</m>, <m>D</m> being obtained by constructing on <m>OC</m> a triangle similar to <m>OAB</m>.
+            In order to free this definition from ambiguity, it should be observed that on <m>OC</m> we can describe <em>two</em> such triangles, <m>OCD</m> and <m>OCD'</m>.
+            We choose that for which the angle <m>COD</m> is equal to <m>AOB</m> in sign as well as in magnitude.
+            We say that the two triangles are then <em>similar in the same sense</em>.
+        </p>
+
+        <p>
+            If the polar coordinates of <m>B</m> and <m>C</m> are <m>(\rho, \theta)</m> and <m>(\sigma, \phi)</m>, so that
+            <md>
+                x = \rho\cos\theta,\quad y = \rho\sin\theta,\quad x' = \sigma\cos\phi,\quad y' = \sigma\sin\phi,
+            </md>
+            the polar coordinates of <m>D</m> are evidently <m>\rho\sigma</m> and <m>\theta + \phi</m>.
+            Hence
+            <md>
+                <mrow>X \amp = \rho\sigma\cos(\theta + \phi) = xx' - yy',</mrow>
+                <mrow>Y \amp = \rho\sigma\sin(\theta + \phi) = xy' + yx'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The required definition is therefore
+            <md>
+                <mrow xml:id="ch3-art-29-eq-6">[x, y]\,[x', y'] = [xx' - yy', xy' + yx'] \tag{6}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(6)." -->
+        </p>
+
+        <p>
+            We observe (1) that if <m>y = 0</m>, <m>X = xx'</m>, <m>Y = xy'</m>, as we desired; (2) that the right-hand side is not altered if we interchange <m>x</m> and <m>x'</m>, and <m>y</m> and <m>y'</m>, so that
+            <md>
+                [x, y]\,[x', y'] = [x', y']\,[x, y];
+            </md>
+            and (3) that
+            <md>
+                <mrow>\amp\{[x, y] + [x', y']\}\,[x'', y''] = [x + x', y + y']\,[x'', y'']</mrow>
+                <mrow>\amp\qquad = [(x + x')x'' - (y + y')y'', (x + x')y'' + (y + y')x'']</mrow>
+                <mrow>\amp\qquad = [xx'' - yy'', xy'' + yx''] + [x'x'' - y'y'', x'y'' + y'x'']</mrow>
+                <mrow>\amp\qquad = [x, y]\,[x'', y''] + [x', y']\,[x'', y''].</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 75 (PDF 95) -->
+            Similarly we can verify that all the equations at the end of <xref ref="ch3-art-28" text="custom">§ 28</xref> are satisfied.
+            Thus the definition <xref ref="ch3-art-29-eq-6" text="custom">(6)</xref> fulfils all the requirements which we made of it in <xref ref="ch3-art-28" text="custom">§ 28</xref>.
+        </p>
+
+        <!-- Original: Example (unnumbered, headed "Example." in italics; small type) -->
+        <example xml:id="ch3-art-29-example">
+            <p>
+                Show directly from the geometrical definition given above that multiplication of displacements obeys the commutative and distributive laws.
+                [Take the commutative law for example.
+                The product <m>\overline{OB}\,.\,\overline{OC}</m> is <m>\overline{OD}</m> (<xref ref="ch3-figure-28" text="custom">Fig. 28</xref>), <m>COD</m> being similar to <m>AOB</m>.
+                To construct the product <m>\overline{OC}\,.\,\overline{OB}</m> we should have to <em>construct on <m>OB</m> a triangle <m>BOD_1</m> similar to <m>AOC</m></em>; and so what we want to prove is that <m>D</m> and <m>D_1</m> coincide, or that <m>BOD</m> is similar to <m>AOC</m>.
+                This is an easy piece of elementary geometry.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 30 -->
+    <section xml:id="ch3-art-30">
+        <title>Complex numbers</title>
+
+        <p>
+            Just as to a displacement <m>[x]</m> along <m>OX</m> correspond a point <m>(x)</m> and a real number <m>x</m>, so to a displacement <m>[x, y]</m> in the plane correspond a point <m>(x, y)</m> and <em>a pair of real numbers <m>x</m>, <m>y</m></em>.
+        </p>
+
+        <p>
+            We shall find it convenient to denote this pair of real numbers <m>x</m>, <m>y</m> by the symbol
+            <md>
+                x + yi.
+            </md>
+        </p>
+
+        <p>
+            The <em>reason</em> for the choice of this notation will appear later.
+            For the present the reader must regard <m>x + yi</m> as <em>simply another way of writing</em> <m>[x, y]</m>.
+            The expression <m>x + yi</m> is called a <em>complex number</em>.
+        </p>
+
+        <p>
+            We proceed next to define <em>equivalence</em>, <em>addition</em>, and <em>multiplication</em> of complex numbers.
+            To every complex number corresponds a displacement.
+            Two complex numbers are equivalent if the corresponding displacements are equivalent.
+            The sum or product of two complex numbers is the complex number which corresponds to the sum or product of the two corresponding displacements.
+            Thus
+            <md>
+                <mrow xml:id="ch3-art-30-eq-1">x + yi = x' + y'i \quad \textit{if} \quad x = x',\ y = y' \tag{1}</mrow>
+                <mrow xml:id="ch3-art-30-eq-2">(x + yi) + (x' + y'i) = (x + x') + (y + y')i \tag{2}</mrow>
+                <mrow xml:id="ch3-art-30-eq-3">(x + yi)(x' + y'i) = xx' - yy' + (xy' + yx')i \tag{3}</mrow>
+            </md>
+            <!-- The page prints commas after (1) and (2) and a full stop after (3). -->
+        </p>
+
+        <p>
+            In particular, if <m>\alpha</m> is any real number, <m>\alpha(x + yi) = \alpha x + \alpha yi</m>.
+        </p>
+
+        <p>
+            The complex numbers of the particular form <m>x + 0i</m> may be regarded as equivalent to the corresponding real numbers <m>x</m>; thus
+            <md>
+                x + 0i = x,
+            </md>
+            and in particular <m>0 + 0i = 0</m>.
+        </p>
+
+        <p>
+            <!-- page 76 (PDF 96) -->
+            Positive integral powers and polynomials of complex numbers are then defined as in ordinary algebra.
+            Thus, by putting <m>x = x'</m>, <m>y = y'</m> in <xref ref="ch3-art-30-eq-3" text="custom">(3)</xref>, we obtain
+            <md>
+                <mrow>(x + yi)^2 = (x + yi)(x + yi) = x^2 - y^2 + 2xyi,</mrow>
+                <mrow>(x + yi)^2 + 2(x + yi) + 3 = x^2 - y^2 + 2x + 3 + (2xy + 2y)i.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will easily verify for himself that addition and multiplication of complex numbers obey the ordinary laws of algebra, expressed by the equations
+            <md>
+                <mrow>x + yi + (x' + y'i) = (x' + y'i) + (x + yi),</mrow>
+                <mrow>\{(x + yi) + (x' + y'i)\} + (x'' + y''i) = (x + yi) + \{(x' + y'i) + (x'' + y''i)\},</mrow>
+                <mrow>(x + yi)(x' + y'i) = (x' + y'i)(x + yi),</mrow>
+                <mrow>(x + yi)\{(x' + y'i) + (x'' + y''i)\} = (x + yi)(x' + y'i) + (x + yi)(x'' + y''i),</mrow>
+                <mrow>\{(x + yi) + (x' + y'i)\}(x'' + y''i) = (x + yi)(x'' + y''i) + (x' + y'i)(x'' + y''i),</mrow>
+                <mrow>(x + yi)\{(x' + y'i)(x'' + y''i)\} = \{(x + yi)(x' + y'i)\}(x'' + y''i),</mrow>
+            </md>
+            the proofs of these equations being practically the same as those of the corresponding equations for the corresponding displacements.
+        </p>
+
+        <p>
+            Subtraction and division of complex numbers are defined as in ordinary algebra.
+            Thus we may define <m>(x + yi) - (x' + y'i)</m> as <m>(x + yi) + \{-(x' + y'i)\} = x + yi + (-x' - y'i) = (x - x') + (y - y')i</m>; or again, as the number <m>\xi + \eta i</m> such that
+            <md>
+                (x' + y'i) + (\xi + \eta i) = x + yi,
+            </md>
+            which leads to the same result.
+        </p>
+
+        <p>
+            And <m>(x + yi)/(x' + y'i)</m> is defined as being the complex number <m>\xi + i\eta</m> such that
+            <md>
+                <mrow>(x' + y'i)(\xi + \eta i) = x + yi,</mrow>
+                <mrow>\text{or}\quad x'\xi - y'\eta + (x'\eta + y'\xi)i = x + yi,</mrow>
+                <mrow xml:id="ch3-art-30-eq-4">\text{or}\quad x'\xi - y'\eta = x,\quad x'\eta + y'\xi = y \tag{4}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(4)." -->
+        </p>
+
+        <p>
+            Solving these equations for <m>\xi</m> and <m>\eta</m>, we obtain
+            <md>
+                \xi = \frac{xx' + yy'}{x'^2 + y'^2},\quad \eta = \frac{yx' - xy'}{x'^2 + y'^2}.
+            </md>
+            This solution fails if <m>x'</m> and <m>y'</m> are both zero, i.e. if <m>x' + y'i = 0</m>.
+            Thus subtraction is always possible; division is always possible unless the divisor is zero.
+        </p>
+
+        <!-- page 77 (PDF 97) -->
+        <!-- Original: Examples (unnumbered, headed "Examples." in italics; items (1), (2); small type) -->
+        <example xml:id="ch3-art-30-examples">
+            <p>
+                (1) From a geometrical point of view the problem of the division of the displacement <m>\overline{OB}</m> by <m>\overline{OC}</m> is that of finding <m>D</m> so that the triangles <m>COB</m>, <m>AOD</m> are similar, and this is evidently possible (and the solution unique) <em>unless <m>C</m> coincides with <m>O</m></em>, or <m>\overline{OC} = 0</m>.
+            </p>
+            <!-- Original: Fig. 29 (no caption printed), PDF 97, set at the right of Examples (1) and (2) -->
+            <figure xml:id="ch3-figure-29">
+                <caption/>
+                <image source="ch3-figure-29" width="40%">
+                    <description><p>Two triangles with a common vertex O at lower left. Triangle COB: OC rises steeply to the right to C, OB rises more steeply and further to B, and BC joins them. Triangle AOD: OA runs along the horizontal to A, OD rises gently to D at the right, and AD joins them. Arrows mark OB, OC, OD and OA.</p></description>
+                </image>
+            </figure>
+            <p>
+                (2) The numbers <m>x + yi</m>, <m>x - yi</m> are said to be <em>conjugate</em>.
+                Verify that
+                <md>
+                    (x + yi)(x - yi) = x^2 + y^2,
+                </md>
+                so that the product of two conjugate numbers is real, and that
+                <md>
+                    <mrow>\frac{x + yi}{x' + y'i} \amp = \frac{(x + yi)(x' - y'i)}{(x' + y'i)(x' - y'i)}</mrow>
+                    <mrow>\amp = \frac{xx' + yy' + i(x'y - xy')}{x'^2 + y'^2}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 31 (no title printed) -->
+    <section xml:id="ch3-art-31">
+        <title/>
+
+        <p>
+            One most important property of real numbers is that known as <em>the factor theorem</em>, which asserts that <em>the product of two numbers cannot be zero unless one of the two is itself zero</em>.
+            To prove that this is also true of complex numbers we put <m>x = 0</m>, <m>y = 0</m> in the equations <xref ref="ch3-art-30-eq-4" text="custom">(4)</xref> of the preceding section.
+            Then
+            <md>
+                x'\xi - y'\eta = 0,\quad x'\eta + y'\xi = 0.
+            </md>
+        </p>
+
+        <p>
+            These equations give <m>\xi = 0</m>, <m>\eta = 0</m>, i.e.
+            <md>
+                \xi + \eta i = 0,
+            </md>
+            unless <m>x' = 0</m> and <m>y' = 0</m>, or <m>x' + y'i = 0</m>.
+            Thus <m>x + yi</m> cannot vanish unless either <m>x' + y'i</m> or <m>\xi + \eta i</m> vanishes.
+        </p>
+    </section>
+
+    <!-- Original: § 32 -->
+    <section xml:id="ch3-art-32">
+        <title>The equation <m>i^2 = -1</m></title>
+
+        <p>
+            We agreed to use, instead of <m>x + 0i</m>, the simpler notation <m>x</m>.
+            Similarly, instead of <m>0 + yi</m>, we shall use <m>yi</m>.
+            The particular complex number <m>1i</m> we shall denote simply by <m>i</m>.
+            It is the number which corresponds to <em>a unit displacement along <m>OY</m></em>.
+            Also
+            <md>
+                i^2 = ii = (0 + 1i)(0 + 1i) = (0\,.\,0 - 1\,.\,1) + (0\,.\,1 + 1\,.\,0)i = -1.
+            </md>
+        </p>
+
+        <p>
+            Similarly <m>(-i)^2 = -1</m>.
+            Thus the complex numbers <m>\pm i</m> satisfy the equation <m>x^2 = -1</m>.
+        </p>
+
+        <p>
+            Now the reader will easily satisfy himself that the upshot of the rules for addition and multiplication of complex numbers is this, that <em>we operate with complex numbers in exactly the same
+            <!-- page 78 (PDF 98) -->
+            way as with real numbers, treating the symbol <m>i</m> as itself a number, but replacing the product <m>ii = i^2</m> by <m>-1</m> whenever it occurs</em>.
+            Thus, for example,
+            <md>
+                <mrow>(x + yi)(x' + y'i) \amp = xx' + xy'i + yx'i + yy'i^2</mrow>
+                <mrow>\amp = (xx' - yy') + (xy' + yx')i.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 33 -->
+    <section xml:id="ch3-art-33">
+        <title>The geometrical interpretation of multiplication by <m>i</m></title>
+
+        <p>
+            Since
+            <md>
+                (x + iy)i = -y + ix,
+            </md>
+            it follows that if <m>x + iy</m> corresponds to <m>\overline{OP}</m>, and <m>OQ</m> is drawn equal to <m>OP</m>, and so that <m>POQ</m> is a positive right angle, then <m>(x + iy)i</m> corresponds to <m>\overline{OQ}</m>.
+            In other words, <em>multiplication of a complex number by <m>i</m> turns the corresponding displacement through a right angle</em>.
+        </p>
+
+        <p>
+            We might, had we so chosen, have started from this point of view.
+            We might have regarded <m>x</m> as a length measured along <m>OX</m>, and <m>xi</m> as the same length measured along <m>OY</m>, and regarded <m>i</m> as a symbol of operation equivalent to turning the length <m>x</m> through a right angle round <m>O</m>.
+            We should then naturally have been led to regard <m>xi^2 = xii</m> as denoting the result of <em>twice</em> turning <m>x</m> through a right angle.
+            The result of this is to bring it into a position again lying along <m>OX</m> but pointing in the opposite direction, so that we should have been led to the equation
+            <md>
+                xi^2 = -x.
+            </md>
+        </p>
+
+        <p>
+            Then, denoting <m>1i</m> (a unit length along <m>OY</m>) simply by <m>i</m>, we should have found <m>i^2 = -1</m>, and the rule for multiplication of complex numbers would have followed immediately.
+        </p>
+    </section>
+
+    <!-- Original: § 34 -->
+    <section xml:id="ch3-art-34">
+        <title>The equations <m>x^2 + 1 = 0</m>, <m>ax^2 + 2bx + c = 0</m></title>
+
+        <p>
+            There is no real number <m>x</m> such that <m>x^2 + 1 = 0</m>; this is expressed by saying that the equation has <em>no real roots</em>.
+            But, as we have just seen, the two complex numbers <m>\pm i</m> satisfy this equation.
+            We express this by saying that the equation has <em>the two complex roots <m>\pm i</m></em>.
+            Since <m>i</m> satisfies <m>x^2 = -1</m>, it is sometimes written in the form <m>\surd(-1)</m>.
+        </p>
+
+        <p>
+            Complex numbers are sometimes called <em>imaginary</em>, to distinguish them from <em>real</em> numbers.
+            The expression is by no means a happily chosen one, but it is firmly established and
+            <!-- page 79 (PDF 99) -->
+            has to be accepted.
+            It cannot, however, be too strongly impressed upon the reader that in reality an <sq>imaginary number</sq> is neither <sq>imaginary</sq> nor <sq>a number</sq> at all.
+            The <sq>real</sq> numbers would be better described as <sq>common</sq> or <sq>ordinary</sq> numbers; they are the numbers of arithmetic.
+            A <sq>complex</sq> or <sq>imaginary number</sq> is really not a number at all, but, as should be clear from the following discussion, <em>a pair of numbers</em> <m>(x, y)</m>, united symbolically, for purposes purely of convenience, in the form <m>x + yi</m>.
+            And such a pair of numbers is no less <sq>real</sq> than any ordinary number such as <m>\frac{1}{2}</m>, or than the paper on which this is printed, or than the Solar System.
+        </p>
+
+        <p>
+            In reality
+            <md>
+                i = 0 + 1i
+            </md>
+            stands for the pair of numbers <m>(0, 1)</m>, and may be represented geometrically by a point or by the displacement <m>[0, 1]</m>.
+            And when we say that <m>i</m> is a root of the equation <m>x^2 + 1 = 0</m>, what we mean is simply that we have defined a method of combining such pairs of numbers (or displacements) which we call <sq>multiplication,</sq> and which, when we so combine <m>(0, 1)</m> with itself, gives the result <m>(-1, 0)</m>.
+        </p>
+
+        <p>
+            Now let us consider the more general equation
+            <md>
+                ax^2 + 2bx + c = 0,
+            </md>
+            where <m>a</m>, <m>b</m>, <m>c</m> are real numbers.
+        </p>
+
+        <p>
+            If <m>b^2 \gt ac</m>, the ordinary method of solution gives two real roots
+            <md>
+                \{-b \pm \surd(b^2 - ac)\}/a.
+            </md>
+        </p>
+
+        <p>
+            If <m>b^2 \lt ac</m>, the equation has no real roots.
+            It may be written in the form
+            <md>
+                \{x + (b/a)\}^2 = -(ac - b^2)/a^2,
+            </md>
+            an equation which is evidently satisfied if we substitute for <m>x + (b/a)</m> the complex number <m>\pm i\surd(ac - b^2)/a</m>.
+            We express this by saying that the equation has <em>the two complex roots</em>
+            <md>
+                \{-b \pm i\surd(ac - b^2)\}/a.
+            </md>
+        </p>
+
+        <p>
+            If we agree as a matter of convention to say that when <m>b^2 = ac</m> (in which case the equation is satisfied by <em>one</em> value of <m>x</m> only, viz. <m>-b/a</m>), the equation has <em>two equal roots</em>, we can say that <em>a quadratic equation with real coefficients has two roots in all
+            <!-- page 80 (PDF 100) -->
+            cases, two distinct real roots, two equal real roots, or two distinct complex roots</em>.
+        </p>
+
+        <p>
+            The question is naturally suggested whether a quadratic equation may not, when complex roots are once admitted, have more than two roots.
+            It is easy to see that this is not possible.
+            In fact, its impossibility may be proved by precisely the same chain of reasoning as is used in elementary algebra to prove that an equation of the <m>n</m>th degree cannot have more than <m>n</m> real roots.
+            Let <m>z = x + yi</m>, and let <m>f(z)</m> denote any polynomial in <m>z</m><!-- Original: footnote * on page 80 --><fn xml:id="ch3-fn-3">A polynomial in <m>z = x + yi</m> is of course defined in exactly the same way as a polynomial in <m>x</m>, i.e. as an expression of the form <m>a_0z^n + a_1z^{n-1} + \dots + a_n</m>.</fn>, with real or complex coefficients.
+            Then we prove in succession:
+        </p>
+
+        <p>
+            (1) that the remainder, when <m>f(z)</m> is divided by <m>z - a</m> (<m>a</m> being any real or complex number), is <m>f(a)</m>;
+        </p>
+
+        <p>
+            (2) if <m>a</m> is a root of the equation <m>f(z) = 0</m>, then <m>f(z)</m> is divisible by <m>z - a</m>;
+        </p>
+
+        <p>
+            (3) if <m>f(z)</m> is of the <m>n</m>th degree, and <m>f(z) = 0</m> has the <m>n</m> roots <m>a_1</m>, <m>a_2</m>, ..., <m>a_n</m>, then
+            <md>
+                f(z) \equiv A(z - a_1)(z - a_2)\dots(z - a_n),
+            </md>
+            where <m>A</m> is a constant (real or complex), in fact the coefficient of <m>z^n</m> in <m>f(z)</m>.
+            From the last result it follows at once that <m>f(z)</m> cannot have more than <m>n</m> roots.
+        </p>
+
+        <p>
+            We conclude that a quadratic equation with real coefficients has exactly two roots.
+            We shall see later on that a similar theorem is true for an equation of any degree and with either real or complex coefficients: <em>an equation of the <m>n</m>th degree has exactly <m>n</m> roots</em>.
+            The only point in the proof which presents any difficulty is the first, viz. the proof that any equation must have <em>at least one</em> root.
+            This we must postpone for the present.
+            We may, however, at once call attention to one very interesting result of this theorem.
+            In the theory of number we start from the positive integers, and from the ideas of addition and multiplication, and the converse operations of subtraction and division.
+            We find that these operations are not always possible unless we admit new kinds of numbers.
+            We can only attach a meaning to <m>3 - 7</m> if we admit <em>negative</em> numbers, or to <m>\frac{3}{7}</m> if we admit <em>rational fractions</em>.
+            When we extend our list of arithmetical operations so as to include root extraction and the solution of equations, we find
+            <!-- page 81 (PDF 101) -->
+            that some of them, such as the extraction of the square root of a number which (like 2) is not a perfect square, are not possible unless we widen our conception of a number, and admit the irrational numbers of <xref ref="ch1" text="custom">Chap. I</xref>.
+        </p>
+
+        <p>
+            Others, such as the extraction of the square root of <m>-1</m>, are not possible unless we go still further, and admit the <em>complex</em> numbers of this chapter.
+            And it would not be unnatural to suppose that, when we come to consider equations of higher degree, some might prove to be insoluble even by the aid of complex numbers, and that thus we might be led to the considerations of higher and higher types of, so to say, <em>hyper-complex</em> numbers.
+            The fact that any algebraical equation whatever can be solved by means of ordinary complex numbers shows that this is not the case.
+            The application of any of the ordinary algebraical operations to complex numbers will yield only complex numbers.
+            In technical language <sq>the field of the complex numbers is closed for algebraical operations.</sq>
+        </p>
+
+        <p>
+            Before we pass on to other matters, let us add that all theorems of elementary algebra which are proved merely by the application of the rules of addition and multiplication are true <em>whether the numbers which occur in them are real or complex</em>, since the rules referred to apply to complex as well as real numbers.
+            For example, we know that if <m>\alpha</m> and <m>\beta</m> are the roots of
+            <md>
+                ax^2 + 2bx + c = 0,
+            </md>
+            then
+            <md>
+                \alpha + \beta = -(2b/a),\quad \alpha\beta = (c/a).
+            </md>
+        </p>
+
+        <p>
+            Similarly, if <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are the roots of
+            <md>
+                ax^3 + 3bx^2 + 3cx + d = 0,
+            </md>
+            then
+            <md>
+                \alpha + \beta + \gamma = -(3b/a),\quad \beta\gamma + \gamma\alpha + \alpha\beta = (3c/a),\quad \alpha\beta\gamma = -(d/a).
+            </md>
+            All such theorems as these are true whether <m>a</m>, <m>b</m>, ... <m>\alpha</m>, <m>\beta</m>, ... are real or complex.
+        </p>
+    </section>
+
+    <!-- Original: § 35 -->
+    <section xml:id="ch3-art-35">
+        <title>The Argand diagram</title>
+
+        <p>
+            Let <m>P</m> be the point <m>(x, y)</m> in <xref ref="ch3-figure-30" text="custom">Fig. 30</xref>, <m>r</m>, <m>\theta</m> its polar coordinates, so that
+            <md>
+                x = r\cos\theta,\quad y = r\sin\theta,\quad r = \surd(x^2 + y^2),\quad \cos\theta : \sin\theta : 1 :: x : y : r.
+            </md>
+        </p>
+
+        <p>
+            We shall denote the complex number <m>x + yi</m> by <m>z</m>, and we
+            <!-- page 82 (PDF 102) -->
+            shall call <m>z</m> the <em>complex variable</em>.
+            We shall call <m>P</m> <em>the point <m>z</m></em>, or the point corresponding to <m>z</m>; and <m>z</m> the <em>argument of <m>P</m></em>.
+            We shall call <m>x</m> the <em>real part</em>, <m>y</m> the <em>imaginary part</em>, <m>r</m> the <em>modulus</em>, and <m>\theta</m> the <em>amplitude</em> of <m>z</m>, and we shall write
+            <md>
+                <mrow>x = R(z),\qquad y = I(z),</mrow>
+                <mrow>r = |z|,\qquad \theta = \operatorname{am} z.</mrow>
+            </md>
+            It should be observed that <m>r</m> is essentially <em>positive</em> (except when <m>z = 0</m>).
+        </p>
+
+        <!-- Original: Fig. 30 (no caption printed), PDF 102, set at the right of the opening lines of the page -->
+        <figure xml:id="ch3-figure-30">
+            <caption/>
+            <image source="ch3-figure-30" width="45%">
+                <description><p>Axes OX and OY. A line of length r runs from O to the point P, making the angle theta with OX. A perpendicular of length y drops from P to OX, and the segment of OX from O to its foot is marked x.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            When <m>y = 0</m> we shall say that <em><m>z</m> is real</em>, when <m>x = 0</m> that <em><m>z</m> is purely imaginary</em>.
+            Two numbers <m>x + yi</m>, <m>x - yi</m> which differ only in the signs of their imaginary parts, we shall call <em>conjugate</em>.
+            It will be observed that the sum <m>(2x)</m> of two conjugate numbers and their product <m>(x^2 + y^2)</m> are both real, that their moduli <m>(\sqrt{x^2 + y^2})</m> are equal, and that their product is equal to the square of the modulus of either.
+            The roots of a quadratic with real coefficients, for example, are conjugate, when not real.
+        </p>
+
+        <p>
+            It must be observed that <m>\theta</m> or <m>\operatorname{am} z</m> is a many-valued function of <m>z</m>, having an infinity of values differing by multiples of <m>2\pi</m>.
+            Any one of its values is an angle by turning through which about <m>O</m> a line originally lying along <m>OX</m> will come to lie along <m>OP</m>.
+            We shall denote that one of these values which lies between <m>-\pi</m> and <m>+\pi</m> as the <em>principal value</em> of the amplitude of <m>z</m>.
+            This definition is unambiguous except when one of the values is <m>\pi</m>, in which case <m>-\pi</m> is also a value.
+            In this case we must make some special provision as to which value is to be regarded as the principal value.
+            In general, when we speak of the amplitude of <m>z</m> we shall, unless the contrary is stated, mean the principal value of the amplitude.
+        </p>
+
+        <p>
+            Complex numbers were first studied from a geometrical point of view by Wessel, Gauss and Argand, and the figure is usually known as the Argand diagram.
+        </p>
+    </section>
+
+    <!-- Original: § 36 -->
+    <section xml:id="ch3-art-36">
+        <title>De Moivre's Theorem</title>
+
+        <p>
+            The following statements follow immediately from the definitions of addition and multiplication.
+        </p>
+
+        <p xml:id="ch3-art-36-1">
+            <!-- page 83 (PDF 103) -->
+            (1) The real (or imaginary) part of the sum of two complex numbers is the sum of their real (or imaginary) parts.
+        </p>
+
+        <p xml:id="ch3-art-36-2">
+            (2) The modulus of the product of two complex numbers is the product of their moduli.
+        </p>
+
+        <p xml:id="ch3-art-36-3">
+            (3) One value of the amplitude of the product of two complex numbers is the sum of their amplitudes.
+        </p>
+
+        <!-- small type begins (to the end of the next paragraph) -->
+        <p>
+            It should be observed that it is not true that the principal value of <m>\operatorname{am}(zz')</m> is the sum of the principal values of <m>\operatorname{am} z</m> and <m>\operatorname{am} z'</m>.
+            For example, if <m>z = z' = -1 + i</m>, the principal values of the amplitudes of <m>z</m> and <m>z'</m> are each <m>\frac{3}{4}\pi</m>.
+            But <m>zz' = -2i</m>, and the principal value of <m>\operatorname{am}(zz')</m> is <m>-\frac{1}{2}\pi</m> and not <m>\frac{3}{2}\pi</m>.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            The two last theorems may be expressed in the equation
+            <md>
+                <mrow>\amp r(\cos\theta + i\sin\theta) \times \rho(\cos\phi + i\sin\phi)</mrow>
+                <mrow>\amp\qquad = r\rho\{\cos(\theta + \phi) + i\sin(\theta + \phi)\},</mrow>
+            </md>
+            which may be proved at once by multiplying out and using the ordinary trigonometrical formulae for <m>\cos(\theta + \phi)</m> and <m>\sin(\theta + \phi)</m>.
+            More generally
+            <md>
+                <mrow>\amp r_1(\cos\theta_1 + i\sin\theta_1) \times r_2(\cos\theta_2 + i\sin\theta_2) \times \dots \times r_n(\cos\theta_n + i\sin\theta_n)</mrow>
+                <mrow>\amp\qquad = r_1r_2\dots r_n\{\cos(\theta_1 + \theta_2 + \dots + \theta_n) + i\sin(\theta_1 + \theta_2 + \dots + \theta_n)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A particularly interesting case is that in which
+            <md>
+                r_1 = r_2 = \dots = r_n = 1,\quad \theta_1 = \theta_2 = \dots = \theta_n = \theta.
+            </md>
+        </p>
+
+        <p>
+            We then obtain the equation
+            <md>
+                (\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta,
+            </md>
+            where <m>n</m> is any positive integer: a result known as <em>De Moivre's Theorem</em><!-- Original: footnote * on page 83 --><fn xml:id="ch3-fn-4">It will sometimes be convenient, for the sake of brevity, to denote <m>\cos\theta + i\sin\theta</m> by <m>\operatorname{Cis}\theta</m>: in this notation, suggested by Profs. Harkness and Morley, De Moivre's theorem is expressed by the equation <m>(\operatorname{Cis}\theta)^n = \operatorname{Cis} n\theta</m>.</fn>.
+        </p>
+
+        <p>
+            Again, if
+            <md>
+                <mrow>z \amp = r(\cos\theta + i\sin\theta),</mrow>
+                <mrow>1/z \amp = (\cos\theta - i\sin\theta)/r.</mrow>
+            </md>
+            Thus the modulus of the reciprocal of <m>z</m> is the reciprocal of the modulus of <m>z</m>, and the amplitude of the reciprocal is the amplitude of <m>z</m> with its sign changed.
+            Hence we deduce from <xref ref="ch3-art-36-2" text="custom">(2)</xref> and <xref ref="ch3-art-36-3" text="custom">(3)</xref>:
+        </p>
+
+        <p xml:id="ch3-art-36-4">
+            (4) The modulus of the quotient of two complex numbers is the quotient of their moduli.
+        </p>
+
+        <p xml:id="ch3-art-36-5">
+            (5) One value of the amplitude of the quotient of two complex numbers is the difference of their amplitudes.
+        </p>
+
+        <p>
+            <!-- page 84 (PDF 104) -->
+            Again
+            <md>
+                <mrow>(\cos\theta + i\sin\theta)^{-n} \amp = (\cos\theta - i\sin\theta)^n</mrow>
+                <mrow>\amp = \{\cos(-\theta) + i\sin(-\theta)\}^n</mrow>
+                <mrow>\amp = \cos(-n\theta) + i\sin(-n\theta).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <em>De Moivre's Theorem holds for all integral values of <m>n</m>, positive or negative</em>.
+            A large number of important applications of this theorem will be given later on in this chapter (<xref ref="ch3-art-38" text="custom">§§ 38</xref> <em>et seq.</em>).
+        </p>
+
+        <p>
+            To the theorems <xref ref="ch3-art-36-1" text="custom">(1)</xref><mdash/><xref ref="ch3-art-36-5" text="custom">(5)</xref> we may add the following theorem, which is also of very great importance.
+        </p>
+
+        <p xml:id="ch3-art-36-6">
+            (6) The modulus of the sum of any number of complex quantities is <em>not greater than</em> the sum of their moduli.
+        </p>
+
+        <!-- Original: Fig. 31 (no caption printed), PDF 104 -->
+        <figure xml:id="ch3-figure-31">
+            <caption/>
+            <image source="ch3-figure-31" width="60%">
+                <description><p>Axes crossing at O. Segments run from O to points P, P prime, P double prime, P triple prime, P with superscript (iv) and P with superscript (v), in various directions. Starting from P, a broken line of arrows runs P to Q, Q to R, R to S, S to T and T to U, each segment equal and parallel to one of the segments from O.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Let <m>\overline{OP}</m>, <m>\overline{OP'}</m>, ... be the displacements corresponding to the various complex quantities.
+            Draw <m>PQ</m> equal and parallel to <m>OP'</m>, <m>QR</m> equal and parallel to <m>OP''</m>, and so on.
+            Finally we reach a point <m>U</m>, such that
+            <md>
+                \overline{OU} = \overline{OP} + \overline{OP'} + \overline{OP''} + \dots.
+            </md>
+        </p>
+
+        <p>
+            The length <m>OU</m> is the modulus of the sum of the complex quantities, whereas the sum of their moduli is the total length of the broken line <m>OPQR\dots U</m>.
+            The truth of the theorem is now obvious (see also <xref ref="ch3-ex-XXIII-1" text="custom">Ex. XXIII. 1</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 37 -->
+    <section xml:id="ch3-art-37">
+        <title/>
+
+        <p>
+            We add some theorems concerning rational functions of complex numbers.
+            A <em>rational function</em> of the complex variable <m>z</m> is defined exactly as is a rational function of a real variable <m>x</m>, viz. as the quotient of two polynomials in <m>z</m>.
+        </p>
+
+        <!-- page 85 (PDF 105) -->
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch3-theorem-1">
+            <statement>
+                <p>
+                    If <m>R(x + yi)</m> is a rational function of <m>x + yi</m>, it can be reduced to the form <m>X + Yi</m>, where <m>X</m> and <m>Y</m> are rational functions of <m>x</m> and <m>y</m> with real coefficients.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In the first place it is evident that any polynomial <m>P(x + yi)</m> can be reduced, in virtue of the definitions of addition and multiplication, to the form <m>A + Bi</m>, where <m>A</m> and <m>B</m> are polynomials in <m>x</m> and <m>y</m> with real coefficients.
+            Similarly <m>Q(x + yi)</m> can be reduced to the form <m>C + Di</m>.
+            Hence
+            <md>
+                R(x + yi) = P(x + yi)/Q(x + yi)
+            </md>
+            can be expressed in the form
+            <md>
+                <mrow>(A + Bi)/(C + Di) \amp = (A + Bi)(C - Di)/(C + Di)(C - Di)</mrow>
+                <mrow>\amp = \frac{AC + BD}{C^2 + D^2} + \frac{BC - AD}{C^2 + D^2}i,</mrow>
+            </md>
+            which proves the theorem.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch3-theorem-2">
+            <statement>
+                <p>
+                    If <m>R(x + yi) = X + Yi</m>, <m>R</m> denoting a rational function as before, but with <alert>real</alert><!-- "real" is printed in bold type in the italic statement. --> coefficients, then <m>R(x - yi) = X - Yi</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In the first place this is easily verified for a power <m>(x + yi)^n</m> by actual expansion.
+        </p>
+
+        <p>
+            It follows by addition that the theorem is true for any polynomial with real coefficients.
+            Hence, in the notation used above,
+            <md>
+                R(x - yi) = \frac{A - Bi}{C - Di} = \frac{AC + BD}{C^2 + D^2} - \frac{BC - AD}{C^2 + D^2}i,
+            </md>
+            the reduction being the same as before except that the sign of <m>i</m> is changed throughout.
+            It is evident that results similar to those of <xref ref="ch3-theorem-1" text="custom">Theorems 1</xref> and <xref ref="ch3-theorem-2" text="custom">2</xref> hold for functions of any number of complex variables.
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch3-theorem-3">
+            <statement>
+                <p>
+                    The roots of an equation
+                    <md>
+                        a_0z^n + a_1z^{n-1} + \dots + a_n = 0,
+                    </md>
+                    whose coefficients are real, may, in so far as they are not themselves real, be arranged in conjugate pairs.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For it follows from <xref ref="ch3-theorem-2" text="custom">Theorem 2</xref> that if <m>x + yi</m> is a root, so is <m>x - yi</m>.
+            A particular case of this theorem is the result (<xref ref="ch3-art-34" text="custom">§ 34</xref>) that the roots of a quadratic equation with real coefficients are either real or conjugate.
+        </p>
+
+        <p>
+            This theorem is sometimes stated as follows<mdash/><em>in an equation
+            <!-- page 86 (PDF 106) -->
+            with real coefficients complex roots occur in conjugate pairs</em>.
+            It should be compared with the result of <xref ref="ch1-ex-IV-10" text="custom">Exs. IV. 10</xref>, which may be stated as follows<mdash/><em>in an equation with rational coefficients irrational roots occur in conjugate pairs</em><!-- Original: footnote * on page 86 --><fn xml:id="ch3-fn-5">The numbers <m>a + \surd b</m>, <m>a - \surd b</m>, where <m>a</m>, <m>b</m> are rational, are sometimes said to be <sq>conjugate.</sq></fn>.
+        </p>
+
+        <!-- Original: Examples XXIII. (small type) -->
+        <exercises xml:id="ch3-examples-XXIII">
+            <title>Examples XXIII</title>
+            <exercise xml:id="ch3-ex-XXIII-1">
+                <p>
+                    Prove theorem <xref ref="ch3-art-36-6" text="custom">(6)</xref> of <xref ref="ch3-art-36" text="custom">§ 36</xref> directly from the definitions and without the aid of geometrical considerations.
+                </p>
+                <p>
+                    [First, to prove that <m>|z + z'| \leqq |z| + |z'|</m> is to prove that
+                    <md>
+                        (x + y)^2 + (x' + y')^2 \leqq \{\surd(x^2 + y^2) + \surd(x'^2 + y'^2)\}^2.
+                    </md>
+                    <!-- As printed: "(x + y)^2 + (x' + y')^2" (the sense requires (x + x')^2 + (y + y')^2). In this copy a reader has struck the two brackets through in ink; the printed letters can still be read under the strokes. -->
+                    The theorem is then easily extended to the general case.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-2">
+                <p>
+                    The one and only case in which
+                    <md>
+                        |z| + |z'| + \dots = |z + z' + \dots|,
+                    </md>
+                    is that in which the numbers <m>z</m>, <m>z'</m>, ... have all the same amplitude.
+                    Prove this both geometrically and analytically.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-3">
+                <p>
+                    The modulus of the sum of any number of complex numbers is not less than the sum of their real (or imaginary) parts.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-4">
+                <p>
+                    If the sum and product of two complex numbers are both real the two numbers must either be real or conjugate.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-5">
+                <p>
+                    If
+                    <md>
+                        a + b\sqrt{2} + (c + d\sqrt{2})i = A + B\sqrt{2} + (C + D\sqrt{2})i,
+                    </md>
+                    where <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are real rational numbers, then
+                    <md>
+                        a = A,\quad b = B,\quad c = C,\quad d = D.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-6">
+                <p>
+                    Express the following numbers in the form <m>A + Bi</m>, where <m>A</m> and <m>B</m> are real numbers: <m>(1 + i)^2</m>, <m>(1 - i)^2</m>, <m>(3 - 2i)/(2 + 3i)</m>, <m>(\lambda + \mu i)/(\lambda - \mu i)</m>,
+                    <md>
+                        \left(\frac{1 + i}{1 - i}\right)^2,\quad \left(\frac{1 - i}{1 + i}\right)^2,\quad \left(\frac{1 + i}{1 - i}\right)^3 - \left(\frac{1 - i}{1 + i}\right)^3,\quad \left(\frac{\lambda + \mu i}{\lambda - \mu i}\right)^2 - \left(\frac{\lambda - \mu i}{\lambda + \mu i}\right)^2,
+                    </md>
+                    <m>\lambda</m> and <m>\mu</m> denoting any real numbers.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-7">
+                <p>
+                    Express the following functions of <m>z = x + yi</m> in the form <m>X + Yi</m>, where <m>X</m> and <m>Y</m> are real functions of <m>x</m> and <m>y</m>: <m>z^2</m>, <m>z^3</m>, <m>z^n</m>, <m>1/z</m>, <m>z + (1/z)</m>, <m>(1 + z)/(1 - z)</m>, <m>(\alpha + \beta z)/(\gamma + \delta z)</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> denoting real numbers.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-8">
+                <p>
+                    Find the moduli of the numbers and functions in the two preceding examples.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-9">
+                <p>
+                    The two lines joining the points <m>z = a</m>, <m>z = b</m> and <m>z = c</m>, <m>z = d</m> will be perpendicular if
+                    <md>
+                        \operatorname{am}\left(\frac{a - b}{c - d}\right) = \pm\tfrac{1}{2}\pi;
+                    </md>
+                    i.e. if <m>(a - b)/(c - d)</m> is purely imaginary.
+                    What is the condition that the lines should be parallel?
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-10">
+                <p>
+                    The three angular points of a triangle are given by <m>z = \alpha</m>, <m>z = \beta</m>, <m>z = \gamma</m>, where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are complex quantities.
+                    Establish the following propositions:
+                </p>
+                <p>
+                    (i) <em>The centre of gravity is given by <m>z = \frac{1}{3}(\alpha + \beta + \gamma)</m>.</em>
+                </p>
+                <p>
+                    (ii) <em>The circum-centre is given by <m>|z - \alpha| = |z - \beta| = |z - \gamma|</m>.</em>
+                </p>
+                <p>
+                    <!-- page 87 (PDF 107) -->
+                    (iii) <em>The three perpendiculars from the angular points on the opposite sides meet in a point given by</em>
+                    <md>
+                        R\left(\frac{z - \alpha}{\beta - \gamma}\right) = R\left(\frac{z - \beta}{\gamma - \alpha}\right) = R\left(\frac{z - \gamma}{\alpha - \beta}\right) = 0.
+                    </md>
+                </p>
+                <p>
+                    [If <m>A</m>, <m>B</m>, <m>C</m> are the vertices, and <m>P</m> any point <m>z</m>, the condition that <m>AP</m> should be perpendicular to <m>BC</m> (<xref ref="ch3-ex-XXIII-9" text="custom">Ex. 9</xref>) is that <m>(z - \alpha)/(\beta - \gamma)</m> should be purely imaginary, or that <m>R(z - \alpha)R(\beta - \gamma) + I(z - \alpha)I(\beta - \gamma) = 0</m>.
+                </p>
+                <p>
+                    This equation and the two similar equations, obtained by permuting <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> cyclically, are satisfied by the same value of <m>z</m>, as appears from the fact that the sum of the three left-hand sides is zero (so that the third equation is a consequence of the first two).
+                    This proves the theorem.]
+                </p>
+                <p>
+                    (iv) <em>There is a point <m>P</m> inside the triangle such that</em>
+                    <md>
+                        <mrow>CBP = ACP = BAP = \omega.</mrow>
+                        <mrow>\textit{Also}\quad \cot\omega = \cot A + \cot B + \cot C.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [From the equations<!-- Original: footnote * on page 87 --><fn xml:id="ch3-fn-6">We suppose that as we go round the triangle in the direction <m>ABC</m> we leave it on our left.</fn>
+                    <md>
+                        <mrow>\omega = CBP = \operatorname{am}(z - \beta) - \operatorname{am}(\gamma - \beta),</mrow>
+                        <mrow>\cot\operatorname{am}(z - \beta) = \{R(z - \beta)/I(z - \beta)\},\ \text{etc.},</mrow>
+                    </md>
+                    we deduce
+                    <md>
+                        <mrow>\amp\cot\omega\{I(z - \beta)R(\gamma - \beta) - R(z - \beta)I(\gamma - \beta)\}</mrow>
+                        <mrow xml:id="ch3-ex-XXIII-10-eq-1">\amp\qquad = R(z - \beta)R(\gamma - \beta) + I(z - \beta)I(\gamma - \beta) \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a full stop after the label: "(1)." -->
+                </p>
+                <p>
+                    This equation, and the two similar equations obtained by permuting <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> cyclically, suffice to determine <m>\cot\omega</m> and the real and imaginary parts of <m>z</m>.
+                    If we add the three equations <m>z</m> disappears and we are left with
+                    <md>
+                        <mrow>\amp\cot\omega\,\Sigma\{I(\beta)R(\gamma) - R(\beta)I(\gamma)\}</mrow>
+                        <mrow xml:id="ch3-ex-XXIII-10-eq-2">\amp\qquad = \Sigma\{R(\beta)R(\gamma - \beta) + I(\beta)I(\gamma - \beta)\} \tag{2}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(2)," -->
+                    the sign of summation referring to the three terms produced by cyclical interchange of <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>.
+                </p>
+                <p>
+                    Now
+                    <md>
+                        <mrow>\cot A \amp = \cot\{\operatorname{am}(\gamma - \alpha) - \operatorname{am}(\beta - \alpha)\}</mrow>
+                        <mrow>\amp = \frac{R(\gamma - \alpha)R(\beta - \alpha) + I(\gamma - \alpha)I(\beta - \alpha)}{I(\gamma - \alpha)R(\beta - \alpha) - R(\gamma - \alpha)I(\beta - \alpha)},</mrow>
+                    </md>
+                    and a little reduction shows that the denominator of this fraction is equal to the coefficient of <m>\cot\omega</m> in equation <xref ref="ch3-ex-XXIII-10-eq-2" text="custom">(2)</xref>, with its sign changed.
+                    Hence we can deduce that <m>\cot\omega = \cot A + \cot B + \cot C</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-11">
+                <p>
+                    The two triangles whose vertices are the points <m>a</m>, <m>b</m>, <m>c</m> and <m>x</m>, <m>y</m>, <m>z</m> respectively will be similar if
+                    <md>
+                        \begin{vmatrix} 1 \amp 1 \amp 1 \\ a \amp b \amp c \\ x \amp y \amp z \end{vmatrix} = 0.
+                    </md>
+                </p>
+                <p>
+                    [The condition required is that <m>\overline{AB}/\overline{AC} = \overline{XY}/\overline{XZ}</m> (large letters denoting the points whose arguments are the corresponding small letters), or <m>(b - a)/(c - a) = (y - x)/(z - x)</m>, which is the same as the given condition.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-12">
+                <p>
+                    <!-- page 88 (PDF 108) -->
+                    Deduce from the last example that if the points <m>x</m>, <m>y</m>, <m>z</m> are collinear we can find <em>real</em> numbers <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> such that <m>\alpha + \beta + \gamma = 0</m> and <m>\alpha x + \beta y + \gamma z = 0</m>, and conversely (cf. <xref ref="ch3-ex-XXII-4" text="custom">Exs. XXII. 4</xref>).
+                    [Use the fact that in this case the triangle formed by <m>x</m>, <m>y</m>, <m>z</m> is similar to a certain line-triangle on the axis <m>OX</m>, and apply the result of the last example.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-13">
+                <title>The general equation of the first degree with complex coefficients</title>
+                <p>
+                    The equation <m>az + b = 0</m> has the one solution <m>z = -(b/a)</m>, unless <m>a = 0</m>.
+                    If we put
+                    <md>
+                        a = \alpha + i\alpha',\quad b = \beta + i\beta',\quad z = x + iy,
+                    </md>
+                    and equate real and imaginary parts, we obtain two equations to determine the two real quantities <m>x</m> and <m>y</m>.
+                    The equation will have a <em>real</em> root if <m>y = 0</m>, which gives <m>\alpha x + \beta = 0</m>, <m>\alpha' x + \beta' = 0</m>, and the condition that these equations should be consistent is <m>\alpha\beta' - \alpha'\beta = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-14">
+                <title>The general quadratic equation with complex coefficients</title>
+                <p>
+                    This equation is
+                    <md>
+                        (a + iA)z^2 + 2(b + iB)z + (c + iC) = 0.
+                    </md>
+                </p>
+                <p>
+                    Unless <m>a</m> and <m>A</m> are both zero we can divide through by <m>a + iA</m>.
+                    Hence we may consider
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-14-eq-1">z^2 + 2(b + iB)z + (c + iC) = 0 \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    as the standard form of our equation.
+                    Putting <m>z = x + iy</m> and equating real and imaginary parts we obtain a pair of simultaneous equations for <m>x</m> and <m>y</m>, viz.
+                    <md>
+                        x^2 - y^2 + 2(bx - By) + c = 0,\quad 2xy + 2(by + Bx) + C = 0.
+                    </md>
+                </p>
+                <p>
+                    If we put
+                    <md>
+                        <mrow>x + b = \xi,\quad y + B = \eta,\quad b^2 - B^2 - c = h,\quad 2bB - C = k,</mrow>
+                        <mrow>\text{these equations become}\quad \xi^2 - \eta^2 = h,\quad 2\xi\eta = k.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Squaring and adding we obtain
+                    <md>
+                        \xi^2 + \eta^2 = \surd(h^2 + k^2),\quad \xi = \pm\sqrt{\tfrac{1}{2}\{\surd(h^2 + k^2) + h\}},\quad \eta = \pm\sqrt{\tfrac{1}{2}\{\surd(h^2 + k^2) - h\}}.
+                    </md>
+                </p>
+                <p>
+                    We must choose the signs so that <m>\xi\eta</m> has the sign of <m>k</m>: i.e. if <m>k</m> is positive we must take like signs, if <m>k</m> is negative unlike signs.
+                </p>
+                <p>
+                    <em>Conditions for equal roots.</em>
+                    The two roots can only be equal if both the square roots above vanish, i.e. if <m>h = 0</m>, <m>k = 0</m>, or if <m>c = b^2 - B^2</m>, <m>C = 2bB</m>.
+                    These conditions are equivalent to the single condition <m>c + iC = (b + iB)^2</m> which obviously expresses the fact that the left-hand side of <xref ref="ch3-ex-XXIII-14-eq-1" text="custom">(1)</xref> is a perfect square.
+                </p>
+                <p>
+                    <em>Condition for a real root.</em>
+                    If <m>x^2 + 2(b + iB)x + (c + iC) = 0</m>, where <m>x</m> is real, then <m>x^2 + 2bx + c = 0</m>, <m>2Bx + C = 0</m>.
+                    Eliminating <m>x</m> we find that the required condition is
+                    <md>
+                        C^2 - 4bBC + 4cB^2 = 0.
+                    </md>
+                </p>
+                <p>
+                    <em>Condition for a purely imaginary root.</em>
+                    This is easily found to be
+                    <md>
+                        C^2 - 4bBC - 4b^2c = 0.
+                    </md>
+                </p>
+                <p>
+                    <em>Conditions for a pair of conjugate complex roots.</em>
+                    Since the sum and the product of two conjugate complex quantities are both real, <m>b + iB</m> and <m>c + iC</m> must both be real, i.e. <m>B = 0</m>, <m>C = 0</m>.
+                    Thus the equation <xref ref="ch3-ex-XXIII-14-eq-1" text="custom">(1)</xref> can have a pair of conjugate complex roots only if its coefficients are real.
+                    The reader should
+                    <!-- page 89 (PDF 109) -->
+                    verify this conclusion by means of the explicit expressions of the roots.
+                    Moreover, even in this case, if <m>b^2 \geqq c</m> the roots will be real.
+                    Hence for a pair of conjugate roots we must have <m>B = 0</m>, <m>C = 0</m>, <m>b^2 \lt c</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-15">
+                <title>The Cubic equation</title>
+                <p>
+                    Consider the cubic equation
+                    <md>
+                        z^3 + 3Hz + G = 0,
+                    </md>
+                    where <m>G</m> and <m>H</m> are complex quantities, it being given that the equation has (<m>a</m>) a real root, (<m>b</m>) a purely imaginary root, (<m>c</m>) a pair of conjugate roots.
+                </p>
+                <p>
+                    If <m>H = \lambda + i\mu</m>, <m>G = \rho + i\sigma</m>, we arrive at the following conclusions.
+                </p>
+                <p>
+                    (<m>a</m>) <em>A real root.</em>
+                    If <m>\mu \neq 0</m> the real root is <m>-\sigma/3\mu</m>, and <m>\sigma^3 + 27\lambda\mu^2\sigma - 27\mu^3\rho = 0</m>.
+                    On the other hand, if <m>\mu = 0</m>, we must also have <m>\sigma = 0</m>, and the coefficients of the equation are real.
+                    In this case there may be three real roots.
+                </p>
+                <p>
+                    (<m>b</m>) <em>A purely imaginary root.</em>
+                    If <m>\mu \neq 0</m> the purely imaginary root is <m>(\rho/3\mu)i</m>, and <m>\rho^3 - 27\lambda\mu^2\rho - 27\mu^3\sigma = 0</m>.
+                    If <m>\mu = 0</m>, then also <m>\rho = 0</m>, and the root is <m>iy</m>, where <m>y</m> is given by the equation <m>y^3 - 3\lambda y - \sigma = 0</m>, which has real coefficients.
+                    In this case there may be three purely imaginary roots.
+                </p>
+                <p>
+                    (<m>c</m>) <em>A pair of conjugate roots.</em>
+                    Let these be <m>x \pm yi</m>.
+                    Then since the sum of the three roots is zero the third root must be <m>-2x</m>.
+                    From the relations between the coefficients and the roots of an equation we deduce
+                    <md>
+                        y^2 - 3x^2 = 3H,\quad 2x(x^2 + y^2) = G.
+                    </md>
+                    Hence <m>G</m> and <m>H</m> must both be real.
+                </p>
+                <p>
+                    In each case we can either find a root (in which case the equation can be reduced to a quadratic by dividing by a known factor) or we can reduce the solution of the equation to the solution of a cubic equation with real coefficients.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-16">
+                <p>
+                    The cubic equation <m>x^3 + a_1x^2 + a_2x + a_3 = 0</m>, where <m>a_1 = A_1 + iA_1'</m>, ... has a pair of conjugate imaginary roots.
+                    Prove that provided <m>A_3' \neq 0</m> the remaining root is <m>-A_1'a_3/A_3'</m>, and two identical relations hold between <m>A_1</m>, <m>A_1'</m>, <m>A_2</m>, ....
+                    Examine the case in which <m>A_3' = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-17">
+                <p>
+                    Prove that if <m>z^3 + 3Hz + G = 0</m> has two imaginary roots, the equation
+                    <md>
+                        8a^3 + 6aH - G = 0
+                    </md>
+                    has one real root which is the real part <m>\alpha</m> of the imaginary roots of the original equation; and show that <m>\alpha</m> has the same sign as <m>G</m>.
+                    <!-- a / alpha: the letter in the displayed equation has the hooked top of an italic a, while the two in the sentence after it are rounder and bolder, like the alpha of this type. Transcribed as each glyph looks; the sense makes them the same quantity. See the notes. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-18">
+                <p>
+                    An equation of any order with complex coefficients will <em>in general</em> have no real roots, nor pairs of conjugate complex roots.
+                    How many conditions must be satisfied by the coefficients in order that the equation should have (<m>a</m>) a real root, (<m>b</m>) a pair of conjugate roots?
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-19">
+                <title>Coaxal circles</title>
+                <p>
+                    In <xref ref="ch3-figure-32" text="custom">Fig. 32</xref>, let <m>a</m>, <m>b</m>, <m>z</m> be the arguments of <m>A</m>, <m>B</m>, <m>P</m>.
+                    Then
+                    <md>
+                        \operatorname{am}\frac{z - b}{z - a} = APB,
+                    </md>
+                    the principal value of the amplitude being taken, and <m>APB</m> being a positive angle less than <m>\pi</m>.
+                    If the two circles shown in the figure are equal, and
+                    <!-- page 90 (PDF 110) -->
+                    <m>z'</m>, <m>z_1</m>, <m>z_1'</m> are the arguments of <m>P'</m>, <m>P_1</m>, <m>P_1'</m>, and <m>APB = \theta</m>, it is easy to see that
+                    <md>
+                        <mrow>\operatorname{am}\frac{z' - b}{z' - a} = \pi - \theta,\quad \operatorname{am}\frac{z_1 - b}{z_1 - a} = -\theta,</mrow>
+                        <mrow>\text{and}\quad \operatorname{am}\frac{z_1' - b}{z_1' - a} = -\pi + \theta.</mrow>
+                    </md>
+                </p>
+                <!-- Original: Fig. 32 (no caption printed), PDF 110, set at the right of the text of Ex. 19. In this copy a reader has drawn heavy ink strokes near P and B; they are not part of the book. -->
+                <figure xml:id="ch3-figure-32">
+                    <caption/>
+                    <image source="ch3-figure-32" width="45%">
+                        <description><p>Two equal circles cross at the points A, on the left, and B, on the right, joined by the chord AB. The point P lies on the upper circle and is joined to A and B. P prime lies on the small arc AB of the lower circle, above the chord, and P sub 1 prime on the small arc AB of the upper circle, below it; both are joined to A and B by dotted lines. P sub 1 lies at the bottom of the lower circle and is joined to A and B by dotted lines.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    The locus defined by the equation
+                    <md>
+                        \operatorname{am}\frac{z - b}{z - a} = \theta,
+                    </md>
+                    where <m>\theta</m> is constant, is the arc <m>APB</m>.
+                    By writing <m>\pi - \theta</m>, <m>-\theta</m>, <m>-\pi + \theta</m> for <m>\theta</m> we obtain the other three arcs shown.
+                </p>
+                <p>
+                    The system of equations obtained by supposing that <m>\theta</m> is a parameter, varying from <m>-\pi</m> to <m>+\pi</m>, represents <em>the system of circles which can be drawn through the points <m>A</m>, <m>B</m></em>.
+                    It should however be observed that each circle has to be divided into two parts to which correspond different values of <m>\theta</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-20">
+                <p>
+                    Now let us consider the equation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-20-eq-1">|(z - b)/(z - a)| = \lambda \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    where <m>\lambda</m> is a constant.
+                </p>
+                <p>
+                    Take the point <m>K</m> on <m>BA</m> produced so that <m>KPA = KBP</m>.
+                    Then the triangles <m>KPA</m>, <m>KBP</m> are similar, and so
+                    <md>
+                        AP/BP = KP/KB = KA/KP = \lambda.
+                    </md>
+                </p>
+                <p>
+                    Hence <m>KA/KB = \lambda^2</m>, and therefore <m>K</m> is a fixed point for all positions of <m>P</m> which satisfy the equation <xref ref="ch3-ex-XXIII-20-eq-1" text="custom">(1)</xref>.
+                    Also <m>KP^2 = KA\,.\,KB = \text{const.}</m>
+                    Hence <em>the locus of <m>P</m> is a circle whose centre is <m>K</m></em>.
+                    For different values of <m>\lambda</m> the equation <xref ref="ch3-ex-XXIII-20-eq-1" text="custom">(1)</xref> therefore represents a system of circles.
+                </p>
+                <p>
+                    Every circle of this system cuts at right angles every circle of the system of <xref ref="ch3-ex-XXIII-19" text="custom">Ex. 19</xref>.
+                    For the equation <m>KP^2 = KA\,.\,KB</m> shows that <m>KP</m> is a tangent to the circle <m>APB</m>.
+                </p>
+                <p>
+                    The system of <xref ref="ch3-ex-XXIII-19" text="custom">Ex. 19</xref> is <em>a system of coaxal circles of the common point kind</em>.
+                    The system of <xref ref="ch3-ex-XXIII-20" text="custom">Ex. 20</xref> is called <em>a system of coaxal circles of the limiting point kind</em>; if <m>\lambda</m> is very small the circle is a very small circle containing <m>B</m> in its interior, if <m>\lambda</m> is very large a very small circle containing <m>A</m> in its interior: it is from this fact that the name is derived.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-21">
+                <title>Bilinear Transformations</title>
+                <p>
+                    Consider the equation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-1">z = Z + a \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    where <m>z = x + iy</m> and <m>Z = X + iY</m> are two complex variables which we may suppose to be represented in two planes <m>xoy</m>, <m>XOY</m>.
+                    To every value of <m>z</m>
+                    <!-- page 91 (PDF 111) -->
+                    corresponds one of <m>Z</m>, and conversely.
+                    If <m>a = \alpha + i\beta</m>, then
+                    <md>
+                        x = X + \alpha,\quad y = Y + \beta,
+                    </md>
+                    and to the point <m>(x, y)</m> corresponds the point <m>(X, Y)</m>.
+                    If <m>(x, y)</m> describes a curve of any kind in its plane, <m>(X, Y)</m> describes a curve in its plane.
+                    Thus to any figure in one plane corresponds a figure in the other.
+                    A passage of this kind from a figure in the plane <m>xoy</m> to a figure in the plane <m>XOY</m> by means of a relation such as <xref ref="ch3-ex-XXIII-21-eq-1" text="custom">(1)</xref> between <m>z</m> and <m>Z</m> is called a <em>transformation</em>.
+                    In this particular case the relation between corresponding figures is very easily defined.
+                    The <m>(X, Y)</m> figure is the same in size, shape, and orientation as the <m>(x, y)</m> figure, but is shifted a distance <m>\alpha</m> to the left, and a distance <m>\beta</m> downwards.
+                    Such a transformation is called a <em>translation</em>.
+                </p>
+                <p>
+                    Now consider the equation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-2">z = \rho Z \tag{2}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(2)," -->
+                    where <m>\rho</m> is real.
+                    This gives <m>x = \rho X</m>, <m>y = \rho Y</m>.
+                    The two figures are similar and similarly situated about their respective origins, but the scale of the <m>(X, Y)</m> figure is <m>(1/\rho)</m> times that of the <m>(x, y)</m> figure.
+                    Such a transformation is called a <em>magnification</em>.
+                </p>
+                <p>
+                    Finally consider the equation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-3">z = (\cos\phi + i\sin\phi)Z \tag{3}</mrow>
+                    </md>
+                    <!-- The page prints a full stop after the label: "(3)." -->
+                </p>
+                <p>
+                    It is clear that <m>|z| = |Z|</m>, <m>\operatorname{am} z = \operatorname{am} Z + \phi</m>, and that the two figures differ only in that the <m>(X, Y)</m> figure is the <m>(x, y)</m> figure turned about the origin through an angle <m>\phi</m> in the negative direction.
+                    Such a transformation is called a <em>rotation</em>.
+                </p>
+                <p>
+                    The general linear transformation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-4">z = aZ + b \tag{4}</mrow>
+                    </md>
+                    is a combination of the three transformations <xref ref="ch3-ex-XXIII-21-eq-1" text="custom">(1)</xref>, <xref ref="ch3-ex-XXIII-21-eq-2" text="custom">(2)</xref>, <xref ref="ch3-ex-XXIII-21-eq-3" text="custom">(3)</xref>.
+                    For if <m>|a| = \rho</m> and <m>\operatorname{am} a = \phi</m> we can replace <xref ref="ch3-ex-XXIII-21-eq-4" text="custom">(4)</xref> by the three equations
+                    <md>
+                        z = z' + b,\quad z' = \rho Z',\quad Z' = (\cos\phi + i\sin\phi)Z.
+                    </md>
+                </p>
+                <p>
+                    Thus <em>the general linear transformation is equivalent to the combination of a translation, a magnification, and a rotation</em>.
+                </p>
+                <p>
+                    Next let us consider the transformation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-5">z = 1/Z \tag{5}</mrow>
+                    </md>
+                    <!-- The page prints a full stop after the label: "(5)." -->
+                </p>
+                <p>
+                    If <m>|Z| = R</m> and <m>\operatorname{am} Z = \Theta</m>, then <m>|z| = 1/R</m> and <m>\operatorname{am} z = -\Theta</m>, and to pass from the <m>(x, y)</m> figure to the <m>(X, Y)</m> figure we <em>invert</em> the former with respect to <m>o</m>, with unit radius of inversion, and then construct the <em>image</em> of the new figure in the axis <m>ox</m> (i.e. the symmetrical figure on the other side of <m>ox</m>).
+                    We thus obtain a figure in the <m>(x, y)</m> plane, similar in every respect to the <m>(X, Y)</m> figure.
+                </p>
+                <p>
+                    Finally consider the transformation
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-21-eq-6">z = (aZ + b)/(cZ + d) \tag{6}</mrow>
+                    </md>
+                    <!-- The page prints a full stop after the label: "(6)." -->
+                </p>
+                <p>
+                    This is equivalent to the combination of the transformations
+                    <md>
+                        z = (a/c) + (bc - ad)(z'/c),\quad z' = 1/Z',\quad Z' = cZ + d,
+                    </md>
+                    <!-- page 92 (PDF 112) -->
+                    i.e. to a certain combination of transformations of the types already considered.
+                </p>
+                <p>
+                    The transformation
+                    <md>
+                        z = (aZ + b)/(cZ + d)
+                    </md>
+                    is called the <em>general bilinear transformation</em>.
+                    Solving for <m>Z</m> we obtain
+                    <md>
+                        Z = (dz - b)/(cz - a).
+                    </md>
+                </p>
+                <p>
+                    This is the most general type of transformation for which one and only one value of <m>z</m> corresponds to each value of <m>Z</m>, and conversely.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-22">
+                <p>
+                    <em>The general bilinear transformation transforms circles into circles.</em>
+                    This may be proved in a variety of ways.
+                    We may assume the well known theorem in pure geometry, that <em>inversion</em> transforms circles into circles (which may of course in particular cases be <em>straight lines</em>).
+                    Or we may take the equation
+                    <md>
+                        x + iy = \frac{(\alpha + i\alpha')(X + iY) + (\beta + i\beta')}{(\gamma + i\gamma')(X + iY) + (\delta + i\delta')},
+                    </md>
+                    assume that <m>x</m> and <m>y</m> satisfy the equation of a circle, calculate <m>x</m> and <m>y</m> in terms of <m>X</m> and <m>Y</m>, and so find the relation between <m>X</m> and <m>Y</m> by straightforward algebra.
+                    Or finally we may use the results of <xref ref="ch3-ex-XXIII-19" text="custom">Exs. 19</xref> and <xref ref="ch3-ex-XXIII-20" text="custom">20</xref>.
+                    This is the best and simplest method.
+                    If, e.g., the <m>(x, y)</m> circle is
+                    <md>
+                        |(z - \sigma)/(z - \rho)| = \lambda,
+                    </md>
+                    and we substitute for <m>z</m> in terms of <m>Z</m>, we obtain
+                    <md>
+                        <mrow>|(Z - \sigma')/(Z - \rho')| = \lambda',</mrow>
+                        <mrow>\text{where}\quad \sigma' = -\frac{b - \sigma d}{a - \sigma c},\quad \rho' = -\frac{b - \rho d}{a - \rho c},\quad \lambda' = \lambda\left|\frac{a - \rho c}{a - \sigma c}\right|.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-23">
+                <p>
+                    Consider the transformations <m>z = 1/Z</m>, <m>z = (1 + Z)/(1 - Z)</m>, and draw the <m>(X, Y)</m> curves which correspond to (1) circles whose centre is the origin, (2) straight lines through the origin, in the <m>(x, y)</m> plane.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-24">
+                <p>
+                    The condition that the transformation <m>z = (aZ + b)/(cZ + d)</m> should make the circle <m>x^2 + y^2 = 1</m> correspond to a straight line in the <m>(X, Y)</m> plane, is <m>|a| = |c|</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-25">
+                <title>Cross ratios</title>
+                <p>
+                    The cross ratio <m>(z_1z_2, z_3z_4)</m> is defined to be
+                    <md>
+                        \frac{(z_1 - z_3)(z_2 - z_4)}{(z_1 - z_4)(z_2 - z_3)}.
+                    </md>
+                </p>
+                <p>
+                    If the four points <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>z_4</m> are on the same line, this agrees with the definition adopted in elementary geometry.
+                    There are 24 cross ratios which can be formed from <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>z_4</m> by permuting the suffixes.
+                    These consist of six groups of four equal cross ratios.
+                    If one ratio is <m>\lambda</m> the six distinct cross ratios are <m>\lambda</m>, <m>1 - \lambda</m>, <m>1/\lambda</m>, <m>1/(1 - \lambda)</m>, <m>1 - (1/\lambda)</m>, <m>\lambda/(\lambda - 1)</m>.
+                    The four points are said to be <em>harmonic</em> or <em>harmonically related</em> if any one of these is equal to <m>-1</m>.
+                    In this case the six ratios are <m>-1</m>, <m>-1</m>, <m>\frac{1}{2}</m>, <m>\frac{1}{2}</m>, <m>2</m>, <m>2</m>.
+                </p>
+                <p>
+                    <em>If any cross ratio is real all are real and the four points lie on a circle.</em>
+                    For in this case
+                    <md>
+                        \operatorname{am}\frac{(z_1 - z_3)(z_2 - z_4)}{(z_1 - z_4)(z_2 - z_3)} = 0\ (\text{or } \pi),
+                    </md>
+                    <!-- page 93 (PDF 113) -->
+                    so that <m>\operatorname{am}\{(z_1 - z_3)/(z_1 - z_4)\}</m> and <m>\operatorname{am}\{(z_2 - z_3)/(z_2 - z_4)\}</m> are either equal or differ by <m>\pi</m> (cf. <xref ref="ch3-ex-XXIII-19" text="custom">Ex. 19</xref>).
+                </p>
+                <p>
+                    If <m>(z_1z_2, z_3z_4) = -1</m>, we have the two equations
+                    <md>
+                        \operatorname{am}\frac{z_1 - z_3}{z_1 - z_4} = \pi + \operatorname{am}\frac{z_2 - z_3}{z_2 - z_4},\quad \left|\frac{z_1 - z_3}{z_1 - z_4}\right| = \left|\frac{z_2 - z_3}{z_2 - z_4}\right|.
+                    </md>
+                </p>
+                <!-- Original: Fig. 33 (no caption printed), PDF 113, set at the right of the next lines -->
+                <figure xml:id="ch3-figure-33">
+                    <caption/>
+                    <image source="ch3-figure-33" width="45%">
+                        <description><p>A circle with four points on it: A sub 1 at the upper left, A sub 4 at the upper right, A sub 3 on the left a little below A sub 1, and A sub 2 at the lower left. A straight line runs through A sub 3 and A sub 4, extended beyond A sub 3, and O is marked on it at the middle of the chord A sub 3 A sub 4.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    The four points <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> (<xref ref="ch3-figure-33" text="custom">Fig. 33</xref>) lie on a circle, <m>A_1</m> and <m>A_2</m> being separated by <m>A_3</m> and <m>A_4</m>.
+                    Also <m>A_1A_3/A_1A_4 = A_2A_3/A_2A_4</m>.
+                    Let <m>O</m> be the middle point of <m>A_3A_4</m>.
+                    The equation
+                    <md>
+                        \frac{(z_1 - z_3)(z_2 - z_4)}{(z_1 - z_4)(z_2 - z_3)} = -1
+                    </md>
+                    may be put in the form
+                    <md>
+                        (z_1 + z_2)(z_3 + z_4) = 2(z_1z_2 + z_3z_4),
+                    </md>
+                    or, what is the same thing,
+                    <md>
+                        <mrow>\amp\{z_1 - \tfrac{1}{2}(z_3 + z_4)\}\{z_2 - \tfrac{1}{2}(z_3 + z_4)\}</mrow>
+                        <mrow>\amp\qquad = \{\tfrac{1}{2}(z_3 - z_4)\}^2.</mrow>
+                    </md>
+                </p>
+                <p>
+                    But this is equivalent to <m>\overline{OA_1}\,.\,\overline{OA_2} = \overline{OA_3}^2 = \overline{OA_4}^2</m>.
+                    Hence <m>OA_1</m> and <m>OA_2</m> make equal angles with <m>A_3A_4</m>, and <m>OA_1\,.\,OA_2 = OA_3^2 = OA_4^2</m>.
+                    It will be observed that the relation between the pairs <m>A_1</m>, <m>A_2</m> and <m>A_3</m>, <m>A_4</m> is symmetrical.
+                    Hence if <m>O'</m> is the middle point of <m>A_1A_2</m>, <m>O'A_3</m> and <m>O'A_4</m> are equally inclined to <m>A_1A_2</m>, and <m>O'A_3\,.\,O'A_4 = O'A_1^2 = O'A_2^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-26">
+                <p>
+                    If the points <m>A_1</m>, <m>A_2</m> are given by <m>az^2 + 2bz + c = 0</m>, and the points <m>A_3</m>, <m>A_4</m> by <m>a'z^2 + 2b'z + c' = 0</m>, and <m>O</m> is the middle point of <m>A_3A_4</m>, and <m>ac' + a'c - 2bb' = 0</m><!-- The page shows a speck over the c of a'c. -->, then <m>OA_1</m>, <m>OA_2</m> are equally inclined to <m>A_3A_4</m> and <m>OA_1\,.\,OA_2 = OA_3^2 = OA_4^2</m>.
+                    (<em>Math. Trip.</em> 1901.)
+                </p>
+                <p>
+                    [The pairs <m>A_1</m>, <m>A_2</m> and <m>A_3</m>, <m>A_4</m> are harmonically related.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-27">
+                <title>The condition that four points should lie on a circle</title>
+                <p>
+                    A sufficient condition is that one (and therefore all) of the cross ratios should be real (<xref ref="ch3-ex-XXIII-25" text="custom">Ex. 25</xref>); this condition is also necessary.
+                    Another form of the condition is that it should be possible to choose real quantities <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> such that
+                    <md>
+                        \begin{vmatrix} 1 \amp 1 \amp 1 \\ \alpha \amp \beta \amp \gamma \\ z_1z_4 + z_2z_3 \amp z_2z_4 + z_3z_1 \amp z_3z_4 + z_1z_2 \end{vmatrix} = 0.
+                    </md>
+                </p>
+                <p>
+                    To prove this we observe that the transformation <m>Z = 1/(z - z_4)</m> is equivalent to an inversion with respect to the point <m>z_4</m>, coupled with a certain reflexion (<xref ref="ch3-ex-XXIII-21" text="custom">Ex. 21</xref>).
+                    If <m>z_1</m>, <m>z_2</m>, <m>z_3</m> lie on a circle through <m>z_4</m> the corresponding points <m>Z_1 = 1/(z_1 - z_4)</m>, <m>Z_2 = 1/(z_2 - z_4)</m>, <m>Z_3 = 1/(z_3 - z_4)</m> lie on a straight line.
+                    Hence (<xref ref="ch3-ex-XXIII-12" text="custom">Ex. 12</xref>) we can find real quantities <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> such that <m>\alpha' + \beta' + \gamma' = 0</m> and <m>\alpha'/(z_1 - z_4) + \beta'/(z_2 - z_4) + \gamma'/(z_3 - z_4) = 0</m>, and it is easy to prove that this is equivalent to the given condition.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-28">
+                <p>
+                    <!-- page 94 (PDF 114) -->
+                    Prove the following analogue of De Moivre's Theorem for real quantities:<mdash/>if <m>\phi_1</m>, <m>\phi_2</m>, <m>\phi_3</m>, ... is a series of positive acute angles such that
+                    <md>
+                        <mrow>\amp\tan\phi_{m+1} = \tan\phi_m\sec\phi_1 + \sec\phi_m\tan\phi_1,</mrow>
+                        <mrow>\text{then}\quad\amp\tan\phi_{m+n} = \tan\phi_m\sec\phi_n + \sec\phi_m\tan\phi_n,</mrow>
+                        <mrow>\amp\sec\phi_{m+n} = \sec\phi_m\sec\phi_n + \tan\phi_m\tan\phi_n,</mrow>
+                        <mrow>\text{and}\quad\amp\tan\phi_m + \sec\phi_m = (\tan\phi_1 + \sec\phi_1)^m.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [Use the method of mathematical induction.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-29">
+                <title>The transformation <m>z = Z^m</m></title>
+                <p>
+                    In this case <m>r = R^m</m>, and <m>\theta</m> and <m>m\Theta</m> differ by a multiple of <m>2\pi</m>.
+                    If <m>Z</m> describes a circle round the origin, <m>z</m> describes a circle round the origin <m>m</m> <em>times</em>.
+                </p>
+                <p>
+                    The whole <m>(x, y)</m> plane corresponds to any one of <m>m</m> sectors in the <m>(X, Y)</m> plane, each of angle <m>2\pi/m</m>.
+                    To each point in the <m>(x, y)</m> plane correspond <m>m</m> points in the <m>(X, Y)</m> plane.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIII-30">
+                <title>Complex functions of a real variable</title>
+                <p>
+                    If <m>f(t)</m>, <m>\phi(t)</m> are two real functions of a real variable <m>t</m> defined for a certain range of values of <m>t</m>, we call
+                    <md>
+                        <mrow xml:id="ch3-ex-XXIII-30-eq-1">z = f(t) + i\phi(t) \tag{1}</mrow>
+                    </md>
+                    a complex function of <m>t</m>.
+                    We can represent it graphically by drawing the curve
+                    <md>
+                        x = f(t),\quad y = \phi(t);
+                    </md>
+                    the equation of the curve may be obtained by eliminating <m>t</m> between these equations.
+                    If <m>z</m> is a polynomial in <m>t</m>, or rational function of <m>t</m>, with complex coefficients, we can express it in the form <xref ref="ch3-ex-XXIII-30-eq-1" text="custom">(1)</xref> and so determine the curve represented by the function.
+                </p>
+                <p>
+                    (i) Let
+                    <md>
+                        z = a + (b - a)t,
+                    </md>
+                    where <m>a</m> and <m>b</m> are complex numbers.
+                    If <m>a = \alpha + i\alpha'</m>, <m>b = \beta + i\beta'</m>, then
+                    <md>
+                        x = \alpha + (\beta - \alpha)t,\quad y = \alpha' + (\beta' - \alpha')t.
+                    </md>
+                    The curve is the straight line joining the points <m>z = a</m> and <m>z = b</m>.
+                    The segment between the points corresponds to the range of values of <m>t</m> from 0 to 1.
+                    Find the values of <m>t</m> which correspond to the two produced segments of the line.
+                </p>
+                <p>
+                    (ii) If
+                    <md>
+                        z = c + \rho\{(1 + it)/(1 - it)\},
+                    </md>
+                    the curve is the circle of centre <m>c</m> and radius <m>\rho</m>.
+                    As <m>t</m> varies through all real values <m>z</m> describes the circle once.
+                </p>
+                <p>
+                    (iii) In general the equation <m>z = (a + bt)/(c + dt)</m> represents a circle.
+                    This can be proved by calculating <m>x</m> and <m>y</m> and eliminating: but this process is rather cumbrous.
+                    A simpler method is obtained by using the result of <xref ref="ch3-ex-XXIII-22" text="custom">Ex. 22</xref>.
+                    Let <m>z = (a + bZ)/(c + dZ)</m>, <m>Z = t</m>.
+                    As <m>t</m> varies <m>Z</m> describes a straight line, viz. the axis of <m>X</m>.
+                    Hence <m>z</m> describes a circle.
+                </p>
+                <p>
+                    (iv) The equation
+                    <md>
+                        z = a + 2bt + ct^2
+                    </md>
+                    represents a parabola generally, a straight line if <m>b/c</m> is real.
+                </p>
+                <p>
+                    <!-- page 95 (PDF 115) -->
+                    (v) The equation <m>z = (a + 2bt + ct^2)/(\alpha + 2\beta t + \gamma t^2)</m>, where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are real, represents a conic section.
+                </p>
+                <p>
+                    [Eliminate <m>t</m> from
+                    <md>
+                        x = (A + 2Bt + Ct^2)/(\alpha + 2\beta t + \gamma t^2),\quad z = (A' + 2B't + C't^2)/(\alpha + 2\beta t + \gamma t^2)
+                    </md>
+                    <!-- As printed: the second equation begins "z =" where the sense requires y; confirmed at 300 dpi. -->
+                    (where <m>a = A + iA'</m>, <m>b = B + iB'</m>, <m>c = C + iC'</m>).]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 38 -->
+    <section xml:id="ch3-art-38">
+        <title>Formulae for <m>\sin n\theta</m> and <m>\cos n\theta</m></title>
+
+        <p>
+            De Moivre's Theorem enables us to express <m>\sin n\theta</m> and <m>\cos n\theta</m>, where <m>n</m> is a positive integer, in terms of <m>\sin\theta</m> and <m>\cos\theta</m>.
+            For from the formula
+            <md>
+                \cos n\theta + i\sin n\theta = (\cos\theta + i\sin\theta)^n
+            </md>
+            (where <m>n</m> is a positive integer) we deduce
+            <md>
+                <mrow>\cos n\theta \amp = R[(\cos\theta + i\sin\theta)^n]</mrow>
+                <mrow>\amp = (\cos\theta)^n\left\{1 - \binom{n}{2}\tan^2\theta + \binom{n}{4}\tan^4\theta - \dots\right\},</mrow>
+                <mrow>\sin n\theta \amp = I[(\cos\theta + i\sin\theta)^n]</mrow>
+                <mrow>\amp = (\cos\theta)^n\left\{\binom{n}{1}\tan\theta - \binom{n}{3}\tan^3\theta + \dots\right\},</mrow>
+            </md>
+            where <m>\dbinom{n}{r}</m> is the general binomial coefficient
+            <md>
+                \frac{n(n - 1)(n - 2)\dots(n - r + 1)}{1\,.\,2\,.\,3\dots r}
+            </md>
+            (sometimes written <m>{}^nC_r</m>).
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow xml:id="ch3-art-38-eq-1">\frac{\cos n\theta}{(\cos\theta)^n} \amp = 1 - \binom{n}{2}t^2 + \binom{n}{4}t^4 - \dots \tag{1}</mrow>
+                <mrow xml:id="ch3-art-38-eq-2">\frac{\sin n\theta}{(\cos\theta)^n} \amp = \binom{n}{1}t - \binom{n}{3}t^3 + \dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints commas after both labels: "(1)," and "(2)," -->
+            where <m>t = \tan\theta</m>.
+        </p>
+
+        <p>
+            By division
+            <md>
+                <mrow xml:id="ch3-art-38-eq-3">\tan n\theta = \left\{\binom{n}{1}t - \binom{n}{3}t^3 + \dots\right\}\Big/\left\{1 - \binom{n}{2}t^2 + \dots\right\} \tag{3}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(3)." -->
+        </p>
+
+        <p>
+            From <xref ref="ch3-art-38-eq-1" text="custom">(1)</xref> and <xref ref="ch3-art-38-eq-2" text="custom">(2)</xref> we can deduce further formulae expressing
+            <md>
+                \cos n\theta,\quad \frac{\sin n\theta}{\sin\theta}
+            </md>
+            in terms of <m>\cos\theta</m> only.
+            For
+            <md>
+                \cos^n\theta\tan^{2r}\theta = \sin^{2r}\theta\cos^{n-2r}\theta = \cos^{n-2r}\theta(1 - \cos^2\theta)^r;
+            </md>
+            <!-- page 96 (PDF 116) -->
+            and on substituting in <xref ref="ch3-art-38-eq-1" text="custom">(1)</xref>, after multiplying up by <m>\cos^n\theta</m>, we see that
+            <md>
+                \cos n\theta = a_n\cos^n\theta + a_{n-2}\cos^{n-2}\theta + \dots
+            </md>
+            where <m>a_n</m>, <m>a_{n-2}</m>, ... are constants, and the last term is a constant or a multiple of <m>\cos\theta</m>, according as <m>n</m> is even or odd.
+        </p>
+
+        <p>
+            Similarly, from <xref ref="ch3-art-38-eq-2" text="custom">(2)</xref>, we deduce
+            <md>
+                \frac{\sin n\theta}{\sin\theta} = b_{n-1}\cos^{n-1}\theta + b_{n-3}\cos^{n-3}\theta + \dots.
+            </md>
+        </p>
+
+        <p>
+            To determine the actual values of the coefficients generally and directly, and by means of really elementary methods, is a matter of some little difficulty.
+            The formulae are
+            <md>
+                <mrow>2\cos n\theta \amp = (2\cos\theta)^n - \frac{n}{1\,!}(2\cos\theta)^{n-2} + \frac{n(n - 3)}{2\,!}(2\cos\theta)^{n-4}</mrow>
+                <mrow xml:id="ch3-art-38-eq-4">\amp\qquad - \dots + (-)^r\frac{n(n - r - 1)\dots(n - 2r + 1)}{r\,!}(2\cos\theta)^{n-2r} + \dots \tag{4}</mrow>
+                <mrow>\frac{\sin n\theta}{\sin\theta} \amp = (2\cos\theta)^{n-1} - \frac{n - 2}{1\,!}(2\cos\theta)^{n-3} + \frac{(n - 3)(n - 4)}{2\,!}(2\cos\theta)^{n-5}</mrow>
+                <mrow xml:id="ch3-art-38-eq-5">\amp\qquad - \dots + (-)^r\frac{(n - r - 1)\dots(n - 2r)}{r\,!}(2\cos\theta)^{n-2r-1} + \dots \tag{5}</mrow>
+            </md>
+            <!-- The page prints a comma after (4) and a full stop after (5). -->
+        </p>
+
+        <p>
+            That these formulae are correct is easily verified by induction.
+            For
+            <md>
+                <mrow>2\cos(n + 1)\theta \amp = \cos\theta(2\cos n\theta) - 2(1 - \cos^2\theta)\frac{\sin n\theta}{\sin\theta},</mrow>
+                <mrow>\frac{\sin(n + 1)\theta}{\sin\theta} \amp = \cos\theta\left(\frac{\sin n\theta}{\sin\theta}\right) + \cos n\theta,</mrow>
+            </md>
+            and if we assume that the formulae hold for <m>n = 1, 2, \dots k</m> (and they are easily verified for <m>n = 1, 2, 3</m>), we can at once show that they hold for <m>n = k + 1</m>.
+            We leave this as an exercise for the reader.
+        </p>
+    </section>
+
+    <!-- Original: § 39 (no title printed) -->
+    <section xml:id="ch3-art-39">
+        <title/>
+
+        <p>
+            When <m>\tan n\theta</m> is given we can regard the equation <xref ref="ch3-art-38-eq-3" text="custom">(3)</xref>, which we may write for brevity in the form <m>\tan n\theta = f(t)</m>, as an equation of the <m>n</m>th degree in <m>t</m>, one of whose roots is <m>t = \tan\theta</m>.
+        </p>
+
+        <p>
+            Similarly, one of the roots of
+            <md>
+                \tan\left\{n\left(\theta + \frac{k\pi}{n}\right)\right\} = f(t)
+            </md>
+            is <m>t = \tan\{\theta + (k\pi/n)\}</m> (<m>k</m> being any integer).
+            But since
+            <md>
+                \tan(n\theta + k\pi) = \tan n\theta,
+            </md>
+            <!-- page 97 (PDF 117) -->
+            the two equations are the same.
+            Hence <m>\tan\{\theta + (k\pi/n)\}</m> is a root of <xref ref="ch3-art-38-eq-3" text="custom">(3)</xref> for all values of <m>k</m>.
+        </p>
+
+        <p>
+            As we give <m>k</m> all integral values, this expression assumes <m>n</m> and only <m>n</m> distinct values, viz.
+            <md>
+                \tan\theta,\quad \tan\left(\theta + \frac{\pi}{n}\right),\quad \tan\left(\theta + \frac{2\pi}{n}\right),\ \dots,\ \dots\ \tan\left\{\theta + \frac{(n - 1)\pi}{n}\right\}.
+            </md>
+            These are therefore the roots of <xref ref="ch3-art-38-eq-3" text="custom">(3)</xref>, considered as an equation in <m>t</m>.
+            It follows that any symmetric function of these quantities can be expressed in terms of the coefficients of <xref ref="ch3-art-38-eq-3" text="custom">(3)</xref>, i.e. in terms of <m>\tan n\theta</m>.
+            The equations <xref ref="ch3-art-38-eq-1" text="custom">(1)</xref>, <xref ref="ch3-art-38-eq-2" text="custom">(2)</xref>, <xref ref="ch3-art-38-eq-4" text="custom">(4)</xref>, <xref ref="ch3-art-38-eq-5" text="custom">(5)</xref> can of course be considered from the same point of view.
+            Some illustrations will be found in the examples which follow.
+        </p>
+
+        <!-- Original: Examples XXIV. (small type) -->
+        <exercises xml:id="ch3-examples-XXIV">
+            <title>Examples XXIV</title>
+            <exercise xml:id="ch3-ex-XXIV-1">
+                <p>
+                    The equation <xref ref="ch3-art-38-eq-3" text="custom">(3)</xref> may be written in the form
+                    <md>
+                        t^n - \binom{n}{2}t^{n-2} + \binom{n}{4}t^{n-4} - \dots - {\scriptstyle\begin{matrix}\tan\\ \cot\end{matrix}}\, n\theta\left\{\binom{n}{1}t^{n-1} - \binom{n}{3}t^{n-3} + \dots\right\} = 0,
+                    </md>
+                    <!-- "tan" is printed above "cot" in small type, before nθ. -->
+                    where <m>\tan n\theta</m> or <m>\cot n\theta</m> is to be chosen according as <m>n</m> is odd or even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-2">
+                <p>
+                    Show that
+                    <md>
+                        \sec^2\theta + \sec^2\left(\theta + \frac{\pi}{n}\right) + \dots + \sec^2\left\{\theta + \frac{(n - 1)\pi}{n}\right\}
+                    </md>
+                    is equal to <m>n^2\sec^2 n\theta</m> or <m>n^2\operatorname{cosec}^2 n\theta</m> according as <m>n</m> is odd or even.
+                    (<em>Math. Trip.</em> 1900.)
+                </p>
+                <p>
+                    [The expression given is <m>n + \Sigma t_r^2</m>, where <m>t_r</m> is a root of the equation in <xref ref="ch3-ex-XXIV-1" text="custom">Ex. 1</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-3">
+                <p>
+                    Prove that <m>\sec^2\dfrac{\pi}{9} + \sec^4\dfrac{2\pi}{9} + \sec^4\dfrac{3\pi}{9} + \sec^4\dfrac{4\pi}{9} = 1120</m>.
+                    <!-- As printed: the first term is sec^2, the other three sec^4; confirmed at 300 dpi. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-4">
+                <p>
+                    If <m>n</m> is odd
+                    <md>
+                        t^n - \binom{n}{2}t^{n-2} + \binom{n}{4}t^{n-4} - \dots \equiv t\left(t^2 - \tan^2\frac{\pi}{n}\right)\left(t^2 - \tan^2\frac{2\pi}{n}\right)\dots\left(t^2 - \tan^2\frac{r\pi}{n}\right),
+                    </md>
+                    where <m>r = \frac{1}{2}(n - 1)</m>.
+                    State and prove the corresponding formula when <m>n</m> is even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-5">
+                <p>
+                    The roots of the equation <m>2\cos n\theta = x^n - \dfrac{n}{1\,!}x^{n-2} + \dfrac{n(n - 3)}{2\,!}x^{n-4} - \dots</m> are
+                    <md>
+                        2\cos\theta,\quad 2\cos\left(\theta + \frac{2\pi}{n}\right),\ \dots\quad 2\cos\left\{\theta + \frac{2(n - 1)\pi}{n}\right\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-6">
+                <p>
+                    The roots of <m>64x^3 - 112x^2 + 56x - 7 = 0</m> are <m>\sin^2\dfrac{\pi}{7}</m>, <m>\sin^2\dfrac{2\pi}{7}</m>, <m>\sin^2\dfrac{4\pi}{7}</m>.
+                    Deduce that
+                    <md>
+                        \sin\frac{2\pi}{7} + \sin\frac{4\pi}{7} - \sin\frac{\pi}{7} = \tfrac{1}{2}\sqrt{7}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-7">
+                <p>
+                    Show that <m>4\cos^2(\pi/7)</m> is a root of <m>x^3 - 5x^2 + 6x - 1 = 0</m>, and find the other roots.
+                    (<em>Math. Trip.</em> 1898.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-8">
+                <!-- page 98 (PDF 118) -->
+                <!-- The footnote mark * stands at the end of the printed heading; PreTeXt allows no footnote in a title, so the note hangs on the first words of the exercise. -->
+                <title>Factor-formulae for <m>\cos n\theta</m> and <m>(\sin n\theta)/(\sin\theta)</m></title>
+                <p>
+                    Show<!-- Original: footnote * on page 98, marked on the heading --><fn xml:id="ch3-fn-7">The results of <xref ref="ch3-ex-XXIV-8" text="custom">Exs. 8</xref><mdash/><xref ref="ch3-ex-XXIV-11" text="custom">11</xref> are of considerable importance in Higher Trigonometry.</fn> that <m>2\cos n\theta</m> is equal to
+                    <md>
+                        2^n\left(\cos^2\theta - \cos^2\frac{\pi}{2n}\right)\left(\cos^2\theta - \cos^2\frac{3\pi}{2n}\right)\dots\dots\left\{\cos^2\theta - \cos^2\frac{(n - 2)\pi}{2n}\right\}\cos\theta,
+                    </md>
+                    or to
+                    <md>
+                        2^n\left(\cos^2\theta - \cos^2\frac{\pi}{2n}\right)\left(\cos^2\theta - \cos^2\frac{3\pi}{2n}\right)\dots\dots\left\{\cos^2\theta - \cos^2\frac{(n - 1)\pi}{2n}\right\},
+                    </md>
+                    according as <m>n</m> is odd or even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-9">
+                <p>
+                    Show that
+                    <md>
+                        \sin\frac{\pi}{2n}\sin\frac{3\pi}{2n}\dots\sin\frac{r\pi}{2n} = 2^{-\frac{1}{2}(n-1)},
+                    </md>
+                    where <m>r</m> is equal to <m>n - 2</m> or to <m>n - 1</m> according as <m>n</m> is odd or even.
+                </p>
+                <p>
+                    [Put <m>\theta = 0</m> in <xref ref="ch3-ex-XXIV-8" text="custom">Ex. 8</xref>: consider the sign carefully, when taking the square root of each side.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-10">
+                <p>
+                    Show that <m>(\sin n\theta)/(\sin\theta)</m> is equal to
+                    <md>
+                        2^{n-1}\left(\cos^2\theta - \cos^2\frac{\pi}{n}\right)\left(\cos^2\theta - \cos^2\frac{2\pi}{n}\right)\dots\dots\left\{\cos^2\theta - \cos^2\frac{(n - 2)\pi}{2n}\right\}\cos\theta,
+                    </md>
+                    or to
+                    <md>
+                        2^{n-1}\left(\cos^2\theta - \cos^2\frac{\pi}{n}\right)\left(\cos^2\theta - \cos^2\frac{2\pi}{n}\right)\dots\dots\left\{\cos^2\theta - \cos^2\frac{(n - 1)\pi}{2n}\right\},
+                    </md>
+                    according as <m>n</m> is even or odd.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXIV-11">
+                <p>
+                    Show from <xref ref="ch3-ex-XXIV-10" text="custom">Ex. 10</xref>, and equation <xref ref="ch3-art-38-eq-2" text="custom">(2)</xref> of <xref ref="ch3-art-38" text="custom">§ 38</xref>, that if <m>n</m> is odd
+                    <md>
+                        <mrow>\amp 2^{n-1}\left(\cos^2\theta - \cos^2\frac{\pi}{n}\right)\left(\cos^2\theta - \cos^2\frac{2\pi}{n}\right)\dots\left\{\cos^2\theta - \cos^2\frac{(n - 1)\pi}{2n}\right\}</mrow>
+                        <mrow>\amp\qquad = n\cos^{n-1}\theta - \frac{n(n - 1)(n - 2)}{3\,!}\cos^{n-3}\theta\sin^2\theta + \dots,</mrow>
+                    </md>
+                    and deduce, by putting <m>\theta = 0</m>, that
+                    <md>
+                        \sin\frac{\pi}{n}\sin\frac{2\pi}{n}\dots\sin\frac{(n - 1)\pi}{2n} = 2^{-\frac{1}{2}(n-1)}\sqrt{n}.
+                    </md>
+                    <!-- The page shows a speck before the first "sin" of this display. -->
+                    Obtain the corresponding formula for the case in which <m>n</m> is even.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 40 -->
+    <section xml:id="ch3-art-40">
+        <title>Roots of complex numbers</title>
+
+        <p>
+            We have not, up to the present, attributed any meaning to symbols such as <m>\sqrt[n]{a}</m>, <m>a^{m/n}</m>, when <m>a</m> is a complex number, and <m>m</m> and <m>n</m> integers.
+            It is, however, natural to adopt the definitions which are given in elementary algebra for real values of <m>a</m>.
+            Thus we define <m>\sqrt[n]{a}</m> or <m>a^{1/n}</m>, where <m>n</m> is a positive integer, as any number <m>a</m><!-- As printed: "any number a" (the sense requires z); the letter has the hooked top of the italic a, confirmed at 300 dpi. --> which satisfies the equation <m>z^n = a</m>; and <m>a^{m/n}</m>, where <m>m</m> is an integer, as <m>(a^{1/n})^m</m>.
+            These definitions do not prejudge the question as to whether there are or are not more than one (or any) roots of the equation.
+        </p>
+    </section>
+
+    <!-- Original: § 41 -->
+    <section xml:id="ch3-art-41">
+        <title>Solution of the equation <m>z^n = a</m></title>
+
+        <p>
+            Let
+            <md>
+                a = \rho(\cos\phi + i\sin\phi),
+            </md>
+            where <m>\rho</m> is positive and <m>\phi</m> is an angle such that <m>-\pi \lt \phi \leqq \pi</m>.
+            <!-- page 99 (PDF 119) -->
+            Then if <m>z = r(\cos\theta + i\sin\theta)</m>, the equation takes the form
+            <md>
+                <mrow>\amp r^n(\cos n\theta + i\sin n\theta) = \rho(\cos\phi + i\sin\phi),</mrow>
+                <mrow xml:id="ch3-art-41-eq-1">\text{so that}\quad\amp r^n = \rho,\quad \cos n\theta = \cos\phi,\quad \sin n\theta = \sin\phi \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            The only possible value of <m>r</m> is <m>\sqrt[n]{\rho}</m>, the ordinary arithmetical <m>n</m>th-root of <m>\rho</m>; and in order that the last two equations should be satisfied it is necessary and sufficient that <m>n\theta = \phi + 2k\pi</m>, where <m>k</m> is an integer, or
+            <md>
+                \theta = (\phi + 2k\pi)/n.
+            </md>
+            If <m>k = pn + q</m>, where <m>p</m> and <m>q</m> are integers, and <m>0 \leqq q \lt n</m>, the value of <m>\theta</m> is <m>2p\pi + (\phi + 2q\pi)/n</m>, and in this the value of <m>p</m> is a matter of indifference.
+            Hence <em>the equation</em>
+            <md>
+                z^n = a = \rho(\cos\phi + i\sin\phi)
+            </md>
+            <em>has <m>n</m> roots and <m>n</m> only, given by <m>z = r(\cos\theta + i\sin\theta)</m>, where</em>
+            <md>
+                r = \sqrt[n]{\rho},\quad \theta = (\phi + 2q\pi)/n\quad (q = 0, 1, 2, \dots n - 1).
+            </md>
+            That these <m>n</m> roots are in reality all distinct is easily seen by plotting them on the Argand Diagram.
+            The figure (<xref ref="ch3-figure-34" text="custom">Fig. 34</xref>) shows the four fourth roots of
+            <md>
+                (1{\cdot}6)(\cos 55^\circ + i\sin 55^\circ).
+            </md>
+        </p>
+
+        <!-- Original: Fig. 34 (no caption printed), PDF 119, set at the right of the paragraph -->
+        <figure xml:id="ch3-figure-34">
+            <caption/>
+            <image source="ch3-figure-34" width="35%">
+                <description><p>Two concentric circles about the origin, the inner of radius r and the outer of radius rho, with the real axis through their centre. A line at the angle phi to the axis meets the outer circle at P. Four points P sub 1, P sub 2, P sub 3 and P sub 4 lie on the inner circle at right angles to one another, P sub 1 a little above the axis on the right, on two perpendicular lines through the centre.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            The particular root
+            <md>
+                \sqrt[n]{\rho}\,\{\cos(\phi/n) + \sin(\phi/n)\}
+            </md>
+            <!-- As printed: no i before the sine; confirmed at 400 dpi. -->
+            is called the <em>principal value</em> of <m>\sqrt[n]{a}</m>.
+        </p>
+
+        <p>
+            The case in which <m>a = 1</m>, <m>\rho = 1</m>, <m>\phi = 0</m> is of particular interest.
+            The <m>n</m> roots of the equation <m>z^n = 1</m> are
+            <md>
+                \cos(2q\pi/n) + i\sin(2q\pi/n),\quad (q = 0, 1, \dots n - 1).
+            </md>
+            These quantities are called the <m>n</m>th roots of unity; the principal value is unity itself.
+            If we write <m>\omega_n</m> for <m>\cos(2\pi/n) + i\sin(2\pi/n)</m> we see that the <m>n</m> roots of unity are
+            <md>
+                1,\quad \omega_n,\quad \omega_n^2,\ \dots\ \omega_n^{n-1}.
+            </md>
+        </p>
+
+        <!-- Original: Examples XXV. (small type) -->
+        <exercises xml:id="ch3-examples-XXV">
+            <title>Examples XXV</title>
+            <exercise xml:id="ch3-ex-XXV-1">
+                <p>
+                    The two square roots of 1 are <m>1</m>, <m>-1</m>; the three cube roots are <m>1</m>, <m>\frac{1}{2}(-1 + i\sqrt{3})</m>, <m>\frac{1}{2}(-1 - i\sqrt{3})</m>; the four fourth roots are <m>1</m>, <m>i</m>, <m>-1</m>, <m>-i</m>; and the five fifth roots are
+                    <md>
+                        <mrow>1,\quad \tfrac{1}{4}\{\sqrt{5} - 1 + i\sqrt{10 + 2\sqrt{5}}\},\quad \tfrac{1}{4}\{-\sqrt{5} - 1 + i\sqrt{10 - 2\sqrt{5}}\},</mrow>
+                        <mrow>\tfrac{1}{4}\{-\sqrt{5} - 1 - i\sqrt{10 - 2\sqrt{5}}\},\quad \tfrac{1}{4}\{\sqrt{5} - 1 - i\sqrt{10 + 2\sqrt{5}}\}.</mrow>
+                    </md>
+                    <!-- On the first line the bars over 10 + 2√5 and 10 − 2√5 are faint or missing in this copy; on the second line they are printed. Read as covering the whole, as on the second line. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-2">
+                <p>
+                    <!-- page 100 (PDF 120) -->
+                    Prove that
+                    <md>
+                        1 + \omega_n + \omega_n^2 + \dots + \omega_n^{n-1} = 0.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-3">
+                <p>
+                    Prove that <m>(x + y\omega_3 + z\omega_3^2)(x + y\omega_3^2 + z\omega_3) = x^2 + y^2 + z^2 - yz - zx - xy</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-4">
+                <p>
+                    The <m>n</m>th roots of <m>a</m> are <m>\sqrt[n]{a}</m>, <m>\omega_n\sqrt[n]{a}</m>, <m>\omega_n^2\sqrt[n]{a}</m>, ... <m>\omega_n^{n-1}\sqrt[n]{a}</m>, where <m>\sqrt[n]{a}</m> denotes the <em>principal</em> <m>n</m>th root.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-5">
+                <p>
+                    It follows from <xref ref="ch3-ex-XXIII-14" text="custom">Exs. XXIII. 14</xref> that the roots of
+                    <md>
+                        <mrow>z^2 = \alpha + i\beta</mrow>
+                        <mrow>\text{are}\quad \pm\surd[\tfrac{1}{2}\{\surd(\alpha^2 + \beta^2) + \alpha\}] \pm i\surd[\tfrac{1}{2}\{\surd(\alpha^2 + \beta^2) - \alpha\}],</mrow>
+                    </md>
+                    like or unlike signs being chosen according as <m>\beta</m> is positive or negative.
+                    Show that this result agrees with the result of <xref ref="ch3-art-41" text="custom">§ 41</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-6">
+                <p>
+                    Show that <m>(x^{2m} - a^{2m})/(x^2 - a^2)</m> is equal to
+                    <md>
+                        \left(x^2 - 2ax\cos\frac{\pi}{m} + a^2\right)\left(x^2 - 2ax\cos\frac{2\pi}{m} + a^2\right)\dots\left(x^2 - 2ax\cos\frac{(m - 1)\pi}{m} + a^2\right).
+                    </md>
+                </p>
+                <p>
+                    [The factors of <m>x^{2m} - a^{2m}</m> are
+                    <md>
+                        (x - a),\quad (x - a\omega_{2m}),\quad (x - a\omega^2_{2m}),\ \dots (x - a\omega_{2m}^{2m-1}).
+                    </md>
+                </p>
+                <p>
+                    The factor <m>x - a\omega_{2m}{}^m</m> is <m>x + a</m>.
+                    The factors <m>(x - a\omega_{2m}{}^s)</m>, <m>(x - a\omega_{2m}^{2m-s})</m> taken together give a factor <m>x^2 - 2ax\cos\dfrac{s\pi}{m} + a^2</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-7">
+                <p>
+                    Resolve <m>x^{2m+1} - a^{2m+1}</m>, <m>x^{2m} + a^{2m}</m>, and <m>x^{2m+1} + a^{2m+1}</m> into factors in a similar way.
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-8">
+                <p>
+                    Show that <m>x^{2n} - 2x^na^n\cos\theta + a^{2n}</m> is equal to
+                    <md>
+                        <mrow>\amp\left(x^2 - 2xa\cos\frac{\theta}{n} + a^2\right)\left(x^2 - 2xa\cos\frac{\theta + 2\pi}{n} + a^2\right)\dots</mrow>
+                        <mrow>\amp\qquad\dots\left(x^2 - 2xa\cos\frac{\theta + 2(n - 1)\pi}{n} + a^2\right).</mrow>
+                    </md>
+                </p>
+                <p>
+                    [Use the formula
+                    <md>
+                        x^{2n} - 2x^na^n\cos\theta + a^{2n} = \{x^n - a^n(\cos\theta + i\sin\theta)\}\{x^n - a^n(\cos\theta - i\sin\theta)\},
+                    </md>
+                    and split up each of the last two expressions into <m>n</m> factors.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch3-ex-XXV-9">
+                <p>
+                    The problem of finding the accurate value of <m>\omega_n</m> in a numerical form involving only square roots, as in the formula <m>\omega_3 = \frac{1}{2}(-1 + i\sqrt{3})</m>, is the algebraical equivalent of the geometrical problem of inscribing in a circle a regular polygon of <m>n</m> sides by Euclidean methods, i.e. by ruler and compasses.
+                    We saw in fact in <xref ref="ch1" text="custom">Chapters I.</xref> and <xref ref="ch2" text="custom">II.</xref> that irrationals involving square roots could always be so constructed, and are the only irrationals which can be so constructed.
+                </p>
+                <p>
+                    Euclid gives constructions for <m>n = 3</m>, 4, 5, 6, 8, 10, 12, and 15.
+                    It is evident that the construction is possible for any value of <m>n</m> which can be found from these by multiplication by any power of 2.
+                    There are other special values of <m>n</m> for which such constructions are possible, the most interesting being <m>n = 17</m>.
+                </p>
+                <p>
+                    <em>Approximate</em> constructions for regular polygons of any number of sides will be found in books of practical geometry.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 42 -->
+    <section xml:id="ch3-art-42">
+        <title>The general form of De Moivre's Theorem</title>
+
+        <p>
+            <!-- page 101 (PDF 121) -->
+            It follows from the results of the last section that, if <m>q</m> is a positive integer, one of the values of <m>(\cos\theta + i\sin\theta)^{1/q}</m> is
+            <md>
+                \cos(\theta/q) + i\sin(\theta/q).
+            </md>
+            Raising each of these expressions to the power <m>p</m> (where <m>p</m> is any integer positive or negative), we obtain the theorem that one of the values of <m>(\cos\theta + i\sin\theta)^{p/q}</m> is <m>\cos(p\theta/q) + i\sin(p\theta/q)</m>, or <em>if <m>\alpha</m> is any rational quantity, one of the values of <m>(\cos\theta + i\sin\theta)^\alpha</m> is</em>
+            <md>
+                \cos\alpha\theta + i\sin\alpha\theta.
+            </md>
+            This is a generalised form of De Moivre's theorem stated in <xref ref="ch3-art-36" text="custom">§ 36</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter III. (small type) -->
+    <exercises xml:id="ch3-misc-examples">
+        <title>Miscellaneous Examples on Chapter III</title>
+        <exercise xml:id="ch3-misc-1">
+            <p>
+                The condition that a triangle <m>(xyz)</m> should be equilateral is that
+                <md>
+                    x^2 + y^2 + z^2 - yz - zx - xy = 0.
+                </md>
+            </p>
+            <p>
+                [Let <m>XYZ</m> be the triangle.
+                The displacement <m>\overline{ZX}</m> is <m>\overline{YZ}</m> turned through an angle <m>\frac{2}{3}\pi</m> in the positive or negative direction: or, as <m>\operatorname{Cis}\frac{2}{3}\pi = \omega_3</m>, <m>\operatorname{Cis}(-\frac{2}{3}\pi) = 1/\omega_3 = \omega_3^2</m>, we have <m>x - z = (z - y)\omega_3</m> or <m>x - z = (z - y)\omega_3^2</m>.
+                Hence <m>x + y\omega_3 + z\omega_3^2 = 0</m> or <m>x + y\omega_3^2 + z\omega_3 = 0</m>.
+                The result follows from <xref ref="ch3-ex-XXV-3" text="custom">Ex. XXV. 3</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-2">
+            <p>
+                If <m>XYZ</m>, <m>X'Y'Z'</m> are two triangles, and
+                <md>
+                    \overline{YZ}\,.\,\overline{Y'Z'} = \overline{ZX}\,.\,\overline{Z'X'} = \overline{XY}\,.\,\overline{X'Y'},
+                </md>
+                then both triangles are equilateral.
+            </p>
+            <p>
+                [From the equations
+                <md>
+                    (y - z)(y' - z') = (z - x)(z' - x') = (x - y)(x' - y') = \kappa^2
+                </md>
+                say, we deduce <m>\Sigma 1/(y' - z') = 0</m>, or <m>\Sigma x'^2 - \Sigma y'z' = 0</m>.
+                Now apply the last example.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-3">
+            <p>
+                On the sides of a triangle <m>ABC</m> similar triangles <m>BCX</m>, <m>CAY</m>, <m>ABZ</m> are described.
+                Show that the centres of gravity of <m>ABC</m>, <m>XYZ</m> are coincident.
+            </p>
+            <p>
+                [We have <m>(x - c)/(b - c) = (y - a)/(c - a) = (z - b)/(a - b) = \lambda</m>, say.
+                Express <m>\frac{1}{3}(x + y + z)</m> in terms of <m>a</m>, <m>b</m>, <m>c</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-4">
+            <p>
+                If <m>X</m>, <m>Y</m>, <m>Z</m> are points on the sides of the triangle <m>ABC</m>, such that
+                <md>
+                    BX/XC = CY/YA = AZ/ZB = r,
+                </md>
+                and if <m>ABC</m>, <m>XYZ</m> are similar, then either <m>r = 1</m> or both triangles are equilateral.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-5">
+            <p>
+                Deduce Ptolemy's Theorem concerning cyclic quadrilaterals from the fact that the cross ratios of four concyclic points are real.
+            </p>
+            <p>
+                [Start from the identity
+                <md>
+                    (x_2 - x_3)(x_1 - x_4) + (x_3 - x_1)(x_2 - x_4) + (x_1 - x_2)(x_3 - x_4) = 0.]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-6">
+            <p>
+                <!-- page 102 (PDF 122) -->
+                If <m>z^2 + z'^2 = 1</m>, the points <m>z</m>, <m>z'</m> are ends of conjugate diameters of an ellipse whose foci are the points <m>1</m>, <m>-1</m>.
+                [If <m>CP</m>, <m>CD</m> are conjugate semi-diameters of an ellipse and <m>S</m>, <m>H</m> its foci, then <m>CD</m> is parallel to the exterior bisector of the angle <m>SPH</m>, and <m>SP\,.\,HP = CD^2</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-7">
+            <p>
+                Prove that <m>|a + b|^2 + |a - b|^2 = 2\{|a|^2 + |b|^2\}</m>.
+                [This is the analytical equivalent of the geometrical theorem that, if <m>M</m> is the middle point of <m>PQ</m>, <m>OP^2 + OQ^2 = 2OM^2 + 2MP^2</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-8">
+            <p>
+                Deduce from <xref ref="ch3-misc-7" text="custom">Ex. 7</xref> that
+                <md>
+                    |a + \surd(a^2 - b^2)| + |a - \surd(a^2 - b^2)| = |a + b| + |a - b|.
+                </md>
+            </p>
+            <p>
+                [If <m>a + \surd(a^2 - b^2) = z_1</m>, <m>a - \surd(a^2 - b^2) = z_2</m>, we have
+                <md>
+                    <mrow>|z_1|^2 + |z_2|^2 = \tfrac{1}{2}|z_1 + z_2|^2 + \tfrac{1}{2}|z_1 - z_2|^2 = 2|a|^2 + 2|a^2 - b^2|,</mrow>
+                    <mrow>\text{and so}\quad (|z_1| + |z_2|)^2 = 2\{|a|^2 + |a^2 - b^2| + |b|^2\} = |a + b|^2 + |a - b|^2 + 2|a^2 - b^2|.</mrow>
+                </md>
+            </p>
+            <p>
+                Another way of stating the result is: if <m>z_1</m> and <m>z_2</m> are the roots of <m>az^2 + 2\beta z + \gamma = 0</m>, then
+                <md>
+                    |z_1| + |z_2| = (1/|a|)\{(|-\beta + \surd a\gamma|) + (|-\beta - \surd a\gamma|)\}.]
+                </md>
+                <!-- a / alpha: the first coefficient, here and in 1/|a| and the surds, has the hooked top of an italic a (checked at 600 dpi), although it stands with beta and gamma. Written a; see the notes. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-9">
+            <p>
+                If <m>x^4 + 4a_1x^3 + 6a_2x^2 + 4a_3x + a_4 = 0</m> is an equation with real coefficients and has two real and two complex roots, concyclic in the Argand diagram, then
+                <md>
+                    a_3^2 + a_1^2a_4 + a_2^3 - a_2a_4 - 2a_1a_2a_3 = 0.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-10">
+            <p>
+                The four roots of <m>a_0x^4 + 4a_1x^3 + 6a_2x^2 + 4a_3x + a_4 = 0</m> will be harmonically related if
+                <md>
+                    a_0a_3^2 + a_1^2a_4 + a_2^3 - a_0a_2a_4 - 2a_1a_2a_3 = 0.
+                </md>
+            </p>
+            <p>
+                [Express <m>Z_{23,14}Z_{31,24}Z_{12,34}</m>, where <m>Z_{23,14} = (z_1 - z_2)(z_3 - z_4) + (z_1 - z_3)(z_2 - z_4)</m> and <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>z_4</m> are the roots of the equation, in terms of the coefficients.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-11">
+            <title>Imaginary points and straight lines</title>
+            <p>
+                Let <m>ax + by + c = 0</m> be an equation with complex coefficients (which of course may be real in special cases).
+            </p>
+            <p>
+                If we give <m>x</m> any particular real or complex value, we can find the corresponding value of <m>y</m>.
+                The aggregate of pairs of real or complex values of <m>x</m> and <m>y</m> which satisfy the equation is called an <em>imaginary straight line</em>; the pairs of values are called <em>imaginary points</em>, and are said <em>to lie on the line</em>.
+                The values of <m>x</m> and <m>y</m> are called the <em>coordinates</em> of the point <m>(x, y)</m>.
+                When <m>x</m> and <m>y</m> are real, the point is called a <em>real point</em>: when <m>a</m>, <m>b</m>, <m>c</m> are all real (or can be made all real by division by a factor), the line is called a <em>real line</em>.
+                The points <m>x = \alpha + i\beta</m>, <m>y = \gamma + i\delta</m> and <m>x = \alpha - i\beta</m>, <m>y = \gamma - i\delta</m> are said to be <em>conjugate</em>; and so are the lines
+                <md>
+                    (A + iA')x + (B + iB')y + C + iC' = 0,\quad (A - iA')x + (B - iB')y + C - iC' = 0.
+                </md>
+            </p>
+            <p>
+                Verify the following assertions:<mdash/>every real line contains infinitely many pairs of conjugate imaginary points; every imaginary line contains one and only one real point; an imaginary line cannot contain a pair of conjugate imaginary points:<mdash/>and find the conditions (<m>a</m>) that the line joining two given imaginary points should be real, and (<m>b</m>) that the point of intersection of two imaginary lines should be real.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-12">
+            <p>
+                <!-- page 103 (PDF 123) -->
+                Sum the series
+                <md>
+                    \cos a + \cos(a + b) + \cos(a + 2b) + \dots,\quad \sin a + \sin(a + b) + \sin(a + 2b) + \dots
+                </md>
+                to <m>n</m> terms.
+            </p>
+            <p>
+                [Sum the geometrical series
+                <md>
+                    (\cos a + i\sin a)\{1 + (\cos b + i\sin b) + (\cos b + i\sin b)^2 + \dots\}
+                </md>
+                to <m>n</m> terms, and equate real and imaginary parts.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-13">
+            <p>
+                Also sum
+                <md>
+                    1 + \binom{n}{1}\cos a + \binom{n}{2}\cos 2a + \dots,\quad 1 + \binom{n}{1}\sin a + \binom{n}{2}\sin 2a + \dots
+                </md>
+                to <m>n + 1</m> terms.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-14">
+            <p>
+                Sum the series <m>\cos\alpha + x\cos(\alpha + \beta) + \dots + x^{n-1}\cos\{a + (n - 1)\beta\}</m>.
+                <!-- a / alpha: the first two letters are the rounder, bolder alpha of this type, the last has the hooked top of an italic a (checked at 600 dpi). Transcribed as each glyph looks; see the notes. -->
+                (<em>Math. Trip.</em> 1905.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-15">
+            <p>
+                Find the modulus and the amplitude of
+                <md>
+                    1 + \cos\theta + i\sin\theta,\quad 1 + \cos\theta - i\sin\theta,\quad 1 - \cos\theta + i\sin\theta,\quad 1 - \cos\theta - i\sin\theta.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-16">
+            <p>
+                Find the square roots of the numbers in the preceding example.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-17">
+            <p>
+                Prove that
+                <md>
+                    \left(\frac{1 + \sin\theta + i\cos\theta}{1 + \sin\theta - i\cos\theta}\right)^n = \cos(\tfrac{1}{2}n\pi - n\theta) + i\sin(\tfrac{1}{2}n\pi - n\theta).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-18">
+            <p>
+                Prove the identities
+                <md>
+                    <mrow>(x + y + z)(x + \omega_3y + \omega_3^2z)(x + \omega_3^2y + \omega_3z) = x^3 + y^3 + z^3 - 3xyz,</mrow>
+                    <mrow>(x + y + z)(x + \omega_5y + \omega_5^4z)(x + \omega_5^2y + \omega_5^3z)(x + \omega_5^3y + \omega_5^2z)(x + \omega_5^4y + \omega_5z)</mrow>
+                    <mrow>= x^5 + y^5 + z^5 - 5x^3yz + 5xy^2z^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-19">
+            <p>
+                Solve the equations
+                <md>
+                    x^3 - 3ax + (a^3 + 1) = 0\quad\text{and}\quad x^5 - 5ax^3 + 5a^2x + (a^5 + 1) = 0.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-20">
+            <p>
+                If <m>f(x) = a_0 + a_1x + \dots + a_kx^k</m>, then
+                <md>
+                    \{f(x) + f(\omega x) + \dots + f(\omega^{n-1}x)\}/n = a_0 + a_nx^n + a_{2n}x^{2n} + \dots + a_{\lambda n}x^{\lambda n},
+                </md>
+                <m>\omega</m> being any root of <m>x^n = 1</m> (except <m>x = 1</m>), and <m>\lambda n</m> the greatest multiple of <m>n</m> contained in <m>\lambda</m>.
+                Find a similar formula for <m>a_\mu + a_{\mu+n}x^n + a_{\mu+2n}x^{2n} + \dots</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-21">
+            <p>
+                If
+                <md>
+                    (1 + x)^n = p_0 + p_1x + p_2x^2 + \dots
+                </md>
+                (<m>n</m> being a positive integer), prove that
+                <md>
+                    p_0 - p_2 + p_4 - \dots = 2^{\frac{1}{2}n}\cos\tfrac{1}{4}n\pi,\quad p_1 - p_3 + p_5 - \dots = 2^{\frac{1}{2}n}\sin\tfrac{1}{4}n\pi.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-22">
+            <p>
+                Sum the series
+                <md>
+                    \frac{x}{2\,!\,\overline{n - 2}\,!} + \frac{x^2}{5\,!\,\overline{n - 5}\,!} + \frac{x^3}{8\,!\,\overline{n - 8}\,!} + \dots + \frac{x^{n/3}}{\overline{n - 1}\,!},
+                </md>
+                <!-- The old factorial of n − 2 and the like is printed with a bar over the whole: n−2 ! -->
+                <m>n</m> being a multiple of 3.
+                (<em>Math. Trip.</em> 1899.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-23">
+            <p>
+                Show how to deduce the formulae given in <xref ref="ch3-art-38" text="custom">§ 38</xref> from the addition theorems for <m>\cos x</m> and <m>\sin x</m>, using no complex quantities.
+                [See Hobson's <pubtitle>Trigonometry</pubtitle>, Ch. VII.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-24">
+            <p>
+                <!-- page 104 (PDF 124) -->
+                Prove that, when <m>m</m> is odd, <m>3\Sigma\operatorname{cosec}^2(r\pi/m) = m^2 - 1</m>, the summation extending to <m>r = 1, 2, \dots, m - 1</m>.
+            </p>
+            <p>
+                The corresponding sum, extended only to values of <m>r</m> less than <m>m</m> and prime to it, is denoted by <m>S</m>.
+                Show that, if <m>m</m> is the product of unequal odd primes <m>a</m>, <m>b</m>, <m>c</m>, ... <m>k</m>, then <m>3S = (a^2 - 1)(b^2 - 1)(c^2 - 1)\dots(k^2 - 1)</m>.
+                (<em>Math. Trip.</em> 1902.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-25">
+            <p>
+                Prove that, if <m>m</m> is odd,
+                <md>
+                    \sum_{r=0}^{m-1}\tan^4\{(2r + 1)\pi/m\} = \tfrac{1}{3}m(m - 1)(m^2 + m - 3).
+                </md>
+                (<em>Math. Trip.</em> 1903.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-26">
+            <p>
+                If <m>a_r = a + b\cos\{\theta + (2r\pi/n)\}</m>, for <m>r = 1, 2, \dots, n</m>, show that
+                <md>
+                    3n(n - 2)\Sigma a_1\Sigma a_1a_2 = 3n^2\Sigma a_1a_2a_3 + (n - 1)(n - 2)(\Sigma a_1)^3,
+                </md>
+                if <m>n \gt 3</m>, and find the corresponding equation when <m>n = 3</m>.
+                (<em>Math. Trip.</em> 1906.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-27">
+            <p>
+                The roots of
+                <md>
+                    <mrow>1 - nx - \frac{n(n - 1)}{2\,!}x^2 + \frac{n(n - 1)(n - 2)}{3\,!}x^3 + \dots + (-1)^{\frac{1}{2}n(n+1)}x^n = 0</mrow>
+                    <mrow>\text{are}\quad \tan\frac{\pi}{4n},\quad \tan\frac{5\pi}{4n},\ \dots,\ \tan\frac{(4n - 3)\pi}{4n}.</mrow>
+                </md>
+            </p>
+            <p>
+                [The equation is <m>(1 - xi)^n + i(1 + xi)^n = 0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-28">
+            <p>
+                If <m>a = \pi/4n</m>, show (cf. <xref ref="ch3-misc-27" text="custom">Ex. 27</xref>) that
+                <md>
+                    \cot a,\quad -\cot 3a,\quad \cot 5a,\ \dots,\ (-)^{n-1}\cot(2n - 1)a
+                </md>
+                are the roots of
+                <md>
+                    x^n - nx^{n-1} - \frac{n(n - 1)}{2\,!}x^{n-2} + \frac{n(n - 1)(n - 2)}{3\,!}x^{n-3} - \dots = 0.
+                </md>
+            </p>
+            <p>
+                Deduce that
+                <md>
+                    \cot a\operatorname{cosec}^2 a - \cot 3a\operatorname{cosec}^2 3a + \dots \text{ to } n \text{ terms}
+                </md>
+                is equal to <m>2n^3</m>.
+                (<em>Math. Trip.</em> 1901.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-29">
+            <p>
+                There are in general two points unaltered by the transformation <m>z = (aZ + b)/(cZ + d)</m>.
+                If these points are <m>\alpha</m>, <m>\beta</m>, the transformation can be put in the form <m>(z - \alpha)/(z - \beta) = k(Z - \alpha)/(Z - \beta)</m>.
+            </p>
+            <p>
+                In particular, reduce the transformation <m>z = (1 + Z)/(1 - Z)</m> to this form.
+                Divide the <m>Z</m>-plane into 8 regions by means of the axes and the unit circle.
+                Find the region in the <m>z</m>-plane which corresponds to each of these regions.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-30">
+            <p>
+                If <m>z = Z^2 - 1</m>, then as <m>z</m> describes the circle <m>|z| = \kappa</m>, the two corresponding positions of <m>Z</m> each describe the Cassinian oval <m>\rho_1\rho_2 = \kappa</m>, where <m>\rho_1</m>, <m>\rho_2</m> are the distances from the points <m>\pm 1</m>.
+                Trace the ovals for different values of <m>\kappa</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-31">
+            <p>
+                If <m>t</m> is a complex number such that <m>|t| = 1</m>, then as <m>t</m> varies, the point <m>x = (at + b)/(t - c)</m> describes a circle, unless <m>|c| = 1</m>, when it describes a straight line.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-32">
+            <p>
+                <!-- page 105 (PDF 125) -->
+                If <m>t</m> varies as in the last example, the point <m>x = \frac{1}{2}\{at + (b/t)\}</m> in general describes an ellipse whose foci are given by <m>x^2 = ab</m>, and whose axes are <m>|a| + |b|</m> and <m>|a| - |b|</m>.
+                But if <m>|a| = |b|</m>, <m>x</m> describes the finite straight line joining the points <m>\pm\surd(ab)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-33">
+            <p>
+                If <m>z = 2Z + Z^2</m>, the circle <m>|Z| = 1</m> corresponds to a cardioid in the plane of <m>z</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-34">
+            <p>
+                Discuss the transformation <m>z = \frac{1}{2}\{Z + (1/Z)\}</m>, showing in particular that to the circles <m>X^2 + Y^2 = a^2</m> correspond the confocal ellipses
+                <md>
+                    \frac{x^2}{\left\{\dfrac{1}{2}\left(a + \dfrac{1}{a}\right)\right\}^2} + \frac{y^2}{\left\{\dfrac{1}{2}\left(a - \dfrac{1}{a}\right)\right\}^2} = 1.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-35">
+            <p>
+                If <m>(z + 1)^2 = 4/Z</m>, the unit circle in the <m>z</m>-plane corresponds to the parabola <m>R\cos^2\frac{1}{2}\Theta = 1</m> in the <m>Z</m>-plane, and the inside of the circle to the outside of the parabola.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-36">
+            <p>
+                Show that, by means of the transformation <m>z = \{(Z - ic)/(Z + ic)\}^2</m>, the upper half of the <m>z</m>-plane may be made to correspond to the interior of a certain semicircle in the <m>Z</m>-plane.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-37">
+            <p>
+                Consider the relation <m>az^2 + 2hzZ + bZ^2 + 2gz + 2fZ + c = 0</m>.
+            </p>
+            <p>
+                Show that there are two values of <m>Z</m> for which the corresponding values of <m>z</m> are equal, and <em>vice versa</em>.
+                We call these the <em>branch points</em> in the <m>Z</m><!-- The page shows a speck over this Z. --> and <m>z</m>-planes respectively.
+                Show that, if <m>z</m> describes an ellipse whose foci are the branch points, so does <m>Z</m>.
+            </p>
+            <p>
+                [We can, without loss of generality, take the given relation in the form
+                <md>
+                    z^2 + 2zZ\cos\omega + Z^2 = 1
+                </md>
+                <mdash/>the reader should satisfy himself that this is the case.
+                The branch points in either plane are <m>\pm\operatorname{cosec}\omega</m>.
+                An ellipse of the form specified is given by
+                <md>
+                    |z + \operatorname{cosec}\omega| + |z - \operatorname{cosec}\omega| = \text{const.}
+                </md>
+            </p>
+            <p>
+                This is equivalent (<xref ref="ch3-misc-8" text="custom">Ex. 8</xref>) to
+                <md>
+                    |z + \surd(z^2 - \operatorname{cosec}^2\omega)| + |z - \surd(z^2 - \operatorname{cosec}^2\omega)| = \text{const.}
+                </md>
+            </p>
+            <p>
+                Express this in terms of <m>Z</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-38">
+            <p>
+                If <m>z = aZ^m + bZ^n</m>, where <m>m</m>, <m>n</m> are positive integers and <m>a</m>, <m>b</m> real, show that as <m>Z</m> describes the unit circle, <m>z</m> describes a hypo- or epi-cycloid.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-39">
+            <p>
+                Prove that
+                <md>
+                    \frac{\sin(2n + 1)\theta}{(2n + 1)\sin\theta} = \prod_{r=1}^{n}\left(1 - \frac{\sin^2\theta}{\sin^2\{r\pi/(2n + 1)\}}\right).
+                </md>
+                (<em>Math. Trip.</em> 1907.)
+                <!-- The attribution is printed at the right of the display, on the same line. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-40">
+            <p>
+                By putting <m>\theta = \frac{1}{2}\pi</m> in the last example, prove that
+                <md>
+                    \cot\frac{\pi}{2n + 1}\cot\frac{2\pi}{2n + 1}\dots\cot\frac{n\pi}{2n + 1} = \frac{1}{\surd(2n + 1)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-41">
+            <p>
+                <!-- page 106 (PDF 126) -->
+                Prove that
+                <md>
+                    \sin n\theta = 2^{n-1}\sin\theta\sin\left(\theta + \frac{\pi}{n}\right)\dots\sin\left\{\theta + \frac{(n - 1)\pi}{n}\right\}.
+                </md>
+            </p>
+            <p>
+                [Put <m>x = a = 1</m> in <xref ref="ch3-ex-XXV-8" text="custom">Ex. XXV. 8</xref>, and change <m>\theta</m> into <m>2\theta</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-42">
+            <p>
+                Prove that
+                <md>
+                    \cos\frac{\pi}{15}\cos\frac{2\pi}{15}\dots\cos\frac{7\pi}{15} = \frac{1}{128}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-43">
+            <p>
+                Prove that
+                <md>
+                    \tan\frac{\pi}{2n}\tan\frac{2\pi}{2n}\dots\tan\frac{(n - 1)\pi}{2n} = 1.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-44">
+            <p>
+                Prove that
+                <md>
+                    \frac{(1 + x)^n - (1 - x)^n}{2x} = A\left(x^2 + \tan^2\frac{\pi}{n}\right)\left(x^2 + \tan^2\frac{2\pi}{n}\right)\dots\left(x^2 + \tan^2\frac{r\pi}{n}\right),
+                </md>
+                where <m>A = 1</m>, <m>r = \frac{1}{2}(n - 1)</m> if <m>n</m> is odd, and <m>A = n</m>, <m>r = \frac{1}{2}n - 1</m> if <m>n</m> is even.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-45">
+            <p>
+                If <m>1\Big/\prod\limits_{r=1}^{n}\left(x + \tan^2\dfrac{r\pi}{2n + 1}\right)</m> is expressed in the form
+                <md>
+                    \sum_{r=1}^{n} A_r\Big/\left(x + \tan^2\frac{r\pi}{2n + 1}\right),
+                </md>
+                <m>n</m> being a positive integer, show that
+                <md>
+                    A_r = \frac{(-1)^{r-1}2}{2n + 1}\sin^2\frac{r\pi}{2n + 1}\cos^{2n-3}\frac{r\pi}{2n + 1}.
+                </md>
+                (<em>Math. Trip.</em> 1905.)
+            </p>
+            <p>
+                [Apply the ordinary rule for partial fractions: it will be found that
+                <md>
+                    A_r = (-1)^{r-1}2\sin^2\frac{r\pi}{2n + 1}\cos^{2n-3}\frac{r\pi}{2n + 1}\prod_{k=1}^{n}\cot^2\frac{k\pi}{2n + 1},
+                </md>
+                and <xref ref="ch3-misc-40" text="custom">Ex. 40</xref> can be used to obtain the given result.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-46">
+            <p>
+                Show that
+                <md>
+                    \sum_{r=0}^{n-1}\sin\frac{(2r + 1)\pi}{2n}\operatorname{cosec}\left\{\frac{(2r + 1)\pi}{2n} - \alpha\right\} = n\cos(n - 1)\alpha\sec n\alpha.
+                </md>
+                (<em>Math. Trip.</em> 1907.)
+            </p>
+            <p>
+                [The right-hand side is
+                <md>
+                    n\frac{x^{n-1} + x^{-(n-1)}}{x^n + x^{-n}} = n\frac{x^{2n-1} + x}{x^{2n} + 1},
+                </md>
+                where <m>x = \cos\alpha + i\sin\alpha = \operatorname{Cis}\alpha</m>.
+                The roots of <m>x^{2n} + 1 = 0</m> are
+                <md>
+                    \operatorname{Cis}\frac{(2r + 1)\pi}{2n}\quad (r = 0, 1, \dots, 2n - 1).
+                </md>
+            </p>
+            <p>
+                Split up the right-hand side into partial fractions of the form
+                <md>
+                    A_r\Big/\left\{x - \operatorname{Cis}\frac{(2r + 1)\pi}{2n}\right\}.
+                </md>
+            </p>
+            <p>
+                It will be found that <m>A_r = -i\sin\dfrac{(2r + 1)\pi}{2n}\operatorname{Cis}\dfrac{(2r + 1)\pi}{2n}</m>.
+                To get the result in the form given we must associate the terms in pairs <m>(r, n + r)</m> where <m>r = 0, 1, \dots, n - 1</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-47">
+            <p>
+                <!-- page 107 (PDF 127) -->
+                Show that, if <m>m</m> and <m>n</m> are positive integers, and <m>m \leqq n</m>, then <m>x^{m-1}/(1 + x^n) = (1/n)\Sigma\omega^{m-n}/(x - \omega)</m>, where <m>\omega</m> is a root of <m>x^n + 1 = 0</m>: and hence show that, if <m>n</m> is even,
+                <md>
+                    \frac{1}{1 + x^n} = \frac{2}{n}\sum_{0}^{\frac{1}{2}n-1}\left\{1 - x\cos\frac{(2r + 1)\pi}{n}\right\}\Big/\left\{1 - 2x\cos\frac{(2r + 1)\pi}{n} + x^2\right\},
+                </md>
+                and find the corresponding formula when <m>n</m> is odd.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-48">
+            <p>
+                Express <m>x^{m-1}/(1 - x^n)</m>, where <m>m</m> and <m>n</m> are positive integers, and <m>m \leqq n</m>, in partial fractions, and obtain the formulae for <m>1/(1 - x^n)</m> corresponding to those of <xref ref="ch3-misc-47" text="custom">Ex. 47</xref>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-49">
+            <p>
+                Show that
+                <md>
+                    \frac{x^n - a^n\cos n\theta}{x^{2n} - 2x^na^n\cos n\theta + a^{2n}} = \frac{1}{nx^{n-1}}\sum_{r=0}^{n-1}\frac{x - a\cos\left(\theta + \dfrac{2r\pi}{n}\right)}{x^2 - 2xa\cos\left(\theta + \dfrac{2r\pi}{n}\right) + a^2}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-50">
+            <p>
+                If <m>\rho_1</m>, <m>\rho_2</m>, ... <m>\rho_n</m> are the distances of a point <m>P</m>, in the plane of a regular polygon, from the vertices, prove that
+                <md>
+                    \sum_{1}^{n}\frac{1}{\rho_\nu^2} = \frac{n}{r^2 - a^2}\,\frac{r^{2n} - a^{2n}}{r^{2n} - 2r^na^n\cos n\theta + a^{2n}},
+                </md>
+                where <m>O</m> is the centre and <m>a</m> the radius of the circumcircle of the polygon, <m>r</m> the length <m>OP</m>, and <m>\theta</m> the angle between <m>OP</m> and the radius from <m>O</m> to any vertex of the polygon.
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-51">
+            <p>
+                If <m>A_1A_2\dots A_n</m>, <m>B_1B_2\dots B_m</m> are concentric regular polygons, <m>m</m> and <m>n</m> being prime to one another, prove that
+                <md>
+                    \sum_{r=1}^{n}\sum_{s=1}^{m}\frac{1}{(A_rB_s)^2} = \frac{mn}{b^2 - a^2}\,\frac{b^{2mn} - a^{2mn}}{b^{2mn} - 2b^{mn}a^{mn}\cos^{mn}\theta + a^{2mn}},
+                </md>
+                <!-- As printed: "cos^{mn} θ" (the pattern of Ex. 50 gives cos mnθ); confirmed at 300 dpi. -->
+                where <m>a</m> and <m>b</m> are the radii of the circumcircles of the polygons, and <m>\theta</m> the angle between any two radii drawn one to a vertex of each polygon.
+                (<em>Math. Trip.</em> 1903.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch3-misc-52">
+            <p>
+                If <m>p</m> and <m>q</m> are integers, and <m>q</m> prime to <m>p</m>, and <m>k</m> is an odd positive integer less than <m>2p</m>, and <m>\theta = q\pi/p</m>, show that
+                <md>
+                    \sum_{n=0}^{p-1}\frac{\cos k(\alpha + n\theta)}{\sin(\alpha + n\theta)} = p\cot p\alpha,\quad \sum_{n=0}^{p-1}\frac{\sin k(\alpha + n\theta)}{\sin(\alpha + n\theta)} = p.
+                </md>
+            </p>
+            <p>
+                [We have
+                <md>
+                    <mrow>\amp\frac{px^{\lambda-1}}{x^p - 1} - \frac{1}{x - 1} = \sum_{1}^{p-1}\frac{t^{n\lambda}}{x - t^n},</mrow>
+                    <mrow>\text{where}\quad\amp t = \cos 2\theta + i\sin 2\theta,\quad 1 \leqq \lambda \leqq p.</mrow>
+                </md>
+                In this equation write <m>\frac{1}{2}(k + 1)</m> for <m>\lambda</m> and <m>\cos 2\alpha - i\sin 2\alpha</m> for <m>x</m>.]
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

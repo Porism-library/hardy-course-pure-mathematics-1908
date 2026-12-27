@@ -1,0 +1,40 @@
+entry: ch8
+decisions:
+  - pdf_page: 319
+    where: "Ex. LXIX. 4 and 7, denominator 'αn^l + βn^{l−1} + ... + λ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The coefficient is small (fraction size) and its shape does not decide. The bracket of Ex. 7 prints 'lim n^{l−k} v_n = A/α' with the bold, round α, so the words name this coefficient α, and Ex. 4 has the same denominator. Glyph and words agree on α, which the file already has."
+  - pdf_page: 333
+    where: "Ex. LXXV. 2, numerator 'αx^r + βx^{r−1} + ... + λ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The text under the display reads 'where α and A are positive', with the bold α, so the numerator's coefficient is α. The shape at fraction size does not decide against that. α is kept, and a comment now records the reason (page 333 also has the fix below)."
+  - pdf_page: 333
+    where: "Ex. LXXV. 4 and 5, 'cos(ax + β)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "At 300 dpi the coefficient is the hooked italic a, not the bolder α of 'where α and A' on the same page, and no words name it. Following the entry's practice in Ex. LXXV. 3, it is now set as a, with a comment."
+  - pdf_page: 355
+    where: "Misc. Ex. 5, denominator '(an² + 2βn + γ)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "The denominator's first coefficient is the same hooked italic a as the numerator's an². The case matches Misc. Ex. 32 (ax⁴ + 2βx² + γ), which the entry sets as a with a comment, so it is now set as a with a comment."
+  - pdf_page: 356
+    where: "Misc. Ex. 6, second display, second series"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints 1 − ⅓(1+⅕) + ⅕(1+⅓+⅕) − ...; with u_n = 1/n the first bracket should be (1+⅓). The transcription had silently corrected it. It is now kept as printed, with a comment marking the misprint."
+summary: "Both findings were checked on the page. The misprint (1+⅕) in Misc. Ex. 6 is now kept as printed, with a comment. Where the coefficient beside β is the plain hooked a and no words name it (Ex. LXXV. 4–5, Misc. Ex. 5), it is now set as a with comments. α is kept where the text names it with the bold α (Ex. LXIX. 4, 7; Ex. LXXV. 2)."

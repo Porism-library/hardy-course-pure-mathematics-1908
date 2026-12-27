@@ -1,0 +1,19 @@
+entry: ch7
+decisions:
+  - pdf_page: 301
+    where: "§ 144, small-type paragraph after property (5): '(α) the definition by means of the integral function (β) the direct definition'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "Settled on the full-size photograph (zooms p301-label-a-medium, p301-alpha-label-close). The label is a thin italic a with a hook at the top, the same shape as the a in 'F(a) = −{F(a) − F(b)}' on the same page (p301-italic-a-Fa). It is not the bolder, rounder α with no hook that the book prints in Examples LXV, Ex. 6, '−π < α < π', on PDF 299 (p299-alpha-ex6-full). The (β) beside it is plainly β (p301-label-beta2). So the page prints (a). Because it is paired with (β), it is probably a printer's slip for (α), but it is kept as printed with a sic comment. The decision rests on the shape seen in the photograph. The context only explains why it is a misprint."
+  - pdf_page: 309
+    pdf_pages: [309, 310]
+    where: "Misc. Ex. 8, display (ii) (PDF 309) and 'To prove (ii)' in the bracketed proof (PDF 310)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Display (ii) now has xml:id ch7-misc-8-eq-ii, and the xref '(ii)' points to it instead of to the whole exercise."
+summary: "Two findings, both fixed. The cross-reference in Misc. Ex. 8 now points to display (ii). The full-size photograph of PDF 301 shows the § 144 label as an italic (a), not (α). It is kept as printed, with a sic comment marking it as a probable misprint for α."

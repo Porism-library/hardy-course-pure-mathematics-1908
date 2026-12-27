@@ -1,8 +1,1720 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Limits of functions of a continuous variable. Continuous and discontinuous functions -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 159 (PDF 179) -->
+    <!-- The heading prints "CHAPTER V." and, in capitals on two lines, "LIMITS OF FUNCTIONS OF A CONTINUOUS VARIABLE." / "CONTINUOUS AND DISCONTINUOUS FUNCTIONS." -->
     <title>Limits of functions of a continuous variable. Continuous and discontinuous functions</title>
-    <p>
-        Not yet transcribed (printed pages 159-184).
-    </p>
+
+    <!-- Original: § 77 -->
+    <section xml:id="ch5-art-77">
+        <title>Limits as <m>x</m> tends to <m>\infty</m></title>
+
+        <p>
+            We shall now return to functions of a continuous real variable.
+            We shall denote the typical such function by <m>\phi(x)</m>.
+            We suppose <m>x</m> to assume successively all values corresponding to points on our fundamental straight line <m>L</m>, starting from some definite point on the line and progressing always to the right.
+            This variation of <m>x</m>, like the corresponding variation of <m>n</m> (<xref ref="ch4" text="custom">Chap. IV</xref>, § 48<!-- XREF: ch4, § 48 -->), is often conveniently thought of as taking place in time.
+            In these circumstances we say that <em><m>x</m> tends to <m>\infty</m></em>, and write <m>x \to \infty</m>.
+            The only difference between the <sq>tending of <m>n</m> to <m>\infty</m></sq> discussed in the last chapter, and this <sq>tending of <m>x</m> to <m>\infty</m>,</sq> is that <m>x</m> varies through all values as it tends to <m>\infty</m>, i.e. that the point <m>P</m> which corresponds to <m>x</m> coincides in turn with every point of <m>L</m> to the right of its initial position, whereas <m>n</m> tends to <m>\infty</m> by a series of jumps.
+            We can express this distinction by saying that <m>x</m> tends <em>continuously</em> to <m>\infty</m>.
+        </p>
+
+        <p>
+            As we explained at the beginning of the last chapter, there is a very close correspondence between functions of <m>x</m> and functions of <m>n</m>.
+            Every function of <m>n</m> may be regarded as a selection from the values of a function of <m>x</m>.
+            In the last chapter we discussed the peculiarities which may characterise the behaviour of a function <m>\phi(n)</m> as <m>n</m> tends to <m>\infty</m>.
+            Now we are concerned with the same problem for a function <m>\phi(x)</m>: and the definitions and theorems to which we are led are practically repetitions of those of the last chapter.
+            Thus corresponding to Def. 1<!-- XREF: ch4, § 51, Definition I --> of § 51<!-- XREF: ch4, § 51 --> we have:
+        </p>
+
+        <!-- Original: Definition 1 (headed "Definition 1." in small capitals, statement in italics), page 159 -->
+        <definition xml:id="ch5-def-1">
+            <statement>
+                <p>
+                    The function <m>\phi(x)</m> is said to tend to the limit <m>l</m> as <m>x</m> tends to <m>\infty</m> if, when any positive number <m>\epsilon</m>, however small, is
+                    <!-- page 160 (PDF 180) -->
+                    assigned, a value <m>X</m> can be chosen such that, for all values of <m>x</m> equal to or greater than <m>X</m>, <m>\phi(x)</m> differs from <m>l</m> by less than <m>\epsilon</m>, i.e. if
+                    <md>
+                        |\phi(x) - l| \lt \epsilon \qquad (x \geqq X).
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            When this is the case we may write
+            <md>
+                \lim_{x\to\infty} \phi(x) = l,\quad \underset{(x\to\infty)}{\phi(x)} \to l,
+            </md>
+            or, when there is no risk of ambiguity, simply <m>\lim \phi(x) = l</m>, or <m>\phi(x) \to l</m>.
+            Similarly we have:
+        </p>
+
+        <!-- Original: Definition 2 (headed "Definition 2." in small capitals), page 160 -->
+        <definition xml:id="ch5-def-2">
+            <statement>
+                <p>
+                    The function <m>\phi(x)</m> is said to tend to <m>+\infty</m> with <m>x</m> if when any number <m>G</m>, however large, is assigned, we can choose <m>X</m> so that
+                    <md>
+                        \phi(x) \gt G \qquad (x \geqq X).
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We then write
+            <md>
+                \phi(x) \to +\infty.
+            </md>
+            Similarly we define <m>\phi(x) \to -\infty</m>.
+            Finally we have:
+        </p>
+
+        <!-- Original: Definition 3 (headed "Definition 3." in small capitals), page 160 -->
+        <definition xml:id="ch5-def-3">
+            <statement>
+                <p>
+                    If the conditions of none of the two preceding definitions are satisfied <m>\phi(x)</m> is said to oscillate as <m>x</m> tends to <m>\infty</m>.
+                    If, for all values of <m>x</m>, <m>|\phi(x)|</m> is less than some constant <m>K</m>, <m>\phi(x)</m> is said to oscillate finitely; otherwise infinitely.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The reader will remember that in the last chapter we considered very carefully various less formal ways of expressing the facts represented by the equations <m>\phi(n) \to l</m>, <m>\phi(n) \to +\infty</m>.
+            Similar modes of expression may of course be used in the present case.
+            Thus we may say that <m>\phi(x)</m> is small or nearly equal to <m>l</m> or large when <m>n</m> is large, using the words <sq>small,</sq> <sq>nearly,</sq> <sq>large</sq> in a sense precisely similar to that in which they were used in <xref ref="ch4" text="custom">Ch. IV</xref>.
+            <!-- "when n is large": the page prints n here, not x (checked on a zoom). -->
+        </p>
+
+        <!-- Original: Examples XXXV. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch5-examples-XXXV">
+            <title>Examples XXXV</title>
+            <exercise xml:id="ch5-ex-XXXV-1">
+                <p>
+                    Consider the behaviour of the following functions as <m>x \to \infty</m>: <m>(1/x)</m>, <m>1 + (1/x)</m>, <m>x^2</m>, <m>x^k</m>, <m>[x]</m>, <m>x - [x]</m>, <m>[x] + \surd\{x - [x]\}</m>.
+                </p>
+                <p>
+                    The first four functions correspond exactly to functions of <m>n</m> fully discussed in <xref ref="ch4" text="custom">Ch. IV</xref>.
+                    The graphs of the last three were constructed in <xref ref="ch2" text="custom">Ch. II</xref>. (Exs. XVII.<!-- XREF: ch2, Examples XVII -->), and the reader will see at once that <m>[x] \to +\infty</m>, <m>x - [x]</m> oscillates finitely, and <m>[x] + \surd\{x - [x]\} \to +\infty</m>.
+                </p>
+                <p>
+                    One simple remark may be inserted here.
+                    The function <m>\phi(x) = x - [x]</m> oscillates (between 0 and 1) as is obvious from the form of its graph.
+                    It is equal to zero whenever <m>x</m> is an integer, so that the function <m>\phi(n)</m> derived from it is always zero and so tends to the limit zero.
+                    The same is true of
+                    <md>
+                        \phi(x) = \sin x\pi,\quad \phi(n) = \sin n\pi = 0.
+                    </md>
+                    <!-- page 161 (PDF 181) -->
+                    In such cases as these, it is evident that <m>\phi(x) \to l</m> or <m>\phi(x) \to +\infty</m> or <m>-\infty</m> involves the corresponding property for <m>\phi(n)</m>, but that the converse is hy no means true.
+                    <!-- "hy no means": the page prints "hy" (a damaged or wrong letter for "by"), confirmed on a zoom; kept as printed. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXV-2">
+                <p>
+                    Consider in the same way the functions:
+                    <md>
+                        <mrow>\cos x\pi,\quad \tan x\pi,\quad (\cos x\pi)/x,\quad (\tan x\pi)/x,\quad (1/x) + \cos x\pi,\quad x\cos x\pi,\quad x^2\cos x\pi,</mrow>
+                        <mrow>x\cos^2 x\pi,\quad (x\cos x\pi)^2,\quad a\cos^2 x\pi + b\sin^2 x\pi,\quad (a\cos^2 x\pi + b\sin^2 x\pi)/x,</mrow>
+                    </md>
+                    illustrating your remarks by means of the graphs of the functions<!-- Original: footnote * on page 161 --><fn xml:id="ch5-fn-1">The reader has probably already drawn graphs of some of the functions considered in Exs. <xref ref="ch5-ex-XXXV-2" text="custom">2</xref>, <xref ref="ch5-ex-XXXV-4" text="custom">4</xref>, <xref ref="ch5-ex-XXXV-5" text="custom">5</xref>, while engaged on <xref ref="ch2" text="custom">Ch. II</xref> and in particular Exs. XVI<!-- XREF: ch2, Examples XVI -->.</fn>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXV-3">
+                <p>
+                    Give a geometrical explanation of <xref ref="ch5-def-1" text="custom">Def. 1</xref>, analogous to the geometrical explanation of <xref ref="ch4" text="custom">Ch. IV</xref>, § 52<!-- XREF: ch4, § 52 -->.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXV-4">
+                <p>
+                    If <m>\phi(x) \to l</m>, <m>\phi(x)\cos x\pi</m> and <m>\phi(x)\sin x\pi</m> oscillate finitely.
+                    If <m>\phi(x) \to +\infty</m> (or <m>-\infty</m>) they oscillate infinitely.
+                    The graph of either function is a wavy curve oscillating between the curves <m>y = \phi(x)</m>, <m>y = -\phi(x)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXV-5">
+                <p>
+                    Discuss the behaviour, as <m>x \to \infty</m>, of the function
+                    <md>
+                        y = f(x)\cos^2 x\pi + F(x)\sin^2 x\pi.
+                    </md>
+                    The graph of <m>y</m> is a curve oscillating between the curves <m>y = f(x)</m>, <m>y = F(x)</m>.
+                    Consider in particular the cases
+                </p>
+                <p>
+                    (i) <m>f(x) = 1 + (1/x)</m>, <m>F(x) = 1 - (1/x)</m>;
+                    (ii) <m>f(x) = a + (\alpha/x)</m>, <m>F(x) = b + (\beta/x)</m>, where <m>a \neq b</m>;
+                    (iii) <m>f(x) = 1</m>, <m>F(x) = x</m>;
+                    (iv) <m>f(x) = -x</m>, <m>F(x) = x</m>;
+                    (v) <m>f(x) = \sin x\pi</m>, <m>F(x) = \cos x\pi</m>;
+                    (vi) <m>f(x) = \cos^4 x\pi + 3\sin^4 x\pi</m>, <m>F(x) = 3\cos^4 x\pi + \sin^4 x\pi</m>.
+                    <!-- The cases are set as a small-type paragraph whose last lines are centred; "a ≠ b" is printed with the old not-equal sign (= with a vertical stroke). -->
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 78 -->
+    <section xml:id="ch5-art-78">
+        <title>Limits as <m>x</m> tends to <m>-\infty</m></title>
+
+        <p>
+            The reader will have no difficulty in finding for himself definitions of the meaning of the assertions <sq><m>x</m> tends to <m>-\infty</m></sq> (<m>x \to -\infty</m>) and
+            <md>
+                \lim_{x\to-\infty} \phi(x) = l,\qquad \underset{(x\to-\infty)}{\phi(x)} \to \infty \ \text{(or } -\infty\text{)}.
+            </md>
+        </p>
+
+        <p>
+            In fact if <m>x = -y</m> and <m>\phi(x) = \phi(-y) = \psi(y)</m>, then <m>x</m> tends to <m>-\infty</m> as <m>y</m> tends to <m>\infty</m>, and the question of the behaviour of <m>\phi(x)</m> as <m>x</m> tends to <m>-\infty</m> is the same as that of the behaviour of <m>\psi(y)</m> as <m>y</m> tends to <m>\infty</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 79 -->
+    <section xml:id="ch5-art-79">
+        <!-- The title's "Ch. IV, §§ 56—63" is left as text (no xref in a title). -->
+        <title>Theorems corresponding to those of Ch. IV<!-- XREF: ch4 -->, §§ 56<ndash/>63<!-- XREF: ch4, §§ 56-63 --></title>
+
+        <p>
+            The theorems concerning the sums, products, and quotients of functions, proved in <xref ref="ch4" text="custom">Ch. IV</xref>, are all true (with the obvious verbal alterations which the reader will have no difficulty in supplying) for functions of the continuous variable <m>x</m>.
+            Not only the enunciations but the proofs remain substantially the same.
+        </p>
+
+        <!-- Original: Ex. (unnumbered, small type), page 161 -->
+        <exercise xml:id="ch5-art-79-ex">
+            <p>
+                Draw up a table, with examples of each case, similar to the table on p. 130<!-- XREF: ch4, page 130 (PDF 150), the table of the behaviour of φ(n) + ψ(n) --> in <xref ref="ch4" text="custom">Ch. IV</xref>, i.e. to illustrate the different possibilities with regard to the behaviour of <m>\phi(x) + \psi(x)</m> when the behaviour of <m>\phi(x)</m> and <m>\psi(x)</m> is known.
+                <!-- A speck between "is" and "known" on the page; nothing is printed there. -->
+            </p>
+            <p>
+                The other tables of <xref ref="ch4" text="custom">Ch. IV</xref> suggest similar examples.
+            </p>
+        </exercise>
+    </section>
+
+    <!-- page 162 (PDF 182) -->
+    <!-- Original: § 80 -->
+    <section xml:id="ch5-art-80">
+        <title>Steadily increasing or decreasing functions</title>
+
+        <p>
+            The definition which corresponds to that of § 64<!-- XREF: ch4, § 64 --> is as follows: <em>the function <m>\phi(x)</m> will be said to increase steadily with <m>x</m> if <m>\phi(x_1) \geqq \phi(x_0)</m> whenever <m>x_1 \gt x_0</m>.</em>
+            In many cases, of course, this condition is only satisfied from a definite value <m>x = X</m> onwards, i.e. when <m>x_1 \gt x_0 \geqq X</m>.
+        </p>
+
+        <p>
+            The theorem which follows requires no alteration but that of <m>n</m> into <m>x</m>: and the proof is also practically the same.
+        </p>
+
+        <!-- small type begins (this paragraph and the Ex. after it) -->
+        <p>
+            The reader should consider whether or no the following functions increase steadily with <m>x</m> (or at any rate increase steadily from a certain value of <m>x</m> onwards): <m>x^2 - x</m>, <m>x + \sin x</m>, <m>x + 2\sin x</m>, <m>x^2 + 2\sin x</m>, <m>[x]</m>, <m>[x] + \sin x</m>, <m>[x] + \surd\{x - [x]\}</m>.
+            All these functions tend to <m>+\infty</m> with <m>x</m>.
+        </p>
+
+        <!-- Original: Ex. (unnumbered, small type), page 162 -->
+        <exercise xml:id="ch5-art-80-ex">
+            <p>
+                Show that if <m>\phi(x)</m> steadily increases (or decreases) as <m>x \to \infty</m>, then the behaviour of <m>\phi(x)</m> as <m>x \to \infty</m> is the same as that of <m>\phi(n)</m> as <m>n \to \infty</m>.
+            </p>
+        </exercise>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 81 -->
+    <section xml:id="ch5-art-81">
+        <title>Limits as <m>x</m> tends to 0</title>
+
+        <p>
+            Let <m>\phi(x)</m> be such a function of <m>x</m> that <m>\lim_{x\to\infty} \phi(x) = l</m>, and let <m>y = 1/x</m>.
+            Then
+            <md>
+                \phi(x) = \phi(1/y) = \psi(y)
+            </md>
+            say.
+            As <m>x</m> tends to <m>\infty</m>, <m>y</m> tends to the limit 0, and <m>\psi(y)</m> tends to the limit <m>l</m>.
+        </p>
+
+        <p>
+            Let us now dismiss <m>x</m> and consider <m>\psi(y)</m> simply as a function of <m>y</m>.
+            We are for the moment concerned only with those values of <m>y</m> which correspond to <em>large</em> positive values of <m>x</m>, that is to say with <em>small</em> positive values of <m>y</m>.
+            And <m>\psi(y)</m> has the property that by making <m>y</m> sufficiently small we can make <m>\psi(y)</m> differ by as little as we please from <m>l</m>.
+            To put the matter more precisely, the statement expressed by <m>\lim \phi(x) = l</m> meant that, when any positive number <m>\epsilon</m>, however small, was assigned, we could choose <m>X</m> so that <m>|\phi(x) - l| \lt \epsilon</m> for all values of <m>x</m> greater than or equal to <m>X</m>.
+            But this is the same thing as saying that we can choose <m>\eta = 1/X</m> so that <m>|\psi(y) - l| \lt \epsilon</m> for all positive values of <m>y</m> less than or equal to <m>\eta</m>.
+        </p>
+
+        <p>
+            We are thus led to the following definitions.
+        </p>
+
+        <!-- Original: Definition A (headed "A." only, statement in italics), page 162 -->
+        <definition xml:id="ch5-def-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    If when any positive number <m>\epsilon</m>, however small, is assigned we can choose <m>\eta</m> so that
+                    <md>
+                        |\phi(y) - l| \lt \epsilon,
+                    </md>
+                    for <m>0 \lt y \leqq \eta</m>, we say that <m>\phi(y)</m> tends to the limit <m>l</m> when <m>y</m> tends to 0 by positive values, and we write
+                    <md>
+                        \lim_{y\to+0} \phi(y) = l.
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 163 (PDF 183) -->
+        <!-- Original: Definition B (headed "B." only, statement in italics), page 163 -->
+        <definition xml:id="ch5-def-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    If when any number <m>G</m>, however large, is assigned we can choose <m>\eta</m> so that
+                    <md>
+                        \phi(y) \gt G
+                    </md>
+                    for <m>0 \lt y \leqq \eta</m>, we say that <m>\phi(y)</m> tends to <m>+\infty</m> as <m>y</m> tends to 0 by positive values, and we write
+                    <md>
+                        \underset{(y\to+0)}{\phi(y)} \to +\infty.
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We define in a similar way the meaning of <sq><m>\phi(y)</m> tends to the limit <m>l</m> as <m>y</m> tends to 0 by negative values, or <m>\lim_{y\to-0} \phi(y) = l</m>.</sq>
+            We have in fact only to alter <m>0 \lt y \leqq \eta</m> to <m>-\eta \leqq y \lt 0</m> in <xref ref="ch5-def-A" text="custom">A</xref>.
+            The reader will find it a useful exercise to write out formal definitions of the statements expressed by
+            <md>
+                \text{‘}\underset{(y\to-0)}{\phi(y)} \to +\infty,\text{’}\qquad \text{‘}\underset{(y\to+0)}{\phi(y)} \to -\infty,\text{’}\qquad \text{‘}\underset{(y\to-0)}{\phi(y)} \to -\infty.\text{’}
+            </md>
+        </p>
+
+        <p>
+            If <m>\lim_{(y\to+0)} \phi(y) = l</m> <alert>and</alert> <m>\lim_{(y\to-0)} \phi(y) = l</m>, we write simply
+            <md>
+                \lim_{(y\to0)} \phi(y) = l.
+            </md>
+        </p>
+
+        <p>
+            This case is so important that it is worth while to give a formal definition.
+        </p>
+
+        <!-- Original: unnumbered definition (no heading; statement in italics), page 163 -->
+        <definition xml:id="ch5-def-limit-zero">
+            <statement>
+                <p>
+                    If when any positive number <m>\epsilon</m>, however small, is assigned we can choose <m>\eta</m> so that, for all values of <m>y</m> different from zero but <alert>numerically</alert> less than or equal to <m>\eta</m>, <m>\phi(y)</m> differs from <m>l</m> by less than <m>\epsilon</m>, we say that <m>\phi(y)</m> tends to the limit <m>l</m> as <m>y</m> tends to 0, and write
+                    <md>
+                        \lim_{y\to0} \phi(y) = l.
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            So also if <m>\underset{(y\to+0)}{\phi(y)} \to +\infty</m> and <m>\underset{(y\to-0)}{\phi(y)} \to +\infty</m> we write <m>\underset{y\to0}{\phi(y)} \to +\infty</m>.
+            Similarly we define the statement <m>\underset{(y\to0)}{\phi(y)} \to -\infty</m>.
+            Finally, if <m>\phi(y)</m> does not tend to a limit, or to <m>+\infty</m>, or to <m>-\infty</m>, as <m>y \to 0</m>, we say that <m>\phi(y)</m> oscillates as <m>y \to 0</m>, finitely or infinitely as the case may be.
+        </p>
+
+        <p>
+            The preceding definitions have been stated in terms of a variable denoted by <m>y</m>: what letter is used is of course immaterial, and we may suppose <m>x</m> written instead of <m>y</m> throughout them.
+        </p>
+    </section>
+
+    <!-- Original: § 82 -->
+    <section xml:id="ch5-art-82">
+        <title>Limits as <m>x</m> tends to <m>a</m></title>
+
+        <p>
+            Suppose that <m>\lim_{y\to0} \phi(y) = l</m> and write
+            <md>
+                y = x - a,\quad \phi(y) = \phi(x - a) = \psi(x).
+            </md>
+            <!-- page 164 (PDF 184) -->
+            As <m>y \to 0</m>, <m>x \to a</m> and <m>\psi(x) \to l</m>, and we are naturally led to write
+            <md>
+                \lim_{x\to a} \psi(x) = l,\quad \underset{x\to a}{\psi(x)} \to l
+            </md>
+            or simply <m>\lim \psi(x) = l</m> or <m>\psi(x) \to l</m>, and to say that <m>\psi(x)</m> <em>tends to the limit <m>l</m> as <m>x</m> tends to <m>a</m></em>.
+            The meaning of this equation may be directly and formally defined as follows: <em>if, given <m>\epsilon</m>, we can always determine <m>\eta</m> so that</em>
+            <md>
+                |\phi(x) - l| \lt \epsilon
+            </md>
+            <em>for all values of <m>x</m> such that <m>0 \lt |x - a| \leqq \eta</m>, then</em>
+            <md>
+                \lim_{x\to a} \phi(x) = l.
+            </md>
+            In other words, given any positive number <m>\epsilon</m> we can find another <m>\eta</m> such that if <m>x</m> is different from <m>a</m>, but its difference from <m>a</m> is less than <m>\eta</m>, <m>\phi(x)</m> will differ from <m>l</m> by less than <m>\epsilon</m>.
+        </p>
+
+        <p>
+            By restricting ourselves to values of <m>x</m> greater than <m>a</m>, i.e. by replacing <m>0 \lt |x - a| \leqq \eta</m> by <m>a \lt x \leqq a + \eta</m>, we define <sq><m>\phi(x)</m> tends to <m>l</m> when <m>x</m> approaches <m>a</m> from the right</sq>; which we may write as
+            <md>
+                \lim_{(x\to a+0)} \phi(x) = l.
+            </md>
+            Similarly we define
+            <md>
+                \lim_{x\to a-0} \phi(x) = l.
+            </md>
+            Thus <m>\lim_{x\to a} \phi(x) = l</m> is equivalent to the two assertions
+            <md>
+                \lim_{x\to a+0} \phi(x) = l = \lim_{x\to a-0} \phi(x).
+            </md>
+        </p>
+
+        <p>
+            And we can give similar definitions referring to the cases in which <m>\phi(x) \to +\infty</m> (or <m>-\infty</m>) as <m>x \to a</m> through values greater (or less) than <m>a</m>; but it is probably unnecessary to dwell further on these definitions, since they are exactly similar to those stated above in the special case when <m>a = 0</m>, and since we can always discuss the behaviour of <m>\phi(x)</m> as <m>x \to a</m> by putting <m>x = y + a</m> and supposing that <m>y \to 0</m>.
+        </p>
+
+        <!-- Original: Examples XXXVI. -->
+        <exercises xml:id="ch5-examples-XXXVI">
+            <title>Examples XXXVI</title>
+            <exercise xml:id="ch5-ex-XXXVI-1">
+                <p>
+                    If
+                    <md>
+                        \underset{x\to a}{\phi(x)} \to b,\quad \underset{x\to a}{\psi(x)} \to c,
+                    </md>
+                    then <m>\phi(x) \pm \psi(x) \to b \pm c</m>, <m>\phi(x)\psi(x) \to bc</m>, and <m>\phi(x)/\psi(x) \to b/c</m>, unless in the last case <m>c = 0</m>.
+                </p>
+                <p>
+                    [We saw in <xref ref="ch5-art-79" text="custom">§ 79</xref> that the theorems of <xref ref="ch4" text="custom">Ch. IV</xref>, §§ 56<!-- XREF: ch4, § 56 --> <em>et seq.</em> held also for functions of <m>x</m> when <m>x \to \infty</m> (or <m>-\infty</m>).
+                    By putting <m>x = 1/y</m> we may extend
+                    <!-- page 165 (PDF 185) -->
+                    them to functions of <m>y</m>, when <m>y \to 0</m>, and by putting <m>y = x + a</m> to functions of <m>x</m>, when <m>x \to a</m>.
+                </p>
+                <p>
+                    The reader should however try to prove them directly from the formal definition given above.
+                    Thus, in order to obtain a strict direct proof of the first result he need only take the proof of Theorem I<!-- XREF: ch4, Theorem I -->. in <xref ref="ch4" text="custom">Ch. IV</xref>. and write throughout <m>x</m> for <m>n</m>, <m>a</m> for <m>\infty</m> and <m>0 \lt |x - a| \leqq \eta</m> instead of <m>n \geqq n_0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-2">
+                <p>
+                    If <m>m</m> is a positive integer <m>x^m \to 0</m> as <m>x \to 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-3">
+                <p>
+                    If <m>m</m> is a negative integer <m>x^m \to +\infty</m> as <m>x \to +0</m>, while <m>x^m \to -\infty</m> or <m>+\infty</m> as <m>x \to -0</m>, according as <m>m</m> is odd or even.
+                    If <m>m = 0</m>, <m>x^m = 1</m> and <m>x^m \to 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-4">
+                <p>
+                    <m>\lim_{x\to0} (a + bx + cx^2 + \dots + kx^m) = a</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-5">
+                <p>
+                    <m>\lim_{x\to0} \bigl\{(a + bx + \dots + kx^m)/(\alpha + \beta x + \dots + \kappa x^\mu)\bigr\} = a/\alpha</m> unless <m>\alpha = 0</m>.
+                    If <m>\alpha = 0</m> the function tends to <m>+\infty</m> or <m>-\infty</m>, as <m>x \to +0</m>, according as <m>a</m>, <m>\beta</m> have like or unlike signs; the case is reversed if <m>x \to -0</m>.
+                    <!-- a and α told apart at 600 dpi: the numerator's a and the a of "a, β" have the hook of the italic a; the denominator's α, the α of "a/α" and of "α = 0" are the bolder, rounder glyph that matches β. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-6">
+                <p>
+                    <m>\lim_{x\to a} x^m = a^m</m>, if <m>m</m> is any positive or negative integer.
+                </p>
+                <p>
+                    [If <m>m \gt 0</m>, put <m>x = y + a</m> and apply <xref ref="ch5-ex-XXXVI-4" text="custom">Ex. 4</xref>.
+                    When <m>m \lt 0</m> the result follows from the theorem concerning <m>1/\phi(x)</m>.
+                    There is one exceptional case, viz. when <m>a = 0</m> and <m>m</m> is negative.
+                </p>
+                <p>
+                    It follows at once that if <m>P(x)</m> is any polynomial, <m>\lim P(x) = P(a)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-7">
+                <p>
+                    <m>\lim_{x\to a} R(x) = R(a)</m>, if <m>R</m> denotes any rational function and <m>a</m> is not one of the roots of its denominator.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-8">
+                <p>
+                    Prove that if <m>x</m> and <m>a</m> are positive and unequal, and <m>m</m> is any rational number greater than 1,
+                    <md>
+                        mx^{m-1}(x - a) \gt x^m - a^m \gt ma^{m-1}(x - a);
+                    </md>
+                    while if <m>0 \lt m \lt 1</m> signs of the inequalities must be reversed.
+                </p>
+                <p>
+                    [Suppose first that <m>a = 1</m> and let <m>m = p/q</m>.
+                    It follows from the inequality (3)<!-- XREF: ch4, § 67, (3) --> of § 67<!-- XREF: ch4, § 67 --> that, if <m>\xi</m> is any number greater than unity,
+                    <md>
+                        \xi^p - 1 \gtrless (p/q)(\xi^q - 1)
+                    </md>
+                    according as <m>p \gtrless q</m>, and it is easy to see, by similar reasoning, that the result remains true if <m>0 \lt \xi \lt 1</m>, though both sides of the inequality are then negative.
+                    Writing <m>x^{1/q}</m> for <m>\xi</m> and <m>m</m> for <m>p/q</m> we obtain
+                    <md>
+                        <mrow xml:id="ch5-ex-XXXVI-8-eq-1">x^m - 1 \gtrless m(x - 1), \tag{1}</mrow>
+                    </md>
+                    according as <m>m \gtrless 1</m>.
+                    If now we replace <m>x</m> by <m>1/x</m>, and multiply by <m>-x^m</m>, we obtain
+                    <md>
+                        <mrow xml:id="ch5-ex-XXXVI-8-eq-2">mx^{m-1}(x - 1) \gtrless x^m - 1. \tag{2}</mrow>
+                    </md>
+                    From <xref ref="ch5-ex-XXXVI-8-eq-1" text="custom">(1)</xref> and <xref ref="ch5-ex-XXXVI-8-eq-2" text="custom">(2)</xref> the result follows in the case of <m>a = 1</m>.
+                    The proof may now be completed by writing <m>x/a</m> for <m>x</m>.]
+                    <!-- The labels (1) and (2) follow a dotted leader, with the punctuation after the label: "(1),", "(2).". -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVI-9">
+                <p>
+                    Show that the inequality stated in <xref ref="ch5-ex-XXXVI-8" text="custom">Ex. 8</xref> holds also if <m>m</m> is negative.
+                    Obtain corresponding inequalities when <m>x</m> and <m>a</m> are both negative.
+                    [See Chrystal's <pubtitle>Algebra</pubtitle>, vol. ii, pp. 43<ndash/>45.]
+                </p>
+            </exercise>
+            <!-- page 166 (PDF 186) -->
+            <exercise xml:id="ch5-ex-XXXVI-10">
+                <p>
+                    Deduce from <xref ref="ch5-ex-XXXVI-8" text="custom">Ex. 8</xref> that <m>\lim_{x\to a} x^m = a^m</m> for all rational values of <m>m</m>, except when <m>a = 0</m> and <m>m</m> is negative.
+                </p>
+                <p>
+                    [This follows at once, when <m>a</m> is positive, from the inequalities of <xref ref="ch5-ex-XXXVI-8" text="custom">Ex. 8</xref>.
+                    For
+                    <md>
+                        |x^m - a^m| \lt H|x - a|
+                    </md>
+                    where <m>H</m> is the greater of the absolute values of <m>mx^{m-1}</m> and <m>ma^{m-1}</m>.
+                    If <m>a</m> is negative we write <m>x = -y</m> and <m>a = -b</m>.
+                    Then <m>\lim x^m = \lim (-1)^m y^m = (-1)^m b^m = a^m</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 83 (no title printed) -->
+    <section xml:id="ch5-art-83">
+        <title/>
+
+        <p>
+            The reader will probably fail to see at first that any proof of such results as those of Exs. <xref ref="ch5-ex-XXXVI-4" text="custom">4</xref>, <xref ref="ch5-ex-XXXVI-5" text="custom">5</xref>, <xref ref="ch5-ex-XXXVI-6" text="custom">6</xref>, <xref ref="ch5-ex-XXXVI-7" text="custom">7</xref>, <xref ref="ch5-ex-XXXVI-10" text="custom">10</xref> above is necessary.
+            He may ask <sq>why not simply put <m>x = 0</m> (or <m>x = a</m>)?
+            Of course then we get <m>a</m>, <m>a/\alpha</m>, <m>a^m</m>, <m>P(a)</m>, <m>R(a)</m>.</sq>
+            It is very important that he should see exactly where he is wrong.
+            We shall therefore consider this point carefully before passing on to any further examples.
+        </p>
+
+        <p>
+            The statement
+            <md>
+                \lim_{x\to0} \phi(x) = l
+            </md>
+            is a statement about the values of <m>\phi(x)</m> when <m>x</m> has any value distinct from <em>but differing by little from</em> 0<!-- Original: footnote * on page 166 --><fn xml:id="ch5-fn-2">Thus in <xref ref="ch5-def-A" text="custom">Def. A</xref> (<xref ref="ch5-art-81" text="custom">§ 81</xref>) we make a statement about values of <m>y</m> such that <m>0 \lt |y| \leqq \eta</m>; the first of these inequalities being inserted <em>expressly in order to exclude the value <m>y = 0</m></em>.</fn>.
+            It is <em>not</em> a statement about the <em>value of <m>\phi(x)</m> when <m>x = 0</m></em>.
+            When we make the statement we assert that, when <m>x</m> is <em>nearly</em> equal to 0, <m>\phi(x)</m> is nearly equal to <m>l</m>.
+            We assert nothing whatever about what happens when <m>x</m> is <em>actually</em> equal to 0.
+            So far as we know or care <m>\phi(x)</m> may not be defined at all for <m>x = 0</m>; or it may have some value other than <m>l</m>.
+            For example, consider the function defined for all values of <m>x</m> by the equation <m>\phi(x) = 0</m>.
+            It is obvious that
+            <md>
+                <mrow xml:id="ch5-art-83-eq-1">\lim \phi(x) = 0. \tag{1}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now consider the function <m>\psi(x)</m> which differs from <m>\phi(x)</m> only in that, when <m>x = 0</m>, <m>\psi(x) = 1</m>.
+            In this case too
+            <md>
+                <mrow xml:id="ch5-art-83-eq-2">\lim \psi(x) = 0, \tag{2}</mrow>
+            </md>
+            for, when <m>x</m> is nearly equal to 0, <m>\psi(x)</m> is not only nearly but exactly equal to 0.
+            But <m>\psi(0) = 1</m>.
+            The graph of this function consists of the axis of <m>x</m>, with the point <m>x = 0</m> left out, and one isolated point, viz. the point <m>(0, 1)</m>.
+            The equation <xref ref="ch5-art-83-eq-2" text="custom">(2)</xref> expresses the fact that if we move along the graph towards the axis of <m>y</m>, from either side, the ordinate of the curve tends to the limiting
+            <!-- page 167 (PDF 187) -->
+            value 0: this is obvious from the fact that the ordinate is equal to 0 all the time.
+            This fact is in no way affected by the position of the isolated point <m>(0, 1)</m>.
+            <!-- The labels (1) and (2) follow a dotted leader, with the punctuation after the label: "(1).", "(2),". -->
+        </p>
+
+        <p>
+            If the reader objects to this example on the score of artificiality it is easy to give him simple formulae representing functions which behave precisely like this near <m>x = 0</m>.
+            One is
+            <md>
+                \psi(x) = [1 - x^2]
+            </md>
+            where <m>[1 - x^2]</m> denotes as usual the algebraically greatest integer contained in <m>1 - x^2</m>.
+        </p>
+
+        <p>
+            For if <m>x = 0</m>, <m>\psi(x) = [1] = 1</m>; while if <m>0 \lt x \lt 1</m> or <m>-1 \lt x \lt 0</m>, <m>0 \lt 1 - x^2 \lt 1</m> and so <m>\psi(x) = [1 - x^2] = 0</m>.
+        </p>
+
+        <p>
+            Or again, let us consider the function
+            <md>
+                y = x/x
+            </md>
+            already discussed in <xref ref="ch2" text="custom">Ch. II</xref> (§ 14<!-- XREF: ch2, § 14 -->, (2)<!-- XREF: ch2, § 14, (2) -->).
+            This function is equal to 1 for all values of <m>x</m> save <m>x = 0</m>.
+            It is <em>not</em> equal to 1 when <m>x = 0</m>: it is in fact not defined at all for <m>x = 0</m>.
+            For when we say that <m>\phi(x)</m> is defined for <m>x = 0</m> we mean (as we explained in <xref ref="ch2" text="custom">Ch. II</xref>, <em>l.c.</em>) that we can calculate its value for <m>x = 0</m> by putting <m>x = 0</m> in the actual expression of <m>\phi(x)</m>.
+            In this case we cannot.
+            When we put <m>x = 0</m> in <m>\phi(x)</m> we obtain <m>0/0</m>, which is a meaningless expression.
+            The reader may object <sq>divide numerator and denominator by <m>x</m>.</sq>
+            But he must admit that when <m>x = 0</m> this is impossible.
+        </p>
+
+        <p>
+            Thus <m>y = x/x</m> is a function which differs from <m>y = 1</m> solely in that it is not defined for <m>x = 0</m>.
+            None the less
+            <md>
+                \lim (x/x) = 1
+            </md>
+            for <m>x/x</m> is equal to 1 so long as <m>x</m> differs from 0, <em>however small the difference may be</em>.
+        </p>
+
+        <p>
+            Similarly <m>\phi(x) = \{(x + 1)^2 - 1\}/x = x + 2</m> so long as <m>x</m> is not equal to 0, but is undefined when <m>x = 0</m>.
+            None the less <m>\lim \phi(x) = 2</m>.
+        </p>
+
+        <p>
+            On the other hand there is of course nothing to prevent the limit of <m>\phi(x)</m> as <m>x</m> tends to 0 from being equal to <m>\phi(0)</m>, the value of <m>\phi(x)</m> for <m>x = 0</m>.
+            Thus if <m>\phi(x) = x</m>, <m>\phi(0) = 0</m> and <m>\lim \phi(x) = 0</m>.
+            This is in fact, from a <em>practical</em> point of view, i.e. from the point of view of what most frequently occurs in applications, the ordinary case.
+        </p>
+
+        <!-- page 168 (PDF 188) -->
+        <!-- Original: Examples XXXVII. -->
+        <exercises xml:id="ch5-examples-XXXVII">
+            <title>Examples XXXVII</title>
+            <exercise xml:id="ch5-ex-XXXVII-1">
+                <p>
+                    <m>\lim_{x\to a} (x^2 - a^2)/(x - a) = 2a</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-2">
+                <p>
+                    <m>\lim_{x\to a} (x^m - a^m)/(x - a) = ma^{m-1}</m>, if <m>m</m> is any integer (zero excluded).
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-3">
+                <p>
+                    Consider the case in which <m>a \gt 0</m> and <m>m = \frac{1}{2}</m>.
+                    [Use the equation <m>(\sqrt{x} - \sqrt{a})/(x - a) = 1/(\sqrt{x} + \sqrt{a})</m>: the same method may be applied to extend the result of <xref ref="ch5-ex-XXXVII-2" text="custom">Ex. 2</xref> to the case in which <m>m</m> is the reciprocal of any positive integer.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-4">
+                <p>
+                    Show that the result of <xref ref="ch5-ex-XXXVII-2" text="custom">Ex. 2</xref> remains true for all rational values of <m>m</m>, provided <m>a</m> is positive.
+                </p>
+                <p>
+                    [If <m>x = y^q</m>, <m>a = b^q</m>, then, by <xref ref="ch5-ex-XXXVII-3" text="custom">Ex. 3</xref>, <m>y \to b</m> as <m>x \to a</m>, and
+                    <md>
+                        <mrow>\lim_{x\to a} \frac{x^{p/q} - a^{p/q}}{x - a} = \lim_{y\to b} \frac{y^p - b^p}{y^q - b^q} = \lim_{y\to b} \left\{\left(\frac{y^p - b^p}{y - b}\right) \middle/ \left(\frac{y^q - b^q}{y - b}\right)\right\}</mrow>
+                        <mrow>= pb^{p-1}/qb^{q-1} = (p/q)\, a^{(p/q)-1}.</mrow>
+                    </md>
+                    If <m>q</m> is odd the restriction that <m>a</m> is positive is unnecessary.
+                    The reader should also deduce the result directly from the inequalities given in <xref ref="ch5-ex-XXXVI-8" text="custom">Ex. XXXVI. 8</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-5">
+                <p>
+                    <m>\lim_{x\to1} (x^7 - 2x^5 + 1)/(x^3 - 3x^2 + 2) = 1</m>.
+                    [Divide numerator and denominator by <m>x - 1</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-6">
+                <p>
+                    Discuss the behaviour of
+                    <md>
+                        \phi(x) = (a_0x^m + a_1x^{m+1} + \dots + a_kx^{m+k})/(b_0x^n + b_1x^{n+1} + \dots + b_lx^{n+l})
+                    </md>
+                    as <m>x</m> tends to 0 by positive or negative values.
+                </p>
+                <p>
+                    [If <m>m \gt n</m>, <m>\lim \phi(x) = 0</m>.
+                    If <m>m = n</m>, <m>\lim \phi(x) = a_0/b_0</m>.
+                    If <m>m \lt n</m> and <m>n - m</m> is even <m>\phi(x) \to \infty</m> or <m>\phi(x) \to -\infty</m> according as <m>a_0/b_0 \gt</m> or <m>\lt 0</m>.
+                    If <m>m \lt n</m> and <m>n - m</m> is odd <m>\underset{(x\to+0)}{\phi(x)} \to +\infty</m>, <m>\underset{(x\to-0)}{\phi(x)} \to -\infty</m> or <m>\underset{(x\to+0)}{\phi(x)} \to -\infty</m>, <m>\underset{(x\to-0)}{\phi(x)} \to +\infty</m> according as <m>a_0/b_0 \gt</m> or <m>\lt 0</m>.]
+                    <!-- A speck before the second φ(x) on the page; nothing is printed there. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-7">
+                <p>
+                    <alert>Orders of smallness.</alert>
+                    When <m>x</m> is small <m>x^2</m> is very much smaller, <m>x^3</m> much smaller still, and so on: in other words
+                    <md>
+                        \lim_{x\to0} (x^2/x) = 0,\quad \lim_{x\to0} (x^3/x^2) = 0,\quad \dots.
+                    </md>
+                </p>
+                <p>
+                    Another way of stating the matter is to say that when <m>x</m> tends to 0, <m>x^2</m>, <m>x^3</m>, ... all also tend to 0, but <m>x^2</m> tends to 0 much more rapidly than <m>x</m>, <m>x^3</m> than <m>x^2</m>, and so on.
+                    It is convenient to have some <em>scale</em> by which to measure the rapidity with which a function, whose limit, as <m>x</m> tends to 0, is 0, diminishes with <m>x</m>, and it is natural to take the simple functions <m>x</m>, <m>x^2</m>, <m>x^3</m>, ... as the measures of our scale.
+                </p>
+                <p>
+                    We say, therefore, that <m>\phi(x)</m> <em>is of the first order of smallness</em> if <m>\phi(x)/x</m> tends to a limit other than zero as <m>x</m> tends to 0.
+                    Thus <m>2x + 3x^2 + x^7</m> is of the first order of smallness, since <m>\lim (2x + 3x^2 + x^7)/x = 2</m>.
+                </p>
+                <p>
+                    Similarly we define the second, third, fourth, ... orders of smallness.
+                    It must not be imagined that this scale of orders of smallness is in any way complete.
+                    If it were complete every function <m>\phi(x)</m> which tends to zero with <m>x</m> would be of either the first or second or some higher order of smallness.
+                    <!-- page 169 (PDF 189) -->
+                    This is obviously not the case.
+                    For example <m>\phi(x) = x^{7/3}</m> tends to zero more rapidly than <m>x^2</m> and less rapidly than <m>x^3</m>.
+                </p>
+                <p>
+                    The reader may not unnaturally think that our scale might be made complete by including in it <em>fractional</em> orders of smallness.
+                    Thus we might say that <m>x^{7/3}</m> was of the <m>\frac{7}{3}</m>th order of smallness.
+                    We shall however see later on that such a scale of orders would still be altogether incomplete.
+                    And as a matter of fact the <em>integral</em> orders of smallness defined above are so much more important in applications than any others that it is hardly necessary to attempt to make our definitions more precise.
+                </p>
+                <p>
+                    <alert>Orders of greatness.</alert>
+                    Similar definitions are at once suggested to meet the case in which <m>\phi(x)</m> is large (positively or negatively) when <m>x</m> is small.
+                    We shall say that <m>\phi(x)</m> is of the <m>k</m>th order of greatness when <m>x</m> is small if <m>\phi(x)/x^{-k} = x^k\phi(x)</m> tends to a limit different from zero as <m>x</m> tends to 0.
+                </p>
+                <p>
+                    These definitions have reference to the case in which <m>x \to 0</m>.
+                    There are of course corresponding definitions relating to the cases in which <m>x \to \infty</m> or <m>a</m>.
+                    Thus if <m>x^k\phi(x)</m> tends to a limit other than zero, as <m>x \to \infty</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th order of smallness when <m>x</m> is large: while if <m>(x - a)^k\phi(x)</m> tends to a limit other than zero as <m>x \to a</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th order of largeness when <m>x</m> is nearly equal to <m>a</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-8">
+                <p>
+                    <!-- The footnote mark * stands before the number: "*8." --><fn xml:id="ch5-fn-3">In the examples which follow it is to be assumed that limits as <m>x \to 0</m> are required, unless (as in Exs. <xref ref="ch5-ex-XXXVII-23" text="custom">23</xref>, <xref ref="ch5-ex-XXXVII-27" text="custom">27</xref>) the contrary is explicitly stated.</fn>
+                    <m>\lim \surd(1 + x) = \lim \surd(1 - x) = 1</m>.
+                    [Put <m>1 + x</m> (or <m>1 - x</m>) <m>= y</m>, and use <xref ref="ch5-ex-XXXVI-10" text="custom">Ex. XXXVI. 10</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-9">
+                <p>
+                    <m>\lim \{\surd(1 + x) - \surd(1 - x)\}/x = 1</m>.
+                    [Multiply numerator and denominator by <m>\surd(1 + x) + \surd(1 - x)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-10">
+                <p>
+                    Consider the behaviour of <m>\{\surd(1 + x^m) - \surd(1 - x^m)\}/x^n</m> as <m>x \to 0</m>, <m>m</m> and <m>n</m> being positive integers.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-11">
+                <p>
+                    <m>\lim \{\surd(1 + x + x^2) - 1\}/x = \frac{1}{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-12">
+                <p>
+                    <m>\lim \{\surd(1 + x) - \surd(1 + x^2)\}/\{\surd(1 - x^2) - \surd(1 - x)\} = 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-13">
+                <p>
+                    Draw a graph of the function
+                    <md>
+                        y = \left. \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\} \middle/ \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\} \right..
+                    </md>
+                    Has it a limit as <m>x \to 0</m>?
+                </p>
+                <p>
+                    [<m>y = 1</m> except for <m>x = 1</m>, <m>\frac{1}{2}</m>, <m>\frac{1}{3}</m>, <m>\frac{1}{4}</m>, when <m>y</m> is not defined, and <m>y \to 1</m> as <m>x \to 0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-14">
+                <p>
+                    <m>\lim (\sin x)/x = 1</m>.
+                </p>
+                <p>
+                    [It is proved in books on elementary Trigonometry (it follows in fact from the definitions of the trigonometrical ratios and of circular measure)<!-- Original: footnote † on page 169 --><fn xml:id="ch5-fn-4">The definition of circular measure presupposes that any arc of a circle has associated with it a definite number called its <em>length</em>, and the proof of the inequalities which follow depends on certain properties of the <sq>length</sq> which are taken to be geometrically intuitive, as that the length of the arc is greater than that of the chord of the arc. These questions will be discussed more fully in <xref ref="ch7" text="custom">Ch. VII</xref>.</fn> that if <m>x</m> is positive and less than <m>\frac{1}{2}\pi</m>
+                    <md>
+                        \sin x \lt x \lt \tan x
+                    </md>
+                    <!-- page 170 (PDF 190) -->
+                    or
+                    <md>
+                        \cos x \lt (\sin x)/x \lt 1
+                    </md>
+                    or
+                    <md>
+                        0 \lt 1 - (\sin x)/x \lt 1 - \cos x = 2\sin^2 \tfrac{1}{2}x.
+                    </md>
+                    But <m>2\sin^2 \frac{1}{2}x \lt 2(\frac{1}{2}x)^2 \lt \frac{1}{2}x^2</m>.
+                    It follows at once that <m>\lim_{x\to+0} \{1 - (\sin x)/x\} = 0</m>, and <m>\lim_{x\to+0} (\sin x)/x = 0</m>.
+                    As <m>(\sin x)/x</m> is an even function the result follows.
+                    <!-- As printed (confirmed at 600 dpi): "lim (sin x)/x = 0" (x → +0), where the argument gives 1; and "2(½x)² < ½x²", where the two sides are equal. -->
+                </p>
+                <p>
+                    We note that <m>1 - (\sin x)/x</m> tends to 0 with <m>x</m> <em>at least</em> as rapidly as <m>\frac{1}{2}x^2</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-15">
+                <p>
+                    <m>\lim (1 - \cos x)/x^2 = \frac{1}{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-16">
+                <p>
+                    <m>\lim (\sin \alpha x)/x = \alpha</m>.
+                    Is this true if <m>\alpha = 0</m>?
+                    <!-- α here and in Exs. 17 and 20: the glyph is the bold, round one of the α in Ex. XXXVI. 5, not the hooked italic a (zoomed). -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-17">
+                <p>
+                    <m>\lim (1 - \cos \alpha x)/x^2 = \frac{1}{2}\alpha^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-18">
+                <p>
+                    In the figure <m>OP = 1</m>, <m>A\hat{O}P = \text{arc } AP = x</m>, <m>PN = \sin x</m>, <m>ON = \cos x</m>, <m>PT = \tan x</m>, <m>OT = \sec x</m>.
+                    Show that when <m>x</m> is small <m>PN</m>, <m>PA</m>, <m>PT</m> are of the first order of smallness, <m>NA</m> and <m>AT</m> of the second, and the triangle <m>PNT</m> of the third.
+                </p>
+                <!-- Original: Fig. 37 (no caption printed) -->
+                <figure xml:id="ch5-figure-37">
+                    <caption/>
+                    <image source="ch5-figure-37" width="44%">
+                        <description><p>A right-angled triangle O N P, with O at the left, N on the base line below P, and the right angle at N. The base line runs on from O through N to A and T. A circular arc with centre O runs from P down to A, and the straight line P T joins P to the point T on the base, beyond A.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-19">
+                <p>
+                    <m>\lim (\text{arc sin } x)/x = 1</m>.
+                    [Put <m>x = \sin y</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-20">
+                <p>
+                    <m>\lim (\tan \alpha x)/x = \alpha</m>, <m>\lim (\text{arc tan } \alpha x)/x = \alpha</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-21">
+                <p>
+                    Show that <m>(\sin mx)/(\sin nx)</m>, <m>(\tan mx)/(\tan nx)</m>, <m>(\text{arc sin } mx)/(\text{arc sin } nx)</m>, <m>(\text{arc tan } mx)/(\text{arc tan } nx)</m>, <m>(\sin mx)/(\tan nx)</m> and <m>(\text{arc tan } mx)/(\text{arc sin } nx)</m> all tend to the limit <m>m/n</m> as <m>x \to 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-22">
+                <p>
+                    <m>\lim (\text{cosec } x - \cot x)/x = \frac{1}{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-23">
+                <p>
+                    <m>\lim (1 + \cos \pi x)/\tan^2 \pi x = \frac{1}{2}</m> (as <m>x \to 1</m>).
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-24">
+                <p>
+                    How do the functions <m>\sin(1/x)</m>, <m>(1/x)\sin(1/x)</m>, <m>x\sin(1/x)</m> behave as <m>x \to 0</m>?
+                    [The first oscillates finitely, the second infinitely, the third tends to the limit 0.
+                    None is defined for <m>x = 0</m>.
+                    See Exs. XVI<!-- XREF: ch2, Examples XVI -->.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-25">
+                <p>
+                    Does the function
+                    <md>
+                        y = \left. \left(\sin\frac{1}{x}\right) \middle/ \left(\sin\frac{1}{x}\right) \right.
+                    </md>
+                    tend to a limit as <m>x</m> tends to 0?
+                </p>
+                <p>
+                    [<em>No.</em>
+                    The function is equal to 1 <em>except when</em> <m>\sin(1/x) = 0</m>; i.e. when <m>x = 1/\pi, 1/2\pi, \dots, -1/\pi, -1/2\pi, \dots</m>.
+                    For these values the expression of <m>y</m> assumes the meaningless form <m>0/0</m>, and <m>y</m> is therefore not defined for an infinity of values of <m>x</m> near <m>x = 0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-26">
+                <p>
+                    Prove that <m>\lim_{x\to+0} [x] = 0</m>, <m>\lim_{x\to-0} [x] = -1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-27">
+                <p>
+                    Prove that, if <m>m</m> is any integer, <m>[x] \to m</m> and <m>x - [x] \to 0</m> as <m>x \to m + 0</m>, and <m>[x] \to m - 1</m>, <m>x - [x] \to 1</m> as <m>x \to m - 0</m>.
+                    What are the corresponding limits for the functions <m>\surd\{x - [x]\}</m>, <m>(x - [x])^2</m>, <m>[x] + \surd\{x - [x]\}</m>, <m>[x] + (x - [x])^2</m>?
+                </p>
+            </exercise>
+            <!-- page 171 (PDF 191) -->
+            <exercise xml:id="ch5-ex-XXXVII-28">
+                <p>
+                    Find the limits of <m>[x^2]</m> and <m>[1 - x^2]</m> as <m>x \to +0</m> and <m>x \to -0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-29">
+                <p>
+                    <alert>Functions which steadily increase or decrease as <m>x \to a + 0</m>.</alert>
+                    If there is a segment to the right of <m>a</m>, say <m>(a, a + \delta)</m>, such that <m>\phi(x'') \geqq \phi(x')</m> if <m>a \lt a + x'' \lt a + x' \leqq a + \delta</m>, <m>\phi(x)</m> is said to increase steadily as <m>x \to a + 0</m>.
+                    Similarly we define what is meant by saying that <m>\phi(x)</m> increases steadily as <m>x \to a - 0</m>, and there are corresponding definitions for decreasing functions.
+                </p>
+                <p>
+                    Show (cf. §§ 64<!-- XREF: ch4, § 64 -->, <xref ref="ch5-art-80" text="custom">80</xref>) that if <m>\phi(x)</m> steadily increases as <m>x \to a + 0</m>, then <m>\phi(x)</m> tends to a limit or tends to <m>+\infty</m> as <m>x \to a + 0</m>.
+                    State the corresponding theorems for the other cases.
+                </p>
+                <p>
+                    Do the functions considered in Exs. <xref ref="ch5-ex-XXXVII-26" text="custom">26</xref><ndash/><xref ref="ch5-ex-XXXVII-28" text="custom">28</xref> steadily increase or decrease as <m>x \to a + 0</m>, or <m>x \to a - 0</m> (where <m>a = 0</m> or <m>m</m> as the case may be)?
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVII-30">
+                <p>
+                    Show that <m>(\sin x)/x</m> steadily increases as <m>x \to +0</m> or <m>x \to -0</m>.
+                    [Use the equation
+                    <md>
+                        \frac{\sin x}{x} - \frac{\sin(x + h)}{x + h} = \frac{x\sin x(1 - \cos h) + \cos x(h\tan x - x\sin h)}{x(x + h)}.]
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 84 -->
+    <section xml:id="ch5-art-84">
+        <title>Continuous functions of a real variable</title>
+
+        <p>
+            The reader has no doubt an idea as to what is meant by a <em>continuous curve</em>.
+            Thus he would call the curve <m>C</m> in <xref ref="ch5-figure-38" text="custom">Fig. 38</xref> continuous, the curve <m>C'</m> discontinuous.
+        </p>
+
+        <p>
+            Either of these curves may be regarded as the graph of a function <m>\phi(x)</m>.
+            It is natural to call a function <em>continuous</em> if its graph is a continuous curve, otherwise discontinuous.
+            Let us take this as a provisional definition and try to distinguish more precisely some of the properties which are involved in it.
+        </p>
+
+        <!-- Original: Fig. 38 (no caption printed), printed in the middle of the paragraph above, between "if its" and "graph" -->
+        <figure xml:id="ch5-figure-38">
+            <caption/>
+            <image source="ch5-figure-38" width="89%">
+                <description>
+                    <p>Axes with the origin 0, the y-axis marked Y and the x-axis marked X. Points marked on the x-axis from left to right: ξ′, 0, ξ″, ξ sub 1, ξ sub 2, ξ.</p>
+                    <p>A heavy unbroken curve C runs across the whole figure: it rises in a straight line to a sharp corner just right of the y-axis, falls, and then levels off to the right. A vertical line joins the axis at ξ to the curve C.</p>
+                    <p>A thinner curve C′ is drawn in three pieces, each labelled C′. The first piece ends above ξ′; there the curve jumps down and runs on, falling, as far as ξ″, where it jumps down again; the third piece rises from ξ″ and goes on rising to the right. Broken vertical lines are drawn at ξ′ and ξ″, where C′ jumps, and at ξ sub 1 and ξ sub 2, between which C′ is unbroken.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In the first place it is evident that the property of the function <m>y = \phi(x)</m> of which <m>C</m> is the graph may be analysed into some property possessed by the curve at each of its points.
+            To be able to define continuity <em>for all values of <m>x</m></em> we must first
+            <!-- page 172 (PDF 192) -->
+            define continuity <em>for any particular value of <m>x</m></em>.
+            Let us therefore fix on some particular value of <m>x</m>, say the value <m>x = \xi</m> corresponding to the point <m>P</m> of the graph.
+            What are the characteristic properties of <m>\phi(x)</m> associated with this value of <m>x</m>?
+        </p>
+
+        <p>
+            In the first place <em><m>\phi(x)</m> is defined for <m>x = \xi</m></em>.
+            This is obviously essential.
+            If <m>\phi(\xi)</m> were not defined there would be a point missing from the curve.
+        </p>
+
+        <p>
+            Secondly <em><m>\phi(x)</m> is defined for all values of <m>x</m> near <m>x = \xi</m></em>; i.e. we can find an interval, including <m>x = \xi</m> in its interior, for all points of which <m>\phi(x)</m> is defined.
+        </p>
+
+        <p>
+            Thirdly <em>if <m>x</m> approaches the value <m>\xi</m> from either side <m>\phi(x)</m> approaches the limit <m>\phi(\xi)</m></em>.
+        </p>
+
+        <p>
+            The properties thus defined are far from exhausting those which are possessed by the curve as pictured by the eye of common sense.
+            This picture of a curve is a generalisation from particular curves such as straight lines and circles.
+            But they are the simplest and most fundamental properties: and the graph of any function which has these properties would, so far as drawing it is practically possible, satisfy our geometrical intuition of what a continuous curve should be.
+            We therefore select these properties as embodying the mathematical notion of continuity.
+            We are thus led to the following
+        </p>
+
+        <!-- Original: Definition (unnumbered, headed "Definition." in small capitals), page 172 -->
+        <definition xml:id="ch5-def-continuous">
+            <statement>
+                <p>
+                    The function <m>\phi(x)</m> is said to be continuous for <m>x = \xi</m> if it tends to a limit as <m>x</m> tends to <m>\xi</m> from either side, and each of these limits is equal to <m>\phi(\xi)</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We can now define <em>continuity throughout an interval</em>.
+            The function <m>\phi(x)</m> is said to be continuous throughout a certain interval of values of <m>x</m> if it is continuous for all values of <m>x</m> in that interval.
+            It is said to be <em>continuous everywhere</em> if it is continuous for every value of <m>x</m>.
+            Thus the function whose graph is <m>C'</m> is continuous for every value of <m>x</m> except <m>x = \xi'</m> and <m>x = \xi''</m>.
+            It is continuous in the interval <m>(\xi_1, \xi_2)</m>.
+        </p>
+
+        <p>
+            If we recur to the definitions of a limit we see that our definition is equivalent to <sq><em><m>\phi(x)</m> is continuous for <m>x = \xi</m> if, given <m>\epsilon</m>, we can choose <m>\eta</m> so that <m>|\phi(x) - \phi(\xi)| \lt \epsilon</m> if <m>0 \leqq |x - \xi| \leqq \eta</m>.</em></sq>
+        </p>
+    </section>
+
+    <!-- Original: § 85 (no title printed) -->
+    <section xml:id="ch5-art-85">
+        <title/>
+
+        <p>
+            This form of the definition may be illustrated geometrically as follows.
+            Draw the two horizontal lines <m>y = \phi(\xi) \pm \epsilon</m> (<xref ref="ch5-figure-39" text="custom">Fig. 39</xref>).
+            <!-- page 173 (PDF 193) -->
+            Then <m>|\phi(x) - \phi(\xi)| \lt \epsilon</m> expresses the fact that the point on the curve corresponding to <m>x</m> lies between these two lines.
+            Similarly <m>|x - \xi| \leqq \eta</m> expresses the fact that <m>x</m> lies in the interval <m>(\xi - \eta, \xi + \eta)</m>.
+            Thus our definition asserts that if we draw two such horizontal lines, no matter how close together, we can always cut off a vertical strip of the plane by two vertical lines in such a way that all that part of the curve which is contained in the strip lies between the two horizontal lines.
+        </p>
+
+        <!-- Original: Fig. 39 (no caption printed), printed in the middle of the paragraph above, after "these two lines." -->
+        <figure xml:id="ch5-figure-39">
+            <caption/>
+            <image source="ch5-figure-39" width="88%">
+                <description>
+                    <p>Axes with the origin 0, the y-axis marked Y and the x-axis marked X. A straight line rises from left to right; P is a point on it, with a vertical line from P down to the x-axis and a horizontal line through P. Two broken horizontal lines lie above and below the horizontal line through P, labelled y = φ(ξ) + ϵ and y = φ(ξ) − ϵ. Two vertical lines stand on the x-axis at ξ − η and ξ + η, on either side of the foot of the vertical through P; between them the rising line stays between the two broken lines.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            This is evidently true of the curve <m>C</m> (<xref ref="ch5-figure-38" text="custom">Fig. 38</xref>), whatever value <m>\xi</m> may have.
+        </p>
+
+        <p>
+            We shall now discuss the continuity of some special types of functions.
+            Some of the results which follow were (as was pointed out) tacitly assumed in <xref ref="ch2" text="custom">Ch. II</xref>.
+        </p>
+
+        <!-- Original: Examples XXXVIII. -->
+        <exercises xml:id="ch5-examples-XXXVIII">
+            <title>Examples XXXVIII</title>
+            <exercise xml:id="ch5-ex-XXXVIII-1">
+                <p>
+                    The sum or product of two functions continuous at a point is continuous at that point.
+                    The quotient is also continuous unless the denominator vanishes at the point.
+                    [This follows at once from <xref ref="ch5-ex-XXXVI-1" text="custom">Ex. XXXVI. 1</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-2">
+                <p>
+                    Any polynomial is continuous for all values of <m>x</m>.
+                    Any rational fraction is continuous except for values of <m>x</m> for which the denominator vanishes.
+                    [This follows from Exs. XXXVI. <xref ref="ch5-ex-XXXVI-6" text="custom">6</xref>, <xref ref="ch5-ex-XXXVI-7" text="custom">7</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-3">
+                <p>
+                    <m>\sqrt{x}</m> is continuous for all positive values of <m>x</m> (<xref ref="ch5-ex-XXXVI-10" text="custom">Ex. XXXVI. 10</xref>).
+                    It is not continuous for <m>x = 0</m>, although it is equal to 0 when <m>x = 0</m> and also tends to the limit 0 as <m>x</m> tends to 0 by positive values.
+                    In fact <m>\sqrt{x} \to 0</m> as <m>x \to +0</m>, but not as <m>x \to -0</m>, since <m>\sqrt{x}</m> is not defined for negative values of <m>x</m>; and <em>both</em> conditions are wanted for continuity.
+                    Similarly for <m>x^{m/n}</m> where <m>m</m>, <m>n</m> are any positive integers and <m>n</m> is even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-4">
+                <p>
+                    Discuss the continuity or discontinuity of <m>x^{m/n}</m>, where <m>n</m> is odd, for <m>x = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-5">
+                <p>
+                    <m>1/x</m> is not continuous for <m>x = 0</m>.
+                    It has no value for <m>x = 0</m>, nor does it tend to a limit as <m>x \to 0</m>.
+                    In fact <m>1/x \to +\infty</m> or <m>\to -\infty</m> according as <m>x \to 0</m> by positive or negative values.
+                </p>
+            </exercise>
+            <!-- page 174 (PDF 194) -->
+            <exercise xml:id="ch5-ex-XXXVIII-6">
+                <p>
+                    Discuss the continuity of <m>x^{-m/n}</m>, where <m>m</m> and <m>n</m> are positive integers, for <m>x = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-7">
+                <p>
+                    The standard rational function <m>R(x) = P(x)/Q(x)</m> is discontinuous for <m>x = a</m>, where <m>a</m> is any root of <m>Q(x) = 0</m>.
+                </p>
+                <p>
+                    Thus <m>(x^2 + 1)/(x^2 - 3x + 2)</m> is discontinuous for <m>x = 1</m>.
+                    It will be noticed that in the case of these functions a discontinuity is always associated with (<m>a</m>) a failure of the definition for a particular value of <m>x</m> and (<m>b</m>) a tending of the function to <m>+\infty</m> or <m>-\infty</m> as <m>x</m> approaches this value from either side.
+                    Such a particular kind of point of discontinuity is usually described as <term>an infinity</term> of the function.
+                    <sq>Infinities</sq> are far from being the only possible kind of points of discontinuity; but they are the kind of most common occurrence in ordinary work.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-8">
+                <p>
+                    Discuss the continuity of
+                    <md>
+                        \surd\{(x - a)(b - x)\},\quad {}^3\!\surd\{(x - a)(b - x)\},\quad \surd\{(x - a)/(b - x)\},\quad {}^3\!\surd\{(x - a)/(b - x)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-9">
+                <p>
+                    <m>\sin x</m>, <m>\cos x</m> are continuous for all values of <m>x</m>.
+                </p>
+                <p>
+                    [For
+                    <md>
+                        \sin(x + h) - \sin x = 2\sin\tfrac{1}{2}h\cos(x + \tfrac{1}{2}h)
+                    </md>
+                    which is numerically less than the numerical value of <m>h</m>.
+                    Similarly for <m>\cos x</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-10">
+                <p>
+                    For what values of <m>x</m> are <m>\tan x</m>, <m>\cot x</m>, <m>\sec x</m>, <m>\text{cosec } x</m> continuous or discontinuous?
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-11">
+                <p>
+                    If <m>f(y)</m> is continuous for <m>y = \eta</m>, and <m>\phi(x)</m> is a continuous function of <m>x</m> which is equal to <m>\eta</m> when <m>x = \xi</m>, then <m>f\{\phi(x)\}</m> is continuous for <m>x = \xi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-12">
+                <p>
+                    <m>\sin(\sin x)</m> is continuous for all values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-13">
+                <p>
+                    If <m>\phi(x)</m> is continuous for any particular value of <m>x</m>, any polynomial in <m>\phi(x)</m>, such as <m>a\{\phi(x)\}^m + \dots</m>, is so too.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-14">
+                <p>
+                    <m>a\cos^2 x + b\sin^2 x</m> is continuous for all values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-15">
+                <p>
+                    Discuss the continuity of
+                    <md>
+                        1/(a\cos^2 x + b\sin^2 x),\quad \surd(2 + \cos x),\quad \surd(1 + \sin x),\quad 1/\surd(1 + \sin x).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-16">
+                <p>
+                    <m>\sin(1/x)</m>, <m>x\sin(1/x)</m>, <m>x^2\sin(1/x)</m> are continuous except for <m>x = 0</m>.
+                    [Apply Exs. <xref ref="ch5-ex-XXXVIII-9" text="custom">9</xref> and <xref ref="ch5-ex-XXXVIII-11" text="custom">11</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-17">
+                <p>
+                    The function which is equal to <m>x\sin(1/x)</m> except when <m>x = 0</m>, and to zero when <m>x = 0</m>, is continuous for <em>all</em> values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-18">
+                <p>
+                    <m>[x]</m>, <m>x - [x]</m> are discontinuous for all integral values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-19">
+                <p>
+                    For what (if any) values of <m>x</m> are the following functions discontinuous: <m>[x^2]</m>, <m>[\sqrt{x}]</m>, <m>(x - [x])^2</m>, <m>\surd(x - [x])</m>, <m>[x] + \surd(x - [x])</m>, <m>[2x]</m>, <m>[x] + [2x]</m>, <m>[x] + [-x]</m>?
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-20">
+                <p>
+                    <alert>Classification of discontinuities.</alert>
+                    Some of the preceding examples suggest a classification of different types of discontinuity.
+                </p>
+                <p>
+                    (1) Suppose that <m>\phi(x)</m> tends to a limit as <m>x \to a</m> either by values greater than or by values less than <m>a</m>.
+                    Denote these limits by <m>G</m> and <m>L</m> respectively.
+                    Then, for continuity, it is necessary that <m>\phi(x)</m> should be defined for <m>x = a</m>, and that <m>G = L = \phi(a)</m>.
+                    Discontinuity may arise in a variety of ways.
+                </p>
+                <p>
+                    <!-- page 175 (PDF 195) -->
+                    (<m>a</m>) <m>G</m> may be equal to <m>L</m>, but <m>\phi(a)</m> may not be defined, or may differ from <m>G</m> and <m>L</m>.
+                    Thus if <m>\phi(x) = x\sin(1/x)</m> and <m>a = 0</m>, <m>G = L = 0</m>, but <m>\phi(x)</m> is not defined for <m>x = 0</m>.
+                    Or if <m>\phi(x) = [1 - x^2]</m> and <m>a = 0</m>, <m>G = L = 0</m>, but <m>\phi(0) = 1</m>.
+                    <!-- The label "(a)" is paired with "(β)" below, but its glyph is the italic a of "φ(a)" on the same line (zoomed); written a. -->
+                </p>
+                <p>
+                    (<m>\beta</m>) <m>G</m> and <m>L</m> may be unequal.
+                    In this case <m>\phi(a)</m> may be equal to one or to neither, or be undefined.
+                    The first case is illustrated by <m>\phi(x) = [x]</m>, when (for <m>a = 0</m>) <m>G = 0 = \phi(0)</m>, <m>L = -1</m>: the second by <m>\phi(x) = [x] - [-x]</m>, when <m>G = 1</m>, <m>L = -1</m>, <m>\phi(0) = 0</m>, and the third by <m>\phi(x) = [x] + x\sin(1/x)</m>, when <m>G = 0</m>, <m>L = -1</m>, and <m>\phi(0)</m> is undefined.
+                </p>
+                <p>
+                    In any of these cases we say that <m>\phi(x)</m> has a <term>simple discontinuity</term> at <m>x = a</m>.
+                    And to these cases we may add those in which one of <m>G</m> or <m>L</m> exists, but <m>\phi(x)</m> is only defined on one side of <m>x = a</m>, so that there is no question of the existence of the other limit.
+                </p>
+                <p>
+                    (2) It may be the case that only one (or neither) of <m>G</m> and <m>L</m> exists, but that (supposing for example <m>G</m> not to exist) <m>\phi(x) \to +\infty</m> or <m>-\infty</m> as <m>x \to a + 0</m>: so that <m>\phi(x)</m> tends to a limit or to <m>+\infty</m> or <m>-\infty</m> as <m>x</m> approaches <m>a</m> from either side.
+                    Such is the case, for instance, if <m>\phi(x) = 1/x</m> or <m>1/x^2</m>, and <m>a = 0</m>.
+                    In such cases we say (cf. <xref ref="ch5-ex-XXXVIII-7" text="custom">Ex. 7</xref>) that <m>x = a</m> is an <term>infinity</term> of <m>\phi(x)</m>.
+                </p>
+                <p>
+                    And again we may add to these cases those in which <m>\phi(x) \to +\infty</m> or <m>-\infty</m> as <m>x \to a</m> from one side, but is not defined at all on the other side of <m>x = a</m>.
+                </p>
+                <p>
+                    (3) Any point of discontinuity which is not a point of simple discontinuity nor an infinity is called a point of <term>oscillatory discontinuity</term>.
+                    Such is the point <m>x = 0</m> for the functions <m>\sin(1/x)</m>, <m>(1/x)\sin(1/x)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-21">
+                <p>
+                    What is the nature of the discontinuities at <m>x = 0</m> of the functions: <m>(\sin x)/x</m>, <m>(1 - \cos x)/x^2</m>, <m>\sqrt{x}</m>, <m>[x] + [-x]</m>, <m>\text{cosec } x</m>, <m>\surd(\text{cosec } x)</m>, <m>\text{cosec}(1/x)</m>, <m>\sin(1/x)/\sin(1/x)</m>?
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-22">
+                <p>
+                    The function which is equal to 1 when <m>x</m> is rational and to 0 when <m>x</m> is irrational (<xref ref="ch2" text="custom">Ch. II</xref>, Ex. XVII. 11<!-- XREF: ch2, Ex. XVII. 11 -->) is discontinuous for <em>all</em> values of <m>x</m>.
+                    So too is any function which is only defined for rational or for irrational values of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-23">
+                <p>
+                    The function which is equal to <m>x</m> when <m>x</m> is irrational and to <m>\surd\{(1 + p^2)/(1 + q^2)\}</m> when <m>x</m> is a rational fraction <m>p/q</m> (<xref ref="ch2" text="custom">Ch. II</xref>, Ex. XVII. 12<!-- XREF: ch2, Ex. XVII. 12 -->) is discontinuous for all negative and for positive <em>rational</em> values of <m>x</m>, but continuous for positive <em>irrational</em> values.
+                    [This is not very obvious, and if the reader can see it he may be sure that he understands the nature of continuity and discontinuity.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXVIII-24">
+                <p>
+                    For what points are the functions considered in <xref ref="ch4" text="custom">Ch. IV</xref>, Exs. XXXIII.<!-- XREF: ch4, Examples XXXIII --> discontinuous, and what is the nature of their discontinuities?
+                    [Consider, e.g., the function <m>y = \lim_{n\to\infty} x^n</m> (Ex. 5<!-- XREF: ch4, Ex. XXXIII. 5 -->).
+                    Here <m>y</m> is only defined when <m>-1 \lt x \leqq 1</m>: it is equal to 0 for <m>-1 \lt x \lt 1</m> and to 1 for <m>x = 1</m>.
+                    The points <m>x = \pm 1</m> are points of simple discontinuity.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 86 -->
+    <section xml:id="ch5-art-86">
+        <title>The fundamental property of a continuous function</title>
+
+        <p>
+            It may perhaps be thought that the way in which we stated (<xref ref="ch5-art-84" text="custom">§ 84</xref>
+            <!-- page 176 (PDF 196) -->
+            above) the property which a function must have, in order that its graph may satisfy our common sense notion of what a continuous curve should be, is not the simplest or most natural way possible.
+            Another method of analysing our idea of continuity is the following.
+            Let <m>A</m> and <m>B</m> be two points, whose coordinates are <m>x_0</m>, <m>\phi(x_0)</m> and <m>x_1</m>, <m>\phi(x_1)</m> respectively, on the graph of <m>\phi(x)</m>.
+            Draw any straight line <m>L</m> which passes between <m>A</m> and <m>B</m>.
+            Then common sense certainly declares that if the graph of <m>\phi(x)</m> is continuous it must cut <m>L</m>.
+        </p>
+
+        <p>
+            If we consider this property as an intrinsic geometrical property of continuous curves it is clear that there is no real loss of generality in supposing <m>L</m> to be parallel to the axis of <m>x</m>.
+            In this case the ordinates of <m>A</m> and <m>B</m> cannot be equal: let us suppose, for definiteness, that <m>\phi(x_1) \gt \phi(x_0)</m>.
+            And let <m>L</m> be the line <m>y = \eta</m>, where <m>\phi(x_0) \lt \eta \lt \phi(x_1)</m>.
+            Then to say that the graph of <m>\phi(x)</m> must cut <m>L</m> is the same thing as to say that there is a value of <m>x</m> between <m>x_0</m> and <m>x_1</m> for which <m>\phi(x) = \eta</m>.
+        </p>
+
+        <p>
+            We conclude then that a continuous function <m>\phi(x)</m> must possess the following property:
+        </p>
+
+        <!-- Original: unheaded statement in italics, run on from "the following property:", page 176. The words "In other words" are printed in roman. -->
+        <theorem xml:id="ch5-thm-intermediate-value">
+            <statement>
+                <p>
+                    if
+                    <md>
+                        \phi(x_0) = y_0,\quad \phi(x_1) = y_1,
+                    </md>
+                    and <m>y_0 \lt \eta \lt y_1</m>, there is a value of <m>x</m> between <m>x_0</m> and <m>x_1</m> for which <m>\phi(x) = \eta</m>.
+                    In other words as <m>x</m> varies from <m>x_0</m> to <m>x_1</m>, <m>y</m> must assume at least once every value between <m>y_0</m> and <m>y_1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We shall now prove that if <m>\phi(x)</m> is a continuous function of <m>x</m> in the sense defined in <xref ref="ch5-art-84" text="custom">§ 84</xref> it does in fact possess this property.
+            There is a certain range of values of <m>x</m> to the right of <m>x_0</m>, for which <m>\phi(x) \lt \eta</m>.
+            For <m>\phi(x_0) \lt \eta</m>, and so <m>\phi(x)</m> is certainly less than <m>\eta</m> if <m>\phi(x) - \phi(x_0)</m> is numerically less than <m>\eta - \phi(x_0)</m>.
+            But since <m>\phi(x)</m> is continuous for <m>x = x_0</m> this condition is certainly satisfied if <m>x</m> is near enough to <m>x_0</m>.
+            Similarly there is a certain range of values to the left of <m>x_1</m> for which <m>\phi(x) \gt \eta</m>.
+        </p>
+
+        <p>
+            We can now easily prove our theorem by a <em>reductio ad absurdum</em>.
+            For suppose that there is no value of <m>x</m> between <m>x_0</m> and <m>x_1</m> for which <m>\phi(x) = \eta</m>.
+            Then for every <m>x</m> in the interval <m>(x_0, x_1)</m> <m>\phi(x)</m> is either greater or less than <m>\eta</m>.
+        </p>
+
+        <p>
+            Let us divide the values of <m>x</m> between <m>x_0</m> and <m>x_1</m> into two classes <m>T</m>, <m>U</m> as follows:
+        </p>
+
+        <!-- page 177 (PDF 197) -->
+        <p>
+            (1) in the class <m>T</m> we put all values <m>\xi</m> of <m>x</m> such that <m>\phi(x) \lt \eta</m> for <m>x = \xi</m> and for all values of <m>x</m> between <m>x_0</m> and <m>\xi</m>;
+        </p>
+
+        <p>
+            (2) in the class <m>U</m> we put all the other values of <m>x</m>, i.e. all values <m>\xi</m> such that either <m>\phi(\xi) \geqq \eta</m> or there is a value of <m>x</m> between <m>x_0</m> and <m>\xi</m> for which <m>\phi(x) \geqq \eta</m>.
+        </p>
+
+        <p>
+            Then it is evident that these two classes are related like the classes <m>T</m> and <m>U</m> of <xref ref="ch1" text="custom">Ch. I</xref>, <xref ref="ch1-art-5" text="custom">§ 5</xref>, i.e. that the points of the class <m>U</m> lie entirely to the right of those of the class <m>T</m>, and that there is a point <m>P</m> which divides the two classes.
+        </p>
+
+        <p>
+            Now, <em>ex hypothesi</em>, if <m>\xi_0</m> is the abscissa of <m>P</m>, <m>\phi(\xi_0) \neq \eta</m>.
+            First suppose <m>\phi(\xi_0) \gt \eta</m>, so that <m>\xi_0</m> belongs to the upper class: and let <m>\phi(\xi_0) = \eta + k</m> say.
+            Then if <m>P'</m> <m>(x = \xi')</m> is any point to the left of <m>P</m>, no matter how close, <m>\phi(\xi') \lt \eta</m> and so
+            <md>
+                \phi(\xi_0) - \phi(\xi') \gt k,
+            </md>
+            which directly contradicts the condition of continuity at <m>P</m>.
+            <!-- "φ(ξ₀) ≠ η" is printed with the old not-equal sign (= with a vertical stroke). -->
+        </p>
+
+        <p>
+            Next suppose <m>\phi(\xi_0) = \eta - k \lt \eta</m>.
+            Then if <m>P'</m> <m>(x = \xi')</m> is any point to the right of <m>P</m>, no matter how close, either <m>\phi(\xi') \geqq \eta</m> or we can find another point <m>P''</m> <m>(x = \xi'')</m> between <m>P</m> and <m>P'</m> and such that <m>\phi(\xi'') \geqq \eta</m>.
+            In any case we can find a point as near to <m>P</m> as we please and such that the corresponding values of <m>\phi(x)</m> differ by more than <m>k</m>.
+            And this again directly contradicts the hypothesis that <m>\phi(x)</m> is continuous at <m>P</m>.
+        </p>
+
+        <p>
+            Hence the hypothesis that <m>\phi(x)</m> is nowhere equal to <m>\eta</m> is untenable, and the theorem is established.
+            The fact is, of course, that <m>\phi(\xi_0)</m> must be equal to <m>\eta</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 87 (no title printed) -->
+    <section xml:id="ch5-art-87">
+        <title/>
+
+        <p>
+            It is easy to see that the converse of the theorem just proved is not true.
+            Thus such a function as the function <m>\phi(x)</m> whose graph is represented by <xref ref="ch5-figure-40" text="custom">Fig. 40</xref> obviously assumes <em>at least</em> once every value between <m>\phi(x_0)</m> and <m>\phi(x_1)</m>: yet <m>\phi(x)</m> is obviously discontinuous.
+            Indeed it is not even true that <m>\phi(x)</m> must be continuous when it assumes each value <em>once and once only</em>.
+            Thus let <m>\phi(x)</m> be defined as follows from <m>x = 0</m> to <m>x = 1</m>.
+            If <m>x = 0</m> let <m>\phi(x) = 0</m>; if <m>0 \lt x \lt \frac{1}{2}</m> let <m>\phi(x) = \frac{1}{2} - x</m>; if <m>x = \frac{1}{2}</m> let <m>\phi(x) = \frac{1}{2}</m>; if <m>\frac{1}{2} \lt x \lt 1</m> let <m>\phi(x) = \frac{3}{2} - x</m>; and if <m>x = 1</m> let <m>\phi(x) = 1</m>.
+            The graph of the function is shown in <xref ref="ch5-figure-41" text="custom">Fig. 41</xref>; it includes the points <m>O</m>, <m>C</m>, <m>F</m> but <em>not</em> the points <m>A</m>, <m>B</m>, <m>D</m>, <m>E</m>.
+            It is clear that, as <m>x</m> varies from
+            <!-- page 178 (PDF 198) -->
+            0 to 1, <m>\phi(x)</m> assumes once and once only every value between <m>\phi(0) = 0</m> and <m>\phi(1) = 1</m>; but <m>\phi(x)</m> is discontinuous for <m>x = 0, \frac{1}{2}, 1</m>.
+        </p>
+
+        <!-- Original: Figs. 40 and 41 (no captions printed), side by side -->
+        <sidebyside widths="44% 47%" valign="bottom">
+            <figure xml:id="ch5-figure-40">
+                <caption/>
+                <image source="ch5-figure-40">
+                    <description><p>Two horizontal lines, a lower and an upper, and two vertical lines at x sub 0 and x sub 1 on a base line, forming a rectangle. A curve rises from the lower left corner to a point about two thirds of the way up, just short of a broken vertical line in the middle; there it breaks, starts again lower down just to the right of the broken line, and rises to the upper right corner above x sub 1.</p></description>
+                </image>
+            </figure>
+            <figure xml:id="ch5-figure-41">
+                <caption/>
+                <image source="ch5-figure-41">
+                    <description><p>A unit square with O at the lower left, B at the middle of the base, 1 at the lower right, A at the middle of the left side, E at the middle of the right side, D at the middle of the top and F at the upper right corner. Broken lines join A to E and B to D, crossing at C. Two straight segments, both falling from left to right, are drawn: one from A to B and one from D to E. Heavy dots mark the points O, C and F.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+
+        <p>
+            As a matter of fact, however, the curves which usually occur in elementary mathematics are all composed of <em>a finite number of pieces along which <m>y</m> always varies in the same direction</em>.
+            It is easy to show that if <m>y = \phi(x)</m> always varies in the same direction (i.e. steadily increases or decreases) as <m>x</m> varies from <m>x_0</m> to <m>x_1</m>, the two notions of continuity are really equivalent, i.e. that if <m>\phi(x)</m> takes every value between <m>\phi(x_0)</m> and <m>\phi(x_1)</m> it must be a continuous function in the sense of <xref ref="ch5-art-84" text="custom">§ 84</xref>.
+            For let <m>\xi</m> be any value of <m>x</m> between <m>x_0</m> and <m>x_1</m>.
+            As <m>x \to \xi</m> through values less than <m>\xi</m>, <m>\phi(x)</m> tends to a limit <m>l</m>.
+            Similarly as <m>x \to \xi</m> through values greater than <m>\xi</m> it tends to a limit <m>l'</m>.
+            Moreover <m>l \leqq \phi(\xi) \leqq l'</m>, and the function will be continuous for <m>x = \xi</m> if and only if
+            <md>
+                l = \phi(\xi) = l'.
+            </md>
+            But if either of these equations is untrue, say the first, it is evident that <m>\phi(x)</m> never assumes any value which lies between <m>l</m> and <m>\phi(\xi)</m>, which is contrary to our assumption.
+            Thus <m>\phi(x)</m> must be continuous.
+            The net result of this and the last section is consequently to show that our commonsense notion of what we mean by continuity is substantially accurate, and capable of precise statement in mathematical terms.
+        </p>
+    </section>
+
+    <!-- Original: § 88 -->
+    <section xml:id="ch5-art-88">
+        <title>Inverse functions</title>
+
+        <p>
+            The reader is already familiar with some examples of inverse functions: thus <m>\text{arc sin } x</m> and <m>\text{arc tan } x</m> are the functions inverse to <m>\sin x</m> and <m>\tan x</m>.
+            Generally, if <m>y = \phi(x)</m>
+            <!-- page 179 (PDF 199) -->
+            and <m>x</m> can be expressed in terms of <m>y</m> in the form <m>x = \psi(y)</m>, we call <m>\psi</m> the function inverse of <m>\phi</m>.
+            Thus if <m>y = x^2</m>, <m>x = \pm\sqrt{y}</m>.
+            It will be observed in this case that the inverse function differs fundamentally from the original function in two respects: it is not defined for all values of <m>y</m>, and, when it is defined, it has two values.
+            Similarly if <m>y = \sin x</m>, <m>x = \text{arc sin } y</m>, <m>x</m> is only defined when <m>-1 \leqq y \leqq 1</m>, and then has an infinity of values.
+        </p>
+
+        <p>
+            Let us suppose now, however, that <m>\phi(x)</m> is a function which steadily increases or decreases (suppose the former) as <m>x</m> varies from <m>a</m> to <m>b</m>, and let <m>\phi(a) = \alpha</m>, <m>\phi(b) = \beta</m>.
+            If <m>\phi(x)</m> is continuous, it assumes every value between <m>\alpha</m> and <m>\beta</m>, and conversely: we shall suppose this to be the case.
+            These suppositions, however, are not enough to ensure that <m>\phi(x)</m> assumes each such value <em>once and only once</em>.
+            In order to ensure this we must exclude the possibility of <m>\phi(x)</m> <em>remaining stationary</em> for any part of the time during which <m>x</m> varies from <m>a</m> to <m>b</m>.
+            We can do this by supposing that <m>a \leqq x' \lt x'' \leqq b</m> involves <m>\phi(x'') \gt \phi(x')</m>, and not merely <m>\phi(x'') \geqq \phi(x')</m>, as we supposed in defining an increasing function in <xref ref="ch5-art-80" text="custom">§ 80</xref>.
+            A function which satisfies this condition we may call an <em>increasing function in the stricter sense</em>, as opposed to the increasing functions in the wider sense with which we have hitherto been concerned.
+        </p>
+
+        <p>
+            Then, as <m>x</m> varies from <m>a</m> to <m>b</m>, <m>\phi(x)</m> varies from <m>\alpha</m> to <m>\beta</m>, <em>assuming each value between <m>\alpha</m> and <m>\beta</m> once and once only</em>.
+            Thus to a value of <m>y</m> between <m>\alpha</m> and <m>\beta</m> corresponds one and only one value of <m>x</m> between <m>a</m> and <m>b</m>.
+            And if we write <m>x = \psi(y)</m>, <m>\psi(y)</m> is a function of <m>y</m> which has just one value for any value of <m>y</m> between <m>\alpha</m> and <m>\beta</m>.
+            Moreover it is evident that <m>\psi(y)</m> increases steadily as <m>y</m> increases from <m>\alpha</m> to <m>\beta</m>, assuming in turn, once and only once, each value between <m>a</m> and <m>b</m>.
+            Finally, by <xref ref="ch5-art-87" text="custom">§ 87</xref>, <m>\psi(y)</m> is continuous throughout the interval <m>(\alpha, \beta)</m>.
+        </p>
+
+        <!-- Original: unheaded statement in italics, page 179. The opening word "Thus" is printed in roman. -->
+        <theorem xml:id="ch5-thm-inverse-function">
+            <statement>
+                <p>
+                    Thus if <m>y = \phi(x)</m> is a function of <m>x</m> which, throughout the interval <m>(a, b)</m>, is one-valued, continuous, and increasing in the stricter sense, then <m>x = \psi(y)</m> is a function of <m>y</m> which has the same properties throughout the corresponding interval of values of <m>y</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Examples XXXIX. -->
+        <exercises xml:id="ch5-examples-XXXIX">
+            <title>Examples XXXIX</title>
+            <exercise xml:id="ch5-ex-XXXIX-1">
+                <p>
+                    As <m>x</m> increases from <m>-\frac{1}{2}\pi</m> to <m>+\frac{1}{2}\pi</m>, <m>y = \sin x</m> is continuous and steadily increases, in the stricter sense, from <m>-1</m> to <m>+1</m>.
+                    Hence <m>x = \text{arc sin } y</m> is a continuous and steadily increasing function of <m>y</m> from <m>y = -1</m> to <m>y = +1</m>.
+                    Here <m>\text{arc sin } y</m> denotes the value of the inverse sine which lies between <m>-\frac{1}{2}\pi</m> and <m>+\frac{1}{2}\pi</m>.
+                </p>
+            </exercise>
+            <!-- page 180 (PDF 200) -->
+            <exercise xml:id="ch5-ex-XXXIX-2">
+                <p>
+                    Apply similar reasoning to the function <m>\text{arc cos } y</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XXXIX-3">
+                <p>
+                    Show that the numerically least value of <m>\text{arc tan } y</m> is a function of <m>y</m> continuous for all values of <m>y</m>, and increasing steadily from <m>-\frac{1}{2}\pi</m> to <m>+\frac{1}{2}\pi</m> as <m>y</m> varies through all real values positive and negative.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 89 -->
+    <section xml:id="ch5-art-89">
+        <title>The range of values of a continuous function</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the article's title; PreTeXt allows no footnote in a title, so it hangs on the first words. -->
+            In this paragraph<!-- Original: footnote * on page 180 (on the title) --><fn xml:id="ch5-fn-5">In this section I have for the most part followed the exposition of de la Vallée Poussin (<pubtitle>Cours d'Analyse</pubtitle>, t. i. pp. 19<ndash/>21).</fn> we shall state and prove some general theorems concerning continuous functions.
+            These theorems are of a very abstract character, and the reader may well be tempted to regard them as obvious: but general theorems, as he probably realises by now, are apt to be a good deal less obvious than they seem.
+        </p>
+
+        <p>
+            Let us consider a function <m>\phi(x)</m> about which we shall only assume at present that it is defined for every value of <m>x</m> in an interval <m>(a, b)</m>.
+        </p>
+
+        <p>
+            It may be possible to assign a number <m>G</m> such that <m>\phi(x) \leqq G</m> for all these values of <m>x</m>, i.e. such that the value of <m>\phi(x)</m> cannot be greater than <m>G</m>, or, as we may say, <em><m>\phi(x)</m> cannot surpass <m>G</m></em>.
+            In this case we shall say that <m>\phi(x)</m> is <em>limited above</em>.
+        </p>
+
+        <p>
+            If <m>G</m> can be assigned at all it can be assigned in an infinity of ways: for if <m>\phi(x)</m> cannot surpass <m>G</m> it certainly cannot surpass any number greater than <m>G</m>.
+            But there is a <em>least</em> number <m>G</m> which <m>\phi(x)</m> cannot surpass.
+            For if we divide the aggregate of real numbers into two classes <m>T</m>, <m>U</m> composed respectively of the numbers which <m>\phi(x)</m> can and cannot surpass, it is clear that when <m>T</m> and <m>U</m> are represented along the line <m>L</m>, as in <xref ref="ch1-art-5" text="custom">§ 5</xref>, <m>T</m> lies entirely to the left of <m>U</m>.
+            As in <xref ref="ch1-art-5" text="custom">§ 5</xref>, there is a point <m>P</m> which divides the two classes.
+            But in this case, since the two classes between them include <em>all</em> real numbers, the coordinate <m>M</m> of <m>P</m> must belong to one class or the other.
+            And it must belong to <m>U</m>.
+            For if it belonged to <m>T</m>, <m>\phi(x)</m> could assume a value greater than <m>M</m>, say <m>M + \delta</m>: and then all the numbers between <m>M</m> and <m>M + \delta</m> could also be surpassed; so that there would be points of <m>T</m> to the right of <m>P</m>, which is not the case.
+        </p>
+
+        <p>
+            Thus <m>M</m> is <em>the least number which <m>\phi(x)</m> cannot surpass</em>: we call <em><m>M</m> the <term>upper limit</term> of <m>\phi(x)</m> in the interval <m>(a, b)</m></em>.
+        </p>
+
+        <p>
+            Similarly it may be possible to find a number which <m>-\phi(x)</m> cannot surpass; and if this is possible, it is possible to find a least
+            <!-- page 181 (PDF 201) -->
+            number <m>-m</m> which <m>-\phi(x)</m> cannot surpass: or, what is the same thing, a <em>greatest</em> number <m>m</m> below which the value of <m>\phi(x)</m> cannot sink.
+            In this case we say that <m>\phi(x)</m> is <em>limited below</em>, and call <m>m</m> the <term>lower limit</term> of <m>\phi(x)</m>.
+        </p>
+
+        <p>
+            If both <m>M</m> and <m>m</m> can be determined in this way we shall say that <m>\phi(x)</m> is <term>limited</term> throughout <m>(a, b)</m>.
+            And then <m>m</m> and <m>M</m> are the greatest and least numbers respectively such that
+            <md>
+                m \leqq \phi(x) \leqq M
+            </md>
+            for all values of <m>x</m> in the interval <m>(a, b)</m>.
+        </p>
+
+        <p>
+            If <m>M</m> cannot be determined <m>\phi(x)</m> has no upper limit: in this case we can find values of <m>\phi(x)</m> algebraically greater than any number we can assign.
+            In the same way <m>\phi(x)</m> may have no lower limit.
+        </p>
+
+        <!-- Original: Theorem 1 (headed "Theorem 1." in small capitals), page 181 -->
+        <theorem xml:id="ch5-thm-1">
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> is continuous throughout <m>(a, b)</m> it is limited throughout <m>(a, b)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We can certainly determine an interval <m>(a, \xi)</m>, extending to the right from <m>a</m>, throughout which <m>\phi(x)</m> is limited.
+            For since <m>\phi(x)</m> is continuous for <m>x = a</m>, we can, given any number <m>\delta</m>, however small, determine an interval <m>(a, \xi)</m> throughout which <m>\phi(x)</m> lies between <m>\phi(a) - \delta</m> and <m>\phi(a) + \delta</m>; and obviously <m>\phi(x)</m> is limited in this interval.
+        </p>
+
+        <p>
+            Now divide the points <m>\xi</m> of the interval <m>(a, b)</m> into two classes <m>T</m>, <m>U</m>, putting <m>\xi</m> in <m>T</m> if <m>\phi(\xi)</m> is limited in <m>(a, \xi)</m>, and in <m>U</m> if this is not the case.
+            By what precedes <m>T</m> certainly exists: what we propose to prove is that <m>U</m> does not.
+            Suppose that <m>U</m> does exist; and let <m>\beta</m> be the value of <m>\xi</m> which divides <m>T</m> from <m>U</m>.
+            Since <m>\phi(x)</m> is continuous at <m>x = \beta</m> we can determine an interval <m>(\beta - \eta, \beta + \eta)</m> throughout which <m>\phi(\beta) - \delta \lt \phi(x) \lt \phi(\beta) + \delta</m>, however small <m>\delta</m> may be.
+            Thus <m>\phi(x)</m> is limited throughout <m>(\beta - \eta, \beta + \eta)</m>.
+            But <m>\beta - \eta</m> belongs to <m>T</m>.
+            Therefore <m>\phi(x)</m> is limited throughout <m>(a, \beta - \eta)</m>: and therefore it is limited throughout the whole interval <m>(a, \beta + \eta)</m>.
+            But <m>\beta + \eta</m> belongs to <m>U</m> and so <m>\phi(x)</m> is <em>not</em> limited throughout <m>(a, \beta + \eta)</m>.
+            This contradiction shows that <m>U</m> does not exist.
+            And so <m>\phi(x)</m> is limited throughout the whole interval <m>(a, b)</m>.
+            <!-- "putting ξ in T if φ(ξ) is limited in (a, ξ)": the page prints φ(ξ) here. -->
+        </p>
+
+        <!-- Original: Theorem 2 (headed "Theorem 2." in small capitals), page 181 -->
+        <theorem xml:id="ch5-thm-2">
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> is continuous throughout <m>(a, b)</m> and <m>M</m> and <m>m</m> are its upper and lower limits, <m>\phi(x)</m> assumes the values <m>M</m> and <m>m</m> at least once each in the interval.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 182 (PDF 202) -->
+        <p>
+            For since <m>M - \phi(x)</m> assumes values less than any assignable number, <m>1/\{M - \phi(x)\}</m> assumes values greater than any assignable number, and so, by <xref ref="ch5-thm-1" text="custom">Theorem 1</xref>, cannot be continuous.
+            But <m>M - \phi(x)</m> is a continuous function, and so <m>1/\{M - \phi(x)\}</m> is continuous at any point at which its denominator does not vanish (<xref ref="ch5-ex-XXXVIII-1" text="custom">Ex. XXXVIII. 1</xref>).
+            There must therefore be one such point: at this point <m>\phi(x) = M</m>.
+            Similarly for <m>m</m>.
+        </p>
+
+        <!-- Original: Examples XL. -->
+        <exercises xml:id="ch5-examples-XL">
+            <title>Examples XL</title>
+            <exercise xml:id="ch5-ex-XL-1">
+                <p>
+                    If <m>\phi(x) = 1/x</m> except for <m>x = 0</m>, <m>\phi(x) = 0</m> when <m>x = 0</m>, <m>\phi(x)</m> has neither an upper nor a lower limit in any interval which includes <m>x = 0</m> in its interior, as e.g. the interval <m>(-1, +1)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XL-2">
+                <p>
+                    If <m>\phi(x) = 1/x^2</m> except for <m>x = 0</m>, <m>\phi(x) = 0</m> when <m>x = 0</m>, <m>\phi(x)</m> has the lower limit 0, but no upper limit, in the interval <m>(-1, +1)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XL-3">
+                <p>
+                    Let <m>\phi(x) = \sin(1/x)</m> except for <m>x = 0</m>, <m>\phi(x) = 0</m> when <m>x = 0</m>.
+                    Then <m>\phi(x)</m> is discontinuous at <m>x = 0</m>.
+                    In any interval <m>(-\delta, +\delta)</m> the lower limit is <m>-1</m>, and the upper limit <m>+1</m>, and each of these values is assumed by <m>\phi(x)</m> an infinity of times.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XL-4">
+                <p>
+                    Let <m>\phi(x) = x - [x]</m>.
+                    This function is discontinuous for all integral values of <m>x</m>.
+                    In the interval <m>(0, 1)</m> its lower limit is 0 and its upper limit 1.
+                    It is equal to 0 when <m>x = 0</m> or 1, but it is never equal to 1.
+                    Thus <m>\phi(x)</m> never assumes a value equal to its upper limit.
+                </p>
+            </exercise>
+            <exercise xml:id="ch5-ex-XL-5">
+                <p>
+                    Let <m>\phi(x) = 0</m> when <m>x</m> is irrational, <m>\phi(x) = q</m> when <m>x</m> is a rational fraction <m>p/q</m>.
+                    In any interval <m>(a, b)</m>, <m>\phi(x)</m> has the lower limit 0, but no upper limit.
+                    But if <m>\phi(x) = (-1)^p q</m> when <m>x = p/q</m>, <m>\phi(x)</m> has neither an upper nor a lower limit in any interval.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 90 (set in small type throughout) -->
+    <section xml:id="ch5-art-90">
+        <title>Continuous functions of several variables</title>
+
+        <p>
+            The notions of continuity and discontinuity may be extended to functions of several independent variables (<xref ref="ch2" text="custom">Ch. II</xref>, §§ 21<!-- XREF: ch2, § 21 --> <em>et seq.</em>).
+            Their application to such functions, however, raises questions much more complicated and difficult than those which we have considered in this chapter.
+            It would be impossible for us to discuss these questions in any detail here; but we shall, in the sequel, require to know what is meant by a continuous function of two variables, and we accordingly give the following definition.
+            It is a straightforward generalisation of the last statement of <xref ref="ch5-art-84" text="custom">§ 84</xref>.
+        </p>
+
+        <!-- Original: unheaded definition in italics, page 182 -->
+        <definition xml:id="ch5-def-continuous-two-variables">
+            <statement>
+                <p>
+                    The function <m>\phi(x, y)</m> of the two variables <m>x</m> and <m>y</m> is said to be <term>continuous</term> for <m>x = \xi</m>, <m>y = \eta</m> if, given any positive number <m>\epsilon</m> however small, we can choose <m>\delta</m> so that
+                    <md>
+                        |\phi(x, y) - \phi(\xi, \eta)| \lt \epsilon
+                    </md>
+                    if <m>0 \leqq |x - \xi| \leqq \delta</m>, <m>0 \leqq |y - \eta| \leqq \delta</m>; that is to say if we can draw a square, whose sides are parallel to the axes of coordinates and of length <m>2\delta</m>, and whose centre is the point <m>(\xi, \eta)</m>, and which is such that the value of <m>\phi(x, y)</m> at any point inside it or on its boundary differs from <m>\phi(\xi, \eta)</m> by less than <m>\epsilon</m><!-- Original: footnote * on page 182 --><fn xml:id="ch5-fn-6">The reader should draw a figure to illustrate the definition.</fn>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            <!-- page 183 (PDF 203) -->
+            Another method of stating the definition is this: <em><m>\phi(x, y)</m> is continuous for <m>x = \xi</m>, <m>y = \eta</m> if <m>\phi(\xi, \eta)</m> is defined and <m>\phi(x, y) \to \phi(\xi, \eta)</m> when <m>x \to \xi</m>, <m>y \to \eta</m> in any manner</em>.
+            This statement is apparently simpler; but it contains phrases the precise meaning of which has not yet been explained and can only be explained by the help of inequalities like those which occur in our original statement.
+        </p>
+
+        <p>
+            It is easy to prove that the sums, the products, and in general the quotients of continuous functions of two variables are themselves continuous.
+            A polynomial in two variables is continuous for all values of the variables; and the ordinary functions of <m>x</m> and <m>y</m> which occur in every-day analysis are <em>generally</em> continuous<mdash/>i.e. are continuous except for pairs of values of <m>x</m> and <m>y</m> connected by special relations.
+        </p>
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter V. (heading in capitals) -->
+    <exercises xml:id="ch5-misc-examples">
+        <title>Miscellaneous Examples on Chapter V</title>
+        <exercise xml:id="ch5-misc-1">
+            <p>
+                Show that, if neither <m>a</m> nor <m>b</m> is zero, <m>ax^n + bx^{n-1} + \dots + k = ax^n(1 + \epsilon_x)</m>, where <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is large.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-2">
+            <p>
+                If <m>P(x) = ax^n + bx^{n-1} + \dots + k</m>, then as <m>x</m> increases <m>P(x)</m> has ultimately the sign of <m>a</m>; and so has <m>P(x + \lambda) - P(x)</m>, if <m>\lambda</m> is any constant.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-3">
+            <p>
+                Show that in general
+                <md>
+                    (ax^n + bx^{n-1} + \dots + k)/(Ax^n + Bx^{n-1} + \dots + K) = \alpha + (\beta/x)(1 + \epsilon_x)
+                </md>
+                where <m>\alpha = a/A</m>, <m>\beta = (bA - aB)/A^2</m> and <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is large.
+                Indicate any exceptional cases.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-4">
+            <p>
+                Express
+                <md>
+                    (ax^2 + bx + c)/(Ax^2 + Bx + C)
+                </md>
+                in the form
+                <md>
+                    a + (\beta/x) + (\gamma/x^2)(1 + \epsilon_x),
+                </md>
+                where <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is large.
+                <!-- The first letter of "a + (β/x) + (γ/x²)" is printed as the hooked italic a, not the α of Misc. 3 (zoomed at 600 dpi), although the words pair it with β and γ. Written a, as the glyph shows. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-5">
+            <p>
+                Show that
+                <md>
+                    \lim_{x\to\infty} \sqrt{x}\{\surd(x + a) - \sqrt{x}\} = \tfrac{1}{2}a.
+                </md>
+                [Use the formula <m>\surd(x + a) - \sqrt{x} = a/\{\surd(x + a) + \sqrt{x}\}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-6">
+            <p>
+                Show that <m>\surd(x + a) = \sqrt{x} + \frac{1}{2}(a/\sqrt{x})(1 + \epsilon_x)</m>, where <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is large.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-7">
+            <p>
+                Find values of <m>\alpha</m> and <m>\beta</m> such that <m>\surd(ax^2 + 2bx + c) - ax - \beta</m> has the limit 0 as <m>x \to \infty</m>; and prove that <m>\lim x\{\surd(ax^2 + 2bx + c) - ax - \beta\} = (ac - b^2)/2a</m>.
+                <!-- "values of α and β": α is the bold round glyph. In "− ax − β" (twice) and in "/2a" the page prints the hooked italic a (zoomed at 600 dpi). Written as the glyphs show. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-8">
+            <p>
+                Evaluate
+                <md>
+                    \lim_{x\to\infty} x\{\surd[x^2 + \surd(x^4 + 1)] - x\sqrt{2}\}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-9">
+            <p>
+                If <m>ax^2 + 2bxy + cy^2 + 2dx + 2ey = 0</m> and <m>\Delta = 2bde - ae^2 - cd^2</m>, then one value of <m>y</m> is given by <m>y = \alpha x + \beta x^2 + \gamma x^3(1 + \epsilon_x)</m>, where
+                <md>
+                    a = -d/e,\quad \beta = \Delta/2e^3,\quad \gamma = (cd - be)\Delta/2e^5,
+                </md>
+                and <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is small.
+                <!-- "a = −d/e": the page prints the hooked italic a here (zoomed at 600 dpi), where the words call for α; written a. The α of "y = αx + …" and of "y − αx" and "(η + αx)" in the hint is the bold round glyph. -->
+            </p>
+            <p>
+                [If <m>y - \alpha x = \eta</m> we have
+                <md>
+                    -2e\eta = ax^2 + 2bx(\eta + \alpha x) + c(\eta + \alpha x)^2 = Ax^2 + 2Bx\eta + C\eta^2,
+                </md>
+                <!-- page 184 (PDF 204) -->
+                say.
+                It is evident that <m>\eta</m> is of the second order of smallness, <m>x\eta</m> of the third, and <m>\eta^2</m> of the fourth; and <m>-2e\eta = Ax^2 + 2ABx^3</m>, the error being of the fourth order.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-10">
+            <p>
+                If <m>x = ay + by^2 + cy^3</m>, then one value of <m>y</m> is given by
+                <md>
+                    y = \alpha x + \beta x^2 + \gamma x^3(1 + \epsilon_x),
+                </md>
+                where <m>\alpha = 1/a</m>, <m>\beta = -b/a^3</m>, <m>\gamma = (2b^2 - ac)/a^5</m>, and <m>\epsilon_x</m> is of the first order of smallness when <m>x</m> is small.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-11">
+            <p>
+                If <m>x = ay + by^n</m>, where <m>n</m> is an integer greater than unity, then one value of <m>y</m> is given by <m>y = \alpha x + \beta x^n + \gamma x^{2n-1}(1 + \epsilon_x)</m>, where <m>\alpha = 1/a</m>, <m>\beta = -b/a^{n+1}</m>, <m>\gamma = nb^2/a^{2n+1}</m>, and <m>\epsilon_x</m> is of the <m>(n - 1)</m>th order of smallness when <m>x</m> is small.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-12">
+            <p>
+                Prove that <m>(\sec x - \tan x) \to 0</m> as <m>x \to \frac{1}{2}\pi</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-13">
+            <p>
+                Prove that <m>\phi(x) = 1 - \cos(1 - \cos x)</m> is of the fourth order of smallness when <m>x</m> is small; and find the limit of <m>\phi(x)/x^4</m> as <m>x \to 0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-14">
+            <p>
+                Prove that <m>\phi(x) = x\sin(\sin x) - \sin^2 x</m> is of the sixth order of smallness when <m>x</m> is small; and find the limit<fn xml:id="ch5-reading-1">In Example 14 the exponent in <m>\phi(x)/x^6</m> is worn in the scan; it might be a <m>3</m>, <m>5</m> or <m>6</m>, and the shape is closer to <m>3</m> or <m>5</m>. We read <m>6</m> because of the mathematics: the example says <m>\phi(x)</m> is of the sixth order of smallness, and in fact <m>\phi(x)/x^6 \to 1/18</m>, while a lower power would give the trivial limit <m>0</m>. <url href="https://github.com/Porism-library/hardy-course-pure-mathematics-1908/issues/10" visual="the question on GitHub">See the question on GitHub</url></fn> of <m>\phi(x)/x^6</m> as <m>x \to 0</m>.
+                <!-- The exponent of x is a worn figure (OCR "3"); at 600 dpi it has the bowl of a 6, which "sixth order" agrees with. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-15">
+            <p>
+                From a point <m>T</m> in a radius <m>OA</m> of a circle produced, a tangent <m>TP</m> is drawn to the circle, touching it in <m>P</m>, and <m>PN</m> is drawn perpendicular to <m>OA</m>.
+                Show that <m>NA/AT \to 1</m> as <m>P</m> moves up to <m>A</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-16">
+            <p>
+                Tangents are drawn to a circular arc at its middle point and its extremities: <m>\Delta</m> is the area of the triangle formed by the chord of the arc and the two tangents at the extremities, and <m>\Delta'</m> the area of that formed by the three tangents.
+                Show that, as the length of the arc tends to zero, <m>\Delta/\Delta' \to 4</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-17">
+            <p>
+                For what values of <m>a</m> does <m>\{a + \sin(1/x)\}/x</m> tend to (1) <m>+\infty</m>, (2) <m>-\infty</m>, as <m>x \to 0</m>?
+                [To <m>+\infty</m> if <m>a \gt 1</m>, to <m>-\infty</m> if <m>a \lt -1</m>: if <m>-1 \leqq a \leqq 1</m> the function oscillates.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-18">
+            <p>
+                For what values of <m>x</m> is the function <m>\phi(x) = 1 - \lim_{n\to\infty} {}^n\!\surd(\cos^2 \pi x)</m> continuous or discontinuous?
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-19">
+            <p>
+                Show that the least positive root of the equation <m>\sin x = ax</m> is a continuous function of <m>a</m> throughout the interval <m>(0, 1)</m>, and increases steadily from 0 to <m>\pi</m> as <m>a</m> decreases from 1 to 0.
+                [The function is the inverse of <m>(\sin x)/x</m>: apply <xref ref="ch5-art-88" text="custom">§ 88</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-20">
+            <p>
+                The least positive root of <m>\tan x = ax</m> is a continuous function of <m>a</m> throughout the interval <m>(1, \infty)</m>, and increases steadily from 0 to <m>\frac{1}{2}\pi</m> as <m>a</m> increases from 1 towards <m>\infty</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-21">
+            <p>
+                If <m>\phi(x) = 1/q</m> when <m>x = p/q</m>, <m>\phi(x) = 0</m> when <m>x</m> is irrational, <m>\phi(x)</m> is continuous for all irrational and discontinuous for all rational values of <m>x</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch5-misc-22">
+            <p>
+                Let <m>\phi(x) = x</m> when <m>x</m> is rational and <m>\phi(x) = 1 - x</m> when <m>x</m> is irrational.
+                Show that, as <m>x</m> increases from 0 to 1, <m>\phi(x)</m> assumes every value, between and including 0 and 1, once and once only, although <m>\phi(x)</m> is discontinuous for every value of <m>x</m> except <m>x = \frac{1}{2}</m>.
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

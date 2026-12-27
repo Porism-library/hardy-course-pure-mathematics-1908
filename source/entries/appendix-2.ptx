@@ -1,8 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. A note on double limit problems -->
 <appendix xml:id="appendix-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>A note on double limit problems</title>
+    <!-- page 420 (PDF 440) -->
+    <!-- Printed heading: "APPENDIX II." / "(To Chapters IX, X.)" / "A Note on Double Limit Problems." -->
+    <title>A Note on Double Limit Problems</title>
+
+    <!-- The second line of the printed heading (small capitals, centred, above the title); PreTeXt allows no subtitle on an appendix. -->
     <p>
-        Not yet transcribed (printed pages 420-422).
+        (To Chapters <xref ref="ch9" text="custom">IX</xref>, <xref ref="ch10" text="custom">X</xref>.)
+    </p>
+
+    <p>
+        In the course of Chapters <xref ref="ch9" text="custom">IX</xref> and <xref ref="ch10" text="custom">X</xref> we came on several occasions into
+        contact with problems of a kind which invariably puzzle beginners and
+        are indeed, when treated in their most general forms, problems of great
+        difficulty and of the utmost interest and importance in higher mathematics.
+    </p>
+
+    <p>
+        Let us consider some special instances.
+        In § 195<!-- XREF: ch9, § 195 --> we proved that
+        <md>
+            \log(1+x) = x - \tfrac{1}{2}x^2 + \tfrac{1}{3}x^3 - \ldots
+        </md>
+        by integrating the equation
+        <md>
+            1/(1+t) = 1 - t + t^2 - \ldots
+        </md>
+        between the limits <m>0</m> and <m>x</m>, and what we proved amounted to this, that
+        <md>
+            \int_0^x \frac{dt}{1+t} = \int_0^x dt - \int_0^x t\,dt + \int_0^x t^2\,dt - \ldots;
+        </md>
+        or in other words that <em>the integral of the sum of the infinite series <m>1 - t + t^2 - \ldots</m>,
+        taken between the limits <m>0</m> and <m>x</m>, is equal to the sum of the integrals of its
+        terms taken between the same limits.</em>
+        Another way of expressing this fact is to
+        say that the operations of summation from <m>0</m> to <m>\infty</m>, and of integration from
+        <m>0</m> to <m>x</m>, are <em>commutative</em> when applied to the function <m>(-1)^n t^n</m>, i.e. that it does
+        not matter in what order they are performed on the function.
+    </p>
+
+    <p>
+        Again in §§ 187, 194<!-- XREF: ch9, §§ 187, 194 --> we proved that the differential coefficient of the exponential function
+        <md>
+            \exp x = 1 + x + \frac{x^2}{2!} + \ldots
+        </md>
+        is itself equal to <m>\exp x</m>, or that
+        <md>
+            D_x\left(1 + x + \frac{x^2}{2!} + \ldots\right) = D_x(1) + D_x(x) + D_x\left(\frac{x^2}{2!}\right) + \ldots;
+        </md>
+        that is to say that <em>the differential coefficient of the sum of the series is equal
+        to the sum of the differential coefficients of its terms</em>, or that the operations of
+        summation from <m>0</m> to <m>\infty</m> and of differentiation with respect to <m>x</m> are commutative when applied to <m>x^n/n!</m>.
+    </p>
+
+    <p>
+        Finally, we proved incidentally in the same sections that the function
+        <m>\exp x</m> is a continuous function of <m>x</m>, or in other words that
+        <md>
+            \lim_{x\to\xi}\left(1 + x + \frac{x^2}{2!} + \ldots\right) = 1 + \xi + \frac{\xi^2}{2!} + \ldots = \lim_{x\to\xi}(1) + \lim_{x\to\xi}(x) + \lim_{x\to\xi}\left(\frac{x^2}{2!}\right) + \ldots;
+        </md>
+        <!-- page 421 (PDF 441) -->
+        i.e. that the limit of the sum of the series is equal to the sum of the limits
+        of the terms, or that the sum of the series is continuous for <m>x = \xi</m>, or that the
+        operations of summation from <m>0</m> to <m>\infty</m> and of making <m>x \to \xi</m> are commutative
+        when applied to <m>x^n/n!</m>.
+    </p>
+
+    <p>
+        In each of these cases we gave a special proof of the correctness of the
+        result. We have not proved, and in this volume shall not prove, any general
+        theorem from which the truth of any one of them could be immediately
+        inferred.
+        In Ex. xxxviii. 1<!-- XREF: ch5, Ex. xxxviii. 1 --><!-- Printed in small capitals: "Ex. XXXVIII. 1" -->
+        we saw that the sum of a finite number of continuous terms is itself continuous:
+        in § 94<!-- XREF: ch6, § 94 --> that the differential coefficient of
+        the sum of a finite number of terms is equal to the sum of their differential
+        coefficients: and in § 144<!-- XREF: ch7, § 144 --> we stated the corresponding theorem for integrals.
+        Thus we have proved that in certain circumstances the operations symbolised
+        by
+        <md>
+            \lim_{x\to\xi}\ldots,\quad D_x\ldots,\quad \int\ldots dx
+        </md>
+        are commutative with respect to the operation of summation of a <em>finite</em> number
+        of terms. And it is natural to suppose that, in certain circumstances which
+        it should be possible to define precisely, they should be commutative also with
+        respect to the operation of summation of an <em>infinite</em> number. It is natural to
+        suppose so: but that is all that we have a right to say at present.
+    </p>
+
+    <p>
+        A few further instances of commutative and non-commutative operations
+        may help to elucidate these points.
+    </p>
+
+    <p>
+        (1) Multiplication by <m>2</m> and multiplication by <m>3</m> are always commutative,
+        for
+        <md>
+            2 \times 3 \times x = 3 \times 2 \times x
+        </md>
+        for all values of <m>x</m>.
+    </p>
+
+    <p>
+        (2) The operation of taking the real part of <m>z</m> is <em>never</em> commutative with
+        that of multiplication by <m>i</m>, except when <m>z = 0</m>. For
+        <md>
+            i \times R(x + iy) = ix, \quad R\{i \times (x + iy)\} = -y.
+        </md>
+    </p>
+
+    <p>
+        (3) The operations of proceeding to the limit zero with each of two
+        variables <m>x</m> and <m>y</m>, applied to a function <m>f(x, y)</m> may or may not be commutative.
+        Thus
+        <md>
+            \lim_{x\to 0}\{\lim_{y\to 0}(x + y)\} = \lim_{x\to 0} x = 0, \quad \lim_{y\to 0}\{\lim_{x\to 0}(x + y)\} = \lim_{y\to 0} y = 0;
+        </md>
+        but on the other hand
+        <md>
+            <mrow>\lim_{x\to 0}\left(\lim_{y\to 0}\frac{x - y}{x + y}\right) \amp = \lim_{x\to 0}\frac{x}{x} = \lim_{x\to 0}(1) = 1,</mrow>
+            <mrow>\lim_{y\to 0}\left(\lim_{x\to 0}\frac{x - y}{x + y}\right) \amp = \lim_{y\to 0}\frac{-y}{y} = \lim_{y\to 0}(-1) = -1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        (4) The operations <m>\sum_0^\infty\ldots</m>, <m>\lim_{x\to 1}\ldots</m> may or may not be commutative.
+        Thus, if <m>x \to 1</m> through values less than <m>1</m>,
+        <md>
+            <mrow>\lim_{x\to 1}\left\{\sum_1^\infty \frac{(-1)^n}{n}x^n\right\} \amp = \lim_{x\to 1}\log(1 + x) = \log 2,</mrow>
+            <mrow>\sum_1^\infty\left\{\lim_{x\to 1}\frac{(-1)^n}{n}x^n\right\} \amp = \sum_1^\infty \frac{(-1)^n}{n} = \log 2;</mrow>
+        </md>
+        <!-- As printed: both lines give log(1 + x) and log 2 where the series sums to -log(1 + x) and -log 2. -->
+        <!-- page 422 (PDF 442) -->
+        but on the other hand
+        <md>
+            <mrow>\lim_{x\to 1}\left\{\sum_1^\infty (x^n - x^{n+1})\right\} \amp = \lim\{(1 - x) + (x - x^2) + \ldots\} = \lim_{x\to 1}(1) = 1,</mrow>
+            <mrow>\sum_1^\infty\left\{\lim_{x\to 1}(x^n - x^{n+1})\right\} \amp = \sum_1^\infty (1 - 1) = \sum_1^\infty (0) = 0.</mrow>
+        </md>
+        <!-- As printed: the sum runs from 1, but its terms are written out from n = 0; the middle lim has no subscript. -->
+    </p>
+
+    <p>
+        The preceding examples suggest that there are three possibilities with
+        respect to the commutation of two given operations, viz.: (1) the operations
+        may <em>always</em> be commutative; (2) they may <em>never</em> be commutative, <em>except in
+        very special circumstances</em>; (3) they may be commutative <em>in most of the ordinary
+        cases which occur practically</em>.
+    </p>
+
+    <p>
+        The really important case (as is suggested by the instances which we
+        gave from Ch. <xref ref="ch9" text="custom">IX</xref>) is that in which each operation is one which involves
+        a passage to the limit, such as a differentiation or the summation of an
+        infinite series: such operations are called <em>limit operations</em>. The general
+        question as to the circumstances in which two given limit operations are
+        commutative is one of the most important in all mathematics. But to
+        attempt to deal with general questions of this character by means of general
+        theorems would carry us far beyond the scope of this volume.
+    </p>
+
+    <p>
+        We may however remark that the answer to the general question is on
+        the lines suggested by the examples above. If <m>L</m> and <m>L'</m> are two limit
+        operations the numbers <m>LL'z</m> and <m>L'Lz</m> are not <em>generally</em> equal, in the strict
+        theoretical sense of the word <sq>general.</sq> We can always, by the exercise of a
+        little ingenuity, find <m>z</m> so that <m>LL'z \neq L'Lz</m>.<!-- The not-equal sign is printed as = crossed by a vertical stroke. -->
+        But they <em>are</em> equal generally, if
+        we use the word in a more practical sense, viz. as meaning <sq>in a great majority
+        of such cases as are likely to occur naturally</sq> or in <em>ordinary</em> cases.
+    </p>
+
+    <p>
+        Of course, in an exact science like pure mathematics, we cannot be satisfied
+        with an answer of this kind; and in the higher branches of mathematics the
+        detailed investigation of these questions is an absolute necessity. But for
+        the present the reader may be content if he realises the point of the remarks
+        which we have just made. In practice, a result obtained by assuming that
+        two limit-operations are commutative is <em>probably</em> true: it at any rate affords
+        a valuable <em>suggestion</em> as to the answer to the problem under consideration.
+        But an answer thus obtained must, in default of a further study of the general
+        question or a special investigation of the particular problem, such as we
+        gave in the instances which occurred in Ch. <xref ref="ch9" text="custom">IX</xref>, be regarded as suggested
+        only and not proved. Detailed investigations of a large number of important
+        double limit problems will be found in Mr Bromwich's book on <pubtitle>Infinite
+        Series</pubtitle>.
     </p>
 </appendix>

@@ -13,7 +13,7 @@
             We shall now return to functions of a continuous real variable.
             We shall denote the typical such function by <m>\phi(x)</m>.
             We suppose <m>x</m> to assume successively all values corresponding to points on our fundamental straight line <m>L</m>, starting from some definite point on the line and progressing always to the right.
-            This variation of <m>x</m>, like the corresponding variation of <m>n</m> (<xref ref="ch4" text="custom">Chap. IV</xref>, § 48<!-- XREF: ch4, § 48 -->), is often conveniently thought of as taking place in time.
+            This variation of <m>x</m>, like the corresponding variation of <m>n</m> (<xref ref="ch4" text="custom">Chap. IV</xref>, <xref ref="ch4-art-48" text="custom">§ 48</xref>), is often conveniently thought of as taking place in time.
             In these circumstances we say that <em><m>x</m> tends to <m>\infty</m></em>, and write <m>x \to \infty</m>.
             The only difference between the <sq>tending of <m>n</m> to <m>\infty</m></sq> discussed in the last chapter, and this <sq>tending of <m>x</m> to <m>\infty</m>,</sq> is that <m>x</m> varies through all values as it tends to <m>\infty</m>, i.e. that the point <m>P</m> which corresponds to <m>x</m> coincides in turn with every point of <m>L</m> to the right of its initial position, whereas <m>n</m> tends to <m>\infty</m> by a series of jumps.
             We can express this distinction by saying that <m>x</m> tends <em>continuously</em> to <m>\infty</m>.
@@ -24,7 +24,7 @@
             Every function of <m>n</m> may be regarded as a selection from the values of a function of <m>x</m>.
             In the last chapter we discussed the peculiarities which may characterise the behaviour of a function <m>\phi(n)</m> as <m>n</m> tends to <m>\infty</m>.
             Now we are concerned with the same problem for a function <m>\phi(x)</m>: and the definitions and theorems to which we are led are practically repetitions of those of the last chapter.
-            Thus corresponding to Def. 1<!-- XREF: ch4, § 51, Definition I --> of § 51<!-- XREF: ch4, § 51 --> we have:
+            Thus corresponding to Def. 1<!-- XREF: ch4, § 51, Definition I --> of <xref ref="ch4-art-51" text="custom">§ 51</xref> we have:
         </p>
 
         <!-- Original: Definition 1 (headed "Definition 1." in small capitals, statement in italics), page 159 -->
@@ -124,7 +124,7 @@
             </exercise>
             <exercise xml:id="ch5-ex-XXXV-3">
                 <p>
-                    Give a geometrical explanation of <xref ref="ch5-def-1" text="custom">Def. 1</xref>, analogous to the geometrical explanation of <xref ref="ch4" text="custom">Ch. IV</xref>, § 52<!-- XREF: ch4, § 52 -->.
+                    Give a geometrical explanation of <xref ref="ch5-def-1" text="custom">Def. 1</xref>, analogous to the geometrical explanation of <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-art-52" text="custom">§ 52</xref>.
                 </p>
             </exercise>
             <exercise xml:id="ch5-ex-XXXV-4">
@@ -200,7 +200,7 @@
         <title>Steadily increasing or decreasing functions</title>
 
         <p>
-            The definition which corresponds to that of § 64<!-- XREF: ch4, § 64 --> is as follows: <em>the function <m>\phi(x)</m> will be said to increase steadily with <m>x</m> if <m>\phi(x_1) \geqq \phi(x_0)</m> whenever <m>x_1 \gt x_0</m>.</em>
+            The definition which corresponds to that of <xref ref="ch4-art-64" text="custom">§ 64</xref> is as follows: <em>the function <m>\phi(x)</m> will be said to increase steadily with <m>x</m> if <m>\phi(x_1) \geqq \phi(x_0)</m> whenever <m>x_1 \gt x_0</m>.</em>
             In many cases, of course, this condition is only satisfied from a definite value <m>x = X</m> onwards, i.e. when <m>x_1 \gt x_0 \geqq X</m>.
         </p>
 
@@ -384,7 +384,7 @@
                     then <m>\phi(x) \pm \psi(x) \to b \pm c</m>, <m>\phi(x)\psi(x) \to bc</m>, and <m>\phi(x)/\psi(x) \to b/c</m>, unless in the last case <m>c = 0</m>.
                 </p>
                 <p>
-                    [We saw in <xref ref="ch5-art-79" text="custom">§ 79</xref> that the theorems of <xref ref="ch4" text="custom">Ch. IV</xref>, §§ 56<!-- XREF: ch4, § 56 --> <em>et seq.</em> held also for functions of <m>x</m> when <m>x \to \infty</m> (or <m>-\infty</m>).
+                    [We saw in <xref ref="ch5-art-79" text="custom">§ 79</xref> that the theorems of <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-art-56" text="custom">§§ 56</xref> <em>et seq.</em> held also for functions of <m>x</m> when <m>x \to \infty</m> (or <m>-\infty</m>).
                     By putting <m>x = 1/y</m> we may extend
                     <!-- page 165 (PDF 185) -->
                     them to functions of <m>y</m>, when <m>y \to 0</m>, and by putting <m>y = x + a</m> to functions of <m>x</m>, when <m>x \to a</m>.
@@ -445,7 +445,7 @@
                 </p>
                 <p>
                     [Suppose first that <m>a = 1</m> and let <m>m = p/q</m>.
-                    It follows from the inequality (3)<!-- XREF: ch4, § 67, (3) --> of § 67<!-- XREF: ch4, § 67 --> that, if <m>\xi</m> is any number greater than unity,
+                    It follows from the inequality (3)<!-- XREF: ch4, § 67, (3) --> of <xref ref="ch4-art-67" text="custom">§ 67</xref> that, if <m>\xi</m> is any number greater than unity,
                     <md>
                         \xi^p - 1 \gtrless (p/q)(\xi^q - 1)
                     </md>
@@ -553,7 +553,7 @@
             <md>
                 y = x/x
             </md>
-            already discussed in <xref ref="ch2" text="custom">Ch. II</xref> (§ 14<!-- XREF: ch2, § 14 -->, (2)<!-- XREF: ch2, § 14, (2) -->).
+            already discussed in <xref ref="ch2" text="custom">Ch. II</xref> (<xref ref="ch2-art-14" text="custom">§ 14</xref>, (2)<!-- XREF: ch2, § 14, (2) -->).
             This function is equal to 1 for all values of <m>x</m> save <m>x = 0</m>.
             It is <em>not</em> equal to 1 when <m>x = 0</m>: it is in fact not defined at all for <m>x = 0</m>.
             For when we say that <m>\phi(x)</m> is defined for <m>x = 0</m> we mean (as we explained in <xref ref="ch2" text="custom">Ch. II</xref>, <em>l.c.</em>) that we can calculate its value for <m>x = 0</m> by putting <m>x = 0</m> in the actual expression of <m>\phi(x)</m>.
@@ -849,7 +849,7 @@
                     Similarly we define what is meant by saying that <m>\phi(x)</m> increases steadily as <m>x \to a - 0</m>, and there are corresponding definitions for decreasing functions.
                 </p>
                 <p>
-                    Show (cf. §§ 64<!-- XREF: ch4, § 64 -->, <xref ref="ch5-art-80" text="custom">80</xref>) that if <m>\phi(x)</m> steadily increases as <m>x \to a + 0</m>, then <m>\phi(x)</m> tends to a limit or tends to <m>+\infty</m> as <m>x \to a + 0</m>.
+                    Show (cf. <xref ref="ch4-art-64" text="custom">§§ 64</xref>, <xref ref="ch5-art-80" text="custom">80</xref>) that if <m>\phi(x)</m> steadily increases as <m>x \to a + 0</m>, then <m>\phi(x)</m> tends to a limit or tends to <m>+\infty</m> as <m>x \to a + 0</m>.
                     State the corresponding theorems for the other cases.
                 </p>
                 <p>
@@ -1526,7 +1526,7 @@
         <title>Continuous functions of several variables</title>
 
         <p>
-            The notions of continuity and discontinuity may be extended to functions of several independent variables (<xref ref="ch2" text="custom">Ch. II</xref>, §§ 21<!-- XREF: ch2, § 21 --> <em>et seq.</em>).
+            The notions of continuity and discontinuity may be extended to functions of several independent variables (<xref ref="ch2" text="custom">Ch. II</xref>, <xref ref="ch2-art-21" text="custom">§§ 21</xref> <em>et seq.</em>).
             Their application to such functions, however, raises questions much more complicated and difficult than those which we have considered in this chapter.
             It would be impossible for us to discuss these questions in any detail here; but we shall, in the sequel, require to know what is meant by a continuous function of two variables, and we accordingly give the following definition.
             It is a straightforward generalisation of the last statement of <xref ref="ch5-art-84" text="custom">§ 84</xref>.

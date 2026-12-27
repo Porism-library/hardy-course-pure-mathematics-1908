@@ -47,9 +47,9 @@
         <title/>
 
         <p>
-            We have already defined <em>polynomials</em> in <m>z</m> (§ 34<!-- XREF: ch3, § 34 -->), <em>rational functions</em> of <m>z</m> (§ 37<!-- XREF: ch3, § 37 -->), and <em>roots</em> of <m>z</m> (§ 40<!-- XREF: ch3, § 40 -->).
-            There is no difficulty in extending to the complex variable the definitions of <em>algebraical functions</em>, explicit and implicit, which we gave (§§ 16, 17<!-- XREF: ch2, §§ 16, 17 -->) in the case of the real variable <m>x</m>.
-            In all these cases we shall call the complex number <m>z</m>, the argument (§ 35<!-- XREF: ch3, § 35 -->) of the point <m>z</m>, the <em>argument</em> of the function <m>f(z)</m> under consideration.
+            We have already defined <em>polynomials</em> in <m>z</m> (<xref ref="ch3-art-34" text="custom">§ 34</xref>), <em>rational functions</em> of <m>z</m> (<xref ref="ch3-art-37" text="custom">§ 37</xref>), and <em>roots</em> of <m>z</m> (<xref ref="ch3-art-40" text="custom">§ 40</xref>).
+            There is no difficulty in extending to the complex variable the definitions of <em>algebraical functions</em>, explicit and implicit, which we gave (<xref ref="ch2-art-16" text="custom">§§ 16</xref>, <xref ref="ch2-art-17" text="custom">17</xref>) in the case of the real variable <m>x</m>.
+            In all these cases we shall call the complex number <m>z</m>, the argument (<xref ref="ch3-art-35" text="custom">§ 35</xref>) of the point <m>z</m>, the <em>argument</em> of the function <m>f(z)</m> under consideration.
             The question which will occupy us in this chapter is that of defining, and determining the principal properties of, the logarithmic, exponential, and trigonometrical or circular functions of <m>z</m>.
             These functions are of course so far defined for real values only, the logarithm indeed for positive values only.
         </p>
@@ -87,7 +87,7 @@
             <md>
                 \int_{t_0}^{t_1} \{g(\phi, \psi)\, \phi' + h(\phi, \psi)\, \psi'\}\, dt.
             </md>
-            In giving this definition we tacitly assume that all the functions involved satisfy the restrictions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em><mdash/>viz. that they are continuous and have only a finite number of maxima and minima.
+            In giving this definition we tacitly assume that all the functions involved satisfy the restrictions of <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em><mdash/>viz. that they are continuous and have only a finite number of maxima and minima.
             We call <m>C</m> the <em>path of integration</em>.
         </p>
 
@@ -133,7 +133,7 @@
             <md>
                 \left| \int_{t_0}^{t_1} F(t)\, dt \right| \leqq \int_{t_0}^{t_1} |F(t)|\, dt.
             </md>
-            For the left-hand side is the limit (§ 139<!-- XREF: ch7, § 139 -->) of a sum of the type
+            For the left-hand side is the limit (<xref ref="ch7-art-139" text="custom">§ 139</xref>) of a sum of the type
             <md>
                 \Sigma \{G(t_\nu) + iH(t_\nu)\}(t_{\nu+1} - t_\nu),
             </md>
@@ -174,7 +174,7 @@
             </md>
             still hold when <m>f(t)</m> is a complex function of <m>t</m>.
             For suppose that <xref ref="ch10-art-202-eq-1" text="custom">(1)</xref> holds for <m>m = 1, 2, \dots, k</m>.
-            We know already (§ 95<!-- XREF: ch6, § 95 -->) that the rule for the differentiation of a product (§ 94<!-- XREF: ch6, § 94 -->) still holds when the functions involved are complex.
+            We know already (<xref ref="ch6-art-95" text="custom">§ 95</xref>) that the rule for the differentiation of a product (<xref ref="ch6-art-94" text="custom">§ 94</xref>) still holds when the functions involved are complex.
             Thus
             <md>
                 D_t(\phi + i\psi)^{m+1} = D_t\{(\phi + i\psi)(\phi + i\psi)^m\} = (m+1)(\phi + i\psi)^m(\phi' + i\psi');
@@ -215,7 +215,7 @@
             <md>
                 \operatorname{Log} \zeta = \int_1^\zeta \frac{dz}{z},
             </md>
-            the path of integration being any curve <m>x = \phi(t)</m>, <m>y = \psi(t)</m> in the plane <m>(x, y)</m>, subject only to the restrictions (i) that it does not pass through the origin, (ii) that <m>\phi</m> and <m>\psi</m> satisfy the conditions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em>
+            the path of integration being any curve <m>x = \phi(t)</m>, <m>y = \psi(t)</m> in the plane <m>(x, y)</m>, subject only to the restrictions (i) that it does not pass through the origin, (ii) that <m>\phi</m> and <m>\psi</m> satisfy the conditions of <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em>
             The first condition is of course required because of the discontinuity of <m>1/z</m> for <m>z = 0</m>.
             Thus (<xref ref="ch10-figure-69" text="custom">Fig. 69</xref>) the paths <m>(a)</m>, <m>(b)</m>, <m>(c)</m> are paths such as are contemplated in the definition.
             The value of <m>\operatorname{Log} z</m> is thus defined when the particular path of integration has been chosen.
@@ -270,7 +270,7 @@
         </p>
 
         <p>
-            Further, we suppose the coordinates <m>(x, y)</m> of any point on the path expressed as in § 23<!-- XREF: ch2, § 23 --> in terms of <m>t</m>.
+            Further, we suppose the coordinates <m>(x, y)</m> of any point on the path expressed as in <xref ref="ch2-art-23" text="custom">§ 23</xref> in terms of <m>t</m>.
             Then <m>r</m> and <m>\theta</m>, the polar coordinates of <m>(x, y)</m>, may also be expressed in terms of <m>t</m>, by such equations as <m>r = f(t)</m>, <m>\theta = F(t)</m>.
             Now
             <md>
@@ -557,7 +557,7 @@
             The question remains as to how this is to be reconciled with the definition which we gave in <xref ref="ch6" text="custom">Ch. VI</xref>.
             We there defined <m>\log x</m>, or rather <m>\log x + C</m>, where <m>C</m> is an arbitrary constant, as the function whose derivative is <m>1/x</m>.
             <!-- page 386 (PDF 406) -->
-            It follows from §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em> that when <m>x</m> is positive <m>\displaystyle\int_1^x \frac{dt}{t}</m> or <m>\displaystyle\int_a^x \frac{dt}{t}</m>, where <m>a</m> is any positive number, is such a function.
+            It follows from <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em> that when <m>x</m> is positive <m>\displaystyle\int_1^x \frac{dt}{t}</m> or <m>\displaystyle\int_a^x \frac{dt}{t}</m>, where <m>a</m> is any positive number, is such a function.
             This function is, in virtue of the definition of <m>\log x</m> given in <xref ref="ch9" text="custom">Ch. IX</xref>, equal to <m>\log x - \log a</m> and so included in the form <m>\log x + C</m>.
             If <m>x</m> is negative the integral ceases to have any meaning, but the integral <m>\displaystyle\int_b^x \frac{dt}{t}</m>, where <m>b</m> is any <em>negative</em> number, has a meaning, and its derivative is <m>1/x</m>.
             Now, making the substitution <m>t = -u</m>, we obtain
@@ -587,7 +587,7 @@
                 <mrow>\int \operatorname{cosec} x\, dx = \log(\pm\tan\tfrac{1}{2}x),\quad \int \log(\pm x)\, dx = x\log(\pm x) - x,</mrow>
             </md>
             the ambiguous sign being in each case chosen so as to make the contents of the bracket positive: or, instead of <m>\log(\pm x)</m>, <m>\log\{\pm(ax + b)\}</m>, etc. we may write <m>\log|x|</m>, <m>\log|ax + b|</m>, etc. or <m>\tfrac{1}{2}\log x^2</m>, <m>\tfrac{1}{2}\log(ax + b)^2</m>, etc.
-            In § 118<!-- XREF: ch6, § 118 --> we did actually adopt this course (see equations (2)<!-- XREF: ch6, § 118, (2) --> <em>et seq.</em> on pp. 228<ndash/>9<!-- XREF: ch6, § 118, pages 228-229 (PDF 248-249), equations (2) et seq. -->).
+            In <xref ref="ch6-art-118" text="custom">§ 118</xref> we did actually adopt this course (see equations (2)<!-- XREF: ch6, § 118, (2) --> <em>et seq.</em> on pp. 228<ndash/>9<!-- XREF: ch6, § 118, pages 228-229 (PDF 248-249), equations (2) et seq. -->).
         </p>
         <!-- small type ends -->
     </section>
@@ -710,7 +710,7 @@
                 <mrow>\amp = e^{\xi_1 + \xi_2}\{\cos(\eta_1 + \eta_2) + i\sin(\eta_1 + \eta_2)\}</mrow>
                 <mrow>\amp = \exp(\zeta_1 + \zeta_2).</mrow>
             </md>
-            The exponential function therefore satisfies the functional relation <m>f(\zeta_1 + \zeta_2) = f(\zeta_1)f(\zeta_2)</m>, as we have already seen (<xref ref="ch9" text="custom">Ch. IX</xref>, § 187<!-- XREF: ch9, § 187 -->) to be the case for real values of <m>\zeta_1</m> and <m>\zeta_2</m>.
+            The exponential function therefore satisfies the functional relation <m>f(\zeta_1 + \zeta_2) = f(\zeta_1)f(\zeta_2)</m>, as we have already seen (<xref ref="ch9" text="custom">Ch. IX</xref>, <xref ref="ch9-art-187" text="custom">§ 187</xref>) to be the case for real values of <m>\zeta_1</m> and <m>\zeta_2</m>.
         </p>
     </section>
 
@@ -780,7 +780,7 @@
                 <mrow>\exp\{(p/q)\operatorname{Log} a\} = e^{p\alpha/q}\operatorname{Cis}\{(p/q)(A + 2m\pi)\},</mrow>
             </md>
             where <m>m</m> may have any integral value.
-            It is easy to see that, if <m>m</m> assumes all possible integral values, this expression assumes <m>q</m> and only <m>q</m> different values, which are precisely the values of <m>a^{p/q}</m> found in <xref ref="ch3" text="custom">Ch. III</xref>, § 41<!-- XREF: ch3, § 41 -->.
+            It is easy to see that, if <m>m</m> assumes all possible integral values, this expression assumes <m>q</m> and only <m>q</m> different values, which are precisely the values of <m>a^{p/q}</m> found in <xref ref="ch3" text="custom">Ch. III</xref>, <xref ref="ch3-art-41" text="custom">§ 41</xref>.
             Hence our new definition is consistent also with that of <xref ref="ch3" text="custom">Ch. III</xref>.
         </p>
     </section>
@@ -853,7 +853,7 @@
 
         <p>
             Two particular cases are of especial interest: (i) if <m>a</m> is real and positive and <m>\zeta</m> real, then <m>\rho = a</m>, <m>A = 0</m>, <m>\xi = \zeta</m>, <m>\eta = 0</m>, and the principal value of <m>a^\zeta</m> is <m>e^{\zeta\log a}</m>, which is the value defined in the last chapter: (ii) if <m>|a| = 1</m> and <m>\zeta</m> is real, then <m>\rho = 1</m>, <m>\xi = \zeta</m>, <m>\eta = 0</m>, and the principal value of <m>(\cos A + i\sin A)^\zeta</m> is <m>\cos\zeta A + i\sin\zeta A</m>.
-            This is a further generalisation of De Moivre's Theorem (<xref ref="ch3" text="custom">Ch. III</xref>, §§ 36, 42<!-- XREF: ch3, §§ 36, 42 -->).
+            This is a further generalisation of De Moivre's Theorem (<xref ref="ch3" text="custom">Ch. III</xref>, <xref ref="ch3-art-36" text="custom">§§ 36</xref>, <xref ref="ch3-art-42" text="custom">42</xref>).
         </p>
         <!-- small type ends -->
 
@@ -1063,7 +1063,7 @@
                     <!-- page 393 (PDF 413) -->
                     <m>\xi</m> and <m>\eta</m> tend to zero, or on the relations which hold between them in the course of this process.
                     Thus if <m>\xi</m> were always equal to <m>\eta</m> this path would be a straight line bisecting the angle between the axes.
-                    If a function <m>f(\zeta)</m> has the property of tending to a limit <m>l</m> as <m>\xi \to 0</m> and <m>\eta \to 0</m>, whatever these relations may be (cf. § 90<!-- XREF: ch5, § 90 -->) or along whatever path <m>\zeta</m> approaches the origin, we shall say that <m>\lim f(\zeta) = l</m> or <m>f(\zeta) \to l</m> as <m>\zeta \to 0</m>.
+                    If a function <m>f(\zeta)</m> has the property of tending to a limit <m>l</m> as <m>\xi \to 0</m> and <m>\eta \to 0</m>, whatever these relations may be (cf. <xref ref="ch5-art-90" text="custom">§ 90</xref>) or along whatever path <m>\zeta</m> approaches the origin, we shall say that <m>\lim f(\zeta) = l</m> or <m>f(\zeta) \to l</m> as <m>\zeta \to 0</m>.
                     Thus <m>\{\log(1 + \zeta)\}/\zeta \to 1</m> as <m>\zeta \to 0</m>.
                     Similarly we define the meaning of <sq><m>f(\zeta) \to l</m> as <m>\zeta \to \zeta_0</m></sq>.
                 </p>
@@ -1097,7 +1097,7 @@
             <exercise xml:id="ch10-ex-XCVI-20">
                 <p>
                     Prove that if <m>t</m> is real then <m>D_t\log(1 + tz) = z/(1 + tz)</m>, for all values of <m>z</m> real or complex.
-                    [This is of course the same formula as is given by Th. (8) of § 94<!-- XREF: ch6, § 94, Th. (8) --> when <m>z</m> is real.
+                    [This is of course the same formula as is given by Th. (8) of <xref ref="ch6-art-94" text="custom">§ 94</xref> when <m>z</m> is real.
                     In the general case we have
                     <md>
                         \frac{d}{dt}\log(1 + tz) = \lim_{h\to 0} \frac{1}{h}\log\left(1 + \frac{hz}{1 + tz}\right) = \frac{z}{1 + tz}\lim_{h\to 0}\left\{\frac{1}{u}\log(1 + u)\right\},
@@ -1599,7 +1599,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading, after "exp z"; PreTeXt allows no footnote in a title, so the note hangs on the first words of the article. -->
-            We saw<!-- Original: footnote * on page 399 --><fn xml:id="ch10-fn-1">It will be convenient now to use <m>z</m> instead of <m>\zeta</m> as the argument of the exponential function.</fn> in <xref ref="ch9" text="custom">Ch. IX</xref>, § 194<!-- XREF: ch9, § 194 -->, that when <m>z</m> is real
+            We saw<!-- Original: footnote * on page 399 --><fn xml:id="ch10-fn-1">It will be convenient now to use <m>z</m> instead of <m>\zeta</m> as the argument of the exponential function.</fn> in <xref ref="ch9" text="custom">Ch. IX</xref>, <xref ref="ch9-art-194" text="custom">§ 194</xref>, that when <m>z</m> is real
             <md>
                 <mrow xml:id="ch10-art-216-eq-1">\exp z = 1 + z + \frac{z^2}{2!} + \dots \quad\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
             </md>
@@ -1607,7 +1607,7 @@
         </p>
 
         <p>
-            Moreover we saw in <xref ref="ch8" text="custom">Ch. VIII</xref>, § 173<!-- XREF: ch8, § 173 -->, that the series on the right-hand side remains convergent (indeed absolutely convergent) when <m>z</m> is complex.
+            Moreover we saw in <xref ref="ch8" text="custom">Ch. VIII</xref>, <xref ref="ch8-art-173" text="custom">§ 173</xref>, that the series on the right-hand side remains convergent (indeed absolutely convergent) when <m>z</m> is complex.
             It is naturally suggested that the equation <xref ref="ch10-art-216-eq-1" text="custom">(1)</xref> remains true, and we shall now prove that this is the case.
         </p>
 
@@ -1737,7 +1737,7 @@
                     <md>
                         (2z) - \frac{(2z)^3}{3!} + \frac{(2z)^5}{5!} - \dots = 2\left(z - \frac{z^3}{3!} + \dots\right)\left(1 - \frac{z^2}{2!} + \dots\right).
                     </md>
-                    Prove by multiplying the two series on the right-hand side (§ 177<!-- XREF: ch8, § 177 -->) and equating coefficients (§ 176<!-- XREF: ch8, § 176 -->) that
+                    Prove by multiplying the two series on the right-hand side (<xref ref="ch8-art-177" text="custom">§ 177</xref>) and equating coefficients (<xref ref="ch8-art-176" text="custom">§ 176</xref>) that
                     <md>
                         \binom{2n+1}{1} + \binom{2n+1}{3} + \dots + \binom{2n+1}{2n+1} = 2^{2n}.
                     </md>
@@ -1864,13 +1864,13 @@
         </p>
 
         <p>
-            That this is in fact true may be proved by an easy modification of the argument of § 195<!-- XREF: ch9, § 195 -->.
+            That this is in fact true may be proved by an easy modification of the argument of <xref ref="ch9-art-195" text="custom">§ 195</xref>.
             It will be remembered that <m>\log(1 + z)</m> is the principal value of <m>\operatorname{Log}(1 + z)</m>, and that
             <md>
                 \log(1 + z) = \int_1^{1+z}\frac{dt}{t} = \int_0^z \frac{du}{1 + u},
             </md>
             the paths of integration in the planes of <m>t</m> and <m>u</m> being the straight lines from 1 to <m>1 + z</m> and from 0 to <m>z</m> respectively.
-            But, as in § 195<!-- XREF: ch9, § 195 -->, we have
+            But, as in <xref ref="ch9-art-195" text="custom">§ 195</xref>, we have
             <md>
                 \frac{1}{1 + u} = 1 - u + u^2 - \dots + (-1)^{m-1}u^{m-1} + \frac{(-1)^m u^m}{1 + u},
             </md>
@@ -1993,7 +1993,7 @@
             <md>
                 \operatorname{arc\,tan} z = z - \tfrac{1}{3}z^3 + \tfrac{1}{5}z^5 - \dots,
             </md>
-            already proved in a different manner in § 196<!-- XREF: ch9, § 196 -->.
+            already proved in a different manner in <xref ref="ch9-art-196" text="custom">§ 196</xref>.
         </p>
         <!-- small type ends -->
 
@@ -2053,7 +2053,7 @@
         <title>The general form of the Binomial Theorem</title>
 
         <p>
-            We have already proved (§ 197<!-- XREF: ch9, § 197 -->) that the sum of the series
+            We have already proved (<xref ref="ch9-art-197" text="custom">§ 197</xref>) that the sum of the series
             <md>
                 1 + \binom{m}{1}z + \binom{m}{2}z^2 + \dots
             </md>
@@ -2090,7 +2090,7 @@
             <md>
                 R_n = \frac{1}{(n - 1)!}\int_0^1 (1 - t)^{n-1}\phi^{(n)}(t)\, dt;
             </md>
-            for (§ 146<!-- XREF: ch7, § 146 -->) this formula holds for either the real or the imaginary parts of <m>\phi(t)</m>, and therefore, by addition, for <m>\phi(t)</m> itself.
+            for (<xref ref="ch7-art-146" text="custom">§ 146</xref>) this formula holds for either the real or the imaginary parts of <m>\phi(t)</m>, and therefore, by addition, for <m>\phi(t)</m> itself.
             But, if <m>z = r\operatorname{Cis}\theta</m>, we have
             <md>
                 |1 + tz| = \surd(1 + 2tr\cos\theta + t^2r^2) \geqq (1 - tr),
@@ -2100,7 +2100,7 @@
                 <mrow>|R_n| \amp \lt \left|\frac{m(m - 1)\dots(m - n + 1)}{(n - 1)!}\right| r^n\int_0^1 \frac{(1 - t)^{n-1}}{(1 - tr)^{n-m}}\, dt</mrow>
                 <mrow>\amp \lt \left|\frac{m(m - 1)\dots(m - n + 1)}{(n - 1)!}\right| \frac{r^n(1 - \theta)^{n-1}}{(1 - \theta r)^{n-m}},</mrow>
             </md>
-            where <m>0 \lt \theta \lt 1</m>; and it follows, exactly as in § 147<!-- XREF: ch7, § 147 -->, that <m>R_n \to 0</m> as <m>n \to \infty</m>.
+            where <m>0 \lt \theta \lt 1</m>; and it follows, exactly as in <xref ref="ch7-art-147" text="custom">§ 147</xref>, that <m>R_n \to 0</m> as <m>n \to \infty</m>.
         </p>
 
         <p>
@@ -2185,7 +2185,7 @@
                     <md>
                         f(m, z)f(m', z) = f(m + m', z).
                     </md>
-                    Deduce, by an argument similar to that of § 198<!-- XREF: ch9, § 198 -->, and without assuming the general result of <xref ref="ch10-art-220" text="custom">§ 220</xref>, that if <m>m</m> is real and rational then
+                    Deduce, by an argument similar to that of <xref ref="ch9-art-198" text="custom">§ 198</xref>, and without assuming the general result of <xref ref="ch10-art-220" text="custom">§ 220</xref>, that if <m>m</m> is real and rational then
                     <md>
                         f(m, z) = \exp\{m\log(1 + z)\}.
                     </md>

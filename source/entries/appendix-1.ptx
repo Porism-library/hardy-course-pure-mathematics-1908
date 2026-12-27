@@ -144,17 +144,17 @@
     </p>
 
     <p>
-        We leave it as an exercise to the reader to infer, from the discussion which precedes and that of § 34<!-- XREF: ch3, § 34 -->, that <em>when <m>z</m> describes any contour <m>\gamma</m> in the positive sense the increment of <m>\operatorname{am} Z</m> is <m>2k\pi</m>, where <m>k</m> is the number of roots of <m>Z = 0</m> inside <m>\gamma</m>, multiple roots being counted multiply.</em>
+        We leave it as an exercise to the reader to infer, from the discussion which precedes and that of <xref ref="ch3-art-34" text="custom">§ 34</xref>, that <em>when <m>z</m> describes any contour <m>\gamma</m> in the positive sense the increment of <m>\operatorname{am} Z</m> is <m>2k\pi</m>, where <m>k</m> is the number of roots of <m>Z = 0</m> inside <m>\gamma</m>, multiple roots being counted multiply.</em>
     </p>
 
     <p>
         There is another proof, proceeding on different lines, which is often given.
-        It depends, however, on an extension to functions of two or more variables of the results of § 89<!-- XREF: ch5, § 89 -->.
+        It depends, however, on an extension to functions of two or more variables of the results of <xref ref="ch5-art-89" text="custom">§ 89</xref>.
     </p>
 
     <p>
-        We define, precisely on the lines of § 89<!-- XREF: ch5, § 89 -->, the <em>upper and lower limits</em> of a function <m>f(x, y)</m>, for all pairs of values of <m>x</m> and <m>y</m> corresponding to any point of any region in the plane of <m>(x, y)</m> bounded by an ordinary closed curve.
-        And we can prove, much as in § 89<!-- XREF: ch5, § 89 -->, that a continuous function <m>f(x, y)</m> attains its upper and lower limits in any such region.
+        We define, precisely on the lines of <xref ref="ch5-art-89" text="custom">§ 89</xref>, the <em>upper and lower limits</em> of a function <m>f(x, y)</m>, for all pairs of values of <m>x</m> and <m>y</m> corresponding to any point of any region in the plane of <m>(x, y)</m> bounded by an ordinary closed curve.
+        And we can prove, much as in <xref ref="ch5-art-89" text="custom">§ 89</xref>, that a continuous function <m>f(x, y)</m> attains its upper and lower limits in any such region.
     </p>
 
     <p>

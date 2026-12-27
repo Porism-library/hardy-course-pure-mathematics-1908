@@ -19,7 +19,7 @@
 
     <p>
         Let us consider some special instances.
-        In § 195<!-- XREF: ch9, § 195 --> we proved that
+        In <xref ref="ch9-art-195" text="custom">§ 195</xref> we proved that
         <md>
             \log(1+x) = x - \tfrac{1}{2}x^2 + \tfrac{1}{3}x^3 - \ldots
         </md>
@@ -41,7 +41,7 @@
     </p>
 
     <p>
-        Again in §§ 187, 194<!-- XREF: ch9, §§ 187, 194 --> we proved that the differential coefficient of the exponential function
+        Again in <xref ref="ch9-art-187" text="custom">§§ 187</xref>, <xref ref="ch9-art-194" text="custom">194</xref> we proved that the differential coefficient of the exponential function
         <md>
             \exp x = 1 + x + \frac{x^2}{2!} + \ldots
         </md>
@@ -74,9 +74,9 @@
         inferred.
         In Ex. xxxviii. 1<!-- XREF: ch5, Ex. xxxviii. 1 --><!-- Printed in small capitals: "Ex. XXXVIII. 1" -->
         we saw that the sum of a finite number of continuous terms is itself continuous:
-        in § 94<!-- XREF: ch6, § 94 --> that the differential coefficient of
+        in <xref ref="ch6-art-94" text="custom">§ 94</xref> that the differential coefficient of
         the sum of a finite number of terms is equal to the sum of their differential
-        coefficients: and in § 144<!-- XREF: ch7, § 144 --> we stated the corresponding theorem for integrals.
+        coefficients: and in <xref ref="ch7-art-144" text="custom">§ 144</xref> we stated the corresponding theorem for integrals.
         Thus we have proved that in certain circumstances the operations symbolised
         by
         <md>

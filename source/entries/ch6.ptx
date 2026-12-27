@@ -11,7 +11,7 @@
 
         <p>
             Let us return to the consideration of the properties which we naturally associate with the notion of a curve.
-            The first and most obvious property is, as we saw in the last chapter, that which gives a curve its appearance of <em>connectedness</em>, and which we embodied in our definition of a <em>continuous function</em>, i.e. a function whose graph is a continuous curve, such as the curve <m>C</m> of Fig. 38<!-- XREF: ch5, Fig. 38 -->.
+            The first and most obvious property is, as we saw in the last chapter, that which gives a curve its appearance of <em>connectedness</em>, and which we embodied in our definition of a <em>continuous function</em>, i.e. a function whose graph is a continuous curve, such as the curve <m>C</m> of <xref ref="ch5-figure-38" text="custom">Fig. 38</xref>.
         </p>
 
         <p>
@@ -1424,7 +1424,7 @@
         </theorem>
 
         <p>
-            it is, moreover, an increasing function of <m>x</m> in the stricter sense (§ 88<!-- XREF: ch5, § 88 -->); that is to say we can find a small interval of values of <m>x</m>, stretching away from <m>x_0</m> on both sides, and such that if <m>x_1</m> and <m>x_2</m> are any values of <m>x</m> in this interval, and <m>x_1 \lt x_2</m>, then <m>\phi(x_1) \lt \phi(x_2)</m>.
+            it is, moreover, an increasing function of <m>x</m> in the stricter sense (<xref ref="ch5-art-88" text="custom">§ 88</xref>); that is to say we can find a small interval of values of <m>x</m>, stretching away from <m>x_0</m> on both sides, and such that if <m>x_1</m> and <m>x_2</m> are any values of <m>x</m> in this interval, and <m>x_1 \lt x_2</m>, then <m>\phi(x_1) \lt \phi(x_2)</m>.
         </p>
 
         <p>
@@ -1440,7 +1440,7 @@
         <corollary xml:id="ch6-cor-A-1">
             <statement>
                 <p>
-                    If <m>\phi'(x) \gt 0</m> for all values of <m>x</m> in a certain interval, <m>\phi(x)</m> is an increasing function of <m>x</m> (in the stricter sense of § 88<!-- XREF: ch5, § 88 -->) throughout that interval.
+                    If <m>\phi'(x) \gt 0</m> for all values of <m>x</m> in a certain interval, <m>\phi(x)</m> is an increasing function of <m>x</m> (in the stricter sense of <xref ref="ch5-art-88" text="custom">§ 88</xref>) throughout that interval.
                 </p>
             </statement>
         </corollary>
@@ -1475,7 +1475,7 @@
             There are two possibilities: the first is that <m>\phi(x)</m> is equal to zero throughout the whole interval <m>(a, b)</m>.
             In this case <m>\phi'(x)</m> is also equal to zero throughout the interval.
             If this is not so there must be at least one value of <m>x</m> for which <m>\phi(x)</m> is positive or negative, say positive.
-            By Theorem 2 of § 89<!-- XREF: ch5, § 89, Theorem 2 -->, there is a value
+            By <xref ref="ch5-thm-2" text="custom">Theorem 2</xref> of <xref ref="ch5-art-89" text="custom">§ 89</xref>, there is a value
             <!-- page 206 (PDF 226) -->
             <m>\xi</m> of <m>x</m>, not equal to <m>a</m> or <m>b</m>, and such that <m>\phi(\xi)</m> is at least as great as the value of <m>\phi(x)</m> at any other point in the interval.
             And <m>\phi'(\xi)</m> must be equal to zero.
@@ -3693,7 +3693,7 @@
                 S(x)=\int\surd\{1+[\phi'(x)]^2\}\,dx.
             </md>
             <!-- The footnote mark * stands after "dx" inside the display; the footnote is attached after the display. -->
-            <fn xml:id="ch6-fn-13">For some discussion of the question of the existence of areas and lengths see <xref ref="ch7" text="custom">Ch. VII</xref>, § 137<!-- XREF: ch7, § 137 --> <em>et seq.</em></fn>
+            <fn xml:id="ch6-fn-13">For some discussion of the question of the existence of areas and lengths see <xref ref="ch7" text="custom">Ch. VII</xref>, <xref ref="ch7-art-137" text="custom">§ 137</xref> <em>et seq.</em></fn>
         </p>
 
         <!-- Original: Examples LVI. -->

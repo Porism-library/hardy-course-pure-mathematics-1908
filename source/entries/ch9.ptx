@@ -74,7 +74,7 @@
             <md>
                 D_x \log x = 1/x.
             </md>
-            Moreover (§ 158<!-- XREF: ch8, § 158 -->) <m>\log x</m> tends to <m>+\infty</m> with <m>x</m>.
+            Moreover (<xref ref="ch8-art-158" text="custom">§ 158</xref>) <m>\log x</m> tends to <m>+\infty</m> with <m>x</m>.
         </p>
 
         <p>
@@ -487,7 +487,7 @@
             </md>
             We saw that, as <m>x</m> varies from 0 towards <m>+\infty</m>, <m>y</m> increases steadily (in the stricter sense) from <m>-\infty</m> towards <m>+\infty</m>.
             To one value of <m>x</m> corresponds one value of <m>y</m> and conversely.
-            Also <m>y</m> is a continuous function of <m>x</m>, and it follows from § 88<!-- XREF: ch5, § 88 --> that <m>x</m> is likewise a continuous function of <m>y</m>.
+            Also <m>y</m> is a continuous function of <m>x</m>, and it follows from <xref ref="ch5-art-88" text="custom">§ 88</xref> that <m>x</m> is likewise a continuous function of <m>y</m>.
         </p>
 
         <!-- small type begins -->
@@ -1176,7 +1176,7 @@
         <title>Logarithmic tests of convergence for series and integrals</title>
 
         <p>
-            We showed in <xref ref="ch8" text="custom">Ch. VIII</xref> (§§ 158<!-- XREF: ch8, § 158 --> <em>et seq.</em>) that
+            We showed in <xref ref="ch8" text="custom">Ch. VIII</xref> (<xref ref="ch8-art-158" text="custom">§§ 158</xref> <em>et seq.</em>) that
             <md>
                 \sum_1^\infty \frac{1}{n^s},\quad \int_a^\infty \frac{dx}{x^s} \qquad (a \gt 0)
             </md>
@@ -1194,7 +1194,7 @@
             <md>
                 \Sigma\{1/n(\log n)^2\},\quad \Sigma\{(\log\log n)/n\surd(\log n)\}.
             </md>
-            It is a question of some interest to find tests which shall enable us to decide whether series such as these are convergent or divergent: and such tests are easily deduced from the Integral Test of § 157<!-- XREF: ch8, § 157 -->.
+            It is a question of some interest to find tests which shall enable us to decide whether series such as these are convergent or divergent: and such tests are easily deduced from the Integral Test of <xref ref="ch8-art-157" text="custom">§ 157</xref>.
         </p>
 
         <p>
@@ -1700,7 +1700,7 @@
                     <md>
                         R_n = (-1)^{n-1}(1-\theta)^{n-1}x^n/(1+\theta x)^n,
                     </md>
-                    should be used (cf. the corresponding discussion for the Binomial Series, Ex. LVIII. 2<!-- XREF: ch7, Ex. LVIII. 2 (probably; possibly ch6) --> and § 147<!-- XREF: ch7, § 147 -->).
+                    should be used (cf. the corresponding discussion for the Binomial Series, Ex. LVIII. 2<!-- XREF: ch7, Ex. LVIII. 2 (probably; possibly ch6) --> and <xref ref="ch7-art-147" text="custom">§ 147</xref>).
                 </p>
                 <p>
                     In the case of the second series we have
@@ -1824,7 +1824,7 @@
             </md>
             so that the rule for the differentiation of <m>(1+x)^m</m> remains the
             <!-- page 366 (PDF 386) -->
-            same, and the proof of the theorem given in § 147<!-- XREF: ch7, § 147 --> retains its validity.
+            same, and the proof of the theorem given in <xref ref="ch7-art-147" text="custom">§ 147</xref> retains its validity.
             We shall not discuss the question of the convergence of the series when <m>x = 1</m> or <m>-1</m><!-- Original: footnote * on page 366 --><fn xml:id="ch9-fn-6">See Bromwich, <pubtitle>Infinite Series</pubtitle>, pp. 150 <em>et seq.</em></fn>.
         </p>
 

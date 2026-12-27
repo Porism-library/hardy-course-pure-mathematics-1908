@@ -1,0 +1,11 @@
+entry: ch5
+decisions:
+  - pdf_page: 204
+    where: "Miscellaneous Examples on Chapter V, Ex. 14, last line: limit of φ(x)/x^?"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Checked again on the archive's full-size photograph (zooms ex14-exp-photo, ex14-exp-close3, ex14-exp-tight). Even there the exponent is only about 15 px tall and worn, and it does not settle the reading. It has a flat top stroke with an open lower curve. That is closer to the superscript 5 of a^5 in Ex. 10 (zoom ex10-a5d) than to the round-topped 3s of a^3 in Ex. 10 and 2ABx^3 in Ex. 9 (ex10-a3, ex9-x3). I can see no closed lower bowl like the 6 of '16.' (ex16-numeral), so the photograph does not confirm the earlier comment that a 600 dpi view shows the bowl of a 6. The text keeps 6 because of the mathematics, not because of what is printed. φ(x) = x⁶/18 + ..., so φ(x)/x⁶ → 1/18, while x³ or x⁵ would give a trivial limit of 0, and the exercise itself says 'sixth order of smallness'. A person must decide from the physical book or another copy whether the page prints 6, or a misprinted 3 or 5. If it is a misprint, keep it with a misprint comment. The entry's comment at this place (the '600 dpi ... bowl of a 6' remark) should then be corrected. It is left untouched here because the question is still open."
+    reading: 1
+    reader_note: 'In Example 14 the exponent in $\phi(x)/x^6$ is worn in the scan; it might be a $3$, $5$ or $6$, and the shape is closer to $3$ or $5$. We read $6$ because of the mathematics: the example says $\phi(x)$ is of the sixth order of smallness, and in fact $\phi(x)/x^6 \to 1/18$, while a lower power would give the trivial limit $0$.'
+summary: "There was one finding, the worn exponent in Misc. Ex. 14 on p. 204. It stays a question even on the full-size photograph: the figure looks more like a 3 or 5 than a 6, but it is too worn to read for certain. The text keeps x^6 on the evidence of the mathematics ('sixth order', limit 1/18), not of the print. The entry is unchanged."

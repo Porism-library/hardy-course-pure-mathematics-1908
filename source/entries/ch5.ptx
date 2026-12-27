@@ -1667,7 +1667,7 @@
         </exercise>
         <exercise xml:id="ch5-misc-14">
             <p>
-                Prove that <m>\phi(x) = x\sin(\sin x) - \sin^2 x</m> is of the sixth order of smallness when <m>x</m> is small; and find the limit of <m>\phi(x)/x^6</m> as <m>x \to 0</m>.
+                Prove that <m>\phi(x) = x\sin(\sin x) - \sin^2 x</m> is of the sixth order of smallness when <m>x</m> is small; and find the limit<fn xml:id="ch5-reading-1">In Example 14 the exponent in <m>\phi(x)/x^6</m> is worn in the scan; it might be a <m>3</m>, <m>5</m> or <m>6</m>, and the shape is closer to <m>3</m> or <m>5</m>. We read <m>6</m> because of the mathematics: the example says <m>\phi(x)</m> is of the sixth order of smallness, and in fact <m>\phi(x)/x^6 \to 1/18</m>, while a lower power would give the trivial limit <m>0</m>. <url href="https://github.com/Porism-library/hardy-course-pure-mathematics-1908/issues/10" visual="the question on GitHub">See the question on GitHub</url></fn> of <m>\phi(x)/x^6</m> as <m>x \to 0</m>.
                 <!-- The exponent of x is a worn figure (OCR "3"); at 600 dpi it has the bowl of a 6, which "sixth order" agrees with. -->
             </p>
         </exercise>

@@ -1,8 +1,1500 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Real variables -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 1 (PDF 21) -->
+    <!-- The heading prints "CHAPTER I." and "REAL VARIABLES." in capitals. -->
     <title>Real variables</title>
-    <p>
-        Not yet transcribed (printed pages 1-24).
-    </p>
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch1-art-1">
+        <title>The aggregate of rational numbers and their representation on a straight line</title>
+
+        <p>
+            On a straight line <m>L</m>, produced indefinitely in both directions, we take a segment <m>A_0A_1</m> of any length.
+            We call <m>A_0</m> <em>the origin</em>, or <em>the point</em> 0, and <m>A_1</m> <em>the point</em> 1.
+        </p>
+
+        <p>
+            We now mark off a series of points
+            <md>
+                \dots A_{-m-1},\ A_{-m},\ \dots,\ A_{-1},\ A_0,\ A_1,\ \dots,\ A_n,\ \dots
+            </md>
+            along <m>L</m>, so that
+            <md>
+                \dots = A_{-m-1}A_{-m} = \dots = A_{-1}A_0 = A_0A_1 = \dots,
+            </md>
+            each segment being measured from left to right along <m>L</m>.
+        </p>
+
+        <!-- Original: Fig. 1 (no caption printed) -->
+        <figure xml:id="ch1-figure-1">
+            <caption/>
+            <image source="ch1-figure-1" width="80%">
+                <description><p>The line L with points marked on it from left to right: A sub minus m minus 1, A sub minus m, B, A sub minus 1, C, A sub 0, A sub 1, A sub 2, and further on A sub n and A sub n plus 1.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Then
+            <md>
+                <mrow xml:id="ch1-art-1-eq-1">\frac{A_0A_n}{A_0A_1} = n, \tag{1}</mrow>
+            </md>
+            <!-- The page prints the comma after the label: "(1)," -->
+            if <m>n</m> is any positive integer.
+        </p>
+
+        <p>
+            We will now agree that <em>length</em> is to be regarded as <em>a magnitude capable of sign</em>, positive if the length is measured in one direction along <m>L</m> (e.g. from <m>B</m> to <m>C</m>) and negative if measured in the other (from <m>C</m> to <m>B</m>), so that <m>CB = -BC</m>.
+            We take the positive direction for the measurement of length to be from left to right.
+        </p>
+
+        <p>
+            Then
+            <md>
+                \frac{A_0A_{-n}}{A_0A_1} = -\frac{A_{-n}A_0}{A_0A_1} = -n.
+            </md>
+            <!-- page 2 (PDF 22) -->
+            Hence the equation <xref ref="ch1-art-1-eq-1" text="custom">(1)</xref> is true for all integral values of <m>n</m>, positive or negative.
+        </p>
+
+        <p>
+            For the sake of uniformity we adopt the convention that <xref ref="ch1-art-1-eq-1" text="custom">(1)</xref> is also true when <m>n = 0</m>, in which case it reads
+            <md>
+                \frac{A_0A_0}{A_0A_1} = 0.
+            </md>
+            That is to say, we agree to regard <m>BB</m>, which is not, properly speaking, a segment at all, as a segment of no length.
+        </p>
+
+        <p>
+            Now let us take any positive proper fraction in its lowest terms, for example <m>p/q</m>, where <m>p</m> and <m>q</m> are positive integers without any common factor, and <m>p \lt q</m>.
+            We divide <m>A_0A_1</m> into <m>q</m> equal parts by points of division which it is natural to denote by
+            <md>
+                A_0,\ A_{1/q},\ A_{2/q},\ \dots,\ A_{p/q},\ \dots,\ A_{(q-1)/q},\ A_1.
+            </md>
+        </p>
+
+        <p>
+            It is evident that
+            <md>
+                <mrow xml:id="ch1-art-1-eq-2">\frac{A_0A_{p/q}}{A_0A_1} = \frac{p}{q}. \tag{2}</mrow>
+            </md>
+            We thus obtain points on the line <m>L</m> corresponding to all such proper fractions <m>p/q</m>.
+        </p>
+
+        <p>
+            Any improper fraction may be expressed in the form <m>n + (p/q)</m>, where <m>n</m> is a positive integer and <m>p/q</m> a proper fraction.
+            If we take a point <m>A_{n+(p/q)}</m> such that <m>A_nA_{n+(p/q)} = A_0A_{p/q}</m>, it is evident that <m>\dfrac{A_0A_{n+(p/q)}}{A_0A_1} = n + \dfrac{p}{q}</m>: and if we thus find points <m>A_{n+(p/q)}</m> corresponding to all possible positive values of <m>n</m>, <m>p</m>, and <m>q</m>, we shall have a point <m>A_f</m> corresponding to all possible positive integral or fractional values of <m>f</m>, and such that
+            <md>
+                <mrow xml:id="ch1-art-1-eq-3">\frac{A_0A_f}{A_0A_1} = f. \tag{3}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Finally, if <m>-f</m> is a negative fraction, proper or improper, we take <m>A_{-f}</m> so that <m>A_{-f}A_0 = A_0A_f</m>, or
+            <md>
+                \frac{A_0A_{-f}}{A_0A_1} = -\frac{A_0A_f}{A_0A_1} = -f.
+            </md>
+            Thus we are able to determine a point <m>A_r</m> corresponding to <em>any integral or fractional value of <m>r</m>, positive or negative,</em> and such that
+            <md>
+                <mrow xml:id="ch1-art-1-eq-4">\frac{A_0A_r}{A_0A_1} = r. \tag{4}</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 3 (PDF 23) -->
+            If we take, as is natural, the length <m>A_0A_1</m> as our unit of length, so that <m>A_0A_1 = 1</m>, the equation <xref ref="ch1-art-1-eq-4" text="custom">(4)</xref> becomes
+            <md>
+                <mrow xml:id="ch1-art-1-eq-5">A_0A_r = r. \tag{5}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Definitions (unnumbered, headed "Definitions." in small capitals), page 3 -->
+        <definition xml:id="ch1-def-rational">
+            <statement>
+                <p>
+                    Any fraction <m>r = p/q</m>, where <m>p</m> and <m>q</m> are positive or negative integers, is called a <term>rational number</term>.
+                </p>
+                <p>
+                    The points <m>A_r</m> of the line <m>L</m>, which correspond to the rational numbers <m>r</m> in the manner explained above, are called the <term>rational points</term> of the line.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We can suppose (i) that <m>p</m> and <m>q</m> have no common factor, as if they have a common factor we can divide each of them by it, and (ii) that <m>q</m> is positive, since
+            <md>
+                p/(-q) = (-p)/q,\quad (-p)/(-q) = p/q.
+            </md>
+        </p>
+
+        <p>
+            The notion of a rational number obviously includes as a particular case that of an integer, since any integer may be expressed as a fraction whose denominator is unity.
+        </p>
+
+        <!-- Original: Examples I. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch1-examples-I">
+            <title>Examples I</title>
+            <exercise xml:id="ch1-ex-I-1">
+                <p>
+                    If <m>r</m> and <m>s</m> are rational numbers, <m>r+s</m>, <m>r-s</m>, <m>rs</m>, and <m>r/s</m> are rational numbers, unless in the last case <m>s=0</m> (when <m>r/s</m> is of course meaningless).
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-I-2">
+                <p>
+                    If <m>P</m> and <m>Q</m> are rational points, and <m>PQ</m> is divided into any number of equal parts, each of the points of division is a rational point.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-I-3">
+                <p>
+                    If <m>\lambda</m>, <m>m</m>, and <m>n</m> are positive rational numbers, <m>\lambda(m^2 \sim n^2)</m>, <m>2\lambda mn</m>, and <m>\lambda(m^2+n^2)</m> are positive rational numbers.
+                    Hence show how to determine any number of right-angled triangles the lengths of all of whose sides are rational.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-I-4">
+                <p>
+                    Any terminated decimal represents a rational number whose denominator contains no factors other than 2 or 5.
+                    Conversely, any such rational number can be expressed, and in one way only, as a terminated decimal.
+                </p>
+                <p>
+                    [The general theory of decimals will be considered in <xref ref="ch4" text="custom">Chap. IV</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-I-5">
+                <p>
+                    The positive rational numbers may be arranged in the form of a simple series as follows:
+                    <md>
+                        \tfrac{1}{1},\ \tfrac{2}{1},\ \tfrac{1}{2},\ \tfrac{3}{1},\ \tfrac{2}{2},\ \tfrac{1}{3},\ \tfrac{4}{1},\ \tfrac{3}{2},\ \tfrac{2}{3},\ \tfrac{1}{4},\ \dots
+                    </md>
+                    Show that <m>p/q</m> is the <m>[\tfrac{1}{2}(p+q-1)(p+q-2)+q]</m>th term of the series.
+                </p>
+                <p>
+                    [In this series every rational number is repeated indefinitely.
+                    Thus 1 occurs as <m>\tfrac{1}{1}</m>, <m>\tfrac{2}{2}</m>, <m>\tfrac{3}{3}</m>, ....
+                    We can of course avoid this by omitting every number which has already occurred in a simpler form, but then the problem of determining the precise position of <m>p/q</m> becomes more complicated.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 4 (PDF 24) -->
+    <!-- Original: § 2 -->
+    <section xml:id="ch1-art-2">
+        <title>Irrational numbers</title>
+
+        <p>
+            If the reader will mark off on the line all the points corresponding to the rational numbers whose denominators are 1, 2, 3, ... in succession, he will readily convince himself that he can cover the line with rational points as closely as he likes.
+            We can state this more precisely as follows: <em>if we take any segment <m>BC</m> on <m>L</m>, we can find as many rational points as we please on <m>BC</m>.</em>
+        </p>
+
+        <p>
+            Suppose, for example, that <m>BC</m> falls within the segment <m>A_1A_2</m>.
+            It is evident that if we choose a positive integer <m>k</m> so that
+            <md>
+                <mrow xml:id="ch1-art-2-eq-1">k\,.\,BC \gt A_0A_1 \tag{1}</mrow>
+            </md>
+            and divide <m>A_1A_2</m> into <m>k</m> equal parts, at least one of the points of division (say <m>P</m>) must fall <em>inside</em> <m>BC</m>, without coinciding with either <m>B</m> or <m>C</m>.
+            For if this were not so <m>BC</m> would be entirely included in one of the <m>k</m> parts into which <m>A_1A_2</m> has been divided, which contradicts the supposition <xref ref="ch1-art-2-eq-1" text="custom">(1)</xref>.
+            Thus at least one rational point <m>P</m> lies between <m>B</m> and <m>C</m>.
+            But then we can find another such point <m>Q</m> between <m>B</m> and <m>P</m>, another between <m>B</m> and <m>Q</m>, and so on indefinitely; i.e., as we asserted above, we can find as many as we please.
+            We may express this by saying that <m>BC</m> includes <em>infinitely many</em> rational points.
+        </p>
+
+        <p>
+            From these considerations the reader might be tempted to infer that these rational points account for all the points of the line, i.e. that <em>every</em> point on the line is a rational point.
+            And it is certainly the case that if we imagine the line as being made up solely of the rational points, all other points (if any such there be) being imagined to be eliminated, the figure which remained would possess most of the properties which common sense attributes to the straight line, and would, to put the matter roughly, look and behave very much like a line.
+        </p>
+
+        <p>
+            There is, however, good reason for supposing that <em>there are on the line points which are not rational points.</em>
+        </p>
+
+        <p>
+            Let us look at the matter for a moment with the eye of common sense, and consider some of the properties which we may reasonably expect a straight line to possess if it is to satisfy the idea which we have formed of it in elementary geometry.
+        </p>
+
+        <p>
+            The straight line must be composed of points, and any segment of it by all the points which lie between its end points.
+            With
+            <!-- page 5 (PDF 25) -->
+            any such segment must be associated a certain entity called its <em>length</em>, which must be a <em>quantity</em> capable of <em>numerical measurement</em> in terms of any standard or unit length, and these lengths must be capable of combination with one another according to the ordinary rules of algebra by means of addition or multiplication.
+            Again, it must be possible to construct a line whose length is the sum or product of any two given lengths.
+            If the length <m>PQ</m>, along a given line, is <m>a</m>, and the length <m>QR</m>, along the same straight line, is <m>b</m>, the length <m>PR</m> must be <m>a+b</m>.
+            Moreover, if the lengths <m>OP</m>, <m>OQ</m>, along one straight line, are 1 and <m>a</m>, and the length <m>OR</m> along another straight line is <m>b</m>, and if we determine the length <m>OS</m> by Euclid's construction (Euc. VI. 12) for a fourth proportional to the lines <m>OP</m>, <m>OQ</m>, <m>OR</m>, this length must be <m>ab</m>, the algebraical fourth proportional to 1, <m>a</m>, <m>b</m>.
+            And it is hardly necessary to remark that the sums and products thus defined must obey the ordinary laws of algebra, such as
+            <md>
+                a+b = b+a,\quad a+(b+c) = (a+b)+c,\quad ab = ba,
+            </md>
+            and so on.
+            The lengths of our lines must also obey a number of obvious laws concerning <em>inequalities</em> as well as equalities.
+            Thus if <m>A</m>, <m>B</m>, <m>C</m> are three points lying along <m>L</m> from left to right, we must have <m>AB \lt AC</m>, and so on.
+            Finally it must be possible, on our fundamental line <m>L</m>, to find a point <m>P</m> such that <m>A_0P</m> is equal to any segment whatever taken along <m>L</m> or along any other straight line.
+        </p>
+
+        <p>
+            Now it is very easy, by means of various elementary geometrical constructions, to construct a length <m>x</m> such that <m>x^2 = 2</m>.
+            For example, we may construct an isosceles right-angled triangle <m>ABC</m> such that <m>AB = AC = 1</m>.
+            Then if <m>BC = x</m>, <m>x^2 = 2</m>.
+            Or we may determine the length <m>x</m> by means of Euclid's construction
+            <!-- page 6 (PDF 26) -->
+            (Euc. VI. 13) for a mean proportional to 1 and 2, as indicated in the figure.
+        </p>
+
+        <!-- Original: Fig. 2 (no caption printed), page 5; printed inside the paragraph above, between "triangle" and "ABC". -->
+        <figure xml:id="ch1-figure-2">
+            <caption/>
+            <image source="ch1-figure-2" width="80%">
+                <description><p>Two constructions. Left: a right-angled triangle ABC with the right angle at A, sides AB and AC both of length 1, and hypotenuse BC marked x. Right: a semicircle on the diameter LN, with M on LN so that LM is 2 and MN is 1; the perpendicular to LN at M meets the semicircle at P, and MP is marked x.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            It follows that there must be a point <m>P</m> on <m>L</m> such that
+            <md>
+                A_0P = x,\quad x^2 = 2.
+            </md>
+            But it is easy to see that <em>there is no rational number such that its square is</em> 2.
+            In fact we may go further and say that there is no rational number whose square is <m>m/n</m>, where <m>m/n</m> is any positive fraction in its lowest terms, unless <m>m</m> and <m>n</m> are both perfect squares.
+        </p>
+
+        <p>
+            For suppose, if possible, that
+            <md>
+                \frac{p^2}{q^2} = \frac{m}{n},
+            </md>
+            <m>p</m> having no factor in common with <m>q</m>, and <m>m</m> no factor in common with <m>n</m>.
+            Then
+            <md>
+                np^2 = mq^2.
+            </md>
+        </p>
+
+        <p>
+            Every factor of <m>q^2</m> must divide <m>np^2</m>, and as <m>p</m> and <m>q</m> have no common factor, every factor of <m>q^2</m> must divide <m>n</m>.
+            Hence <m>n = \lambda q^2</m>, where <m>\lambda</m> is an integer.
+            But this involves <m>m = \lambda p^2</m>: and as <m>m</m> and <m>n</m> have no common factor, <m>\lambda</m> must be unity.
+            Thus <m>m = p^2</m>, <m>n = q^2</m>, as was to be proved.
+        </p>
+
+        <p>
+            We are thus led to believe in the existence of a point <m>P</m>, not one of the rational points already constructed, and such that <m>A_0P = x</m>, <m>x^2 = 2</m>; and (as the reader will remember from elementary algebra) we write <m>x = \sqrt{2}</m>.
+            And if <m>Q</m> is the point such that <m>QA_0 = A_0P</m>, we write <m>A_0Q = -\sqrt{2}</m>.
+        </p>
+
+        <!-- small type begins (to the end of the next paragraph) -->
+        <p>
+            The following alternative proof that <m>\sqrt{2}</m> cannot be rational is interesting.
+        </p>
+
+        <p>
+            Suppose, if possible, that <m>p/q</m> is a positive fraction, in its lowest terms, such that <m>(p/q)^2 = 2</m> or <m>p^2 = 2q^2</m>.
+            It is easy to see that then we must have <m>(2q-p)^2 = 2(p-q)^2</m>, and so <m>(2q-p)/(p-q)</m> is another fraction having the same property.
+            But clearly <m>q \lt p \lt 2q</m>, and so <m>p-q \lt q</m>.
+            Hence we obtain another fraction equal to <m>p/q</m> and having a <em>smaller</em> denominator, which contradicts the assumption that <m>p/q</m> is in its lowest terms.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Definition (unnumbered, headed "Definition." in small capitals), page 6 -->
+        <definition xml:id="ch1-def-irrational">
+            <statement>
+                <p>
+                    Any point <m>P</m> on the line <m>L</m> which is not a rational point is called an <term>irrational point</term>.
+                    The length <m>A_0P</m> is called an <term>irrational number</term>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Examples II. -->
+        <exercises xml:id="ch1-examples-II">
+            <title>Examples II</title>
+            <exercise xml:id="ch1-ex-II-1">
+                <p>
+                    Show from first principles, without assuming the general theorem proved above, that <m>\sqrt{2}</m> is not a rational number.
+                </p>
+            </exercise>
+            <!-- page 7 (PDF 27) -->
+            <exercise xml:id="ch1-ex-II-2">
+                <p>
+                    Give a similar proof for <m>\sqrt[3]{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-II-3">
+                <p>
+                    Prove generally that, if <m>p/q</m> is a rational fraction in its lowest terms, <m>{}^3\!\surd(p/q)</m> cannot be rational unless <m>p</m> and <m>q</m> are both perfect cubes.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-II-4">
+                <p>
+                    The square root of an integer must be either integral or irrational (i.e. it cannot be a <em>rational fraction</em>).
+                </p>
+                <p>
+                    [For suppose, if possible, <m>\sqrt{n} = p/q</m>, where <m>p</m>, <m>q</m> are positive integers without a common factor.
+                    Then <m>nq^2 = p^2</m>.
+                    Hence <m>p^2</m> divides <m>n</m>, as <m>p</m> and <m>q</m> have no common factor; i.e. <m>n = \lambda p^2</m>, where <m>\lambda</m> is an integer, and so <m>\lambda q^2 = 1</m>, which shows that <m>\lambda = 1</m>, <m>q = 1</m>, <m>n = p^2</m>, and so <m>\sqrt{n} = p</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-II-5">
+                <p>
+                    A more general proposition, due to Gauss, is the following: <em>if</em>
+                    <md>
+                        x^n + p_1x^{n-1} + p_2x^{n-2} + \dots + p_n = 0
+                    </md>
+                    <em>is any algebraical equation with integral coefficients, it cannot have a rational but not integral root.</em>
+                </p>
+                <p>
+                    [For suppose that the equation has a root <m>a/b</m>, where <m>a</m> and <m>b</m> are integers without a common factor, and <m>b</m> is positive.
+                    Writing <m>a/b</m> for <m>x</m>, and multiplying by <m>b^{n-1}</m>, we obtain
+                    <md>
+                        -\frac{a^n}{b} = p_1a^{n-1} + p_2a^{n-2}b + \dots + p_nb^{n-1},
+                    </md>
+                    a fraction in its lowest terms equal to an integer, which is absurd.
+                    Thus <m>b = 1</m>, and the root is <m>a</m>.
+                    It is evident that <m>a</m> must be a divisor of <m>p_n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-II-6">
+                <p>
+                    <!-- The not-equal sign is printed as = with a vertical stroke. -->
+                    Show that if <m>p_n = 1</m> and <m>p_1 + p_2 + \dots + p_n \neq -1</m>, the equation cannot have a rational root.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-II-7">
+                <p>
+                    Find the rational roots (if any) of
+                    <md>
+                        x^4 - 4x^3 - 8x^2 + 13x + 10 = 0.
+                    </md>
+                </p>
+                <p>
+                    [The roots can only be integral, and so <m>\pm 1</m>, <m>\pm 2</m>, <m>\pm 5</m>, <m>\pm 10</m> are the only possibilities: whether these are roots can be determined by trial.
+                    It is clear that we can in this way determine the rational roots of any such equation.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch1-art-3">
+        <title>Quadratic surds</title>
+
+        <p>
+            If <m>a</m> is any rational number, the two numbers <m>\pm\sqrt{a}</m> are either rational or irrational, and (as appears from what precedes) <em>generally</em> the latter.
+            Numbers of this kind, when irrational, are called <em>pure quadratic surds</em>.
+            A number <m>a \pm \sqrt{b}</m>, the sum of a rational number and a pure quadratic surd, is sometimes called a <em>mixed quadratic surd</em>.
+        </p>
+
+        <p>
+            The only kind of irrationals for whose existence the geometrical arguments of the preceding section have given us any warrant are these quadratic surds, pure and mixed, and the
+            <!-- page 8 (PDF 28) -->
+            more complicated irrationals which may be expressed in a form involving the repeated extraction of square roots, such as
+            <md>
+                \sqrt{2} + \sqrt{2+\sqrt{2}} + \sqrt{2+\sqrt{2+\sqrt{2}}}.
+            </md>
+        </p>
+
+        <p>
+            It is easy to construct geometrically a line whose length is equal to any number of this form, as the reader will easily see for himself.
+            That <em>only</em> irrationals of these kinds can be constructed by Euclidean methods (i.e. by geometrical constructions with ruler and compasses) is a point the proof of which must be deferred for the present<!-- Original: footnote * on page 8 --><fn xml:id="ch1-fn-1">See <xref ref="ch2" text="custom">Chap. II</xref>, Misc. Exs. 41<!-- XREF: ch2, Miscellaneous Examples on Chapter II, 41 -->.</fn>.
+            This particular property of quadratic surds naturally makes them peculiarly interesting.
+        </p>
+
+        <!-- Original: Examples III. -->
+        <exercises xml:id="ch1-examples-III">
+            <title>Examples III</title>
+            <exercise xml:id="ch1-ex-III-1">
+                <p>
+                    Give geometrical constructions for
+                    <md>
+                        \sqrt{2},\quad \sqrt{2+\sqrt{2}},\quad \sqrt{2+\sqrt{2+\sqrt{2}}}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-III-2">
+                <p>
+                    The quadratic equation <m>ax^2 + 2bx + c = 0</m> has two real roots<!-- Original: footnote † on page 8 --><fn xml:id="ch1-fn-2">I.e. there are two values of <m>x</m> for which <m>ax^2 + 2bx + c = 0</m>. If <m>b^2 - ac \lt 0</m> there are no such values of <m>x</m>. The reader will remember that in books on elementary algebra the equation is said to have two <sq>imaginary</sq> roots. The meaning to be attached to this statement will be explained in <xref ref="ch3" text="custom">Chap. III</xref>. <!-- New paragraph in the original footnote; PreTeXt's fn holds no p. --> When <m>b^2 = ac</m> the equation has only one root. For the sake of uniformity it is generally said in this case to have <sq>two equal</sq> roots, but this is a mere convention.</fn> if <m>b^2 - ac \gt 0</m>.
+                    Suppose <m>a</m>, <m>b</m>, <m>c</m> rational.
+                    Nothing is lost by taking all three to be integers, for we can multiply the equation by the L.C.M. of their denominators.
+                </p>
+                <p>
+                    The reader will remember that the roots are <m>\{-b \pm \surd(b^2 - ac)\}/a</m>.
+                    It is easy to construct these lengths geometrically, first constructing <m>\surd(b^2 - ac)</m>.
+                    A much more elegant, though less straightforward, construction is the following.
+                </p>
+                <p>
+                    <em>Draw a circle of unit radius, a diameter <m>PQ</m>, and the tangents at the ends of the diameters.</em>
+                </p>
+                <!-- Original: Fig. 3 (no caption printed), page 8 -->
+                <figure xml:id="ch1-figure-3">
+                    <caption/>
+                    <image source="ch1-figure-3" width="50%">
+                        <description><p>A circle with vertical diameter PQ, P at the top and Q at the bottom, and the horizontal tangents at P and Q. A line through P prime on the upper tangent, to the right of P, and Q prime on the lower tangent, to the left of Q, cuts the circle at M and N. Lines from P through M and through N meet the lower tangent at X, to the right of Q, and at Y, between Q prime and Q. Chords join N to P and to Q.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    <!-- page 9 (PDF 29) -->
+                    <em>Take <m>PP' = -2a/b</m> and <m>QQ' = -c/2b</m>, having regard to sign</em><!-- Original: footnote * on page 9 --><fn xml:id="ch1-fn-3">The figure is drawn to suit the case in which <m>b</m> and <m>c</m> have the same and <m>a</m> the opposite sign. The reader should draw figures for other cases.</fn>.
+                    <em>Join <m>P'Q'</m>, cutting the circle in <m>M</m> and <m>N</m>. Draw <m>PM</m> and <m>PN</m>, cutting <m>QQ'</m> in <m>X</m> and <m>Y</m>. Then <m>QX</m> and <m>QY</m> are the roots of the equation with their proper signs</em><!-- Original: footnote † on page 9 --><fn xml:id="ch1-fn-4">I have taken this construction from Klein's <pubtitle>Leçons sur certaines questions de Géométrie Élémentaire</pubtitle> (French translation by J. Griess, Paris, 1896).</fn>.
+                </p>
+                <p>
+                    The proof is simple and we leave it as an exercise to the reader.
+                    Another, perhaps even simpler, construction is the following.
+                    <em>Take a line <m>AB</m> of unit length. Draw <m>BC = -2b/a</m> perpendicular to <m>AB</m>, and <m>CD = c/a</m> perpendicular to <m>BC</m> and in the same direction as <m>BA</m>. On <m>AD</m> as diameter describe a circle cutting <m>BC</m> in <m>X</m> and <m>Y</m>. Then <m>BX</m> and <m>BY</m> are the roots.</em>
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-III-3">
+                <p>
+                    If <m>ac</m> is positive <m>PP'</m> and <m>QQ'</m> will be drawn in the same direction.
+                    Verify that if <m>b^2 \lt ac</m> <m>P'Q'</m> will not meet the circle, while if <m>b^2 = ac</m> it will be a tangent.
+                    Verify also that if <m>b^2 = ac</m> the circle in the second construction will touch <m>BC</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch1-art-4">
+        <title>Some theorems concerning quadratic surds</title>
+
+        <p>
+            We shall assume that the reader is familiar with the ordinary rules for the manipulation of quadratic surds; such, e.g., as are expressed by the equations
+            <md>
+                \surd(pq) = \sqrt{p}\,.\,\sqrt{q},\quad \surd(p^2q) = p\sqrt{q}.
+            </md>
+            He will find it a useful exercise at this stage to supply proofs of these equations.
+        </p>
+
+        <p>
+            <em>Similar and dissimilar surds.</em>
+            Two pure quadratic surds are said to be <em>similar</em> if they can be expressed as rational multiples of the same surd, and otherwise <em>dissimilar</em>.
+            Thus
+            <md>
+                \sqrt{8} = 2\sqrt{2},\quad \sqrt{\tfrac{25}{2}} = \tfrac{5}{2}\sqrt{2},
+            </md>
+            and so <m>\sqrt{8}</m>, <m>\sqrt{\tfrac{25}{2}}</m> are similar surds.
+            On the other hand, if <m>M</m> and <m>N</m> are integers which have no common factor, and neither of which is a perfect square, <m>\sqrt{M}</m> and <m>\sqrt{N}</m> are dissimilar surds.
+            For suppose, if possible,
+            <!-- alpha and beta: read as Greek (paired, and rounder than the italic a of the page); see the notes. -->
+            <md>
+                \sqrt{M} = \frac{p}{q}\sqrt{\frac{\alpha}{\beta}},\quad \sqrt{N} = \frac{r}{s}\sqrt{\frac{\alpha}{\beta}},
+            </md>
+            where all the letters denote integers.
+        </p>
+
+        <p>
+            <!-- The radical is printed short; it covers MN, as the argument requires. -->
+            Then <m>\sqrt{MN}</m> is evidently rational, and therefore (<xref ref="ch1-ex-II-4" text="custom">Ex. II. 4</xref>)
+            <!-- page 10 (PDF 30) -->
+            integral.
+            Thus <m>MN = P^2</m> where <m>P</m> is an integer.
+            Let <m>a</m>, <m>b</m>, <m>c</m>, ... be the prime factors of <m>P</m>, so that
+            <md>
+                MN = a^2b^2c^2\dots.
+            </md>
+        </p>
+
+        <p>
+            Then <m>MN</m> is divisible by <m>a^2</m>, and therefore either (1) <m>M</m> is divisible by <m>a^2</m>, or (2) <m>N</m> is divisible by <m>a^2</m>, or (3) <m>M</m> and <m>N</m> are both divisible by <m>a</m>.
+            The last case may be ruled out, since <m>M</m> and <m>N</m> have no common factor.
+            This argument may be applied to each of the factors <m>a^2</m>, <m>b^2</m>, <m>c^2</m>, ....
+            Ultimately we see that <m>M</m> must be divisible by some of these factors and <m>N</m> by the rest.
+            Thus
+            <md>
+                M = \lambda P_1^2,\quad N = \lambda P_2^2,
+            </md>
+            where <m>P_1^2</m> denotes the product of some of the factors <m>a^2</m>, <m>b^2</m>, <m>c^2</m>, ... and <m>P_2^2</m> the product of the rest.
+            Since <m>M</m> and <m>N</m> have no common factor we must have <m>\lambda = 1</m>, <m>M = P_1^2</m>, <m>N = P_2^2</m>; i.e. <m>M</m> and <m>N</m> are both perfect squares, which is contrary to our hypotheses.
+        </p>
+
+        <!-- Original: Theorem (unnumbered, headed "Theorem." in small capitals), page 10 -->
+        <theorem xml:id="ch1-theorem-surds">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are rational and
+                    <md>
+                        A + \sqrt{B} = C + \sqrt{D},
+                    </md>
+                    then either (i) <m>A = C</m>, <m>B = D</m> or (ii) <m>B</m> and <m>D</m> are both squares of rational numbers.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If <m>A</m> is not equal to <m>C</m>, let <m>A = C + x</m>.
+            Then, <m>\sqrt{B} = x + \sqrt{D}</m>, or
+            <md>
+                B = x^2 + D + 2x\sqrt{D};
+            </md>
+            i.e.
+            <md>
+                \sqrt{D} = (B - D - x^2)/2x,
+            </md>
+            which is rational, and therefore <m>D</m> is the square of a rational number.
+            In this case <m>\sqrt{B} = C - A + \sqrt{D}</m> is also rational.
+            On the other hand, if <m>A = C</m> it is obvious that <m>B = D</m>.
+        </p>
+
+        <!-- Original: Corollaries (unnumbered, headed "Corollaries." in italics), page 10 -->
+        <corollary xml:id="ch1-corollaries-surds">
+            <statement>
+                <p>
+                    (i) If <m>A + \sqrt{B} = C + \sqrt{D}</m>, then <m>A - \sqrt{B} = C - \sqrt{D}</m> (unless <m>\sqrt{B}</m> and <m>\sqrt{D}</m> are both rational).
+                </p>
+                <p>
+                    (ii) The equation <m>\sqrt{B} = C + \sqrt{D}</m> is impossible unless <m>C = 0</m>, <m>B = D</m>, or both <m>\sqrt{B}</m> and <m>\sqrt{D}</m> are rational.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Examples IV. -->
+        <exercises xml:id="ch1-examples-IV">
+            <title>Examples IV</title>
+            <exercise xml:id="ch1-ex-IV-1">
+                <p>
+                    Prove <em>ab initio</em> that <m>\sqrt{2}</m> and <m>\sqrt{3}</m> are not similar surds.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-2">
+                <p>
+                    Prove that <m>\sqrt{x}</m> and <m>\surd(1/x)</m> are similar surds (unless both are rational).
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-3">
+                <p>
+                    If <m>a</m> and <m>b</m> are positive and rational <m>\sqrt{a} + \sqrt{b}</m> cannot be rational unless <m>\sqrt{a}</m> and <m>\sqrt{b}</m> are rational.
+                    The same is true of <m>\sqrt{a} - \sqrt{b}</m>, unless <m>a = b</m>.
+                </p>
+            </exercise>
+            <!-- page 11 (PDF 31) -->
+            <exercise xml:id="ch1-ex-IV-4">
+                <p>
+                    If
+                    <md>
+                        \sqrt{A} + \sqrt{B} = \sqrt{C} + \sqrt{D},
+                    </md>
+                    then either (<em>a</em>) <m>A = C</m> and <m>B = D</m>, or (<em>b</em>) <m>A = D</m> and <m>B = C</m>, or (<em>c</em>) <m>\sqrt{A}</m>, <m>\sqrt{B}</m>, <m>\sqrt{C}</m>, <m>\sqrt{D}</m> are all rational or all similar surds.
+                </p>
+                <p>
+                    [Square the given equation and apply the theorem above.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-5">
+                <p>
+                    A quadratic surd cannot be the sum of two dissimilar quadratic surds.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-6">
+                <p>
+                    Neither <m>(a + \sqrt{b})^3</m> nor <m>(a - \sqrt{b})^3</m> can be rational unless <m>\sqrt{b}</m> is rational.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-7">
+                <p>
+                    Prove that if <m>x = p + \sqrt{q}</m>, where <m>p</m> and <m>q</m> are rational, <m>x^m</m>, where <m>m</m> is any integer, can be expressed in the form <m>P + Q\sqrt{q}</m>, where <m>P</m> and <m>Q</m> are rational.
+                    For example,
+                    <md>
+                        (p + \sqrt{q})^2 = p^2 + q + 2p\sqrt{q},\quad (p + \sqrt{q})^3 = p^3 + 3pq + (3p^2 + q)\sqrt{q}.
+                    </md>
+                    Deduce that any polynomial in <m>x</m> with rational coefficients (i.e. any expression of the form
+                    <md>
+                        a_0x^n + a_1x^{n-1} + \dots + a_n,
+                    </md>
+                    where <m>a_0</m>, ... <m>a_n</m> are rational numbers), can be expressed in the form <m>P + Q\sqrt{q}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-8">
+                <p>
+                    Express <m>1/(p + \sqrt{q})</m> in the same form.
+                </p>
+                <p>
+                    <md>
+                        \left[\text{We obtain }\frac{1}{p + \sqrt{q}} = \frac{p}{p^2 - q} - \frac{\sqrt{q}}{p^2 - q}\,.\right]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-9">
+                <p>
+                    Deduce from Exs. <xref ref="ch1-ex-IV-7" text="custom">7</xref> and <xref ref="ch1-ex-IV-8" text="custom">8</xref> that any expression of the form <m>G(x)/H(x)</m>, where <m>G(x)</m> and <m>H(x)</m> are polynomials in <m>x</m> with rational coefficients, can be expressed in the form <m>P + Q\sqrt{q}</m>, where <m>P</m> and <m>Q</m> are rational.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-10">
+                <p>
+                    If <m>a + \sqrt{b}</m>, where <m>b</m> is not a perfect square, is the root of an algebraical equation with rational coefficients, then <m>a - \sqrt{b}</m> is another root of the same equation.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-11">
+                <p>
+                    If <m>p</m>, <m>q</m>, and <m>p^2 - q</m> are positive we can express
+                    <md>
+                        \sqrt{p + \sqrt{q}}
+                    </md>
+                    in the form <m>\sqrt{x} + \sqrt{y}</m>, where
+                    <md>
+                        x = \tfrac{1}{2}\{p + \surd(p^2 - q)\},\quad y = \tfrac{1}{2}\{p - \surd(p^2 - q)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-12">
+                <p>
+                    Determine the conditions that it may be possible to express <m>\sqrt{p + \sqrt{q}}</m>, where <m>p</m> and <m>q</m> are rational, in the form <m>\sqrt{x} + \sqrt{y}</m>, where <m>x</m> and <m>y</m> are rational.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-IV-13">
+                <p>
+                    If <m>a^2 - b</m> is positive, the necessary and sufficient conditions that
+                    <md>
+                        \surd(a + \sqrt{b}) + \surd(a - \sqrt{b})
+                    </md>
+                    should be rational are that <m>a^2 - b</m> and <m>\tfrac{1}{2}(a + \sqrt{a^2 - b})</m> should both be squares of rational numbers.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch1-art-5">
+        <title>Irrational numbers in general</title>
+
+        <p>
+            The arguments which led us to believe in the existence of quadratic surds, and corresponding points on the line <m>L</m>, were based on considerations of elementary geometry.
+            There is, however, another way of looking at the matter which is even more instructive and important, as it leads us to consider classes of irrational numbers far more general than quadratic surds.
+        </p>
+
+        <p>
+            <!-- page 12 (PDF 32) -->
+            Consider the equation <m>x^2 = 2</m>.
+            We have already seen that there is no rational number <m>x</m> which satisfies this equation.
+            The square of any rational number is either less than or greater than 2.
+            We can therefore divide the rational numbers into two classes, those whose squares are less than 2, and those whose squares are greater than 2.
+            We call these two classes <em>the class <m>T</m></em>, or <em>the lower class</em>, and <em>the class <m>U</m></em>, or <em>the upper class</em>.
+            It is obvious that every member of <m>U</m> is greater than all the members of <m>T</m>.
+            Moreover, we can find a member of the class <m>T</m> whose square, though less than 2, differs from 2 by as little as we please.
+            In fact, if we carry out the ordinary arithmetical process for the extraction of the square root of 2 we obtain a series of rational numbers, viz.
+            <md>
+                1,\ 1{\cdot}4,\ 1{\cdot}41,\ 1{\cdot}414,\ 1{\cdot}4142,\ \dots
+            </md>
+            whose squares
+            <md>
+                1,\ 1{\cdot}96,\ 1{\cdot}9881,\ 1{\cdot}999396,\ 1{\cdot}99996164,\ \dots
+            </md>
+            are all less than 2, but approach nearer and nearer to it; and by taking a sufficient number of the figures given by the process, we can obtain as close an approximation as we want.
+            Similarly we can find a member of the class <m>U</m> whose square, though greater than 2, differs from 2 by as little as we please.
+            It is sufficient to increase the last figure, in the series of approximations given above, by unity: we obtain
+            <md>
+                2,\ 1{\cdot}5,\ 1{\cdot}42,\ 1{\cdot}415,\ 1{\cdot}4143,\ \dots.
+            </md>
+            Or again, we can find a member of <m>T</m> and a member of <m>U</m> which differ from one another by as little as we please.
+        </p>
+
+        <!-- small type begins (to the end of the paragraph "and since ... less than ϵ" on page 13) -->
+        <p>
+            This follows at once from the fact that <em>every</em> rational number belongs to one class or the other.
+            A formal proof may be supplied as follows.
+            Take any member <m>x</m> of <m>T</m> and any member <m>y</m> of <m>U</m>.
+            Let <m>n</m> be any positive integer, and consider the numbers
+            <md>
+                x,\quad x + \frac{1}{n}(y - x),\quad x + \frac{2}{n}(y - x),\quad \dots\dots,\quad x + \frac{n-1}{n}(y - x),\quad y.
+            </md>
+            Each of these is rational and belongs either to <m>T</m> or to <m>U</m>.
+            Let <m>x + (r/n)(y - x)</m> be the <em>first</em> which belongs to <m>T</m>.
+            Then <m>x + \{(r+1)/n\}(y - x)</m> belongs to <m>U</m>.
+            Thus we have found a member of <m>T</m> and a member of <m>U</m> which differ by <m>(y - x)/n</m>.
+            And by taking a large enough value of <m>n</m> we can make this difference as small as we like.
+        </p>
+
+        <p>
+            We add a formal proof that an <m>x</m> can be found in <m>T</m> and a <m>y</m> in <m>U</m> such that <m>x^2 \lt 2</m> and <m>y^2 \gt 2</m>, but both squares differ from 2 by as little as we please.
+            <!-- page 13 (PDF 33) -->
+            Suppose we want each difference to be less than <m>\epsilon</m> (where <m>\epsilon</m> may be, say, ·01 or ·0001 or ·00001).
+            We can, in virtue of what precedes, choose <m>x</m> and <m>y</m> so that
+            <md>
+                y - x \lt \tfrac{1}{4}\epsilon.
+            </md>
+            We may obviously suppose both <m>x</m> and <m>y</m> less than 2, since <m>x^2 \lt 2</m> and <m>y</m> is nearly equal to <m>x</m>.
+            Then
+            <md>
+                y^2 - x^2 = (y - x)(y + x) \lt 4(y - x) \lt \epsilon,
+            </md>
+            and since <m>x^2 \lt 2</m> and <m>y^2 \gt 2</m> it follows <em>à fortiori</em> that <m>2 - x^2</m> and <m>y^2 - 2</m> are each less than <m>\epsilon</m>.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            We have thus divided all the positive rational points on <m>L</m> into two classes <m>T</m> and <m>U</m> such that (i) the class <m>U</m> lies entirely to the right of the class <m>T</m>, (ii) we can find a pair of points, one in <m>T</m> and one in <m>U</m>, whose distance from one another is as small as we please.
+            And our common-sense notion of the attributes of a straight line demands <em>the existence of a number <m>x</m> and a corresponding point <m>P</m> such that <m>P</m> divides the class <m>T</m> from the class <m>U</m>.</em>
+        </p>
+
+        <!-- Original: Fig. 4 (no caption printed), page 13 -->
+        <figure xml:id="ch1-figure-4">
+            <caption/>
+            <image source="ch1-figure-4" width="70%">
+                <description><p>A horizontal line with the point A sub 0 marked on it, and a vertical line crossing it at the point P. To the left of P, points marked T crowd more and more closely towards P; to the right of P, points marked U spread out away from it.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            But (1) this number <m>x</m> cannot be rational.
+            For if it were, <m>P</m> would belong either to the class <m>T</m> or the class <m>U</m>, let us say the former.
+            Then <m>x^2 \lt 2</m>, or <m>x^2 = 2 - \delta</m>, say, where <m>\delta</m> is some positive number.
+            But we can find a member of the class <m>T</m> whose square is as near to 2 as we like; and therefore we can find such a member of <m>T</m> whose square is greater than <m>2 - \delta</m>, i.e. greater than <m>x^2</m>.
+            That is to say, we can find a member of <m>T</m> which <em>lies to the right of <m>P</m></em>: which is absurd.
+            Hence <m>P</m> cannot belong to <m>T</m>.
+            Similarly it cannot belong to <m>U</m>.
+        </p>
+
+        <p>
+            Again (2) <m>x^2</m> cannot be either less than or greater than 2.
+            If it were less than 2 we could, as above, find members of <m>T</m> to the right of <m>P</m>.
+            This hypothesis is therefore untenable, and <m>x^2</m> is not less than 2.
+            Similarly it is not greater than 2.
+        </p>
+
+        <p>
+            <!-- page 14 (PDF 34) -->
+            Hence <em>there is a point <m>P</m> and a number <m>x</m> such that</em>
+            <md>
+                A_0P = x,\quad x^2 = 2.
+            </md>
+            <em>This number <m>x</m> we denote by <m>\sqrt{2}</m>.</em>
+        </p>
+
+        <!-- Original: Examples V. -->
+        <exercises xml:id="ch1-examples-V">
+            <title>Examples V</title>
+            <exercise xml:id="ch1-ex-V-1">
+                <p>
+                    Find the difference between 2 and the squares of the decimals given in <xref ref="ch1-art-5" text="custom">§ 5</xref> as approximations to <m>\sqrt{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-V-2">
+                <p>
+                    Find the differences between 2 and the squares of
+                    <md>
+                        \tfrac{1}{1},\ \tfrac{3}{2},\ \tfrac{7}{5},\ \tfrac{17}{12},\ \tfrac{41}{29},\ \tfrac{99}{70}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-V-3">
+                <p>
+                    Show that if <m>m/n</m> is a good approximation to <m>\sqrt{2}</m>, then <m>(m + 2n)/(m + n)</m> is a better one, and that the errors in the two cases are in opposite directions.
+                    Apply this result to continue the series of approximations in the last example.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-V-4">
+                <p>
+                    If <m>x</m> and <m>y</m> are approximations to <m>\sqrt{2}</m>, by defect and by excess respectively, and <m>2 - x^2 \lt \epsilon</m>, <m>y^2 - 2 \lt \epsilon</m>, then <m>y - x \lt \epsilon</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-V-5">
+                <p>
+                    The equation <m>x^2 = 4</m> is satisfied by <m>x = 2</m>.
+                    Examine how far the argument of the preceding sections applies to this equation (writing 4 for 2 throughout).
+                </p>
+                <p>
+                    [We define the classes <m>T</m>, <m>U</m> as above.
+                    But in this case they do not include <em>all</em> rationals.
+                    The rational number 2 is an exception, since <m>2^2</m> is neither less than or greater than 4.
+                    And as before we are led to suppose the existence of a <em>dividing point</em>.
+                    But we cannot, of course, prove that this is not a rational point.
+                    It is, in fact, the point <m>x = 2</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 6 (no title printed) -->
+    <section xml:id="ch1-art-6">
+        <title/>
+
+        <p>
+            But the preceding argument may be applied to equations other than <m>x^2 = 2</m>, almost word for word; for example to <m>x^2 = N</m>, where <m>N</m> is any integer which is not a perfect square, or to
+            <md>
+                x^3 = 3,\quad x^3 = 7,\quad x^4 = 23,
+            </md>
+            or, as we shall see later on, to <m>x^3 = 3x + 8</m>.
+            We are thus led to believe in the existence of points <m>P</m> on <m>L</m> such that <m>x = A_0P</m> satisfies equations such as these, even when these lengths cannot be constructed by means of elementary geometrical methods.
+        </p>
+
+        <p>
+            The reader will no doubt remember that in treatises on elementary algebra the root of such an equation as <m>x^q = n</m> is denoted by <m>\sqrt[q]{n}</m> or <m>n^{1/q}</m>, and that a meaning is attached to such symbols as
+            <md>
+                n^{p/q},\quad n^{-p/q}
+            </md>
+            by means of the equations
+            <md>
+                n^{p/q} = \sqrt[q]{n^p},\quad n^{p/q}\,n^{-p/q} = 1.
+            </md>
+            <!-- page 15 (PDF 35) -->
+            And he will remember how, in virtue of these definitions, the <sq>laws of indices</sq> such as
+            <md>
+                n^r \times n^s = n^{r+s},\quad (n^r)^s = n^{rs}
+            </md>
+            are extended to cover the case in which <m>r</m> and <m>s</m> are any rational numbers whatever.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="ch1-art-7">
+        <title>The continuum</title>
+
+        <p>
+            The aggregate of points contained in a straight line <m>L</m> is called a <term>linear continuum</term>.
+            It contains (1) the rational points, (2) the irrational points for whose existence we have the evidence summarized in the preceding sections, and the corresponding negative irrational points on the left of <m>A_0</m>, (3) all other points of the line, if any such there be.
+            To each of these points corresponds a length measured from <m>A_0</m>, and capable of numerical measurement in terms of our unit-length <m>A_0A_1</m>.
+            The measures of these lengths are the <term>real numbers</term>, positive or negative, integral, rational or irrational.
+            The aggregate of all these numbers is called an <term>arithmetical continuum</term>.
+            All the numbers contained in this arithmetical continuum may be operated with according to the ordinary rules of elementary algebra.
+        </p>
+
+        <p>
+            The substance of the preceding sections is not intended as a complete or rigorous analysis of the nature of either the linear or the arithmetical continuum.
+            Such an analysis would be altogether beyond the scope of this book.
+            What has been said is intended simply to remind the reader of some of the ideas on the subject which he no doubt already possesses, and to attempt to make them, and some of the obvious consequences which are involved in them, more explicitly present to his mind.
+        </p>
+
+        <p>
+            In order to show the incompleteness of the analysis of the numbers of the arithmetic continuum which has been given, we need only consider a few examples.
+        </p>
+
+        <!-- small type begins: all of (i), to the end of page 16 -->
+        <p xml:id="ch1-art-7-i">
+            (i) Let us consider a more complicated surd expression, such as
+            <md>
+                z = {}^3\!\surd(4 + \sqrt{15}) + {}^3\!\surd(4 - \sqrt{15}).
+            </md>
+        </p>
+
+        <p>
+            Our argument for supposing that the expression for <m>z</m> has a meaning, and that a point <m>P</m> exists on the line such that <m>A_0P = z</m>, might be as follows.
+            We first show, as above, that there is a point <m>P_1</m> such that if <m>y = A_0P_1</m>, <m>y^2 = 15</m>, and we can then determine points corresponding to the numbers <m>4 + \sqrt{15}</m>, <m>4 - \sqrt{15}</m>.
+            Now consider the equation in <m>z_1</m>
+            <md>
+                z_1^3 = 4 + \sqrt{15}.
+            </md>
+            <!-- page 16 (PDF 36) -->
+            The right-hand side of this equation is not rational: but exactly the same reasoning which leads us to suppose that the line contains a point <m>x</m> for which <m>x^3 = 2</m> (or any other rational number) also leads us to the conclusion that it contains a point <m>z_1</m> for which <m>z_1^3 = 4 + \sqrt{15}</m>.
+            Thus we find a point <m>P'</m> such that
+            <!-- As printed: "4 - √15" here, where the context requires 4 + √15 (confirmed at 600 dpi). -->
+            <md>
+                z_1 = A_0P' = {}^3\!\surd(4 - \sqrt{15}).
+            </md>
+            Similarly we find a point <m>P''</m> such that
+            <md>
+                z_2 = A_0P'' = {}^3\!\surd(4 - \sqrt{15}),
+            </md>
+            and taking <m>A_0P = A_0P' + A_0P''</m> we have finally
+            <md>
+                A_0P = z = {}^3\!\surd(4 + \sqrt{15}) + {}^3\!\surd(4 - \sqrt{15}).
+            </md>
+        </p>
+
+        <p>
+            Now it is easy to verify that
+            <md>
+                z^3 = 3z + 8.
+            </md>
+        </p>
+
+        <p>
+            And we might have given a direct proof of the existence of a unique number <m>z</m> such that <m>z^3 = 3z + 8</m>.
+            It is easy to see that there cannot be two such numbers.
+            For if <m>z_1^3 = 3z_1 + 8</m> and <m>z_2^3 = 3z_2 + 8</m>, we find on subtracting and dividing by <m>z_1 - z_2</m> that <m>z_1^2 + z_1z_2 + z_2^2 = 3</m>.
+            But if <m>z_1</m> and <m>z_2</m> are positive <m>z_1^3 \gt 8</m>, <m>z_2^3 \gt 8</m> and therefore <m>z_1 \gt 2</m>, <m>z_2 \gt 2</m>, <m>z_1^2 + z_1z_2 + z_2^2 \gt 12</m>, and so the equation just found is impossible.
+            And it is easy to see that neither <m>z_1</m> nor <m>z_2</m> can be negative.
+            For if <m>z_1</m> is negative and equal to <m>-\zeta</m>, <m>\zeta</m> is positive and <m>\zeta^3 - 3\zeta + 8 = 0</m>, or <m>3 - \zeta^2 = 8/\zeta</m>.
+            Hence <m>3 - \zeta^2 \gt 0</m>, and so <m>\zeta \lt 2</m>.
+            But then <m>8/\zeta \gt 4</m> and cannot be equal to <m>3 - \zeta^2</m>, which is less than 3.
+        </p>
+
+        <p>
+            Hence there is at most <em>one</em> <m>z</m> such that <m>z^3 = 3z + 8</m>.
+            And it cannot be rational.
+            For any rational root of this equation must be integral and a factor of 8 (<xref ref="ch1-ex-II-5" text="custom">Ex. II. 5</xref>), and it is easy to verify that no one of <m>\pm 1</m>, <m>\pm 2</m>, <m>\pm 4</m>, <m>\pm 8</m>, is a root.
+        </p>
+
+        <p>
+            Thus <m>z^3 = 3z + 8</m> has at most one root and that root is not rational.
+            We can now define the positive rational numbers <m>x</m> into two classes <m>T</m>, <m>U</m> according as <m>x^3 \lt 3x + 8</m>, or <m>x^3 \gt 3x + 8</m>.
+            It is easy to see that if <m>x^3 \gt 3x + 8</m> and <m>y</m> is any number greater than <m>x</m>, then also <m>y^3 \gt 3y + 8</m>.
+            For suppose if possible <m>y^3 \leqq 3y + 8</m>.
+            Then since <m>x^3 \gt 3x + 8</m> we obtain on subtracting <m>y^3 - x^3 \lt 3(y - x)</m>, or <m>y^2 + xy + x^2 \lt 3</m>, which is impossible, since <m>y</m> is positive and <m>x \gt 2</m> (since <m>x^3 \gt 8</m>).
+            Similarly we can show that if <m>x^3 \lt 3x + 8</m> and <m>y \lt x</m> then also <m>y^3 \lt 3y + 8</m>.
+        </p>
+
+        <p>
+            Thus we have separated the rational numbers into two classes similar to the classes <m>T</m>, <m>U</m> of <xref ref="ch1-art-5" text="custom">§ 5</xref>.
+            And we conclude, as there, that there is a number <m>z</m> which is greater than any number of <m>T</m>, and less than any number of <m>U</m>, and which satisfies the equation <m>z^3 = 3z + 8</m>.
+        </p>
+
+        <p>
+            The reader who knows how to solve cubic equations by Cardan's method will be able to obtain directly from the equation the expression
+            <md>
+                z = {}^3\!\surd(4 + \sqrt{15}) + {}^3\!\surd(4 - \sqrt{15}).
+            </md>
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            <!-- page 17 (PDF 37) -->
+            (ii) The direct argument applied above to the equation <m>x^3 = 3x + 8</m> could be applied (though the application would be a little more difficult) to the equation
+            <md>
+                x^5 = x + 16,
+            </md>
+            and would lead us to the conclusion that a unique positive number exists which satisfies this equation.
+            In this case, however, it is not possible to obtain a simple explicit expression for <m>x</m> composed of any combination of surds.
+            It can in fact be proved (though the proof is difficult) that it is <em>generally</em> impossible to find such an expression for the root of an equation of higher degree than 4.
+        </p>
+
+        <p>
+            Thus, besides irrational numbers which can be expressed as pure or mixed quadratic or other surds, or combinations of such surds, there are others which cannot be so expressed.
+            It is <em>only in very special cases</em> that such expressions can be found.
+        </p>
+
+        <p>
+            (iii) But even when we have added to our list of irrational numbers roots of equations (such as <m>x^5 = x + 16</m>) which cannot be explicitly expressed as surds, we have not exhausted the different kinds of irrational numbers contained in the continuum.
+            Let us draw a circle whose diameter is equal to <m>A_0A_1</m>, i.e. to unity.
+            It is natural to suppose that the circumference of such a circle has a length capable of numerical measurement as much as the diagonal of a square described on <m>A_0A_1</m>.
+            This length is usually denoted by <m>\pi</m>.
+            And it has been shown (though the proof is unfortunately long and difficult) that this number <m>\pi</m> is not the root of any algebraical equation with integral coefficients, so that we cannot have, for example, any such equation as
+            <md>
+                \pi^2 = n,\quad \pi^3 = n,\quad \pi^5 = \pi + n,
+            </md>
+            where <m>n</m> is an integer.
+            If we take a point <m>P</m> such that <m>A_0P = \pi</m>, we have found a point which is not rational nor yet belongs to any of the classes of irrationals which we have so far considered.
+            And this number <m>\pi</m> is no isolated or exceptional case.
+            Any number of other examples can be constructed.
+            In fact it is only special classes of irrational numbers which are roots of equations of this kind, just as it is only a still smaller class which can be expressed by means of surds.
+        </p>
+
+        <!-- page 18 (PDF 38) -->
+        <!-- Original: Examples VI. -->
+        <exercises xml:id="ch1-examples-VI">
+            <title>Examples VI</title>
+            <exercise xml:id="ch1-ex-VI-1">
+                <p>
+                    Show that <m>x = {}^3\!\surd(5 + 2\sqrt{6}) + {}^3\!\surd(5 - 2\sqrt{6})</m> satisfies the equation
+                    <md>
+                        x^3 = 3x + 10,
+                    </md>
+                    and apply to this equation arguments similar to those used in <xref ref="ch1-art-7-i" text="custom">§ 7 (i)</xref>.
+                    And, more generally, <m>x = {}^3\!\surd\{n + \surd(n^2 - 1)\} + {}^3\!\surd\{n - \surd(n^2 - 1)\}</m> satisfies
+                    <md>
+                        x^3 = 3x + 2n.
+                    </md>
+                    Consider this equation similarly, <m>n</m> being any positive integer.
+                </p>
+            </exercise>
+            <exercise xml:id="ch1-ex-VI-2">
+                <p>
+                    Consider the equation
+                    <md>
+                        x^2 - 4x + 3 = 0.
+                    </md>
+                </p>
+                <p>
+                    It is easy to see that <m>x = 1</m> and <m>x = 3</m> are roots of this equation.
+                    If we divide the rational numbers into two classes <m>T</m> and <m>U</m> according as
+                    <md>
+                        x^2 - 4x + 3 \lessgtr 0,
+                    </md>
+                    we see that <m>T</m> contains all rational numbers between 1 and 3 and <m>U</m> all less than 1 or greater than 3.
+                    In this case we are not led to any irrational number, the numbers which divide the classes being 1 and 3.
+                    But if we consider instead the equation
+                    <md>
+                        x^2 - 4x + 1 = 0,
+                    </md>
+                    (of which the roots are <m>2 \pm \sqrt{3}</m>), we again have two points of division, in this case each irrational: and we might argue directly from the equation to the existence of two such numbers by dividing up the rational numbers into classes <m>T</m>, <m>U</m> as above.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="ch1-art-8">
+        <title>The continuous real variable</title>
+
+        <p>
+            The <sq>real numbers</sq> may be regarded from two points of view.
+            We may think of them <em>as an aggregate</em>, the <sq>arithmetical continuum</sq> defined in the preceding section, or <em>individually</em>.
+            And when we think of them individually, we may think either of a particular <em>specified</em> number (such as 1, <m>-\tfrac{1}{2}</m>, <m>\sqrt{2}</m>, or <m>\pi</m>) or we may think of <em>any</em> number, <em>an unspecified</em> number, <em>the number <m>x</m></em>.
+            This last is our point of view when we make such assertions as <sq><m>x</m> is a number,</sq> <sq><m>x</m> is the measure of a length,</sq> <sq><m>x</m> may be rational or irrational.</sq>
+            The <m>x</m> which occurs in propositions such as these is called <em>the continuous real variable</em>: and the individual numbers are called the <em>values</em> of the variable.
+        </p>
+
+        <p>
+            A <sq>variable,</sq> however, need not necessarily be continuous.
+            Instead of considering the aggregate of <em>all</em> real numbers, we might consider some partial aggregate contained in the former aggregate, such as the aggregate of rational numbers, or the aggregate of positive integers.
+            Let us take the last case.
+            Then in statements about <em>any</em> positive integer, or <em>an unspecified</em> positive
+            <!-- page 19 (PDF 39) -->
+            integer, such as <sq><m>n</m> is either odd or even,</sq> <m>n</m> is called the variable, a <em>positive integral variable</em>, and the individual positive integers are its values.
+        </p>
+
+        <p>
+            In fact, this <m>x</m> and <m>n</m> are only examples of variables, the variable whose <sq>field of variation</sq> is formed by all the real numbers, and that whose field is formed by the positive integers.
+            These are the most important examples, but we have often to consider other cases.
+            In the theory of decimals, for instance, we may denote by <m>x</m> any figure in the expression of any number as a decimal.
+            Then <m>x</m> is a variable, but a variable which has only ten different values, viz. 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.
+            The reader should think of other examples of variables with different fields of variation.
+            He will find interesting examples in ordinary life.
+            For instance<mdash/>policeman <m>x</m>, the driver of cab <m>x</m>, star <m>x</m> in Herschel's catalogue, the year <m>x</m>, the <m>x</m>th day of the week.
+        </p>
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter I. (from page 19) -->
+    <exercises xml:id="ch1-misc-examples">
+        <title>Miscellaneous Examples on Chapter I</title>
+        <exercise xml:id="ch1-misc-1">
+            <p>
+                If <m>a</m>, <m>b</m>, <m>c</m>, ... <m>k</m> and <m>A</m>, <m>B</m>, <m>C</m>, ... <m>K</m> are two sets of numbers, and all of the first set are positive, then
+                <md>
+                    \frac{aA + bB + \dots + kK}{a + b + \dots + k}
+                </md>
+                lies between the algebraically least and greatest of <m>A</m>, <m>B</m>, ..., <m>K</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-2">
+            <p>
+                <!-- alpha: read as Greek, beside beta and gamma; see the notes. -->
+                What are the conditions that <m>ax + by + cz = 0</m>, (1) for all values of <m>x</m>, <m>y</m>, <m>z</m>; (2) for all values of <m>x</m>, <m>y</m>, <m>z</m> subject to <m>\alpha x + \beta y + \gamma z = 0</m>; (3) for all values of <m>x</m>, <m>y</m>, <m>z</m> subject to both <m>\alpha x + \beta y + \gamma z = 0</m> and <m>Ax + By + Cz = 0</m>?
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-3">
+            <p>
+                Any positive rational number can be expressed in one and only one way in the form
+                <md>
+                    a_1 + \frac{a_2}{1\,.\,2} + \frac{a_3}{1\,.\,2\,.\,3} + \dots + \frac{a_k}{1\,.\,2\,.\,3\dots k},
+                </md>
+                where <m>a_1</m>, <m>a_2</m>, ..., <m>a_k</m> are integers, and
+                <md>
+                    0 \leqq a_1,\quad 0 \leqq a_2 \lt 2,\quad 0 \leqq a_3 \lt 3,\quad \dots\ 0 \leqq a_k \lt k.
+                </md>
+            </p>
+            <p>
+                [For example
+                <md>
+                    <mrow>\frac{47}{21} = \frac{11280}{7\,!} \amp = \frac{7{\cdot}1611 + 3}{7\,!} = \frac{3}{7\,!} + \frac{6{\cdot}268 + 3}{6\,!}</mrow>
+                    <mrow>\amp = \frac{3}{7\,!} + \frac{3}{6\,!} + \frac{5{\cdot}53 + 3}{5\,!} = \frac{3}{7\,!} + \frac{3}{6\,!} + \frac{3}{5\,!} + \frac{4{\cdot}13 + 1}{4\,!}</mrow>
+                    <mrow>\amp = \frac{3}{7\,!} + \frac{3}{6\,!} + \frac{3}{5\,!} + \frac{1}{4\,!} + \frac{1}{3\,!} + \frac{0}{2\,!} + 2,</mrow>
+                </md>
+                by continuing the same process.
+                It is evident that <m>k</m> is <em>at most</em> equal to the largest prime factor of the denominator of the number given.]
+            </p>
+        </exercise>
+        <!-- page 20 (PDF 40) -->
+        <exercise xml:id="ch1-misc-4">
+            <p>
+                Any positive rational number can be expressed in one and one way only as a simple continued fraction
+                <md>
+                    a_1 + \frac{1}{a_2 +}\,\frac{1}{a_3 + \dots}\,\frac{1}{+ a_n},
+                </md>
+                where <m>a_1</m>, <m>a_2</m>, ... are positive integers, of which the first only may be zero.
+            </p>
+            <p>
+                [Accounts of the theory of such continued fractions will be found in text-books of algebra.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-5">
+            <p>
+                Find the rational roots (if any) of <m>9x^3 - 6x^2 + 15x - 10 = 0</m>.
+            </p>
+            <p>
+                [Put <m>3x = y</m> and apply the method of <xref ref="ch1-ex-II-7" text="custom">Ex. II. 7</xref> to the resulting equation in <m>y</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-6">
+            <p>
+                A line <m>AB</m> is divided at <m>C</m> <em>in aurea sectione</em> (Euc. II. 11)<mdash/>i.e. so that <m>AB\,.\,AC = BC^2</m>.
+                Show that the ratio <m>AC/AB</m> is irrational.
+            </p>
+            <p>
+                [A direct geometrical proof will be found in Bromwich's <pubtitle>Infinite Series</pubtitle>, § 143, p. 363.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-7">
+            <p>
+                <m>A</m> is irrational.
+                In what circumstances can <m>\dfrac{aA + b}{cA + d}</m>, where <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are rational, be rational?
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-8">
+            <p>
+                Express <m>\sqrt{p}</m>, <m>\sqrt{q}</m> in the form <m>ax + (b/x)</m>, where <m>a</m>, <m>b</m> are rational, and <m>x = \sqrt{p} + \sqrt{q}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-9">
+            <p>
+                If <m>\sqrt{p}</m>, <m>\sqrt{q}</m> are dissimilar surds, and <m>a + b\sqrt{p} + c\sqrt{q} + d\surd(pq) = 0</m>, where <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are rational, then <m>a = 0</m>, <m>b = 0</m>, <m>c = 0</m>, <m>d = 0</m>.
+            </p>
+            <p>
+                [Express <m>\sqrt{p}</m> in the form <m>M + N\sqrt{q}</m>, where <m>M</m> and <m>N</m> are rational, and apply the theorem of <xref ref="ch1-art-4" text="custom">§ 4</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-10">
+            <p>
+                Show that if <m>a\sqrt{2} + b\sqrt{3} + c\sqrt{5} = 0</m>, where <m>a</m>, <m>b</m>, <m>c</m> are rational numbers, then <m>a = 0</m>, <m>b = 0</m>, <m>c = 0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-11">
+            <p>
+                Any polynomial in <m>\sqrt{p}</m> and <m>\sqrt{q}</m>, with rational coefficients, (i.e. any sum of a finite number of terms of the form <m>A(\sqrt{p})^m(\sqrt{q})^n</m>, where <m>m</m> and <m>n</m> are integers, and <m>A</m> rational) can be expressed in the form
+                <!-- The last radical is printed short; it covers pq, as the form requires (compare Ex. 9). -->
+                <md>
+                    a + b\sqrt{p} + c\sqrt{q} + d\sqrt{pq},
+                </md>
+                where <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are rational.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-12">
+            <p>
+                Express <m>\dfrac{a + b\sqrt{p} + c\sqrt{q}}{d + e\sqrt{p} + f\sqrt{q}}</m>, where <m>a</m>, <m>b</m>, etc. are rational, in the form
+                <md>
+                    A + B\sqrt{p} + C\sqrt{q} + D\sqrt{pq},
+                </md>
+                where <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are rational.
+            </p>
+            <p>
+                [Evidently
+                <!-- alpha: read as Greek, beside beta, gamma, delta; see the notes. -->
+                <md>
+                    \frac{a + b\sqrt{p} + c\sqrt{q}}{d + e\sqrt{p} + f\sqrt{q}} = \frac{(a + b\sqrt{p} + c\sqrt{q})(d + e\sqrt{p} - f\sqrt{q})}{(d + e\sqrt{p})^2 - f^2q} = \frac{\alpha + \beta\sqrt{p} + \gamma\sqrt{q} + \delta\sqrt{pq}}{\epsilon + \zeta\sqrt{p}},
+                </md>
+                where <m>\alpha</m>, <m>\beta</m>, etc. are rational numbers which can easily be found.
+                The required reduction may now be easily completed by multiplication of numerator and denominator by <m>\epsilon - \zeta\sqrt{p}</m>.]
+            </p>
+            <p>
+                <!-- page 21 (PDF 41) -->
+                For example, prove that
+                <md>
+                    \frac{1}{1 + \sqrt{2} + \sqrt{3}} = \frac{1}{2} + \frac{1}{4}\sqrt{2} - \frac{1}{4}\sqrt{6}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-13">
+            <p>
+                If <m>a</m>, <m>b</m>, <m>x</m>, <m>y</m> are rational numbers such that
+                <md>
+                    (ay - bx)^2 + 4(a - x)(b - y) = 0,
+                </md>
+                prove that either (i) <m>x = a</m>, <m>y = b</m>, or (ii) <m>1 - ab</m> and <m>1 - xy</m> are squares of rational numbers. (<em>Math. Tripos</em>, 1903.)
+            </p>
+            <p>
+                [If we write <m>a - x = \xi</m>, <m>b - y = \eta</m>, we obtain
+                <md>
+                    a^2\eta^2 + b^2\xi^2 + (4 - 2ab)\xi\eta = 0.
+                </md>
+                Solving this equation for the ratio <m>\xi/\eta</m> we find that <m>\xi/\eta</m> (which we know to be rational) involves the quantity
+                <md>
+                    \surd\{(2 - ab)^2 - a^2b^2\} = 2\surd(1 - ab).
+                </md>
+            </p>
+            <p>
+                Hence <m>1 - ab</m> must be the square of a rational quantity.
+                The only alternative is <m>\xi = \eta = 0</m>.
+            </p>
+            <p>
+                But the equation given may also be written in the form
+                <md>
+                    x^2\eta^2 + y^2\xi^2 + (4 - 2xy)\xi\eta = 0.
+                </md>
+            </p>
+            <p>
+                Hence we deduce the same conclusion for <m>\surd(1 - xy)</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-14">
+            <p>
+                If all the values of <m>x</m> and <m>y</m> given by
+                <md>
+                    ax^2 + 2hxy + by^2 = 1,\quad a'x^2 + 2h'xy + b'y^2 = 1,
+                </md>
+                (where <m>a</m>, <m>h</m>, <m>b</m>, <m>a'</m>, <m>h'</m>, <m>b'</m> are rational) are rational, then
+                <md>
+                    (h - h')^2 - (a - a')(b - b'),\quad (ab' - a'b)^2 + 4(ah' - a'h)(bh' - b'h),
+                </md>
+                are both squares of rational quantities. (<em>Math. Tripos</em>, 1899.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-15">
+            <p>
+                Show that <m>\sqrt{2}</m> and <m>\sqrt{3}</m> are cubic functions of <m>\sqrt{2} + \sqrt{3}</m>, with rational coefficients, and that <m>\sqrt{2} - \sqrt{6} + 3</m> is the ratio of two linear functions of <m>\sqrt{2} + \sqrt{3}</m>. (<em>Math. Tripos</em>, 1905.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-16">
+            <p>
+                The expression
+                <md>
+                    \sqrt{a + 2m\sqrt{a - m^2}} + \sqrt{a - 2m\sqrt{a - m^2}}
+                </md>
+                is equal to <m>2m</m> if <m>2m^2 \gt a \gt m^2</m>, and to <m>2\surd(a - m^2)</m> if <m>a \gt 2m^2</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-17">
+            <p>
+                Show that any polynomial in <m>\sqrt[3]{2}</m>, with rational coefficients, can be expressed in the form
+                <md>
+                    a + b\sqrt[3]{2} + c\sqrt[3]{4},
+                </md>
+                where <m>a</m>, <m>b</m>, <m>c</m> are rational.
+            </p>
+            <p>
+                More generally, any polynomial in <m>\sqrt[m]{p}</m>, with rational coefficients, can be expressed in the form
+                <md>
+                    a_0 + a_1x + a_2x^2 + \dots + a_{m-1}x^{m-1},
+                </md>
+                where <m>a_0</m>, <m>a_1</m>, ... are rational and <m>x = \sqrt[m]{p}</m>.
+                For any such polynomial is of the form
+                <md>
+                    b_0 + b_1x + b_2x^2 + \dots + b_kx^k,
+                </md>
+                <!-- page 22 (PDF 42) -->
+                where the <m>b</m>'s are rational.
+                If <m>k \leqq m - 1</m> this is already of the form required.
+                If <m>k \gt m - 1</m>, let <m>x^r</m> be any power of <m>x</m> higher than the <m>(m - 1)</m>th.
+                Then <m>r = \lambda m + s</m>, where <m>\lambda</m> is an integer and <m>0 \leqq s \leqq m - 1</m>: and <m>x^r = x^{\lambda m + s} = p^{\lambda}x^s</m>.
+                Hence we can get rid of all powers of <m>x</m> higher than the <m>(m - 1)</m>th.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-18">
+            <p>
+                Express <m>(\sqrt[3]{2} - 1)^5</m> in the form <m>a + b\sqrt[3]{2} + c\sqrt[3]{4}</m>, where <m>a</m>, <m>b</m>, <m>c</m> are rational.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-19">
+            <p>
+                Express <m>(\sqrt[3]{2} - 1)/(\sqrt[3]{2} + 1)</m> in the same form.
+            </p>
+            <p>
+                [Multiply numerator and denominator by <m>\sqrt[3]{4} - \sqrt[3]{2} + 1</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-20">
+            <p>
+                If
+                <md>
+                    a + b\sqrt[3]{2} + c\sqrt[3]{4} = 0,
+                </md>
+                where <m>a</m>, <m>b</m>, <m>c</m> are rational, then <m>a = 0</m>, <m>b = 0</m>, <m>c = 0</m>.
+            </p>
+            <p>
+                [Let <m>y = \sqrt[3]{2}</m>.
+                Then <m>y^3 = 2</m> and
+                <md>
+                    cy^2 + by + a = 0.
+                </md>
+                Hence <m>2cy^2 + 2by + ay^3 = 0</m> or
+                <md>
+                    ay^2 + 2cy + 2b = 0.
+                </md>
+            </p>
+            <p>
+                Multiplying these two quadratic equations by <m>a</m> and <m>c</m> and subtracting we obtain <m>(ab - 2c^2)y + a^2 - 2bc = 0</m>, or <m>y = -(a^2 - 2bc)/(ab - 2c^2)</m>, a rational number, which is impossible.
+                The only alternative is that <m>ab - 2c^2 = 0</m>, <m>a^2 - 2bc = 0</m>.
+            </p>
+            <p>
+                Hence <m>ab = 2c^2</m>, <m>a^4 = 4b^2c^2</m>.
+                If <m>ab \neq 0</m> we can divide the second equation by the first, which gives <m>a^3 = 2b^3</m>: and this is impossible, since <m>\sqrt[3]{2}</m> cannot be equal to the rational quantity <m>a/b</m>.
+                Hence <m>ab = 0</m>, <m>c = 0</m>, and it follows from the original equation that <m>a</m>, <m>b</m>, and <m>c</m> are all zero.
+            </p>
+            <p>
+                As a corollary, if <m>a + b\sqrt[3]{2} + c\sqrt[3]{4} = d + e\sqrt[3]{2} + f\sqrt[3]{4}</m>, then <m>a = d</m>, <m>b = e</m>, <m>c = f</m>.
+            </p>
+            <p>
+                It may be proved, more generally, that if
+                <md>
+                    a_0 + a_1p^{1/m} + \dots + a_{m-1}p^{(m-1)/m} = 0,
+                </md>
+                <m>p</m> not being a perfect <m>m</m>th power, then <m>a_0 = a_1 = \dots = a_{m-1} = 0</m>; but the proof is by no means so simple.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-21">
+            <p>
+                Prove the theorem of <xref ref="ch1-art-4" text="custom">§ 4</xref> by the method employed in <xref ref="ch1-misc-20" text="custom">Ex. 20</xref>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-22">
+            <p>
+                If <m>A + \sqrt[3]{B} = C + \sqrt[3]{D}</m>, then either <m>A = C</m>, <m>B = D</m>, or <m>B</m> and <m>D</m> are both cubes of rational quantities.
+            </p>
+            <p>
+                [Assume <m>A = C + x</m>, cube, and apply the result of <xref ref="ch1-misc-20" text="custom">Ex. 20</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-23">
+            <p>
+                If <m>\sqrt[3]{A} + \sqrt[3]{B} + \sqrt[3]{C} = 0</m>, then either one of <m>A</m>, <m>B</m>, <m>C</m> is zero, and the other two equal and opposite, or <m>\sqrt[3]{A}</m>, <m>\sqrt[3]{B}</m>, <m>\sqrt[3]{C}</m> are rational multiples of the same surd <m>\sqrt[3]{X}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-24">
+            <p>
+                <!-- alpha: read as Greek, beside beta; see the notes. -->
+                Find rational numbers <m>\alpha</m>, <m>\beta</m> such that
+                <md>
+                    {}^3\!\surd(7 + 5\sqrt{2}) = \alpha + \beta\sqrt{2}.
+                </md>
+            </p>
+        </exercise>
+        <!-- page 23 (PDF 43) -->
+        <exercise xml:id="ch1-misc-25">
+            <p>
+                If
+                <md>
+                    <mrow>(a - b^3)b \gt 0,</mrow>
+                    <mrow>\sqrt[3]{a + \frac{9b^3 + a}{3b}\sqrt{\left(\frac{a - b^3}{3b}\right)}} + \sqrt[3]{a - \frac{9b^3 + a}{3b}\sqrt{\left(\frac{a - b^3}{3b}\right)}}</mrow>
+                </md>
+                is rational.
+            </p>
+            <p>
+                [Each of the quantities under a cube root can be expressed in the form
+                <!-- alpha: read as Greek, beside beta; see the notes. -->
+                <md>
+                    \left\{\alpha + \beta\sqrt{\left(\frac{a - b^3}{3b}\right)}\right\}^3,
+                </md>
+                where <m>\alpha</m> and <m>\beta</m> are rational.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-26">
+            <p>
+                <!-- alpha: read as Greek (the same bold round glyph as the alpha of Ex. 25's hint, unlike the page's italic a); see the notes. -->
+                If <m>\alpha = \sqrt[n]{A}</m>, any polynomial in <m>\alpha</m> is the root of an equation of degree <m>n</m>, with rational coefficients.
+            </p>
+            <p>
+                [We can express the polynomial (<m>x</m> say) in the form
+                <md>
+                    x = l_1 + m_1\alpha + \dots + r_1\alpha^{(n-1)/n},
+                </md>
+                where <m>l_1</m>, <m>m_1</m>, ... are rational.
+            </p>
+            <p>
+                Similarly
+                <!-- As printed: r_1, not r_2, in the line for x^2. -->
+                <md>
+                    <mrow>x^2 \amp = l_2 + m_2\alpha + \dots + r_1\alpha^{(n-1)/n},</mrow>
+                    <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                    <mrow>x^n \amp = l_n + m_n\alpha + \dots + r_n\alpha^{(n-1)/n}.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence
+                <md>
+                    L_1x + L_2x^2 + \dots + L_nx^n = \Delta,
+                </md>
+                where <m>\Delta</m> is the determinant
+                <md>
+                    \begin{vmatrix} l_1 \amp m_1 \amp \dots \amp r_1 \\ l_2 \amp m_2 \amp \dots \amp r_2 \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ l_n \amp m_n \amp \dots \amp r_n \end{vmatrix}
+                </md>
+                and <m>L_1</m>, <m>L_2</m>, ... the minors of <m>l_1</m>, <m>l_2</m> ....]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-27">
+            <p>
+                Apply this process to <m>x = p + \sqrt{q}</m>.
+                [The result is <m>x^2 - 2px + (p^2 - q) = 0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-28">
+            <p>
+                Deduce from the result of the last example that if <m>p + \sqrt{q} = r + \sqrt{s}</m>, either <m>p = r</m>, <m>q = s</m> or <m>q</m>, <m>s</m> are squares of rational quantities.
+            </p>
+            <p>
+                [It is easy to see that if <m>p + \sqrt{q}</m> is not rational we must have
+                <md>
+                    x^2 - 2px + (p^2 - q) \equiv x^2 - 2rx + (r^2 - s).]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-29">
+            <p>
+                Show that <m>y = a + bp^{1/3} + cp^{2/3}</m> satisfies the equation
+                <md>
+                    y^3 - 3ay^2 + 3y(a^2 - bcp) - a^3 - b^3p - c^3p^2 + 3abcp = 0.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-30">
+            <title>Algebraical numbers</title>
+            <p>
+                We have seen that some irrational numbers (such as <m>\sqrt{2}</m>) are roots of equations of the type
+                <md>
+                    a_0x^n + a_1x^{n-1} + \dots + a_n = 0,
+                </md>
+                where <m>a_0</m>, <m>a_1</m>, ..., <m>a_n</m> are integers.
+                Such irrational numbers are called <em>algebraical</em> numbers: all other irrational numbers, such as <m>\pi</m> (<xref ref="ch1-art-7" text="custom">§ 7</xref>), are called transcendental numbers.
+                Show that if <m>x</m> is an algebraical number so are <m>kx</m>, where <m>k</m> is any rational number, and <m>x^{m/n}</m>, where <m>m</m> and <m>n</m> are any integers.
+            </p>
+        </exercise>
+        <!-- page 24 (PDF 44) -->
+        <exercise xml:id="ch1-misc-31">
+            <p>
+                If <m>x</m> and <m>y</m> are algebraical numbers, so are <m>x + y</m>, <m>x - y</m>, <m>xy</m> and <m>x/y</m>.
+            </p>
+            <p>
+                [We have equations
+                <md>
+                    <mrow>a_0x^m + a_1x^{m-1} + \dots + a_m \amp = 0,</mrow>
+                    <mrow>b_0y^n + b_1y^{n-1} + \dots + b_n \amp = 0,</mrow>
+                </md>
+                where the <m>a</m>'s and <m>b</m>'s are integers.
+                Write <m>x + y = z</m>, <m>y = z - x</m> in the second, and eliminate <m>x</m>.
+                We thus get an equation of similar form
+                <md>
+                    c_0z^p + c_1z^{p-1} + \dots + c_p = 0,
+                </md>
+                satisfied by <m>z</m>.
+                Similarly for the other cases.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-32">
+            <p>
+                <!-- alpha_0, ..., alpha_n and alpha_r: read as Greek (bolder and rounder than the italic a of the coefficients a_{0,r}); see the notes. -->
+                If
+                <md>
+                    \alpha_0x^n + \alpha_1x^{n-1} + \dots + \alpha_n = 0
+                </md>
+                where <m>\alpha_0</m>, <m>\alpha_1</m>, ..., <m>\alpha_n</m> are any algebraical numbers, then <m>x</m> is an algebraical number.
+            </p>
+            <p>
+                [We have <m>n + 1</m> equations of the type
+                <md>
+                    a_{0,r}\,\alpha_r^{m_r} + a_{1,r}\,\alpha_r^{m_r - 1} + \dots + a_{m_r,r} = 0,
+                </md>
+                (<m>r = 0, 1, \dots, n</m>), in which the coefficients <m>a_{0,r}</m>, <m>a_{1,r}</m>, ... are integers.
+                Eliminate <m>\alpha_0</m>, <m>\alpha_1</m>, ..., <m>\alpha_n</m> between these and the original equation for <m>x</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-33">
+            <p>
+                Apply this process to the equation <m>x^2 - 2x\sqrt{2} + \sqrt{3} = 0</m>.
+            </p>
+            <p>
+                [The result is
+                <md>
+                    x^8 - 16x^6 + 58x^4 - 48x^2 + 9 = 0.]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-34">
+            <p>
+                Find equations, with rational coefficients, satisfied by
+                <md>
+                    <mrow>\sqrt{2} + \sqrt{3},\quad 1 + \sqrt{2} + \sqrt{3},\quad \frac{\sqrt{3} + \sqrt{2}}{\sqrt{3} - \sqrt{2}},\quad \surd(2 + \sqrt{2}) + \surd(2 - \sqrt{2}),</mrow>
+                    <mrow>\surd\{\sqrt{3} + \sqrt{2}\} + \surd\{\sqrt{3} - \sqrt{2}\},\quad \sqrt[3]{2} + \sqrt[3]{3},\quad 1 + \sqrt[3]{2} + \sqrt[3]{3},\quad \frac{\sqrt[3]{3} + \sqrt[3]{2}}{\sqrt[3]{3} - \sqrt[3]{2}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-35">
+            <p>
+                If <m>x^3 = x + 1</m>, then <m>x^{3n} = a_nx + b_n + c_n/x</m>, where
+                <md>
+                    a_{n+1} = a_n + b_n,\quad b_{n+1} = a_n + b_n + c_n,\quad c_{n+1} = a_n + c_n.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch1-misc-36">
+            <p>
+                If <m>x^6 + x^5 - 2x^4 - x^3 + x^2 + 1 = 0</m> and <m>y = x^4 - x^2 + x - 1</m>, then <m>y</m> satisfies a quadratic equation with rational coefficients. (<em>Math. Tripos</em>, 1903.)
+            </p>
+            <p>
+                [It will be found that <m>y^2 + y + 1 = 0</m>.]
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

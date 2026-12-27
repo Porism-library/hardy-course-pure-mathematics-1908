@@ -1,8 +1,3117 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Additional theorems in the differential and integral calculus -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 251 (PDF 271) -->
+    <!-- The heading prints "CHAPTER VII." and "ADDITIONAL THEOREMS IN THE DIFFERENTIAL AND INTEGRAL CALCULUS." in capitals. -->
     <title>Additional theorems in the differential and integral calculus</title>
-    <p>
-        Not yet transcribed (printed pages 251-295).
-    </p>
+
+    <!-- Original: § 129 (the contents call it "Taylor's theorem"; the heading in the text is kept) -->
+    <section xml:id="ch7-art-129">
+        <title>Higher Mean Value Theorems</title>
+
+        <p>
+            In the preceding chapter we proved (§ 106<!-- XREF: ch6, § 106 -->) that if <m>f(x)</m> has a derivative <m>f'(x)</m> throughout the interval <m>(a, b)</m>, then
+            <md>
+                f(b)-f(a)=(b-a)f'\{a+\theta(b-a)\}
+            </md>
+            where <m>\theta</m> lies between 0 and 1; or, if <m>b=a+h</m>,
+            <md>
+                <mrow xml:id="ch7-art-129-eq-1">f(a+h)-f(a)=hf'(a+\theta h). \tag{1}</mrow>
+            </md>
+            This we proved by considering the function
+            <md>
+                f(b)-f(x)-\frac{b-x}{b-a}\{f(b)-f(a)\}
+            </md>
+            which vanishes for <m>x=a</m> and <m>x=b</m>.
+        </p>
+
+        <p>
+            Let us now suppose that <m>f(x)</m> has also a second derivative <m>f''(x)</m> throughout <m>(a, b)</m> (an assumption which of course involves the continuity of the first derivative <m>f'(x)</m>), and consider the function
+            <md>
+                f(b)-f(x)-(b-x)f'(x)-\left(\frac{b-x}{b-a}\right)^2\{f(b)-f(a)-(b-a)f'(a)\}.
+            </md>
+        </p>
+
+        <p>
+            This function also vanishes for <m>x=a</m> and <m>x=b</m>; and its derivative is
+            <md>
+                \frac{2(b-x)}{(b-a)^2}\{f(b)-f(a)-(b-a)f'(a)-\tfrac{1}{2}(b-a)^2f''(x)\},
+            </md>
+            and this must vanish (§ 102<!-- XREF: ch6, § 102 -->) for some value of <m>x</m> between <m>a</m> and <m>b</m> (exclusive of <m>a</m> and <m>b</m>).
+            Hence there is a value <m>\xi</m> of <m>x</m>, between <m>a</m> and <m>b</m>, and therefore capable of representation in the form <m>a+\theta(b-a)</m>, where <m>0 \lt \theta \lt 1</m>, which is such that
+            <md>
+                f(b)=f(a)+(b-a)f'(a)+\tfrac{1}{2}(b-a)^2f''(\xi).
+            </md>
+        </p>
+
+        <p>
+            <!-- page 252 (PDF 272) -->
+            If we put <m>b=a+h</m> we obtain the equation
+            <md>
+                <mrow xml:id="ch7-art-129-eq-2">f(a+h)=f(a)+hf'(a)+\tfrac{1}{2}h^2f''(a+\theta h), \tag{2}</mrow>
+            </md>
+            which is the standard form of what may be called <term>the Mean Value Theorem of the second order</term>.
+        </p>
+
+        <p>
+            The analogy suggested by <xref ref="ch7-art-129-eq-1" text="custom">(1)</xref> and <xref ref="ch7-art-129-eq-2" text="custom">(2)</xref> at once leads us to formulate the following theorem:
+        </p>
+
+        <theorem xml:id="ch7-thm-taylor">
+            <title>Taylor's or the General Mean Value Theorem</title>
+            <statement>
+                <p>
+                    If <m>f(x)</m> is a function of <m>x</m> which has derivatives of the first <m>n</m> orders throughout the whole interval <m>(a, b)</m>, then
+                    <md>
+                        <mrow>f(b)=f(a)+(b-a)f'(a)+\frac{(b-a)^2}{2!}f''(a)+\dots</mrow>
+                        <mrow>\qquad+\frac{(b-a)^{n-1}}{(n-1)!}f^{(n-1)}(a)+\frac{(b-a)^n}{n!}f^{(n)}(\xi)</mrow>
+                    </md>
+                    where <m>a \lt \xi \lt b</m>: or, if <m>b=a+h</m>,
+                    <md>
+                        <mrow>f(a+h)=f(a)+hf'(a)+\tfrac{1}{2}h^2f''(a)+\dots</mrow>
+                        <mrow>\qquad+\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)+\frac{h^n}{n!}f^{(n)}(a+\theta h)</mrow>
+                    </md>
+                    where <m>0 \lt \theta \lt 1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proof proceeds on precisely the same lines as were adopted before in the special cases in which <m>n=1, 2</m>.
+            We consider the function
+            <md>
+                F_n(x)-\left(\frac{b-x}{b-a}\right)^n F_n(a)
+            </md>
+            where
+            <md>
+                <mrow>F_n(x)=f(b)-f(x)-(b-x)f'(x)-\frac{1}{2!}(b-x)^2f''(x)-\dots</mrow>
+                <mrow>\qquad-\frac{1}{(n-1)!}(b-x)^{n-1}f^{(n-1)}(x).</mrow>
+            </md>
+            This function vanishes for <m>x=a</m> and <m>x=b</m>; its derivative is
+            <md>
+                \frac{n(b-x)^{n-1}}{(b-a)^n}\left\{F_n(a)-\frac{1}{n!}(b-a)^nf^{(n)}(x)\right\},
+            </md>
+            and there must be some value of <m>x</m> between <m>a</m> and <m>b</m> for which the derivative vanishes.
+            This leads at once to the desired result.
+        </p>
+
+        <p>
+            In view of the great importance of this theorem we shall give at the end of this chapter another proof, not essentially distinct from that given above, but different in form and depending on the method of integration by parts.
+        </p>
+
+        <!-- page 253 (PDF 273) -->
+        <!-- Original: Examples LVII. (the examples are in small type, as everywhere in the book) -->
+        <exercises xml:id="ch7-examples-LVII">
+            <title>Examples LVII</title>
+            <exercise xml:id="ch7-ex-LVII-1">
+                <p>
+                    Suppose that <m>f(x)</m> is a polynomial of degree <m>r</m>.
+                    Then <m>f^{(n)}(x)</m> is identically zero for <m>n \gt r</m>, and the theorem leads to the algebraical identity
+                    <md>
+                        f(a+h)=f(a)+hf'(a)+\frac{1}{2!}h^2f''(a)+\dots+\frac{1}{r!}h^rf^{(r)}(a).
+                    </md>
+                </p>
+                <p>
+                    Verify this when <m>f(x)=x</m>, <m>x^2</m>, <m>x^m</m>, <m>x^m+px^2+qx+r</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-2">
+                <p>
+                    By applying the theorem to <m>f(x)=1/x</m>, supposing <m>x</m> and <m>x+h</m> positive, obtain the result
+                    <md>
+                        \frac{1}{x+h}=\frac{1}{x}-\frac{h}{x^2}+\frac{h^2}{x^3}\dots+\frac{(-1)^{n-1}h^{n-1}}{x^n}+\frac{(-1)^nh^n}{(x+\theta h)^{n+1}}.
+                    </md>
+                    [Since
+                    <md>
+                        \frac{1}{x+h}\equiv\frac{1}{x}-\frac{h}{x^2}+\frac{h^2}{x^3}\dots+\frac{(-1)^{n-1}h^{n-1}}{x^n}+\frac{(-1)^nh^n}{x^n(x+h)},
+                    </md>
+                    we can verify the result by showing that <m>x^n(x+h)</m> can be put in the form <m>(x+\theta h)^{n+1}</m>, or that <m>x^{n+1} \lt x^n(x+h) \lt (x+h)^{n+1}</m>, as is evidently the case.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-3">
+                <p>
+                    Obtain the formula
+                    <md>
+                        <mrow>\sin(x+h)=\sin x+h\cos x-\frac{h^2}{2!}\sin x-\frac{h^3}{3!}\sin x+\dots</mrow>
+                        <mrow>\qquad+(-1)^{n-1}\frac{h^{2n-1}}{(2n-1)!}\cos x+(-1)^n\frac{h^{2n}}{2n!}\sin(x+\theta h),</mrow>
+                    </md>
+                    the corresponding formula for <m>\cos(x+h)</m>, and similar formulae involving powers of <m>h</m> extending up to <m>h^{2n+1}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-4">
+                <p>
+                    Show that if <m>m</m> is a positive integer, and <m>n</m> a positive integer not greater than <m>m</m>,
+                    <md>
+                        (x+h)^m=x^m+\binom{m}{1}x^{m-1}h+\dots+\binom{m}{n-1}x^{m-n+1}h^{n-1}+\binom{m}{n}(x+\theta h)^{m-n}h^n.
+                    </md>
+                </p>
+                <p>
+                    Show also that if the interval <m>(x, x+h)</m> does not include <m>x=0</m>, the formula holds for all real values of <m>m</m> and all positive integral values of <m>n</m>; and that, even if <m>x \lt 0 \lt x+h</m> or <m>x+h \lt 0 \lt x</m>, the formula still holds if <m>m-n</m> is positive.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-5">
+                <p>
+                    The formula <m>f(x+h)=f(x)+hf'(x+\theta h)</m> is not true if <m>f(x)=1/x</m> and <m>x \lt 0 \lt x+h</m>.
+                    [For <m>f(x+h)-f(x) \gt 0</m> and <m>hf'(x+\theta h)=-h/(x+\theta h)^2 \lt 0</m>: it is evident that the conditions for the truth of the Mean Value Theorem are not satisfied.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-6">
+                <p>
+                    If <m>x=-a</m>, <m>h=2a</m>, <m>f(x)=x^{1/3}</m> the equation <m>f(x+h)=f(x)+hf'(x+\theta h)</m> is satisfied by <m>\theta=\frac{1}{2}\pm\frac{1}{18}\sqrt{3}</m>.
+                    [This example shows that the result of the theorem may hold even if the conditions under which it was proved are not satisfied.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-7">
+                <title>Approximation to the roots of equations</title>
+                <p>
+                    Let <m>\xi</m> be an approximation to a root of an algebraical equation <m>f(x)=0</m>, the actual root being <m>\xi+h</m>.
+                    Then
+                    <md>
+                        0=f(\xi+h)=f(\xi)+hf'(\xi)+\tfrac{1}{2}h^2f''(\xi+\theta h),
+                    </md>
+                    so that
+                    <md>
+                        h=-\frac{f(\xi)}{f'(\xi)}-\tfrac{1}{2}h^2\frac{f''(\xi+\theta h)}{f'(\xi)}.
+                    </md>
+                </p>
+                <p>
+                    It follows that in general a better approximation than <m>x=\xi</m> is
+                    <md>
+                        x=\xi-\{f(\xi)/f'(\xi)\}.
+                    </md>
+                    If the root is a simple root, so that <m>f'(\xi+h) \neq 0</m>, we can, when <m>h</m> is small
+                    <!-- page 254 (PDF 274) -->
+                    enough, find a positive constant <m>K</m> such that <m>|f'(x)| \gt K</m> for all the values of <m>x</m> which we are considering, and then, if <m>h</m> is regarded as of the first order of smallness, <m>f(\xi)</m> is of the first order of smallness, and the error in taking <m>\xi-\{f(\xi)/f'(\xi)\}</m> as the root is of the second order<!-- Original: footnote * on page 254 --><fn xml:id="ch7-fn-1">This method of approximation is due to Newton. For further details see Gibson's <pubtitle>Calculus</pubtitle>, pp. 244 <em>et seq.</em>, and Tannery's <pubtitle>Leçons d'Algèbre et d'Analyse</pubtitle>, pp. 302 <em>et seq.</em></fn>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-8">
+                <p>
+                    Apply this process to the equation <m>x^2=2</m>, taking <m>\xi=3/2</m> as the first approximation.
+                    [We find <m>h=-1/12</m>, <m>\xi+h=17/12=1\cdot 417\dots</m>, which is quite a good approximation, in spite of the roughness of the first.
+                    If now we repeat the process, taking <m>\xi=17/12</m>, we obtain <m>\xi+h=577/408=1\cdot 414215\dots</m>, which is correct to 5 places of decimals.
+                    The reader should also test the result of taking <m>\xi=7/5</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-9">
+                <p>
+                    By considering in this way the equation <m>x^2-1-y=0</m>, where <m>y</m> is small, show that <m>\surd(1+y)=1+\frac{1}{2}y-\{\frac{1}{4}y^2/(2+y)\}</m> approximately, the error being of the fourth order.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-10">
+                <p>
+                    Show that the error in taking the root to be <m>\xi-(f/f')-\frac{1}{2}(f^2f''/f'^3)</m>, where <m>\xi</m> is the argument of every function, is in general of the fourth order.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-11">
+                <p>
+                    The equation <m>\sin x=ax</m>, where <m>a</m> is small, has a root nearly equal to <m>\pi</m>.
+                    Show that <m>(1-a)\pi</m> is a better approximation, and <m>(1-a+a^2)\pi</m> a better still.
+                    [The method of Exs. <xref ref="ch7-ex-LVII-7" text="custom">7</xref><mdash/><xref ref="ch7-ex-LVII-10" text="custom">10</xref> does not depend on <m>f(x)=0</m> being an algebraical equation, so long as <m>f'</m> and <m>f''</m> are continuous.]
+                    <!-- The last letter of "are" is damaged in the print. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-12">
+                <p>
+                    Show that as <m>h\to 0</m> the limit of the <m>\theta</m> which occurs in the general Mean Value Theorem is <m>1/(n+1)</m>, provided <m>f^{(n+1)}(x)</m> is continuous.
+                </p>
+                <p>
+                    [For <m>f(x+h)</m> is equal to each of
+                    <md>
+                        f(x)+\dots+\frac{h^n}{n!}f^{(n)}(x+\theta h),\quad f(x)+\dots+\frac{h^n}{n!}f^{(n)}(x)+\frac{h^{n+1}}{(n+1)!}f^{(n+1)}(x+\theta_1h),
+                    </md>
+                    where <m>\theta_1</m> as well as <m>\theta</m> lies between 0 and 1.
+                    Hence
+                    <md>
+                        f^{(n)}(x+\theta h)=f^{(n)}(x)+\{hf^{(n+1)}(x+\theta_1h)\}/(n+1).
+                    </md>
+                    But if we apply the original Mean Value Theorem to the function <m>f^{(n)}(x)</m>, taking <m>\theta h</m> in place of <m>h</m>, we find
+                    <md>
+                        f^{(n)}(x+\theta h)=f^{(n)}(x)+\theta hf^{(n+1)}(x+\theta\theta_2h)
+                    </md>
+                    where <m>\theta_2</m> also lies between 0 and 1.
+                    Hence
+                    <md>
+                        \theta f^{(n+1)}(x+\theta\theta_2h)=\{f^{(n+1)}(x+\theta_1h)\}/(n+1),
+                    </md>
+                    from which the result follows, since <m>f^{(n+1)}(x+\theta\theta_2h)</m> and <m>f^{(n+1)}(x+\theta_1h)</m> tend to the same limit <m>f^{(n+1)}(x)</m> as <m>h\to 0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-13">
+                <p>
+                    Prove that <m>\{f(x+2h)-2f(x+h)+f(x)\}/h^2\to f''(x)</m> as <m>h\to 0</m>, provided <m>f''(x)</m> is continuous.
+                    [Use <xref ref="ch7-art-129-eq-2" text="custom">equation (2), p. 252</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LVII-14">
+                <p>
+                    Show that, if the first <m>n</m> derivatives of <m>f(x)</m> are continuous for <m>x=0</m>, and <m>f^{(n)}(0) \neq 0</m>, then
+                    <md>
+                        f(x)=a_0+a_1x+a_2x^2+\dots+a_nx^n(1+\epsilon_x),
+                    </md>
+                    where <m>a_r=f^{(r)}(0)/r!</m> and <m>\epsilon_x\to 0</m> with <m>x</m>.
+                </p>
+            </exercise>
+            <!-- page 255 (PDF 275) -->
+            <exercise xml:id="ch7-ex-LVII-15">
+                <p>
+                    Show that if
+                    <md>
+                        a_0+a_1x+a_2x^2+\dots+a_nx^n(1+\epsilon_x)=b_0+b_1x+b_2x^2+\dots+b_nx^n(1+\eta_x),
+                    </md>
+                    where <m>\epsilon_x</m> and <m>\eta_x</m> tend to zero with <m>x</m>, then <m>a_0=b_0</m>, <m>a_1=b_1</m>, <m>\dots</m>, <m>a_n=b_n</m>.
+                    [Making <m>x\to 0</m> we see that <m>a_0=b_0</m>.
+                    Now divide by <m>x</m> and afterwards make <m>x\to 0</m>.
+                    We thus obtain <m>a_1=b_1</m>; and this process may be repeated as often as is necessary.
+                    It follows that if <m>f(x)=a_0+a_1x+a_2x^2+\dots+a_nx^n(1+\epsilon_x)</m> then <m>a_r=f^{(r)}(0)/r!</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 130 -->
+    <section xml:id="ch7-art-130">
+        <title>Taylor's Series</title>
+
+        <p>
+            Suppose that <m>f(x)</m> is a function all of whose differential coefficients are continuous in an interval <m>(a-\alpha, a+\alpha)</m> surrounding the point <m>x=a</m>.
+            Then, if <m>h</m> is numerically less than <m>\alpha</m>,
+            <md>
+                f(a+h)=f(a)+hf'(a)+\dots+\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)+\frac{h^n}{n!}f^{(n)}(a+\theta_nh),
+            </md>
+            where <m>0 \lt \theta_n \lt 1</m>, for all values of <m>n</m>.
+            Or, if
+            <md>
+                S_n=\sum_0^{n-1}\frac{h^\nu}{\nu!}f^{(\nu)}(a),\quad R_n=\frac{h^n}{n!}f^{(n)}(a+\theta_nh),
+            </md>
+            we have
+            <md>
+                f(a+h)-R_n=S_n.
+            </md>
+        </p>
+
+        <p>
+            Now let us suppose, in addition, that we can prove that <m>R_n\to 0</m> as <m>n\to\infty</m>.
+            Then evidently
+            <md>
+                f(a+h)=\lim_{n\to\infty}S_n=f(a)+hf'(a)+\frac{h^2}{2!}f''(a)+\dots.
+            </md>
+        </p>
+
+        <p>
+            This expansion of <m>f(a+h)</m> is known as <term>Taylor's Series</term>.
+            The particular case in which <m>a=0</m>, when the formula reduces to
+            <md>
+                f(h)=f(0)+hf'(0)+\frac{h^2}{2!}f''(0)+\dots,
+            </md>
+            is known as <term>Maclaurin's Series</term>.
+            The function <m>R_n</m> is known as <term>Lagrange's form of the remainder</term>.
+        </p>
+
+        <!-- Original: Examples LVIII. -->
+        <exercises xml:id="ch7-examples-LVIII">
+            <title>Examples LVIII</title>
+            <exercise xml:id="ch7-ex-LVIII-1">
+                <p>
+                    Let <m>f(x)=\sin x</m>.
+                    Then all the derivatives of <m>f(x)</m> are continuous for all values of <m>x</m>.
+                    <!-- The page prints f^n(x), without brackets round the index. -->
+                    Also <m>|f^n(x)| \leqq 1</m> for all values of <m>x</m> and <m>n</m>.
+                    Hence in this case <m>|R_n| \leqq h^n/n!</m>, which tends to zero as <m>n\to\infty</m> (<xref ref="ch4-ex-XXX-12" text="custom">Ex. xxx. 12</xref>) whatever value <m>h</m> may have.
+                </p>
+                <p>
+                    It follows that
+                    <md>
+                        \sin(x+h)=\sin x+h\cos x-\frac{h^2}{2!}\sin x-\frac{h^3}{3!}\cos x+\frac{h^4}{4!}\sin x+\dots,
+                    </md>
+                    for all values of <m>x</m> and <m>h</m>.
+                    In particular
+                    <md>
+                        \sin h=h-\frac{h^3}{3!}+\frac{h^5}{5!}-\dots,
+                    </md>
+                    for all values of <m>h</m>.
+                    Similarly we can prove that
+                    <md>
+                        \cos(x+h)=\cos x-h\sin x-\frac{h^2}{2!}\cos x+\frac{h^3}{3!}\sin x+\dots,\quad \cos h=1-\frac{h^2}{2!}+\frac{h^4}{4!}-\dots.
+                    </md>
+                </p>
+            </exercise>
+            <!-- page 256 (PDF 276) -->
+            <exercise xml:id="ch7-ex-LVIII-2">
+                <title>The Binomial Series</title>
+                <p>
+                    Let <m>f(x)=(1+x)^m</m> where <m>m</m> is any rational number, positive or negative.
+                    Then <m>f^{(n)}(x)=m(m-1)\dots(m-n+1)(1+x)^{m-n}</m>, and Maclaurin's Series takes the form
+                    <md>
+                        (1+x)^m=1+\binom{m}{1}x+\binom{m}{2}x^2+\dots.
+                    </md>
+                </p>
+                <p>
+                    When <m>m</m> is a positive integer the series terminates, and we obtain the ordinary formula for the Binomial Theorem with a positive integral exponent.
+                    In the general case
+                    <md>
+                        R_n=\frac{x^n}{n!}f^{(n)}(\theta x)=\binom{m}{n}x^n(1+\theta x)^{m-n},
+                    </md>
+                    and in order to show that Maclaurin's Series really represents <m>(1+x)^m</m>, where <m>m</m> is not a positive integer, for any range of values of <m>x</m>, we must show that <m>R_n\to 0</m> for every value of <m>x</m> in that range.
+                    This is so in fact if <m>-1 \lt x \lt 1</m>.
+                    When <m>0 \leqq x \lt 1</m> this may be proved by means of the expression given above for <m>R_n</m>, since <m>(1+\theta x)^{m-n} \lt 1</m> if <m>n \gt m</m>, and <m>\binom{m}{n}x^n\to 0</m> as <m>n\to\infty</m> (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-5" text="custom">Misc. Ex. 5</xref>).
+                    But if <m>-1 \lt x \lt 0</m> a difficulty arises because <m>1+\theta x \lt 1</m>, and <m>(1+\theta x)^{m-n} \gt 1</m> if <m>n \gt m</m>; knowing only that <m>0 \lt \theta \lt 1</m> we cannot be assured that <m>1+\theta x</m> is not quite small and <m>(1+\theta x)^{m-n}</m> quite large.
+                </p>
+                <p>
+                    In fact, in order to establish the Binomial Theorem properly by means of Taylor's Theorem, we need some different form for <m>R_n</m>, such as will be given later (<xref ref="ch7-art-146" text="custom">§ 146</xref>).
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 131 -->
+    <section xml:id="ch7-art-131">
+        <title>Applications of Taylor's Theorem. A. Maxima and minima</title>
+
+        <p>
+            Taylor's Theorem may be applied to give greater theoretical completeness to the tests of <xref ref="ch6" text="custom">Ch. VI</xref>, §§ 103<ndash/>4<!-- XREF: ch6, §§ 103-104 -->, though the results are not of much practical importance.
+            It will be remembered that, on the assumption that <m>\phi(x)</m> and its first two differential coefficients are continuous for <m>x=\xi</m>, we stated the following as being sufficient conditions for a maximum or minimum of <m>\phi(x)</m> at <m>x=\xi</m>: <em>for a Maximum</em>, <m>\phi'(\xi)=0</m>, <m>\phi''(\xi) \lt 0</m>; <em>for a Minimum</em>, <m>\phi'(\xi)=0</m>, <m>\phi''(\xi) \gt 0</m>.
+            It is evident that these tests fail if <m>\phi''(\xi)</m> as well as <m>\phi'(\xi)</m> is zero.
+        </p>
+
+        <p>
+            Let us suppose that the first <m>n</m> derivatives
+            <md>
+                \phi'(x),\quad \phi''(x),\quad \dots,\quad \phi^{(n)}(x)
+            </md>
+            are all continuous at <m>x=\xi</m>, and that all save the last vanish there.
+            Then for sufficiently small values of <m>h</m>,
+            <md>
+                \phi(\xi+h)-\phi(\xi)=\frac{h^n}{n!}\phi^{(n)}(\xi+\theta h).
+            </md>
+        </p>
+
+        <p>
+            In order that there should be a maximum or a minimum, this expression must be of constant sign for all sufficiently small
+            <!-- page 257 (PDF 277) -->
+            values of <m>h</m>, positive or negative.
+            This evidently requires that <m>n</m> should be even.
+            And if <m>n</m> is even there will be a maximum or a minimum according as <m>\phi^{(n)}(\xi)</m> is negative or positive.
+        </p>
+
+        <p>
+            Thus we obtain the test:
+        </p>
+
+        <!-- The test is printed in italics, run on after "Thus we obtain the test:", with no heading. -->
+        <proposition xml:id="ch7-art-131-test">
+            <statement>
+                <p>
+                    If there is to be a maximum or minimum the first derivative which does not vanish must be an even derivative, and there will be a maximum if it is negative, a minimum if it is positive.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: Examples LIX. -->
+        <exercises xml:id="ch7-examples-LIX">
+            <title>Examples LIX</title>
+            <exercise xml:id="ch7-ex-LIX-1">
+                <p>
+                    Verify the result when <m>\phi(x)=(x-a)^m</m> and <m>\xi=a</m>, <m>m</m> being a positive integer.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LIX-2">
+                <p>
+                    Test the function <m>(x-a)^m(x-b)^n</m>, where <m>m</m> and <m>n</m> are positive integers, for maxima and minima at the points <m>x=a</m>, <m>x=b</m>.
+                    Draw graphs of the different possible forms of the curve <m>y=(x-a)^m(x-b)^n</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LIX-3">
+                <p>
+                    Test the functions <m>\sin x-x</m>, <m>\sin x-x+\dfrac{x^3}{6}</m>, <m>\sin x-x+\dfrac{x^3}{6}-\dfrac{x^5}{120}</m>, <m>\dots</m> <m>\cos x-1</m>, <m>\cos x-1+\dfrac{x^2}{2}</m>, <m>\cos x-1+\dfrac{x^2}{2}-\dfrac{x^4}{24}</m>, <m>\dots</m> for maxima or minima at <m>x=0</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 132 -->
+    <section xml:id="ch7-art-132">
+        <title>B. The calculation of certain limits</title>
+
+        <p>
+            Suppose that <m>f(x)</m> and <m>\phi(x)</m> are two functions of <m>x</m> whose derivatives <m>f'(x)</m> and <m>\phi'(x)</m> are continuous for <m>x=\xi</m>: and that <m>f(\xi)</m> and <m>\phi(\xi)</m> are both equal to zero.
+        </p>
+
+        <p>
+            Then the function
+            <md>
+                \psi(x)=f(x)/\phi(x)
+            </md>
+            has no value for <m>x=\xi</m>.
+            But of course it may well tend to a limit as <m>x\to\xi</m>.
+        </p>
+
+        <p>
+            Now
+            <md>
+                f(x)=f(x)-f(\xi)=(x-\xi)f'(x_1),
+            </md>
+            where <m>x_1</m> lies between <m>\xi</m> and <m>x</m>; and similarly <m>\phi(x)=(x-\xi)\phi'(x_2)</m>, where <m>x_2</m> also lies between <m>x</m> and <m>\xi</m>.
+            Thus <m>\psi(x)=f'(x_1)/\phi'(x_2)</m>.
+            Then we must distinguish four cases:
+        </p>
+
+        <p>
+            (1) if neither <m>f'(\xi)</m> nor <m>\phi'(\xi)</m> is zero it is clear that
+            <md>
+                \{f(x)/\phi(x)\}\to f'(\xi)/\phi'(\xi);
+            </md>
+        </p>
+
+        <p>
+            (2) if <m>f'(\xi)=0</m>, <m>\phi'(\xi) \neq 0</m>, it is clear that <m>f(x)/\phi(x)\to 0</m>;
+        </p>
+
+        <p>
+            (3) if <m>f'(\xi) \neq 0</m>, <m>\phi'(\xi)=0</m>, it is clear that <m>f(x)/\phi(x)</m> becomes numerically very large as <m>x\to\xi</m>; but whether <m>f(x)/\phi(x)\to\infty</m> or <m>-\infty</m> or is sometimes large and positive and sometimes large and negative we cannot say, without further information as to the way in which <m>\phi'(x)\to 0</m> as <m>x\to\xi</m> (if e.g. <m>f'(\xi) \gt 0</m>, and <m>\phi'(x) \gt 0</m> when <m>x \gt \xi</m>, it is clear that <m>f(x)/\phi(x)\to+\infty</m>);
+        </p>
+
+        <p>
+            <!-- page 258 (PDF 278) -->
+            <!-- The page prints "as x → 0" here, where x → ξ is meant (checked at 300 dpi). -->
+            (4) if <m>f'(\xi)=0</m>, <m>\phi'(\xi)=0</m>, we can as yet say nothing about the behaviour of <m>f(x)/\phi(x)</m> as <m>x\to 0</m>.
+        </p>
+
+        <p>
+            But in this case it may happen that <m>f(x)</m> and <m>\phi(x)</m> have continuous second derivatives.
+            And then
+            <md>
+                <mrow>f(x)=f(x)-f(\xi)-(x-\xi)f'(\xi)=\tfrac{1}{2}(x-\xi)^2f''(x_1),</mrow>
+                <mrow>\phi(x)=\phi(x)-\phi(\xi)-(x-\xi)\phi'(\xi)=\tfrac{1}{2}(x-\xi)^2\phi''(x_2),</mrow>
+            </md>
+            where again <m>x_1</m> and <m>x_2</m> lie between <m>\xi</m> and <m>x</m>; so that
+            <md>
+                \psi(x)=f''(x_1)/\phi''(x_2).
+            </md>
+            We can now distinguish a variety of cases similar to those considered above.
+            In particular, if neither second derivative vanishes for <m>x=\xi</m>, we have
+            <md>
+                f(x)/\phi(x)\to f''(\xi)/\phi''(\xi).
+            </md>
+        </p>
+
+        <p>
+            It is obvious that this argument can be repeated indefinitely, and we obtain the following theorem:
+        </p>
+
+        <!-- The theorem is printed in italics, run on after "the following theorem:", with no heading. -->
+        <theorem xml:id="ch7-art-132-theorem">
+            <statement>
+                <p>
+                    Suppose that <m>f(x)</m> and <m>\phi(x)</m> and their derivatives, so far as may be wanted, are continuous for <m>x=\xi</m>.
+                    Suppose further that <m>f^{(p)}(x)</m> and <m>\phi^{(q)}(x)</m> are the first derivatives of <m>f(x)</m> and <m>\phi(x)</m> respectively which do not vanish for <m>x=\xi</m>.
+                    Then
+                </p>
+                <p>
+                    (1) if <m>p=q</m>, <m>f(x)/\phi(x)\to f^{(p)}(\xi)/\phi^{(p)}(\xi)</m>;
+                </p>
+                <p>
+                    (2) if <m>p \gt q</m>, <m>f(x)/\phi(x)\to 0</m>;
+                </p>
+                <p>
+                    (3) if <m>p \lt q</m>, and <m>q-p</m> is even, <m>f(x)/\phi(x)\to\pm\infty</m>, the sign being the same as that of <m>f^{(p)}(\xi)/\phi^{(q)}(\xi)</m>;
+                </p>
+                <p>
+                    (4) if <m>p \lt q</m> and <m>q-p</m> is odd, <m>f(x)/\phi(x)\to\pm\infty</m> as <m>x\to\xi+0</m>, the sign being the same as that of <m>f^{(p)}(\xi)/\phi^{(q)}(\xi)</m>, while if <m>x\to\xi-0</m> the ambiguous sign must be reversed.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem is in fact an immediate corollary from the equations
+            <md>
+                f(x)=\frac{(x-\xi)^p}{p!}f^{(p)}(x_1),\qquad \phi(x)=\frac{(x-\xi)^q}{q!}\phi^{(q)}(x_2).
+            </md>
+        </p>
+
+        <!-- Original: Examples LX. -->
+        <exercises xml:id="ch7-examples-LX">
+            <title>Examples LX</title>
+            <exercise xml:id="ch7-ex-LX-1">
+                <p>
+                    Find the limit of
+                    <md>
+                        \{x-(n+1)x^{n+1}+nx^{n+2}\}/(1-x)^2,
+                    </md>
+                    as <m>x\to 1</m>.
+                    [Here the functions and their first derivatives vanish for <m>x=1</m>, and <m>f''(1)=n(n+1)</m>, <m>\phi''(1)=2</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LX-2">
+                <p>
+                    Find the limits as <m>x\to 0</m> of
+                    <md>
+                        (\tan x-x)/(x-\sin x),\qquad (\tan nx-n\tan x)/(n\sin x-\sin nx).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LX-3">
+                <p>
+                    Find the limit of <m>x\{\surd(x^2+a^2)-x\}</m> as <m>x\to\infty</m>.
+                    [Put <m>x=1/y</m>.]
+                </p>
+            </exercise>
+            <!-- page 259 (PDF 279) -->
+            <exercise xml:id="ch7-ex-LX-4">
+                <p>
+                    Prove that
+                    <md>
+                        \lim_{x\to n}(x-n)\operatorname{cosec}x\pi=\frac{(-1)^n}{\pi},\quad \lim_{x\to n}\frac{1}{x-n}\left\{\operatorname{cosec}x\pi-\frac{(-1)^n}{(x-n)\pi}\right\}=\frac{(-1)^n\pi}{6},
+                    </md>
+                    <m>n</m> being any integer, and evaluate the corresponding limits involving <m>\cot x\pi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LX-5">
+                <p>
+                    Find the limits as <m>x\to 0</m> of
+                    <md>
+                        \{\operatorname{cosec}x-(1/x)-(x/6)\}/x^3,\quad \{\cot x-(1/x)+(x/3)\}/x^3.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LX-6">
+                <p>
+                    <m>(\sin x\arc\sin x-x^2)/x^6\to\frac{1}{18}</m>, <m>(\tan x\arc\tan x-x^2)/x^6\to\frac{2}{9}</m>, as <m>x\to 0</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 133 -->
+    <section xml:id="ch7-art-133">
+        <title>C. The contact of plane curves</title>
+
+        <p>
+            Let us suppose that <m>f(x)</m>, <m>\phi(x)</m> are two functions which possess derivatives of all orders continuous for <m>x=\xi</m>, and consider the curves <m>y=f(x)</m>, <m>y=\phi(x)</m>.
+            In general <m>f(\xi)</m> and <m>\phi(\xi)</m> will not be equal.
+            In this case the abscissa <m>x=\xi</m> does not correspond to a point of intersection of the curves.
+            If however <m>f(\xi)=\phi(\xi)</m>, the curves intersect in the point <m>x=\xi</m>, <m>y=f(\xi)=\phi(\xi)</m>.
+            Let us suppose this to be the case.
+            Then in order that the curves should not only cut but <em>touch</em> at this point it is obviously necessary and sufficient that the first derivatives <m>f'(x)</m>, <m>\phi'(x)</m> should also have the same value for <m>x=\xi</m>.
+        </p>
+
+        <!-- Original: Fig. 55 (no caption printed), page 259, set beside the text at the right -->
+        <figure xml:id="ch7-figure-55">
+            <caption/>
+            <image source="ch7-figure-1" width="35%">
+                <description><p>Axes OX and OY. Two curves, labelled y = φ(x) and y = f(x), rise from left to right and touch at a point P. Ordinates are drawn at the abscissae ξ, through P, and ξ + h; the second meets the curve y = φ(x) at Q and the curve y = f(x) at R, below Q.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            The contact of the curves in this case may be regarded from a different point of view.
+            In the figure the two curves are drawn touching at <m>P</m>, and <m>QR</m> is equal to <m>\phi(\xi+h)-f(\xi+h)</m>, or, since <m>\phi(\xi)=f(\xi)</m>, <m>\phi'(\xi)=f'(\xi)</m>, to
+            <md>
+                \tfrac{1}{2}h^2[\phi''(\xi+\theta h)-f''(\xi+\theta_1h)]
+            </md>
+            (where <m>\theta</m> and <m>\theta_1</m> lie between 0 and 1).
+            Hence
+            <md>
+                \lim_{h\to 0}\frac{QR}{h^2}=\tfrac{1}{2}\{\phi''(\xi)-f''(\xi)\}.
+            </md>
+        </p>
+
+        <p>
+            In other words, when the curves touch at the point for which <m>x=\xi</m>, <em>the difference of their ordinates for <m>x=\xi+h</m>, when <m>h</m> is small, is at least of the second order of smallness compared with <m>h</m>.</em>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The reader will easily verify that when the curves cut and do not touch <m>\lim(QR/h)=\phi'(\xi)-f'(\xi)</m>, so that <m>QR</m> is of the first order of smallness only.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            It is evident that the degree of smallness of <m>QR</m>, as compared with <m>h</m>, may be taken as a kind of measure of the <em>closeness of the contact</em> of the curves.
+            It is at once suggested that if the first
+            <!-- page 260 (PDF 280) -->
+            <m>n-1</m> derivatives of <m>f</m> and <m>\phi</m> all have equal values for <m>x=\xi</m>, then <m>QR</m> will be of the <m>n</m>th order of smallness: and the reader will have no difficulty in proving that this is so and that
+            <md>
+                \lim\frac{QR}{h^n}=\frac{1}{n!}\{\phi^{(n)}(\xi)-f^{(n)}(\xi)\}.
+            </md>
+            We are therefore led to frame the following definition:
+        </p>
+
+        <definition xml:id="ch7-def-contact">
+            <title>Contact of the <m>n</m>th order</title>
+            <statement>
+                <p>
+                    If <m>f(\xi)=\phi(\xi)</m>, <m>f'(\xi)=\phi'(\xi)</m>, <m>\dots</m> <m>f^{(n-1)}(\xi)=\phi^{(n-1)}(\xi)</m>, but <m>f^{(n)}(\xi) \neq \phi^{(n)}(\xi)</m>, the curves <m>y=f(x)</m>, <m>y=\phi(x)</m> will be said to have contact of the <m>n</m>th order for <m>x=\xi</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Let us consider some particular cases of this definition in greater detail.
+        </p>
+
+        <!-- Original: Examples LXI. -->
+        <exercises xml:id="ch7-examples-LXI">
+            <title>Examples LXI</title>
+            <exercise xml:id="ch7-ex-LXI-1">
+                <p>
+                    Let <m>\phi(x)=ax+b</m>, so that <m>y=\phi(x)</m> is a straight line.
+                    The conditions for contact at the point for which <m>x=\xi</m> are <m>f(\xi)=a\xi+b</m>, <m>f'(\xi)=a</m>.
+                    If we determine <m>a</m> and <m>b</m> to satisfy these equations we find <m>a=f'(\xi)</m>, <m>b=f(\xi)-\xi f'(\xi)</m>, and the equation of the tangent to <m>y=f(x)</m> at the point <m>x=\xi</m> is
+                    <md>
+                        y=xf'(\xi)+\{f(\xi)-\xi f'(\xi)\},
+                    </md>
+                    or <m>y-f(\xi)=(x-\xi)f'(\xi)</m> (cf. Ex. xli. 6<!-- XREF: probably ch6, Ex. XLI. 6 -->).
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-2">
+                <p>
+                    The fact that the line is to have simple contact with the curve completely determines the line.
+                    In order that the tangent should have <em>contact of the second order</em> with the curve we must have <m>f''(\xi)=\phi''(\xi)</m>, i.e. <m>f''(\xi)=0</m>.
+                    A point at which the tangent to a curve has contact of the second order is called a <term>point of inflexion</term>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-3">
+                <p>
+                    Find the points of inflexion on the graphs of the functions <m>3x^4-6x^3+1</m>, <m>2x/(1+x^2)</m>, <m>a^2x/(x-a)^2</m>, <m>\sin x</m>, <m>\cos(x-a)</m>, <m>a\cos^2x+b\sin^2x</m>, <m>\tan x</m>, <m>\arc\tan x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-4">
+                <p>
+                    Show that the conic <m>ax^2+2hxy+by^2+2gx+2fy+c=0</m> cannot have a point of inflexion.
+                    [Here <m>ax+hy+g+(hx+by+f)y_1=0</m> and
+                    <md>
+                        a+2hy_1+by_1{}^2+(hx+by+f)y_2=0,
+                    </md>
+                    suffixes denoting differentiations.
+                    Thus at a point of inflexion
+                    <md>
+                        <mrow>a+2hy_1+by_1{}^2=0</mrow>
+                        <mrow>\text{or}\qquad a(hx+by+f)^2-2h(ax+hy+g)(hx+by+f)+b(ax+hy+g)^2=0,</mrow>
+                        <mrow>\text{or}\qquad (ab-h^2)\{ax^2+2hxy+by^2+2gx+2fy\}+af^2-2fgh+bg^2=0.</mrow>
+                    </md>
+                    But this is inconsistent with the equation of the conic unless
+                    <md>
+                        af^2-2fgh+bg^2=c(ab-h^2)
+                    </md>
+                    or <m>abc+2fgh-af^2-bg^2-ch^2=0</m>; and this is the condition that the conic should degenerate into two straight lines.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-5">
+                <p>
+                    <!-- The first letter of the denominator, and of the equation after "the roots of", is read as α: it is paired with β and γ, and its glyph is a little rounder than the a of the numerator. -->
+                    The curve <m>y=(ax^2+2bx+c)/(\alpha x^2+2\beta x+\gamma)</m> has one or three points of inflexion according as the roots of <m>\alpha x^2+2\beta x+\gamma=0</m> are real or complex.
+                    [The equation of the curve can, by a change of origin (cf. Ex. xlviii. 22<!-- XREF: probably ch6, Ex. XLVIII. 22 -->), be reduced to the form
+                    <md>
+                        \eta=\xi/(A\xi^2+2B\xi+C)=\xi/\{A(\xi-p)(\xi-q)\},
+                    </md>
+                    <!-- page 261 (PDF 281) -->
+                    where <m>p</m>, <m>q</m> are real or conjugate.
+                    The condition for a point of inflexion will be found to be <m>\xi^3-3pq\xi+pq(p+q)=0</m>, which has one or three real roots according as <m>\{pq(p-q)\}^2</m> is positive or negative; i.e. according as <m>p</m> and <m>q</m> are real or conjugate.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-6">
+                <p>
+                    Discuss in particular the curves <m>y=(1-x)/(1+x^2)</m>, <m>y=(1-x^2)/(1+x^2)</m>, <m>y=(1+x^2)/(1-x^2)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-7">
+                <p>
+                    Show that when the curve of <xref ref="ch7-ex-LXI-5" text="custom">Ex. 5</xref> has three points of inflexion, they lie on a straight line.
+                    [The equation <m>\xi^3-3pq\xi+pq(p+q)=0</m> can be put in the form <m>(\xi-p)(\xi-q)(\xi+p+q)+(p-q)^2\xi=0</m>, so that the points of inflexion lie on the line <m>\xi+A(p-q)^2\eta+p+q=0</m> or <m>A\xi-4(AC-B^2)\eta=2B</m><!-- Original: footnote * on page 261 --><fn xml:id="ch7-fn-2">For more general results of this kind see a paper by Mr Bromwich, <pubtitle>Messenger of Mathematics</pubtitle>, vol. xxxii, p. 113.</fn>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-8">
+                <p>
+                    Show that the curves <m>y=x\sin x</m>, <m>y=(\sin x)/x</m> have each infinitely many points of inflexion.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-9">
+                <title>Contact of a circle with a curve</title>
+                <p>
+                    The general equation of a circle, viz.
+                    <md>
+                        <mrow xml:id="ch7-ex-LXI-9-eq-1">(x-a)^2+(y-b)^2=r^2, \tag{1}</mrow>
+                    </md>
+                    contains three arbitrary constants.
+                    Let us attempt to determine them so that the circle has contact of as high an order as possible with the curve <m>y=f(x)</m> at the point <m>\xi</m>, <m>\eta=f(\xi)</m>.
+                    We write <m>\eta_1</m>, <m>\eta_2</m> for <m>f'(\xi)</m>, <m>f''(\xi)</m>.
+                    Differentiating the equation of the circle twice we obtain
+                    <md>
+                        <mrow xml:id="ch7-ex-LXI-9-eq-2">(x-a)+(y-b)y_1=0, \tag{2}</mrow>
+                        <mrow xml:id="ch7-ex-LXI-9-eq-3">1+y_1{}^2+(y-b)y_2=0. \tag{3}</mrow>
+                    </md>
+                </p>
+                <p>
+                    If the circle touches the curve the equations <xref ref="ch7-ex-LXI-9-eq-1" text="custom">(1)</xref>, <xref ref="ch7-ex-LXI-9-eq-2" text="custom">(2)</xref> are satisfied by <m>x=\xi</m>, <m>y=\eta</m>, <m>y_1=\eta_1</m>.
+                    This gives <m>(\xi-a)/\eta_1=-(\eta-b)=r/\surd(1+\eta_1{}^2)</m>.
+                </p>
+                <p>
+                    If the contact is of the second order the equation <xref ref="ch7-ex-LXI-9-eq-3" text="custom">(3)</xref> must also be satisfied by taking <m>y_2=\eta_2</m>.
+                    Then <m>b=\eta+\{(1+\eta_1{}^2)/\eta_2\}</m>; and hence we find
+                    <md>
+                        a=\xi-\{\eta_1(1+\eta_1{}^2)/\eta_2\},\quad b=\eta+\{(1+\eta_1{}^2)/\eta_2\},\quad r=(1+\eta_1{}^2)^{3/2}/\eta_2.
+                    </md>
+                </p>
+                <p>
+                    The circle which has contact of the second order with the curve at the point <m>(\xi, \eta)</m> is called the <term>circle of curvature</term>, and its radius the <term>radius of curvature</term>.
+                    The <term>measure of curvature</term> (or simply the <em>curvature</em>) is the reciprocal of the radius: thus the measure of curvature is <m>f''(\xi)/\{1+[f'(\xi)]^2\}^{3/2}</m>, or
+                    <md>
+                        \frac{d^2\eta}{d\xi^2}\bigg/\left\{1+\left(\frac{d\eta}{d\xi}\right)^2\right\}^{3/2}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-10">
+                <p>
+                    Verify that the curvature of a circle is constant and equal to the reciprocal of the radius; and show that the circle is the only curve whose curvature is constant.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-11">
+                <p>
+                    Find the centre and radius of curvature at any point of the conics <m>y^2=4ax</m>, <m>(x/a)^2+(y/b)^2=1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-12">
+                <p>
+                    In an ellipse the radius of curvature at <m>P</m> is <m>CD^3/ab</m>, where <m>CD</m> is the semi-diameter conjugate to <m>CP</m>.
+                </p>
+            </exercise>
+            <!-- page 262 (PDF 282) -->
+            <exercise xml:id="ch7-ex-LXI-13">
+                <p>
+                    Show that in general a conic can be drawn to have contact of the fourth order with the curve <m>y=f(x)</m> at a given point <m>P</m>.
+                </p>
+                <p>
+                    [Take the general equation of a conic, viz.
+                    <md>
+                        ax^2+2hxy+by^2+2gx+2fy+c=0,
+                    </md>
+                    and differentiate four times with respect to <m>x</m>.
+                    Using suffixes to denote differentiation we obtain
+                    <md>
+                        <mrow>ax+hy+g+(hx+by+f)y_1=0,</mrow>
+                        <mrow>a+2hy_1+by_1{}^2+(hx+by+f)y_2=0,</mrow>
+                        <mrow>3(h+by_1)y_2+(hx+by+f)y_3=0,</mrow>
+                        <mrow>4(h+by_1)y_3+3by_2{}^2+(hx+by+f)y_4=0.</mrow>
+                    </md>
+                    If the conic has contact of the fourth order these five equations must be satisfied by writing <m>\xi</m>, <m>\eta</m>, <m>\eta_1</m>, <m>\eta_2</m>, <m>\eta_3</m>, <m>\eta_4</m> for <m>x</m>, <m>y</m>, <m>\dots</m>.
+                    We have thus just enough equations to determine the ratios <m>a:b:c:f:g:h</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-14">
+                <p>
+                    An infinity of conics can be drawn having contact of the third order with the curve at <m>P</m>.
+                    Show that their centres all lie on a straight line.
+                </p>
+                <p>
+                    [Take the tangent and normal as axes.
+                    Then the equation of the conic is of the form <m>2y=ax^2+2hxy+by^2</m>, and when <m>x</m> is small one value of <m>y</m> may be expressed (<xref ref="ch5" text="custom">Ch. V</xref>, Misc. Ex. 9<!-- XREF: ch5, Misc. Ex. 9 -->) in the form
+                    <md>
+                        y=\tfrac{1}{2}ax^2+\tfrac{1}{2}ahx^3(1+\epsilon_x),
+                    </md>
+                    where <m>\epsilon_x\to 0</m> with <m>x</m>.
+                    But this expression must be the same as
+                    <md>
+                        y=\tfrac{1}{2}f''(0)x^2+\tfrac{1}{6}f'''(0)x^3(1+\epsilon_x'),
+                    </md>
+                    where <m>\epsilon_x'\to 0</m> with <m>x</m>, and so (<xref ref="ch7-ex-LVII-15" text="custom">Ex. lvii. 15</xref>) <m>a=f''(0)</m>, <m>h=f'''(0)/3f''(0)</m>.
+                    But the centre lies on the line <m>ax+hy=0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-15">
+                <p>
+                    Determine a parabola which has contact of the third order with the ellipse <m>(x/a)^2+(y/b)^2=1</m> at the extremity of the major axis.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXI-16">
+                <p>
+                    <!-- The argument of cos and sin is read as α: it is an angle, and its glyph is bolder than the a before it. -->
+                    The locus of the centres of conics which have contact of the third order with the ellipse <m>(x/a)^2+(y/b)^2=1</m> at the point <m>(a\cos\alpha, b\sin\alpha)</m> is the diameter <m>x/(a\cos\alpha)=y/(b\sin\alpha)</m>.
+                    [For the ellipse itself is one such conic.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 134 -->
+    <section xml:id="ch7-art-134">
+        <title>Differentiation of functions of several variables</title>
+
+        <p>
+            Suppose that <m>f(x, y)</m> is a function of two real variables <m>x</m> and <m>y</m>, and that the limits
+            <md>
+                \lim_{h\to 0}\{f(x+h, y)-f(x, y)\}/h,\quad \lim_{k\to 0}\{f(x, y+k)-f(x, y)\}/k
+            </md>
+            both exist; i.e. that <m>f(x, y)</m> has a derivative with respect to <m>x</m>, which we have agreed to denote by <m>df/dx</m> or <m>D_xf(x, y)</m>, and also a derivative with respect to <m>y</m>, denoted similarly by <m>df/dy</m> or <m>D_yf(x, y)</m>.
+            Another notation which it is natural to use is that of
+            <md>
+                f_x'(x, y),\quad f_y'(x, y)
+            </md>
+            or simply <m>f_x'</m>, <m>f_y'</m> or <m>f_x</m>, <m>f_y</m>.
+            It is usual to call these differential
+            <!-- page 263 (PDF 283) -->
+            coefficients <em>partial differential coefficients</em>, and the process of forming them <em>partial differentiation</em>.
+            We shall not, however, adopt this method of expression, which is apt to be misleading, and to lead the reader to imagine that there is some mystery about the process of <sq>partial differentiation.</sq>
+            In point of fact it is exactly the same process as <sq>ordinary differentiation.</sq>
+            The only novelty which occurs is the presence of a second variable <m>y</m> in <m>f(x, y)</m>.
+            But the variation of <m>y</m> has nothing to do with that of <m>x</m>, and there is no possible ambiguity about the meaning of <m>df/dx</m>, <m>df/dy</m>, which are formed in precisely the same way as <m>f'(x)</m> or <m>df/dx</m> in <xref ref="ch6" text="custom">Ch. VI</xref>.
+        </p>
+
+        <p>
+            It is also usual to write
+            <md>
+                \frac{\partial f}{\partial x},\quad \frac{\partial f}{\partial y}
+            </md>
+            for <m>df/dx</m>, <m>df/dy</m>, when <m>f</m> is a function of two variables: but, for the reasons indicated above, we shall not make any use of this notation.
+        </p>
+
+        <p>
+            In what precedes we have supposed <m>x</m> and <m>y</m> to be two real variables entirely independent of one another.
+            If <m>x</m> and <m>y</m> were connected by a relation the state of affairs would be very different.
+            In this case our definition of <m>df/dx</m> would fail entirely, as we could not change <m>x</m> into <m>x+h</m> without at the same time changing <m>y</m>.
+            But then <m>f(x, y)</m> would not really be a function of two variables at all.
+            A function of two variables, as we defined it in <xref ref="ch2" text="custom">Ch. II</xref>, means essentially a function of two <em>independent</em> variables.
+            If <m>y</m> depends on <m>x</m>, <m>y</m> is a function of <m>x</m>, say <m>y=\phi(x)</m>: and then
+            <md>
+                f(x, y)=f\{x, \phi(x)\}
+            </md>
+            is really a function of the single variable <m>x</m>.
+            Of course we may also represent it as a function of the single variable <m>y</m>.
+            Or, as is often most convenient, we may regard <m>x</m> and <m>y</m> as functions of a third variable <m>t</m> (<xref ref="ch2" text="custom">Ch. II</xref>, <xref ref="ch2-art-23" text="custom">§ 23</xref>), and then <m>f(x, y)</m>, which is of the form <m>f\{\phi(t), \psi(t)\}</m>, is a function of the single variable <m>t</m>.
+        </p>
+
+        <!-- Original: Examples LXII. -->
+        <exercises xml:id="ch7-examples-LXII">
+            <title>Examples LXII</title>
+            <exercise xml:id="ch7-ex-LXII-1">
+                <p>
+                    If <m>x=r\cos\theta</m>, <m>y=r\sin\theta</m>, so that <m>r=\surd(x^2+y^2)</m>, <m>\theta=\arc\tan(y/x)</m>, prove that
+                    <md>
+                        <mrow>\frac{dr}{dx}=\frac{x}{\surd(x^2+y^2)},\quad \frac{dr}{dy}=\frac{y}{\surd(x^2+y^2)},\quad \frac{d\theta}{dx}=-\frac{y}{x^2+y^2},\quad \frac{d\theta}{dy}=\frac{x}{x^2+y^2},</mrow>
+                        <mrow>\frac{dx}{dr}=\cos\theta,\quad \frac{dx}{d\theta}=-r\sin\theta,\quad \frac{dy}{dr}=\sin\theta,\quad \frac{dy}{d\theta}=r\cos\theta.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <!-- page 264 (PDF 284) -->
+            <exercise xml:id="ch7-ex-LXII-2">
+                <p>
+                    Account for the fact that <m>\dfrac{dr}{dx} \neq 1\bigg/\left(\dfrac{dx}{dr}\right)</m> and <m>\dfrac{d\theta}{dx} \neq 1\bigg/\left(\dfrac{dx}{d\theta}\right)</m>.
+                    [When we were considering a function <m>y</m> of one variable <m>x</m> it followed from the definitions that <m>dy/dx</m> and <m>dx/dy</m> were reciprocals.
+                    This is no longer the case when we are dealing with functions of two variables.
+                    Let <m>P</m> (<xref ref="ch7-figure-56" text="custom">Fig. 56</xref>) be the point <m>(x, y)</m> or <m>(r, \theta)</m>.
+                    To find <m>dr/dx</m> we must increase <m>x</m> (say by an increment <m>MM_1=\delta x</m>) while keeping <m>y</m> constant.
+                    This brings <m>P</m> to <m>P_1</m>.
+                    If along <m>OP_1</m> we take <m>OP'=OP</m>, the increment of <m>r</m> is <m>P'P_1=\delta r</m>, say; and <m>dr/dx=\lim(\delta r/\delta x)</m>.
+                    If on the other hand we want to calculate <m>dx/dr</m>, <m>x</m> and <m>y</m> being now regarded as functions of <m>r</m> and <m>\theta</m>, we must increase <m>r</m> by <m>\Delta r</m>, say, keeping <m>\theta</m> constant.
+                    This brings <m>P</m> to <m>P_2</m>, if <m>PP_2=\Delta r</m>: the corresponding increment of <m>x</m> is <m>MM_1=\Delta x</m>, say; and
+                    <md>
+                        dx/dr=\lim(\Delta x/\Delta r).
+                    </md>
+                    Now <m>\Delta x=\delta x</m><!-- Original: footnote * on page 264 --><fn xml:id="ch7-fn-3">Of course the fact that <m>\Delta x=\delta x</m> is due merely to the particular value of <m>\Delta r</m> that we have chosen (viz. <m>PP_2</m>). Any other choice would give us values of <m>\Delta x</m>, <m>\Delta r</m> proportional to those used here.</fn>: but <m>\Delta r \neq \delta r</m>.
+                    Indeed it is easy to see from the figure that
+                    <md>
+                        \lim(\delta r/\delta x)=\lim(P'P_1/PP_1)=\cos\theta,
+                    </md>
+                    but
+                    <md>
+                        \lim(\Delta r/\Delta x)=\lim(PP_2/PP_1)=\sec\theta,
+                    </md>
+                    so that
+                    <md>
+                        \lim(\delta r/\Delta r)=\cos^2\theta.
+                    </md>
+                </p>
+                <!-- Original: Fig. 56 (no caption printed), page 264, set at the right of the text -->
+                <figure xml:id="ch7-figure-56">
+                    <caption/>
+                    <image source="ch7-figure-2" width="35%">
+                        <description><p>From the origin O, two lines run up to the right: OP, and a less steep line through P′ to P₁. The line OP is produced to P₂. From P a horizontal line runs to P₁, and P₂ stands vertically above P₁, which stands above M₁ on the horizontal axis. Perpendiculars drop from P to M and from P′ to M′ on the axis, and a short segment joins P to P′.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    The fact is of course that <m>dx/dr</m> <em>and <m>dr/dx</m> are not formed upon the same hypothesis as to the variation of <m>P</m>.</em>]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXII-3">
+                <p>
+                    If <m>z=f(ax+by)</m>, prove that <m>b(dz/dx)=a(dz/dy)</m>.
+                </p>
+                <p>
+                    [For <m>dz/dx=af'(ax+by)</m>, <m>dz/dy=bf'(ax+by)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXII-4">
+                <p>
+                    If <m>z=f(ax+by)+F(ax-by)</m>, then <m>b^2(d^2z/dx^2)=a^2(d^2z/dy^2)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXII-5">
+                <p>
+                    Find <m>dX/dx</m>, <m>dX/dy</m>, etc. when <m>X+Y=x</m>, <m>Y=xy</m>.
+                    Express <m>x</m>, <m>y</m> as functions of <m>X</m>, <m>Y</m> and find <m>dx/dX</m>, <m>dx/dY</m>, etc.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXII-6">
+                <p>
+                    Find <m>dX/dx</m>, etc. when <m>X+Y+Z=x</m>, <m>Y+Z=xy</m>, <m>Z=xyz</m>; express <m>x</m>, <m>y</m>, <m>z</m> in terms of <m>X</m>, <m>Y</m>, <m>Z</m> and find <m>dx/dX</m>, etc.
+                    [There is of course no difficulty in extending the ideas of the last section to functions of any number of variables.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 135 -->
+    <section xml:id="ch7-art-135">
+        <title>Differentiation of a function of two functions</title>
+
+        <p>
+            We shall not, in this volume, be much concerned with functions of two variables from the point of view of differentiation.
+            But there is one theorem, concerning the differentiation of a function of <em>one</em> variable, and known generally, though not very happily, as the <term>Theorem of the Total Differential Coefficient</term>, which is of very great importance and depends on the notions explained in
+            <!-- page 265 (PDF 285) -->
+            the preceding section regarding functions of <em>two</em> variables.
+            This theorem gives us a rule for differentiating
+            <md>
+                f\{\phi(t), \psi(t)\},
+            </md>
+            with respect to <m>t</m>.
+        </p>
+
+        <p>
+            Let us suppose, in the first instance, that <m>f(x, y)</m> is a function of the two variables <m>x</m> and <m>y</m>, and that <m>f_x'</m>, <m>f_y'</m> are continuous functions of both variables (§ 90<!-- XREF: ch5, § 90 -->) for all of their values which come in question.
+        </p>
+
+        <p>
+            And now let us suppose that the variation of <m>x</m> and <m>y</m> is restricted by supposing that <m>(x, y)</m> lies on a curve
+            <md>
+                x=\phi(t),\quad y=\psi(t),
+            </md>
+            where <m>\phi</m> and <m>\psi</m> are functions of <m>t</m> with continuous differential coefficients <m>\phi'(t)</m>, <m>\psi'(t)</m>.
+            Then, when <m>x</m> and <m>y</m> are thus restricted, <m>f(x, y)</m> reduces to a function of the single variable <m>t</m>, say <m>F(t)</m>.
+            The problem is to determine <m>F'(t)</m>.
+        </p>
+
+        <p>
+            Suppose that, when <m>t</m> changes to <m>t+\tau</m>, <m>x</m> and <m>y</m> change to <m>x+\xi</m>, <m>y+\eta</m>.
+            Then by definition
+            <md>
+                <mrow>\frac{dF(t)}{dt}=\lim_{\tau\to 0}\frac{1}{\tau}[f\{\phi(t+\tau), \psi(t+\tau)\}-f\{\phi(t), \psi(t)\}]</mrow>
+                <mrow>=\lim\{f(x+\xi, y+\eta)-f(x, y)\}/\tau</mrow>
+                <mrow>=\lim\left[\frac{f(x+\xi, y+\eta)-f(x, y+\eta)}{\xi}\,\frac{\xi}{\tau}+\frac{f(x, y+\eta)-f(x, y)}{\eta}\,\frac{\eta}{\tau}\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            But by the Mean Value Theorem
+            <md>
+                <mrow>\{f(x+\xi, y+\eta)-f(x, y+\eta)\}/\xi=f_x'(x+\theta\xi, y+\eta),</mrow>
+                <mrow>\{f(x, y+\eta)-f(x, y)\}/\eta=f_y'(x, y+\theta_1\eta),</mrow>
+            </md>
+            where <m>\theta</m> and <m>\theta_1</m> each lie between 0 and 1.
+            As <m>\tau\to 0</m>, <m>\xi\to 0</m> and <m>\eta\to 0</m>, and <m>\xi/\tau\to\phi'(t)</m>, <m>\eta/\tau\to\psi'(t)</m>: also
+            <md>
+                f_x'(x+\theta\xi, y+\eta)\to f_x'(x, y),\quad f_y'(x, y+\theta_1\eta)\to f_y'(x, y).
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                F'(t)=D_tf\{\phi(t), \psi(t)\}=f_x'(x, y)\phi'(t)+f_y'(x, y)\psi'(t),
+            </md>
+            where we are to put <m>x=\phi(t)</m>, <m>y=\psi(t)</m> after carrying out the differentiations with respect to <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            This result may also be expressed in the form
+            <md>
+                \frac{df}{dt}=\frac{df}{dx}\,\frac{dx}{dt}+\frac{df}{dy}\,\frac{dy}{dt}.
+            </md>
+        </p>
+
+        <!-- page 266 (PDF 286) -->
+        <!-- Original: Examples LXIII. -->
+        <exercises xml:id="ch7-examples-LXIII">
+            <title>Examples LXIII</title>
+            <exercise xml:id="ch7-ex-LXIII-1">
+                <p>
+                    Suppose <m>\phi(t)=(1-t^2)/(1+t^2)</m>, <m>\psi(t)=2t/(1+t^2)</m>, so that the locus of <m>(x, y)</m> is the circle <m>x^2+y^2=1</m>.
+                    Then
+                    <md>
+                        <mrow>\phi'(t)=-4t/(1+t^2)^2,\quad \psi'(t)=2(1-t^2)/(1+t^2)^2,</mrow>
+                        <mrow>F'(t)=D_xf(x, y)\{-4t/(1+t^2)^2\}+D_yf(x, y)\{2(1-t^2)/(1+t^2)^2\},</mrow>
+                    </md>
+                    where <m>x</m> and <m>y</m> are to be put equal to <m>(1-t^2)/(1+t^2)</m> and <m>2t/(1+t^2)</m> after carrying out the differentiation.
+                </p>
+                <p>
+                    We can easily verify this formula in particular cases.
+                    Suppose e.g. <m>f(x, y)\equiv x^2+y^2</m>.
+                    Then <m>f_x'=2x</m>, <m>f_y'=2y</m>, and it is easily verified that <m>F'(t)=2\{x\phi'(t)+y\psi'(t)\}=0</m>, which is obviously correct, since <m>F(t)\equiv 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIII-2">
+                <p>
+                    Verify the theorem in the same way when (<m>a</m>) <m>x=t^m</m>, <m>y=1-t^m</m>, <m>f(x, y)=x+y</m>; (<m>b</m>) <m>x=a\cos t</m>, <m>y=a\sin t</m>, <m>f(x, y)=x^2+y^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIII-3">
+                <p>
+                    One of the most important cases is that in which <m>t</m> is <m>x</m> itself.
+                    We then obtain
+                    <md>
+                        D_xf\{x, \psi(x)\}=D_xf(x, y)+D_yf(x, y)\psi'(x),
+                    </md>
+                    where <m>y</m> is to be replaced by <m>\psi(x)</m> after differentiation.
+                </p>
+                <p>
+                    It was this case which led to the introduction of the notation <m>\partial f/\partial x</m>, <m>\partial f/\partial y</m>.
+                    For it would seem natural to use the notation <m>df/dx</m> for <em>either</em> of the functions <m>D_xf\{x, \psi(x)\}</m> and <m>D_xf(x, y)</m>, in one of which <m>y</m> is put equal to <m>\psi(x)</m> before and in the other after differentiation.
+                    Suppose for example that <m>y=1-x</m> and <m>f(x, y)=x+y</m>.
+                    Then <m>D_xf(x, 1-x)=D_x1=0</m>, but <m>D_xf(x, y)=1</m>.
+                </p>
+                <p>
+                    The distinction between the two functions is adequately shown by denoting the first by <m>df/dx</m> and the second by <m>\partial f/\partial x</m>, in which case the theorem takes the form
+                    <md>
+                        \frac{df}{dx}=\frac{\partial f}{\partial x}+\frac{\partial f}{\partial y}\,\frac{dy}{dx}.
+                    </md>
+                </p>
+                <p>
+                    But this notation is open to the objection that it is misleading to denote the functions <m>f\{x, \psi(x)\}</m> and <m>f(x, y)</m>, whose forms as functions of <m>x</m> are quite different from one another, by the same letter <m>f</m> in <m>df/dx</m>, <m>\partial f/\partial x</m>.
+                    And if we prefer, as we shall do throughout this book, to regard <m>x</m> and <m>y</m>, when connected by a relation, as being each functions of an auxiliary variable <m>t</m>, no ambiguity can arise and the need for any such complication in our notation is not felt.
+                    Thus if <m>x=t</m>, <m>y=1-t</m>, <m>F(t)=f(x, y)=x+y=1</m>, the meaning of the equations
+                    <md>
+                        F'(t)=\frac{dF}{dt}=\frac{df}{dx}\,\frac{dx}{dt}+\frac{df}{dy}\,\frac{dy}{dt}=(1\,.\,1)+(1\,.\,-1)=0,
+                    </md>
+                    is perfectly straightforward and their truth obvious.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIII-4">
+                <p>
+                    If the result of eliminating <m>t</m> between <m>x=\phi(t)</m>, <m>y=\psi(t)</m> is <m>f(x, y)=0</m>, then
+                    <md>
+                        <mrow xml:id="ch7-ex-LXIII-4-eq-1">\frac{df}{dx}\,\frac{dx}{dt}+\frac{df}{dy}\,\frac{dy}{dt}=0. \tag{1}</mrow>
+                    </md>
+                </p>
+                <p>
+                    [Since <m>\left(\dfrac{dy}{dt}\right)\bigg/\left(\dfrac{dx}{dt}\right)=\dfrac{dy}{dx}</m>, this is equivalent to
+                    <md>
+                        <mrow xml:id="ch7-ex-LXIII-4-eq-2">f_x'+f_y'(dy/dx)=0, \tag{2}</mrow>
+                    </md>
+                    <!-- page 267 (PDF 287) -->
+                    a result which of course follows directly from the discussion of <xref ref="ch7-ex-LXIII-3" text="custom">Ex. 3</xref>.
+                    The equation <xref ref="ch7-ex-LXIII-4-eq-1" text="custom">(1)</xref> is sometimes written in the form
+                    <md>
+                        <mrow xml:id="ch7-ex-LXIII-4-eq-3">f_x'dx+f_y'dy=0. \tag{3}</mrow>
+                    </md>
+                </p>
+                <p>
+                    This formula as it stands means nothing, since <m>dx</m> and <m>dy</m> mean nothing by themselves: it is merely a convenient way of writing <xref ref="ch7-ex-LXIII-4-eq-1" text="custom">(1)</xref> or <xref ref="ch7-ex-LXIII-4-eq-2" text="custom">(2)</xref>.
+                    There is however another point of view from which it may be regarded.
+                    Suppose that when <m>t</m> is changed to <m>t+\delta t</m> the corresponding increments in <m>x</m> and <m>y</m> are <m>\delta x</m>, <m>\delta y</m>.
+                    Then
+                    <md>
+                        \lim\{f_x'(\delta x/\delta t)+f_y'(\delta y/\delta t)\}=0;
+                    </md>
+                    in other words, when <m>\delta t</m> is small, <m>f_x'\delta x+f_y'\delta y</m> is small compared with <m>\delta t</m>, instead of being, as an expression of the form <m>A\delta x+B\delta y</m> <em>prima facie</em> appears to be, of the same order of smallness as <m>\delta t</m>.
+                    And the equation <xref ref="ch7-ex-LXIII-4-eq-3" text="custom">(3)</xref> may be regarded as a way of expressing this fact.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIII-5">
+                <p>
+                    If <m>x</m> and <m>y</m> are functions of <m>t</m>, and <m>r</m> and <m>\theta</m> are the polar coordinates of <m>(x, y)</m>, show that <m>r'=(xx'+yy')/r</m>, <m>\theta'=(xy'-yx')/r^2</m>, dashes denoting differentiations with respect to <m>t</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 136 -->
+    <section xml:id="ch7-art-136">
+        <title>The Mean Value Theorem for functions of two variables</title>
+
+        <p>
+            Many of the results of the last chapter depended upon the Mean Value Theorem, expressed by the equation
+            <!-- The page prints f′ on the right, with φ on the left, here and in the next display (checked at 600 dpi). -->
+            <md>
+                \phi(x+h)-\phi(x)=hf'(x+\theta h),
+            </md>
+            or as it may be written, if <m>y=\phi(x)</m>,
+            <md>
+                \delta y=f'(x+\theta\delta x)\,\delta x.
+            </md>
+        </p>
+
+        <p>
+            Now suppose that <m>z=f(x, y)</m> is a function of the two independent variables <m>x</m> and <m>y</m>, and that <m>x</m> and <m>y</m> receive increments <m>h</m>, <m>k</m> or <m>\delta x</m>, <m>\delta y</m> respectively; and let us attempt to express the corresponding increment of <m>z</m>, viz.
+            <md>
+                \delta z=f(x+h, y+k)-f(x, y),
+            </md>
+            in terms of <m>h</m>, <m>k</m> and the derivatives of <m>z</m> with respect to <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            Let <m>f(x+ht, y+kt)=F(t)</m>.
+            Then
+            <md>
+                f(x+h, y+k)-f(x, y)=F(1)-F(0)=F'(\theta),
+            </md>
+            where <m>0 \lt \theta \lt 1</m>.
+            But, by <xref ref="ch7-art-135" text="custom">§ 135</xref>,
+            <md>
+                <mrow>F'(t)=D_tf(x+ht, y+kt)</mrow>
+                <mrow>=hf_x'(x+ht, y+kt)+kf_y'(x+ht, y+kt).</mrow>
+            </md>
+            Hence finally
+            <md>
+                \delta z=f(x+h, y+k)-f(x, y)=hf_x'(x+\theta h, y+\theta k)+kf_y'(x+\theta h, y+\theta k),
+            </md>
+            which is the formula desired.
+            Since <m>f_x'</m>, <m>f_y'</m> are supposed to be continuous functions of <m>x</m> and <m>y</m>, we have
+            <md>
+                <mrow>f_x'(x+\theta h, y+\theta k)=f_x'(x, y)+\epsilon_{h,k},</mrow>
+                <mrow>f_y'(x+\theta h, y+\theta k)=f_y'(x, y)+\epsilon'_{h,k},</mrow>
+            </md>
+            <!-- page 268 (PDF 288) -->
+            where <m>\epsilon_{h,k}</m> and <m>\epsilon'_{h,k}\to 0</m> as <m>h</m> and <m>k\to 0</m>.
+            Hence the theorem may be written in the form
+            <md>
+                \delta z=(f_x'+\epsilon)\,\delta x+(f_y'+\epsilon')\,\delta y,
+            </md>
+            where <m>\epsilon</m> and <m>\epsilon'</m> are small when <m>\delta x</m> and <m>\delta y</m> are small.
+        </p>
+
+        <p>
+            This may be expressed by saying that the equation
+            <md>
+                \delta z=f_x'\,\delta x+f_y'\,\delta y
+            </md>
+            is <em>approximately</em> true; i.e. that the difference between the two sides of the equation is small in comparison with the larger of <m>\delta x</m> and <m>\delta y</m><!-- Original: footnote * on page 268 --><fn xml:id="ch7-fn-4">Or with <m>|\delta x|+|\delta y|</m> or <m>\surd(\delta x^2+\delta y^2)</m>.</fn>.
+            We must say <sq><em>the larger of <m>\delta x</m> and <m>\delta y</m></em></sq> because one of them might be small in comparison with the other; one indeed might actually be zero.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            It should be observed that if any equation of the form <m>\delta z=\lambda\delta x+\mu\delta y</m> is <sq>approximately true</sq> in this sense, we must have <m>\lambda=f_x'</m>, <m>\mu=f_y'</m>.
+            For we have
+            <md>
+                \delta z-f_x'\delta x-f_y'\delta y=\epsilon\delta x+\epsilon'\delta y,\quad \delta z-\lambda\delta x-\mu\delta y=\epsilon_1\delta x+\epsilon_1'\delta y
+            </md>
+            where <m>\epsilon</m>, <m>\epsilon'</m>, <m>\epsilon_1</m>, <m>\epsilon_1'</m> all tend to zero as <m>\delta x</m> and <m>\delta y</m> tend to zero; and so
+            <md>
+                (\lambda-f_x')\,\delta x+(\mu-f_y')\,\delta y=\rho\delta x+\rho'\delta y
+            </md>
+            where <m>\rho\to 0</m> and <m>\rho'\to 0</m>.
+            Hence if <m>\eta</m> is any assigned positive number, we can choose <m>\sigma</m> so that
+            <md>
+                |(\lambda-f_x')\,\delta x+(\mu-f_y')\,\delta y| \lt \eta(|\delta x|+|\delta y|)
+            </md>
+            for all values of <m>\delta x</m> and <m>\delta y</m> numerically less than <m>\sigma</m>.
+            Taking <m>\delta y=0</m> we obtain <m>|(\lambda-f_x')\,\delta x| \lt \eta|\delta x|</m>, or <m>|\lambda-f_x'| \lt \eta</m>, and, as <m>\eta</m> may be as small as we please, this can only be the case if <m>\lambda=f_x'</m>.
+            Similarly <m>\mu=f_y'</m>.
+            This observation is of very frequent use, as will be seen from the examples which follow.
+        </p>
+
+        <p>
+            It is obvious that the theorems of this section are capable of immediate extension to functions of any number of variables.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXIV. -->
+        <exercises xml:id="ch7-examples-LXIV">
+            <title>Examples LXIV</title>
+            <exercise xml:id="ch7-ex-LXIV-1">
+                <p>
+                    The area of an ellipse is given by <m>A=\pi ab</m>, where <m>a</m>, <m>b</m> are the semiaxes.
+                    Prove that if <m>a</m>, <m>b</m> receive small increments <m>\delta a</m>, <m>\delta b</m>, then <m>\delta A/A=(\delta a/a)+(\delta b/b)</m>, approximately.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-2">
+                <p>
+                    Express <m>\Delta</m>, the area of a triangle <m>ABC</m>, as a function of (in the usual notation) (i) <m>a</m>, <m>B</m>, <m>C</m>, (ii) <m>A</m>, <m>b</m>, <m>c</m>, and (iii) <m>a</m>, <m>b</m>, <m>c</m>, and establish the approximate formulae
+                    <md>
+                        <mrow>\frac{\delta\Delta}{\Delta}=2\frac{\delta a}{a}+\frac{c\,\delta B}{a\sin B}+\frac{b\,\delta C}{a\sin C},\quad \frac{\delta\Delta}{\Delta}=\cot A\,\delta A+\frac{\delta b}{b}+\frac{\delta c}{c},</mrow>
+                        <mrow>\delta\Delta=R(\cos A\,\delta a+\cos B\,\delta b+\cos C\,\delta c).</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <!-- page 269 (PDF 289) -->
+            <exercise xml:id="ch7-ex-LXIV-3">
+                <p>
+                    The sides of a triangle vary in such a way that the area remains constant.
+                    They are then connected by one relation, and <m>a</m> may be regarded as a function of <m>b</m> and <m>c</m>.
+                    Prove that
+                    <md>
+                        da/db=-\cos B/\cos A,\quad da/dc=-\cos C/\cos A.
+                    </md>
+                </p>
+                <p>
+                    [This follows from the fact that both of the equations
+                    <md>
+                        \delta a=\frac{da}{db}\,\delta b+\frac{da}{dc}\,\delta c,\quad \cos A\,\delta a+\cos B\,\delta b+\cos C\,\delta c=0,
+                    </md>
+                    are approximately true.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-4">
+                <p>
+                    If <m>a</m>, <m>b</m>, <m>c</m> vary so that <m>R</m> remains constant, then <m>\Sigma(\delta a/\cos A)=0</m>, approximately, and so <m>da/db=-\cos A/\cos B</m>, <m>da/dc=-\cos A/\cos C</m>.
+                    [Use the formulae <m>a=2R\sin A</m>, etc., and the facts that <m>R</m> and <m>A+B+C</m> are constant.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-5">
+                <p>
+                    If <m>f(x, y)=0</m>, and <m>f_x'</m>, <m>f_y'</m> are continuous and <m>f_y' \neq 0</m>, then
+                    <md>
+                        dy/dx=-f_x'/f_y'.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-6">
+                <p>
+                    The equation of the tangent to the curve whose equation is <m>f(x, y)=0</m>, at the point <m>(x_0, y_0)</m>, is
+                    <md>
+                        (x-x_0)f_x'(x_0, y_0)+(y-y_0)f_y'(x_0, y_0)=0.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-7">
+                <p>
+                    If <m>z</m> is a function of <m>u</m> and <m>v</m>, which are functions of <m>x</m> and <m>y</m>, prove that
+                    <md>
+                        \frac{dz}{dx}=\frac{dz}{du}\,\frac{du}{dx}+\frac{dz}{dv}\,\frac{dv}{dx},\quad \frac{dz}{dy}=\frac{dz}{du}\,\frac{du}{dy}+\frac{dz}{dv}\,\frac{dv}{dy}.
+                    </md>
+                </p>
+                <p>
+                    [We have
+                    <md>
+                        \delta z=z_u\delta u+z_v\delta v,\quad \delta u=u_x\delta x+u_y\delta y,\quad \delta v=v_x\delta x+v_y\delta y,
+                    </md>
+                    approximately, suffixes denoting differentiations.
+                    Substitute for <m>\delta u</m> and <m>\delta v</m> in the first equation and compare the result with the equation <m>\delta z=z_x\delta x+z_y\delta y</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-8">
+                <p>
+                    Let <m>z</m> be a function of <m>x</m> and <m>y</m>, and let <m>X</m>, <m>Y</m>, <m>Z</m> be defined by the equations
+                    <md>
+                        x=a_1X+b_1Y+c_1Z,\quad y=a_2X+b_2Y+c_2Z,\quad z=a_3X+b_3Y+c_3Z.
+                    </md>
+                </p>
+                <p>
+                    Then <m>Z</m> may be expressed as a function of <m>X</m> and <m>Y</m>.
+                    Express <m>dZ/dX</m>, <m>dZ/dY</m> in terms of <m>dz/dx</m>, <m>dz/dy</m>.
+                    [Let these differential coefficients be denoted by <m>P</m>, <m>Q</m> and <m>p</m>, <m>q</m>.
+                    Then <m>\delta z-p\delta x-q\delta y=0</m>, approximately, or
+                    <md>
+                        (c_1p+c_2q-c_3)\,\delta Z+(a_1p+a_2q-a_3)\,\delta X+(b_1p+b_2q-b_3)\,\delta Y=0.
+                    </md>
+                </p>
+                <p>
+                    Comparing this equation with <m>\delta Z-P\delta X-Q\delta Y=0</m> we see that
+                    <md>
+                        P=-\frac{a_1p+a_2q-a_3}{c_1p+c_2q-c_3},\qquad Q=-\frac{b_1p+b_2q-b_3}{c_1p+c_2q-c_3}.]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-9">
+                <p>
+                    <md>
+                        <mrow>\text{If}\qquad (a_1x+b_1y+c_1z)p+(a_2x+b_2y+c_2z)q=a_3x+b_3y+c_3z,</mrow>
+                        <mrow>\text{then}\qquad (a_1X+b_1Y+c_1Z)P+(a_2X+b_2Y+c_2Z)Q=a_3X+b_3Y+c_3Z.</mrow>
+                    </md>
+                    (<em>Math. Trip.</em> 1899.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-10">
+                <p>
+                    If <m>u</m> and <m>v</m> are functions of <m>x</m> and <m>y</m>, <m>x</m> and <m>y</m> may be expressed as functions of <m>u</m> and <m>v</m>.
+                    Establish the formulae
+                    <md>
+                        Jx_u=v_y,\quad Jx_v=-u_y,\quad Jy_u=-v_x,\quad Jy_v=u_x,
+                    </md>
+                    where <m>J=u_xv_y-u_yv_x</m>.
+                    Verify these formulae when <m>u=r</m>, <m>v=\theta</m>, by means of the results of <xref ref="ch7-ex-LXII-1" text="custom">Ex. lxii. 1</xref>.
+                </p>
+            </exercise>
+            <!-- page 270 (PDF 290) -->
+            <exercise xml:id="ch7-ex-LXIV-11">
+                <title>Independent and non-independent functions</title>
+                <p>
+                    Let <m>u</m> and <m>v</m> be functions of <m>x</m> and <m>y</m>: and suppose that <m>x</m> and <m>y</m> vary in such a way that <m>u</m> remains constant.
+                    In general, of course, <m>v</m> will not remain constant; in this case we shall say that <m>u</m> and <m>v</m> are <em>independent</em> functions.
+                    If on the other hand the constancy of <m>u</m> does involve the constancy of <m>v</m>, then to a given value of <m>u</m> corresponds one (or several) definite values of <m>v</m>, and <m>v</m> may be regarded as a function of <m>u</m>.
+                </p>
+                <p>
+                    In this case we shall say that <m>u</m> and <m>v</m> are <em>non-independent</em> functions of <m>x</m> and <m>y</m>, or functions of <m>x</m> and <m>y</m> connected by a functional relation.
+                    Show that the necessary and sufficient condition that <m>u</m> and <m>v</m> should be connected by a functional relation is that
+                    <md>
+                        J=u_xv_y-u_yv_x
+                    </md>
+                    should vanish for all values of <m>x</m> and <m>y</m>.
+                </p>
+                <p>
+                    [We have the approximate equations
+                    <md>
+                        \delta u=u_x\delta x+u_y\delta y,\quad \delta v=v_x\delta x+v_y\delta y.
+                    </md>
+                    That the condition <m>J=0</m> is <em>necessary</em> follows from the fact that <m>v_x\delta x+v_y\delta y</m> must vanish for all values of the ratio <m>\delta x:\delta y</m> for which <m>u_x\delta x+u_y\delta y</m> vanishes.
+                    Moreover
+                    <!-- The labels (i) and (ii) are printed at the left of their displays. -->
+                    <md>
+                        <mrow xml:id="ch7-ex-LXIV-11-eq-i">\delta v=(\delta u-u_y\delta y)(v_x/u_x)+v_y\delta y=(v_x/u_x)\,\delta u, \tag{i}</mrow>
+                    </md>
+                    approximately, if <m>J=0</m> and <m>u_x \neq 0</m>.
+                    But, if we express <m>v</m> as a function of <m>u</m> and <m>y</m>, eliminating <m>x</m> by means of the relation between <m>x</m>, <m>y</m> and <m>u</m>, we must have
+                    <md>
+                        <mrow xml:id="ch7-ex-LXIV-11-eq-ii">\delta v=v_y\delta y+v_u\delta u \tag{ii}</mrow>
+                    </md>
+                    approximately.
+                    Comparing <xref ref="ch7-ex-LXIV-11-eq-i" text="custom">(i)</xref> and <xref ref="ch7-ex-LXIV-11-eq-ii" text="custom">(ii)</xref> we see that <m>v_y=0</m>, so that <m>v</m> is a function of <m>u</m> only.
+                </p>
+                <p>
+                    If <m>u_x=0</m> for all values of <m>x</m> and <m>y</m>, then either <m>u_y</m> or <m>v_x</m> must also vanish for all values of <m>x</m> and <m>y</m>.
+                    The first alternative would show that <m>u</m> was a mere constant, the second that <m>u</m> and <m>v</m> are both functions of <m>y</m> only, and therefore <m>v</m> a function of <m>u</m>.
+                </p>
+                <p>
+                    It is usual to call <m>J</m> the <em>Jacobian</em> of <m>u</m> and <m>v</m> with respect to <m>x</m> and <m>y</m>.
+                    It can be shown by an extension of this argument that three functions <m>u</m>, <m>v</m>, <m>w</m> of three independent variables <m>x</m>, <m>y</m>, <m>z</m> are connected by a functional relation if and only if
+                    <md>
+                        J=\begin{vmatrix} u_x \amp v_x \amp w_x \\ u_y \amp v_y \amp w_y \\ u_z \amp v_z \amp w_z \end{vmatrix}
+                    </md>
+                    vanishes for all values of <m>x</m>, <m>y</m>, <m>z</m>: and so generally for any number of variables.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-12">
+                <p>
+                    Show that <m>ax^2+2hxy+by^2</m> and <m>Ax^2+2Hxy+By^2</m> are independent functions unless <m>a/A=h/H=b/B</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXIV-13">
+                <p>
+                    Show that <m>ax^2+by^2+cz^2+2fyz+2gzx+2hxy</m> can be expressed as a function of two linear functions of <m>x</m>, <m>y</m>, and <m>z</m> if and only if
+                    <md>
+                        abc+2fgh-af^2-bg^2-ch^2=0.
+                    </md>
+                </p>
+                <!-- page 271 (PDF 291) -->
+                <p>
+                    [Let <m>px+qy+rz</m>, <m>p'x+q'y+r'z</m> be the linear functions.
+                    Then we must have
+                    <md>
+                        \begin{vmatrix} ax+hy+gz \amp hx+by+fz \amp gx+fy+cz \\ p \amp q \amp r \\ p' \amp q' \amp r' \end{vmatrix}\equiv 0,
+                    </md>
+                    or <m>aP+hQ+gR=0</m>, <m>hP+bQ+fR=0</m>, <m>gP+fQ+cR=0</m>, where <m>P=qr'-q'r</m>, etc.
+                    Eliminating <m>P</m>, <m>Q</m>, <m>R</m> we have the condition required.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 137 -->
+    <section xml:id="ch7-art-137">
+        <title>Definite Integrals and Areas</title>
+
+        <p>
+            It will be remembered that, in <xref ref="ch6" text="custom">Ch. VI</xref>, § 127<!-- XREF: ch6, § 127 -->, we assumed that if <m>f(x)</m> is a continuous function of <m>x</m> the region <m>PpqQ</m> shown in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref> has associated with it a definite number which we call its <em>area</em>.
+            If we fix <m>Op=a</m>, but let <m>Oq=x</m> vary, it is clear that this area is a function of <m>x</m>, which, as in § 127<!-- XREF: ch6, § 127 -->, we denote by <m>S(x)</m>.
+        </p>
+
+        <!-- Original: Fig. 57 (no caption printed), page 271, set at the right of the text -->
+        <figure xml:id="ch7-figure-57">
+            <caption/>
+            <image source="ch7-figure-3" width="40%">
+                <description><p>Axes OX and OY. A curve rises gently from left to right, crossing the axis OY. Ordinates are drawn from p and q on the axis OX to the points P and Q of the curve, Q to the right of P, so bounding the region PpqQ under the arc PQ.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Making this assumption, we proved in § 127<!-- XREF: ch6, § 127 --> that <m>S'(x)=f(x)</m>, and we showed how this result might be used in the calculation of the areas of particular curves.
+            But we have still to justify the fundamental assumption that there is such a number as the area <m>S(x)</m>.
+        </p>
+
+        <p>
+            We know indeed, what is meant by the area of a <em>rectangle</em>, and that it is measured by the product of its sides.
+            Also the properties of triangles, parallelograms, and polygons proved by Euclid enable us to attach a definite meaning to the areas of such figures.
+            But nothing which we know so far provides us with a direct definition of the area of a figure bounded by curved lines.
+        </p>
+
+        <p>
+            We shall now show, in the case of a particular class of functions <m>f(x)</m>, how to give a definition of <m>S(x)</m> by means of which we can <em>prove</em> its existence<!-- Original: footnote * on page 271 --><fn xml:id="ch7-fn-5">I have followed very closely the argument used by Mr Bromwich, <pubtitle>Infinite Series</pubtitle>, Appendix II, pp. 407<ndash/>9.</fn>.
+        </p>
+
+        <p>
+            We suppose that <m>f(x)</m> is not only continuous, but is positive and increases steadily (as in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref>) from <m>x=a</m> to <m>x=b</m>.
+            Let <m>P</m>, <m>Q</m> be the points whose abscissae <m>Op</m>, <m>Oq</m> are <m>a</m> and <m>b</m> respectively.
+            Draw parallels to the axes of coordinates as shown in <xref ref="ch7-figure-58a" text="custom">Fig. 58<m>a</m></xref>;
+            <!-- page 272 (PDF 292) -->
+            and denote the area of the rectangle <m>pQ</m> bounded by a thick line (which we call the <em>outer</em> rectangle) by <m>S_0</m>, and the area of the shaded rectangle <m>Pq</m> (which we call the <em>inner</em> rectangle) by <m>s_0</m>.
+            The outer rectangle includes and the inner is included by the curvilinear region <m>PpqQ</m>: and
+            <md>
+                S_0-s_0=\text{rect. }PQ=(b-a)\{f(b)-f(a)\}.
+            </md>
+        </p>
+
+        <!-- Original: Figs. 58a, 58b, 58c (no captions printed besides the labels), page 272, set across the page between "the area of the" and "shaded rectangle" -->
+        <figure xml:id="ch7-figure-58">
+            <caption/>
+            <sidebyside widths="30% 30% 30%">
+                <figure xml:id="ch7-figure-58a">
+                    <caption/>
+                    <image source="ch7-figure-4">
+                        <description><p>Axes OX and OY. Above the segment pq of the axis OX an increasing arc runs from P to Q. The rectangle pQ, with base pq and height that of Q, is outlined with a thick line; the lower rectangle Pq, with height that of P, is shaded.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="ch7-figure-58b">
+                    <caption/>
+                    <image source="ch7-figure-5">
+                        <description><p>The same arc PQ, with pq bisected at m and the ordinate mM drawn. Two outer rectangles, pM and mQ, form a thick-outlined staircase above the arc; the two inner rectangles Pm and Mq below the arc are shaded.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="ch7-figure-58c">
+                    <caption/>
+                    <image source="ch7-figure-6">
+                        <description><p>The same arc PQ, with pq divided into four equal parts. Four outer rectangles form a finer thick-outlined staircase above the arc, and four shaded inner rectangles lie below it.</p></description>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
+
+        <p>
+            Now bisect <m>pq</m> at <m>m</m>, and draw <m>mM</m> parallel to <m>OY</m>, and other lines parallel to <m>OX</m> as shown in <xref ref="ch7-figure-58b" text="custom">Fig. 58<m>b</m></xref>.
+            And now let us denote the sum of the rectangles <m>pM</m>, <m>mQ</m>, which are bounded by a thick line in <xref ref="ch7-figure-58b" text="custom">Fig. 58<m>b</m></xref>, and which we again call the outer rectangles, by <m>S_1</m>, and the sum of the shaded rectangles <m>Pm</m>, <m>Mq</m> (which we again call the inner rectangles) by <m>s_1</m>.
+            Then again the outer rectangles include and the inner are included by <m>PpqQ</m>; also
+            <md>
+                S_1 \lt S_0,\quad s_1 \gt s_0
+            </md>
+            and
+            <md>
+                S_1-s_1=\text{rect. }PM+\text{rect. }MQ=\tfrac{1}{2}(b-a)\{f(b)-f(a)\}.
+            </md>
+        </p>
+
+        <p>
+            We now carry the construction one stage further by bisecting <m>pm</m> and <m>mq</m> and forming outer and inner rectangles, of total areas <m>S_2</m> and <m>s_2</m> respectively, as in <xref ref="ch7-figure-58c" text="custom">Fig. 58<m>c</m></xref>.
+            The outer rectangles again include and the inner are again included by <m>PpqQ</m>; and
+            <md>
+                S_2 \lt S_1 \lt S_0,\quad s_2 \gt s_1 \gt s_0.
+            </md>
+            Also <m>S_2-s_2</m> is the sum of four rectangles, each of breadth <m>\frac{1}{4}(b-a)</m>, and of total height <m>f(b)-f(a)</m>, so that
+            <md>
+                S_2-s_2=\frac{1}{2^2}(b-a)\{f(b)-f(a)\}.
+            </md>
+        </p>
+
+        <p>
+            <!-- page 273 (PDF 293) -->
+            It is evident that we may proceed as far as we like in this way by continually bisecting segments of the line <m>pq</m>: and so we define two sequences <m>S_0, S_1, S_2, \dots</m>; <m>s_0, s_1, s_2, \dots</m> such that
+        </p>
+
+        <p xml:id="ch7-art-137-1">
+            (1) <m>S_n</m> is the sum of the areas of a set of rectangles which include the curvilinear region <m>PpqQ</m>, and <m>s_n</m> is the sum of the areas of a set of rectangles included by it;
+        </p>
+
+        <!-- The labels (2) and (3) are printed at the left of their displays. -->
+        <p>
+            <md>
+                <mrow xml:id="ch7-art-137-eq-2">S_0 \gt S_1 \gt S_2 \gt S_3 \gt \dots;\ s_0 \lt s_1 \lt s_2 \lt \dots; \tag{2}</mrow>
+                <mrow xml:id="ch7-art-137-eq-3">S_n-s_n=\frac{1}{2^n}(b-a)\{f(b)-f(a)\}. \tag{3}</mrow>
+            </md>
+        </p>
+
+        <p>
+            From <xref ref="ch7-art-137-eq-2" text="custom">(2)</xref> and the fact that every <m>S_n</m> is greater than the corresponding <m>s_n</m>, it follows that <m>S_n</m> and <m>s_n</m>, as <m>n\to\infty</m>, each tend to limits.
+            Also <xref ref="ch7-art-137-eq-3" text="custom">(3)</xref> shows that <m>S_n-s_n\to 0</m>, and therefore that <m>S_n</m> and <m>s_n</m> tend to the <em>same</em> limit, which we may call <m>S</m>.
+            And <xref ref="ch7-art-137-1" text="custom">(1)</xref> naturally leads us to define the <term>area</term> of the region <m>PpqQ</m> as being equal to this number <m>S</m>.
+            That is to say, our definition of this area is as follows:
+        </p>
+
+        <!-- The definition is printed in italics, run on after "as follows:", with no heading. -->
+        <definition xml:id="ch7-def-area">
+            <statement>
+                <p>
+                    Divide <m>pq</m> into <m>2^n</m> equal parts, and form the two sets of rectangles, of total areas <m>S_n</m>, <m>s_n</m>, as indicated in <xref ref="ch7-figure-58" text="custom">Fig. 58 <m>a\,b\,c</m></xref>; then <m>S_n</m> and <m>s_n</m> tend, as <m>n\to\infty</m>, to a common limit <m>S</m>, which we call the area of the region.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 138 (no title printed) -->
+    <section xml:id="ch7-art-138">
+        <title/>
+
+        <p>
+            This definition, however, may be generalised.
+            Suppose that instead of dividing <m>pq</m> into <m>2^n</m> equal parts we divide it into <m>\nu</m> parts of any kind, subject only to the condition that each part is less than <m>\delta_\nu</m>, where <m>\delta_\nu</m> is a number which tends to 0 as <m>\nu\to\infty</m>.
+            We then construct an outer and an inner area <m>\Sigma_\nu</m>, <m>\sigma_\nu</m> as shown in <xref ref="ch7-figure-59" text="custom">Fig. 59</xref>.
+            If <m>S_n</m> and <m>s_n</m> are defined as in <xref ref="ch7-art-137" text="custom">§ 137</xref>, it is easy to see<!-- Original: footnote * on page 273 --><fn xml:id="ch7-fn-6">The reader should draw a figure to illustrate these inequalities.</fn> that <m>S_n \gt \sigma_\nu</m> and <m>s_n \lt \Sigma_\nu</m> for all values of <m>n</m> and <m>\nu</m>; and, as <m>S</m> is the limit of <m>S_n</m> and <m>s_n</m>, it follows that <m>S \geqq \sigma_\nu</m>, <m>S \leqq \Sigma_\nu</m> for all values of <m>\nu</m>.
+            <!-- A speck stands above the space after "follows". -->
+            Hence
+            <md>
+                S-\sigma_\nu \leqq \Sigma_\nu-\sigma_\nu,\quad \Sigma_\nu-S \leqq \Sigma_\nu-\sigma_\nu.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 59 (no caption printed), page 273, set at the right of the text -->
+        <figure xml:id="ch7-figure-59">
+            <caption/>
+            <image source="ch7-figure-7" width="35%">
+                <description><p>An increasing arc from P to Q above a base pq. The base is divided into seven parts of unequal breadth; over each part an outer rectangle reaches up to the arc's right-hand end and a shaded inner rectangle up to its left-hand end, so that the outer rectangles form a staircase above the arc and the inner ones a shaded staircase below it.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            But it is obvious from the figure that
+            <md>
+                \Sigma_\nu-\sigma_\nu \lt \delta_\nu\{f(b)-f(a)\},
+            </md>
+            <!-- page 274 (PDF 294) -->
+            and so <m>\Sigma_\nu-\sigma_\nu\to 0</m>: hence <m>S-\sigma_\nu\to 0</m>, or <m>\lim\sigma_\nu=S</m>; and similarly <m>\lim\Sigma_\nu=S</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 139 (no title printed) -->
+    <section xml:id="ch7-art-139">
+        <title/>
+
+        <p>
+            We can give an analytical form to the definition of the area as follows:
+        </p>
+
+        <!-- The definition is printed in italics, run on after "as follows:", with no heading. -->
+        <definition xml:id="ch7-def-area-analytical">
+            <statement>
+                <p>
+                    Divide up the interval <m>(a, b)</m> by the points
+                    <md>
+                        a=x_0,\ x_1,\ x_2,\ \dots,\ x_\nu=b
+                    </md>
+                    and let
+                    <md>
+                        <mrow>\Sigma_\nu=(x_1-x_0)f(x_1)+(x_2-x_1)f(x_2)+\dots+(x_\nu-x_{\nu-1})f(x_\nu),</mrow>
+                        <mrow>\sigma_\nu=(x_1-x_0)f(x_0)+(x_2-x_1)f(x_1)+\dots+(x_\nu-x_{\nu-1})f(x_{\nu-1}).</mrow>
+                    </md>
+                </p>
+                <p>
+                    Then if, as <m>\nu\to\infty</m>, all the sub-intervals <m>x_{s+1}-x_s</m> tend to zero, i.e. if, given <m>\delta</m>, we can choose <m>n</m> so that for <m>\nu \gt n</m> all of
+                    <md>
+                        x_1-x_0,\quad x_2-x_1,\quad \dots,\quad x_\nu-x_{\nu-1}
+                    </md>
+                    are less than <m>\delta</m>, the two sums <m>\Sigma_\nu</m>, <m>\sigma_\nu</m> tend to a common limit <m>s</m>, which we define to be the area of the region <m>PpqQ</m>.
+                    <!-- The page prints a lower-case s here, where § 138 calls the limit S (checked at 300 dpi). -->
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 140 (no title printed) -->
+    <section xml:id="ch7-art-140">
+        <title/>
+
+        <p>
+            So far we have supposed that <m>f(x)</m> is a <em>positive and increasing</em> function.
+            It remains to generalize our definitions so as to apply to a number of other cases.
+        </p>
+
+        <p>
+            (i) The preceding analysis is in no way affected if we suppose that <m>f(x)</m> is a <em>decreasing</em> instead of an increasing function.
+        </p>
+
+        <p>
+            (ii) Now let us suppose that <m>f(x)</m>, while increasing or decreasing steadily throughout <m>(a, b)</m>, changes its sign (as at <m>R</m> in <xref ref="ch7-figure-60" text="custom">Fig. 60</xref>).
+            In this case we may still use the analytical definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+            It should however be observed that, along the arc <m>PR</m>, <m>f(x)</m> is negative.
+            If we apply the definition of <xref ref="ch7-art-139" text="custom">§ 139</xref> to the regions <m>PpR</m>, <m>RqQ</m> separately, the first has a negative and the second a positive area; and the number furnished by the definition as the area of the whole region <m>PpqQ</m> is the difference and not the sum of these sub-regions.
+            If we want the sum we must calculate the area of each sub-region separately and change the sign of the area of the first before adding it to that of the second.
+        </p>
+
+        <!-- Original: Fig. 60 (no caption printed), page 274, set at the right of the text -->
+        <figure xml:id="ch7-figure-60">
+            <caption/>
+            <image source="ch7-figure-8" width="35%">
+                <description><p>Axes OX and OY. An increasing curve starts at P below the axis OX, crosses the axis at R, and rises to Q above it. The ordinate from p on the axis down to P, and the ordinate from q up to Q, close the regions PpR below the axis and RqQ above it.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            (iii) Next we may suppose that <m>f(x)</m> does not either increase or decrease steadily throughout the <em>whole</em> interval <m>(a, b)</m>, but that
+            <!-- page 275 (PDF 295) -->
+            <m>(a, b)</m> can be divided into a finite number of regions throughout each of which <m>f(x)</m> increases or decreases steadily (as in <xref ref="ch7-figure-61" text="custom">Fig. 61</xref>).
+        </p>
+
+        <!-- Original: Fig. 61 (no caption printed), page 275 -->
+        <figure xml:id="ch7-figure-61">
+            <caption/>
+            <image source="ch7-figure-9" width="55%">
+                <description><p>Axes OX and OY, with ordinates at p, r, s, t and q. Two curves are drawn over pq. The upper one falls from P to R, rises to a peak at S, falls to T and rises again to Q. The lower one falls from P, crosses below the axis to R under r, rises across the axis to S, falls gently to T and rises a little to Q.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Then we define the areas of each of the regions <m>PprR</m>, <m>RrsS</m>, <m>SstT</m>, <m>TtqQ</m> as in <xref ref="ch7-art-139" text="custom">§ 139</xref>, and that of <m>PpqQ</m> as their sum.
+            Here again it is to be observed that if <m>f(x)</m> changes sign some parts of the region will be reckoned as having negative areas.
+        </p>
+
+        <p>
+            (iv) The reader will now find no difficulty in seeing how to define the area of any such curvilinear region as is likely to occur in elementary work.
+            Thus in the case of the region shown in <xref ref="ch7-figure-62" text="custom">Fig. 62</xref> we add the areas of the regions bounded by dotted lines and subtract those of the shaded regions.
+            This gives the total area, counting the part below the axis of <m>x</m> negatively.
+            To find the area of the closed curve, in the ordinary geometrical sense, we must, before carrying out this process, change the sign of the areas of the two negative sub-regions.
+        </p>
+
+        <!-- Original: Fig. 62 (no caption printed), page 275, set between "bounded by dotted lines" and "and subtract" -->
+        <figure xml:id="ch7-figure-62">
+            <caption/>
+            <image source="ch7-figure-10" width="70%">
+                <description><p>A long closed oval, tilted up to the right, drawn with a thick line across a pair of axes; it extends both above and below the horizontal axis. Dotted lines mark out sub-regions inside the oval: one bounded by the upper arc and a horizontal line just above the axis, and one bounded by the lower arc and a horizontal line just below it. Two small slivers between the oval and short vertical lines, one at the far left below the axis and one at the far right above it, are shaded.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 276 (PDF 296) -->
+    <!-- Original: § 141 (the whole article is set in small type) -->
+    <section xml:id="ch7-art-141">
+        <title>Lengths of Curves</title>
+
+        <!-- small type begins -->
+        <p>
+            The notion of the <em>length</em> of a curve is capable of precise mathematical analysis just as much as that of an area, but the analysis is rather more difficult, and we shall not give any general treatment of the question here.
+            We shall however consider briefly the case in which the curve is a circle, since the assumption that a circular arc has a length is fundamental in elementary Trigonometry (see for example p. 169, footnote<!-- XREF: ch5, page 169 (PDF 189), the footnote on that page -->).
+        </p>
+
+        <!-- Original: Fig. 63 (no caption printed), page 276 -->
+        <figure xml:id="ch7-figure-63">
+            <caption/>
+            <image source="ch7-figure-11" width="60%">
+                <description><p>A chord AB, with the tangents AT and BT meeting at T above it, and the arc ACB of the circle between them, C its middle point. The tangent at C meets AT at D and BT at E. The chords AC and CB are drawn; F and G are the middle points of the arcs AC and CB, and the tangents at F and G meet AT at H, DE at I and J, and BT at K. Chords join A, F, C, G and B.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Let <m>ACB</m> (<xref ref="ch7-figure-63" text="custom">Fig. 63</xref>) be an arc of a circle, <m>C</m> its middle point (i.e. the point equidistant from <m>A</m> and <m>B</m>), and <m>AT</m>, <m>BT</m> the tangents at <m>A</m> and <m>B</m>.
+            Then it is easy to prove that the tangent at <m>C</m> meets <m>AT</m>, <m>BT</m> in points <m>D</m>, <m>E</m> between <m>A</m>, <m>T</m> and <m>B</m>, <m>T</m> respectively<!-- Original: footnote * on page 276 --><fn xml:id="ch7-fn-7">For the distance of every point of the tangent, other than <m>C</m>, from the centre of the circle is greater than that of any point on the circumference.</fn>.
+            Then <m>AC+CB \gt AB</m> and
+            <md>
+                AT+TB=AD+DT+TE+EB \gt AD+DE+EB.
+            </md>
+            <!-- A speck stands beside the last plus sign of this display. -->
+            Thus if <m>AB=s_0</m>, <m>AC+CB=s_1</m>, <m>AT+TB=S_0</m> and <m>AD+DE+EB=S_1</m>, we have <m>s_0 \lt s_1</m>, <m>S_0 \gt S_1</m>.
+        </p>
+
+        <p>
+            Now let <m>F</m> and <m>G</m> be the middle points of the arcs <m>AC</m>, <m>CB</m>, and <m>HFI</m>, <m>JGK</m> the corresponding tangents.
+            If we put
+            <md>
+                AF+FC+CG+GB=s_2,\quad AH+HI+IJ+JK+KB=S_2,
+            </md>
+            it is easy to prove as above that <m>s_0 \lt s_1 \lt s_2</m> and <m>S_0 \gt S_1 \gt S_2</m>.
+        </p>
+
+        <p>
+            Proceeding in this way we define two sequence of numbers <m>s_0, s_1, s_2, \dots</m>, <m>S_0, S_1, S_2, \dots</m> such that <m>s_n</m> is the perimeter of part of a polygon inscribed in the circle and <m>S_n</m> that of part of a polygon circumscribed to the circle, while
+            <md>
+                s_0 \lt s_1 \lt s_2 \lt \dots \lt s_n \lt \dots,\quad S_0 \gt S_1 \gt S_2 \gt \dots \gt S_n \gt \dots.
+            </md>
+            It is moreover easy to see that every <m>s_n</m> is less than every <m>S_n</m>.
+            Hence <m>s_n</m> and <m>S_n</m> tend to limits as <m>n\to\infty</m>.
+            <!-- The letter for the angle is read as α: its glyph is the bold, round one, and it is an angle. -->
+            But if <m>\alpha</m> is the angle subtended by the whole arc at the centre of the circle, that subtended by one of the chords by which <m>s_n</m> is defined is <m>\alpha/2^n</m>, and
+            <md>
+                S_n-s_n=S_n\{1-\cos(\alpha/2^n)\} \lt S_0\{1-\cos(\alpha/2^n)\},
+            </md>
+            and therefore tends to zero as <m>n\to\infty</m>.
+            Hence <m>s_n</m> and <m>S_n</m> tend to the same limit <m>l</m>, which we call the <term>length</term> of the arc <m>AB</m>.
+        </p>
+
+        <p>
+            <!-- page 277 (PDF 297) -->
+            It is easy to generalise the foregoing reasoning to cover the case in which the arc is subdivided in any manner instead of by repeated bisection (cf. <xref ref="ch7-art-138" text="custom">§ 138</xref>).
+            Similar reasoning may be applied to curves other than circles, the only difficulty being that of defining the precise conditions under which such a point as <m>D</m> always falls between <m>A</m> and <m>T</m><!-- Original: footnote * on page 277 --><fn xml:id="ch7-fn-8">I am indebted to Mr Bromwich for the substance of this section. It enables us to complete the proof of the inequalities <m>\sin x \lt x \lt \tan x</m> assumed in Ex. xxxvii. 14<!-- XREF: probably ch5, Ex. XXXVII. 14 -->.</fn>.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 142 -->
+    <section xml:id="ch7-art-142">
+        <title>The definite integral</title>
+
+        <p>
+            Let us now suppose that <m>f(x)</m> is a function which satisfies the conditions of the preceding sections, so that the region bounded by the curve <m>y=f(x)</m>, the ordinates <m>x=a</m> and <m>x=b</m>, and the axis of <m>x</m> has a definite area.
+            Then we proved in <xref ref="ch6" text="custom">Ch. VI</xref> (§ 127<!-- XREF: ch6, § 127 -->) that if we could find an <sq>integral function</sq> of <m>f(x)</m>, i.e. a function <m>F(x)</m> such that
+            <md>
+                F'(x)=f(x),\quad F(x)=\int f(x)\,dx,
+            </md>
+            then the area in question is <m>F(b)-F(a)</m>.
+        </p>
+
+        <p>
+            As we saw in <xref ref="ch6" text="custom">Ch. VI</xref>, however, to actually determine the form of <m>F(x)</m> is not always practicable.
+            It is therefore convenient to have a formula which represents the area <m>PpqQ</m> and contains no explicit reference to <m>F(x)</m>.
+            We shall write
+            <md>
+                <mrow xml:id="ch7-art-142-eq-1">\text{area }PpqQ=\int_a^b f(x)\,dx. \tag{1}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The expression on the right-hand side of this equation may then be regarded as being defined in either of two ways.
+            We may regard it as simply an abbreviation for <m>F(b)-F(a)</m>, where <m>F(x)</m> is some integral function of <m>f(x)</m>, whether an actual formula expressing it is known or not; or we may regard it as the value of the area <m>PpqQ</m>, as directly defined in <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+            It follows from § 127<!-- XREF: ch6, § 127 --> that these two definitions are equivalent in all cases to which we have shown that the direct definition is applicable.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            An example of a case in which the direct definition (so far as we know at present) cannot be applied is obtained by supposing
+            <md>
+                <mrow>f(x)=3x^2\sin(1/x)-x\cos(1/x)\ (x \neq 0),\quad f(x)=0\ (x=0),</mrow>
+                <mrow>\text{and}\qquad F(x)=x^3\sin(1/x)\ (x \neq 0),\quad F(x)=0\ (x=0).</mrow>
+            </md>
+            Then <m>F'(x)=f(x)</m> and
+            <md>
+                F(b)-F(a)=b^3\sin(1/b)-a^3\sin(1/a).
+            </md>
+            But since <m>f(x)</m> changes its sign infinitely often as <m>x</m> approaches 0, and has an infinity of maxima and minima near <m>x=0</m>, our proof of the applicability of the direct method of definition fails if <m>a</m> and <m>b</m> have opposite signs.
+        </p>
+        <!-- page 278 (PDF 298) -->
+        <p>
+            As a matter of fact the scope of the direct definition may be greatly extended.
+            In particular it may be proved applicable to all <em>continuous</em> functions (such as <m>f(x)</m> above).
+            But the restricted proof which we have given will be sufficient for our present purposes.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            The number
+            <!-- The page labels this display (1) as well, though the display "area PpqQ = ..." on the page before is also (1). -->
+            <md>
+                <mrow xml:id="ch7-art-142-eq-1b">\int_a^b f(x)\,dx, \tag{1}</mrow>
+            </md>
+            is called a <term>definite integral</term>; <m>a</m> and <m>b</m> are called its <term>lower and upper limits</term>; <m>f(x)</m> is called the <term>subject of integration</term> or <term>integrand</term>, and the interval <m>(a, b)</m> the <term>range of integration</term>.
+            The definite integral depends on <m>a</m> and <m>b</m> and the form of the function <m>f(x)</m> only.
+            The reader should be careful to observe that it is <em>not a function of <m>x</m></em>.
+            On the other hand the integral function
+            <md>
+                F(x)=\int f(x)\,dx
+            </md>
+            is sometimes called the <term>indefinite integral</term> of <m>f(x)</m>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The distinction between the definite and the indefinite integral is merely one of point of view.
+            The definite integral <m>\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)</m> is a function of <m>b</m>, and may be regarded as a particular integral function of <m>f(b)</m>.
+            On the other hand the indefinite integral <m>F(x)</m> can always be expressed by means of a definite integral, since
+            <md>
+                F(x)=F(a)+\int_a^x f(t)\,dt.
+            </md>
+        </p>
+
+        <p>
+            But when we are considering <sq>indefinite integrals</sq> or <sq>integral functions</sq> we are usually thinking of <em>a relation between two functions</em>, in virtue of which one is the derivative of the other.
+            And when we are considering a <sq>definite integral</sq> we are not as a rule concerned with any possible variation of the limits; usually the limits are constants such as 0 and 1: and
+            <md>
+                \int_0^1 f(x)\,dx=F(1)-F(0)
+            </md>
+            is not a function at all, but a mere number.
+        </p>
+
+        <p>
+            If, in the definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>, we write <m>\delta x_\nu</m> for <m>x_{\nu+1}-x_\nu</m>, we obtain the formulae
+            <md>
+                \int_a^b f(x)\,dx=\lim\Sigma f(x_{\nu+1})\,\delta x_\nu=\lim\Sigma f(x_\nu)\,\delta x_\nu.
+            </md>
+            It was this expression of the definite integral as the limit of a sum which suggested the notation which is now invariably used.
+        </p>
+
+        <p>
+            Since <m>1/x</m> is a continuous and steadily decreasing function of <m>x</m> for all positive values of <m>x</m>, the investigations of the preceding paragraphs supply us with a proof of the actual existence of the function <m>\log x</m>, which we agreed to assume provisionally in § 112<!-- XREF: ch6, § 112 -->.
+        </p>
+        <!-- small type ends -->
+
+        <!-- page 279 (PDF 299) -->
+        <!-- Original: Examples LXV. Calculation of the definite from the indefinite integral. -->
+        <exercises xml:id="ch7-examples-LXV">
+            <title>Examples LXV. Calculation of the definite from the indefinite integral</title>
+            <exercise xml:id="ch7-ex-LXV-1">
+                <p>
+                    Show that
+                    <md>
+                        \int_a^b x^n\,dx=\frac{b^{n+1}-a^{n+1}}{n+1},
+                    </md>
+                    and in particular
+                    <md>
+                        \int_0^1 x^n\,dx=\frac{1}{n+1}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-2">
+                <p>
+                    <md>
+                        \int_a^b\cos mx\,dx=(\sin mb-\sin ma)/m,\quad \int_a^b\sin mx\,dx=(\cos ma-\cos mb)/m.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-3">
+                <p>
+                    <md>
+                        \int_a^b\frac{dx}{1+x^2}=\arc\tan b-\arc\tan a,\quad \int_0^1\frac{dx}{1+x^2}=\tfrac{1}{4}\pi.
+                    </md>
+                </p>
+                <p>
+                    [There is an apparent difficulty here owing to the fact that <m>\arc\tan x</m> is a many valued function.
+                    The difficulty may be avoided by agreeing that in formulae of this kind <m>\arc\tan x</m> is always to denote an angle lying between <m>-\frac{1}{2}\pi</m> and <m>+\frac{1}{2}\pi</m>.
+                    With this convention the equation
+                    <md>
+                        \int_0^x\frac{dt}{1+t^2}=\arc\tan x
+                    </md>
+                    is true for all values of <m>x</m>, for the integral vanishes for <m>x=0</m> and increases steadily and continuously towards <m>+\frac{1}{2}\pi</m> as <m>x</m> increases towards <m>+\infty</m>, decreases steadily and continuously towards <m>-\frac{1}{2}\pi</m> as <m>x</m> decreases towards <m>-\infty</m>.
+                    Similarly in the equation
+                    <md>
+                        \int_0^x\frac{dt}{\surd(1-t^2)}=\arc\sin x,
+                    </md>
+                    where <m>-1 \lt x \lt 1</m>, <m>\arc\sin x</m> denotes an angle always lying between <m>-\frac{1}{2}\pi</m> and <m>+\frac{1}{2}\pi</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-4">
+                <p>
+                    If <m>a</m> and <m>b</m> are both numerically less than unity,
+                    <md>
+                        \int_a^b\frac{dx}{\surd(1-x^2)}=\arc\sin b-\arc\sin a.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-5">
+                <p>
+                    <md>
+                        \int_0^1\frac{dx}{1-x+x^2}=\frac{2\pi}{3\surd 3},\quad \int_0^1\frac{dx}{1+x+x^2}=\frac{\pi}{3\surd 3}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-6">
+                <p>
+                    <!-- The letter is read as α throughout: an angle, with the bold, round glyph. -->
+                    If <m>-\pi \lt \alpha \lt \pi</m>, <m>\displaystyle\int_0^1\frac{dx}{1+2x\cos\alpha+x^2}=\frac{\alpha}{2\sin\alpha}</m>, except when <m>\alpha=0</m>, when the value of the integral is <m>\frac{1}{2}</m>, which is the limit of <m>\frac{1}{2}\alpha\operatorname{cosec}\alpha</m> as <m>\alpha\to 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-7">
+                <p>
+                    <md>
+                        \int_0^1\surd(1-x^2)\,dx=\tfrac{1}{4}\pi,\quad \int_0^a\surd(a^2-x^2)\,dx=\tfrac{1}{4}\pi a^2\quad (a \gt 0).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-8">
+                <p>
+                    <m>\displaystyle\int_0^\pi\frac{dx}{a+b\cos x}=\frac{\pi}{\surd(a^2-b^2)}</m>, if <m>a \gt |b|</m>.
+                    [For the form of the indefinite integral see Ex. lv. 3<!-- XREF: ch6, Ex. LV. 3 -->.
+                    If <m>|a| \lt |b|</m> the subject of integration has an infinity between 0 and <m>\pi</m>.
+                    What is the value of the integral when <m>a</m> is negative and <m>-a \gt |b|</m>?]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-9">
+                <p>
+                    <m>\displaystyle\int_0^{\frac{1}{2}\pi}\frac{dx}{a^2\cos^2x+b^2\sin^2x}=\frac{\pi}{2ab}</m>, if <m>a</m> and <m>b</m> are positive.
+                    What is the value of the integral when <m>a</m> and <m>b</m> have opposite signs, or when both are negative?
+                </p>
+            </exercise>
+            <!-- page 280 (PDF 300) -->
+            <exercise xml:id="ch7-ex-LXV-10">
+                <title>Fourier's integrals</title>
+                <p>
+                    Prove that if <m>m</m> and <m>n</m> are integers
+                    <md>
+                        \int_0^{2\pi}\cos mx\sin nx\,dx
+                    </md>
+                    is always equal to zero, and
+                    <md>
+                        \int_0^{2\pi}\cos mx\cos nx\,dx,\quad \int_0^{2\pi}\sin mx\sin nx\,dx
+                    </md>
+                    are equal to zero unless <m>m=n</m>, when each is equal to <m>\pi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXV-11">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\pi\cos mx\cos nx\,dx</m>, <m>\displaystyle\int_0^\pi\sin mx\sin nx\,dx</m>, are each equal to zero except when <m>m=n</m>, when each is equal to <m>\frac{1}{2}\pi</m>; and that
+                    <md>
+                        \int_0^\pi\cos mx\sin nx\,dx=\frac{2n}{n^2-m^2}
+                    </md>
+                    or zero, according as <m>n\sim m</m> is odd or even.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 143 -->
+    <section xml:id="ch7-art-143">
+        <title>Calculation of the definite integral from its definition as the limit of a sum</title>
+
+        <p>
+            In a few cases we can evaluate a definite integral by a direct calculation, starting from the definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+            As a rule this is by no means as easy as by using the indefinite integral, but the reader will find it instructive to work through a few examples.
+        </p>
+
+        <!-- Original: Examples LXVI. -->
+        <exercises xml:id="ch7-examples-LXVI">
+            <title>Examples LXVI</title>
+            <exercise xml:id="ch7-ex-LXVI-1">
+                <p>
+                    Evaluate <m>\displaystyle\int_a^b x\,dx</m> by dividing <m>(a, b)</m> into <m>n</m> equal parts by the points of division <m>a=x_0, x_1, x_2, \dots, x_n=b</m>, and calculating the limit as <m>n\to\infty</m> of
+                    <md>
+                        (x_1-x_0)f(x_0)+(x_2-x_1)f(x_1)+\dots+(x_n-x_{n-1})f(x_{n-1}).
+                    </md>
+                </p>
+                <p>
+                    [This sum is
+                    <md>
+                        <mrow>\frac{b-a}{n}\left[a+\left(a+\frac{b-a}{n}\right)+\left(a+2\frac{b-a}{n}\right)+\dots+\left\{a+(n-1)\frac{b-a}{n}\right\}\right]</mrow>
+                        <mrow>=\frac{b-a}{n}\left[na+\frac{b-a}{n}\{1+2+\dots+(n-1)\}\right]=(b-a)\left\{a+(b-a)\frac{n(n-1)}{2n^2}\right\},</mrow>
+                    </md>
+                    which tends to the limit <m>\frac{1}{2}(b^2-a^2)</m> as <m>n\to\infty</m>.
+                    Verify the result by graphical reasoning.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVI-2">
+                <p>
+                    Calculate <m>\displaystyle\int_a^b x^2\,dx</m> in the same way.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVI-3">
+                <p>
+                    Calculate <m>\displaystyle\int_a^b x\,dx</m>, where <m>0 \lt a \lt b</m>, by dividing <m>(a, b)</m> into <m>n</m> parts by the points of division <m>a, ar, ar^2, \dots ar^{n-1}</m>, where <m>r^n=b/a</m>.
+                    Extend the result to the more general integral <m>\displaystyle\int_a^b x^m\,dx</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVI-4">
+                <p>
+                    Calculate <m>\displaystyle\int_a^b\cos mx\,dx</m> and <m>\displaystyle\int_a^b\sin mx\,dx</m> by the method of <xref ref="ch7-ex-LXVI-1" text="custom">Ex. 1</xref>.
+                </p>
+            </exercise>
+            <!-- page 281 (PDF 301) -->
+            <exercise xml:id="ch7-ex-LXVI-5">
+                <p>
+                    Prove that <m>\displaystyle n\sum_{r=0}^{n-1}\frac{1}{n^2+r^2}\to\tfrac{1}{4}\pi</m> as <m>n\to\infty</m>.
+                </p>
+                <p>
+                    [This follows from the fact that
+                    <md>
+                        \frac{n}{n^2}+\frac{n}{n^2+1^2}+\dots+\frac{n}{n^2+(n-1)^2}=\sum_{r=0}^{n-1}\frac{(1/n)}{1+(r/n)^2},
+                    </md>
+                    which tends to the limit <m>\displaystyle\int_0^1\frac{dx}{1+x^2}</m> as <m>n\to\infty</m>, by the direct definition of the integral.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVI-6">
+                <p>
+                    Prove that <m>\displaystyle\frac{1}{n^2}\sum_{r=0}^{n-1}\surd(n^2-r^2)\to\tfrac{1}{4}\pi</m>.
+                    [The limit is <m>\displaystyle\int_0^1\surd(1-x^2)\,dx</m>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 144 -->
+    <section xml:id="ch7-art-144">
+        <title>General properties of the definite integral</title>
+
+        <p>
+            The definite integral possesses the important properties expressed by the equations:
+        </p>
+
+        <!-- The labels (1) to (9) of this article are printed at the left. -->
+        <p>
+            <md>
+                <mrow xml:id="ch7-art-144-eq-1">\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx. \tag{1}</mrow>
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            This follows at once from the definition of the integral by means of the integral function <m>F(x)</m>, since <m>F(b)-F(a)=-\{F(a)-F(b)\}</m>.
+            It should be observed that in the <em>direct</em> definition it was essentially supposed that the upper limit was greater than the lower; thus this method of definition does not apply to the integral <m>\displaystyle\int_b^a f(x)\,dx</m> when <m>a \lt b</m>.
+            If we adopt this definition as fundamental we must extend it to such cases by regarding the equation <xref ref="ch7-art-144-eq-1" text="custom">(1)</xref> as a definition of its right-hand side.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            <md>
+                <mrow xml:id="ch7-art-144-eq-2">\int_a^a f(x)\,dx=0. \tag{2}</mrow>
+                <mrow xml:id="ch7-art-144-eq-3">\int_a^b f(x)\,dx+\int_b^c f(x)\,dx=\int_a^c f(x)\,dx. \tag{3}</mrow>
+                <mrow xml:id="ch7-art-144-eq-4">\int_a^b \kappa f(x)\,dx=\kappa\int_a^b f(x)\,dx. \tag{4}</mrow>
+                <mrow xml:id="ch7-art-144-eq-5">\int_a^b\{f(x)+\phi(x)\}\,dx=\int_a^b f(x)\,dx+\int_a^b\phi(x)\,dx. \tag{5}</mrow>
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The reader will find it an instructive exercise to write out formal proofs of these properties, in each case giving a proof starting from (<m>\alpha</m>) the definition by means of the integral function (<m>\beta</m>) the direct definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            The following theorems are also important.
+        </p>
+
+        <!-- Original: (6), printed in italics with no heading -->
+        <theorem xml:id="ch7-art-144-6">
+            <statement>
+                <p>
+                    (6) If <m>f(x) \geqq 0</m> for <m>a \leqq x \leqq b</m>, then <m>\displaystyle\int_a^b f(x)\,dx \geqq 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            (i) If we start from the definition by means of <m>F(x)</m> this is merely another way of stating the result of § 102<!-- XREF: ch6, § 102 -->, <xref ref="ch6" text="custom">Ch. VI</xref>.
+        </p>
+
+        <p>
+            <!-- page 282 (PDF 302) -->
+            (ii) If we start from the direct definition the result is geometrically intuitive.
+            To supply a formal proof we have only to observe that <m>\sigma_\nu</m> (<xref ref="ch7-art-138" text="custom">§ 138</xref>) cannot be negative.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: (7), printed in italics with no heading -->
+        <theorem xml:id="ch7-art-144-7">
+            <statement>
+                <p>
+                    <!-- The page prints F(x), a capital, here (checked at 300 dpi). -->
+                    (7) If, throughout the interval <m>(a, b)</m>, <m>L \leqq F(x) \leqq G</m>, then
+                    <md>
+                        L(b-a) \leqq \int_a^b f(x)\,dx \leqq G(b-a).
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            This follows at once if we apply <xref ref="ch7-art-144-6" text="custom">(6)</xref> to <m>f(x)-L</m> and <m>G-f(x)</m>.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: (8), a display followed by "where ξ lies between a and b" in italics -->
+        <theorem xml:id="ch7-art-144-8">
+            <statement>
+                <p>
+                    <md>
+                        <mrow xml:id="ch7-art-144-eq-8">\int_a^b f(x)\,dx=(b-a)f(\xi), \tag{8}</mrow>
+                    </md>
+                    where <m>\xi</m> lies between <m>a</m> and <m>b</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            This follows from <xref ref="ch7-art-144-7" text="custom">(7)</xref>.
+            For we can take <m>L</m> to be the least and <m>G</m> the greatest value of <m>f(x)</m> in <m>(a, b)</m>.
+            Then the integral is equal to <m>H(b-a)</m>, where <m>H</m> lies between <m>L</m> and <m>G</m>.
+            But since <m>f(x)</m> is continuous there must be a value of <m>\xi</m> for which <m>f(\xi)=H</m> (§ 86<!-- XREF: ch5, § 86 -->).
+        </p>
+
+        <p>
+            If <m>F(x)</m> is the integral function we can write the result of <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> in the form
+            <md>
+                F(b)-F(a)=(b-a)F'(\xi),
+            </md>
+            so that <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> appears now to be only another way of stating the Mean Value Theorem of <xref ref="ch6" text="custom">Ch. VI</xref>, § 106<!-- XREF: ch6, § 106 -->.
+            We may call <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> the <term>First Mean Value Theorem for Integrals</term>.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: (9) The Generalised Mean Value Theorem for integrals. -->
+        <theorem xml:id="ch7-art-144-9">
+            <title>(9) The Generalised Mean Value Theorem for integrals</title>
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> is positive and <m>L</m> and <m>G</m> are defined as in <xref ref="ch7-art-144-7" text="custom">(7)</xref>, then
+                    <md>
+                        L\int_a^b\phi(x)\,dx \leqq \int_a^b f(x)\phi(x)\,dx \leqq G\int_a^b\phi(x)\,dx;
+                    </md>
+                    and
+                    <md>
+                        \int_a^b f(x)\phi(x)\,dx=f(\xi)\int_a^b\phi(x)\,dx,
+                    </md>
+                    where <m>\xi</m> is defined as in <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- small type begins -->
+        <p>
+            This follows at once by applying <xref ref="ch7-art-144-6" text="custom">(6)</xref> to the integrals
+            <md>
+                \int_a^b\{f(x)-L\}\phi(x)\,dx,\quad \int_a^b\{G-f(x)\}\phi(x)\,dx.
+            </md>
+        </p>
+
+        <p>
+            The reader should formulate for himself the corresponding result which holds when <m>\phi(x)</m> is always negative.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXVII. -->
+        <exercises xml:id="ch7-examples-LXVII">
+            <title>Examples LXVII</title>
+            <exercise xml:id="ch7-ex-LXVII-1">
+                <p>
+                    Show, by means of the direct definition of the definite integral, and equations <xref ref="ch7-art-144-eq-1" text="custom">(1)</xref><ndash/><xref ref="ch7-art-144-eq-5" text="custom">(5)</xref> above, that
+                    <md>
+                        <mrow>\text{(i)}\quad \int_{-a}^a\phi(x^2)\,dx=2\int_0^a\phi(x^2)\,dx,\quad \int_{-a}^a x\phi(x^2)\,dx=0.</mrow>
+                        <mrow>\text{(ii)}\quad \int_0^{\frac{1}{2}\pi}\phi(\cos x)\,dx=\int_0^{\frac{1}{2}\pi}\phi(\sin x)\,dx=\tfrac{1}{2}\int_0^\pi\phi(\sin x)\,dx.</mrow>
+                        <mrow>\text{(iii)}\quad \int_0^{m\pi}\phi(\cos^2x)\,dx=m\int_0^\pi\phi(\cos^2x)\,dx,</mrow>
+                    </md>
+                    <!-- page 283 (PDF 303) -->
+                    <m>m</m> being an integer.
+                    [The truth of these equations will appear geometrically intuitive, if the graphs of the functions under the sign of integration are sketched.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-2">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\pi\frac{\sin n\theta}{\sin\theta}\,d\theta=\pi</m> or 0 according as <m>n</m> is odd or even.
+                    [Use the formula <m>(\sin n\theta)/(\sin\theta)=2\cos(n-1)\theta+2\cos(n-3)\theta+\dots</m>, the last term being 1 or <m>2\cos\theta</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-3">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\pi\sin n\theta\cot\theta\,d\theta=0</m> or <m>\pi</m> according as <m>n</m> is odd or even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-4">
+                <p>
+                    If <m>\phi(\theta)=a_0+a_1\cos\theta+b_1\sin\theta+a_2\cos 2\theta+\dots+a_n\cos n\theta+b_n\sin n\theta</m>, then
+                    <md>
+                        \int_0^{2\pi}\phi(\theta)\,d\theta=2\pi a_0,\quad \int_0^{2\pi}\cos k\theta\,\phi(\theta)\,d\theta=\pi a_k,\quad \int_0^{2\pi}\sin k\theta\,\phi(\theta)\,d\theta=\pi b_k,
+                    </md>
+                    if <m>k</m> is a positive integer less than <m>n</m>.
+                    If <m>k \gt n</m> the value of each of the last two integrals is zero.
+                    [Use <xref ref="ch7-ex-LXV-10" text="custom">Ex. lxv. 10</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-5">
+                <p>
+                    If <m>\phi(\theta)=a_0+a_1\cos\theta+a_2\cos 2\theta+\dots+a_n\cos n\theta</m> then
+                    <md>
+                        \int_0^\pi\phi(\theta)\,d\theta=\pi a_0,\quad \int_0^\pi\cos k\theta\,\phi(\theta)\,d\theta=\tfrac{1}{2}\pi a_k,
+                    </md>
+                    if <m>k</m> is a positive integer less than <m>n</m>.
+                    If <m>k \gt n</m> the value of the last integral is zero.
+                    [Use <xref ref="ch7-ex-LXV-11" text="custom">Ex. lxv. 11</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-6">
+                <p>
+                    If <m>f(x) \leqq \phi(x)</m> for <m>a \leqq x \leqq b</m>, then <m>\displaystyle\int_a^b f\,dx \leqq \int_a^b\phi\,dx</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-7">
+                <p>
+                    Prove that
+                    <md>
+                        0 \lt \int_0^{\frac{1}{2}\pi}(\sin\theta)^{n+1}\,d\theta \lt \int_0^{\frac{1}{2}\pi}(\sin\theta)^n\,d\theta,\quad 0 \lt \int_0^{\frac{1}{4}\pi}(\tan\theta)^{n+1}\,d\theta \lt \int_0^{\frac{1}{4}\pi}(\tan\theta)^n\,d\theta.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-8">
+                <p>
+                    <!-- The footnote mark is printed after the number "8"; PreTeXt allows no footnote there, so the note hangs on the first word. -->
+                    If<!-- Original: footnote * on page 283 --><fn xml:id="ch7-fn-9">Exs. 8<ndash/>12 are taken from Prof. Gibson's <pubtitle>Elementary Treatise on the Calculus</pubtitle>.</fn> <m>n \gt 1</m>, <m>\displaystyle\cdot 5 \lt \int_0^{1/2}\frac{dx}{\surd(1-x^{2n})} \lt \cdot 524</m>.
+                    [The first inequality follows from the fact that <m>\surd(1-x^{2n}) \lt 1</m>, the second from the fact that <m>\surd(1-x^{2n}) \gt \surd(1-x^2)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-9">
+                <p>
+                    Prove that <m>\displaystyle\tfrac{1}{2} \lt \int_0^1\frac{dx}{\surd(4-x^2+x^3)} \lt \tfrac{1}{6}\pi</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-10">
+                <p>
+                    Prove that <m>(3x+8)/16 \lt 1/\surd(4-3x+x^3) \lt 1/\surd(4-3x)</m> if <m>0 \lt x \lt 1</m>, and hence that <m>\displaystyle\tfrac{19}{32} \lt \int_0^1\frac{dx}{\surd(4-3x+x^3)} \lt \tfrac{2}{3}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-11">
+                <p>
+                    Prove that <m>\displaystyle\cdot 573 \lt \int_1^2\frac{dx}{\surd(4-3x+x^3)} \lt \cdot 595</m>.
+                    [Put <m>x=1+u</m>: then replace <m>2+3u^2+u^3</m> by <m>2+4u^2</m> and by <m>2+3u^2</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-12">
+                <p>
+                    <!-- The first letter is read as α: an angle, with the bold glyph. -->
+                    If <m>\alpha</m> and <m>\phi</m> are positive acute angles
+                    <md>
+                        \phi \lt \int_0^\phi\frac{dx}{\surd(1-\sin^2\alpha\sin^2x)} \lt \frac{\phi}{\surd(1-\sin^2\alpha\sin^2\phi)}.
+                    </md>
+                    If <m>\alpha=\phi=\frac{1}{6}\pi</m>, the integral lies between <m>\cdot 523</m> and <m>\cdot 541</m>.
+                </p>
+            </exercise>
+            <!-- page 284 (PDF 304) -->
+            <exercise xml:id="ch7-ex-LXVII-13">
+                <p>
+                    Prove that <m>\displaystyle\left|\int_a^b\phi(x)\,dx\right| \leqq \int_a^b|\phi(x)|\,dx</m>.
+                    [Let <m>\beta, \gamma, \dots \kappa</m> be the values of <m>x</m> for which <m>\phi(x)</m> changes sign.
+                    Then
+                    <!-- The left-hand side of the first line is printed without modulus signs. -->
+                    <md>
+                        <mrow>\int_a^b\phi(x)\,dx \leqq \left|\int_a^\beta\phi(x)\,dx\right|+\left|\int_\beta^\gamma\phi(x)\,dx\right|+\dots+\left|\int_\kappa^b\phi(x)\,dx\right|</mrow>
+                        <mrow>=\left(\int_a^\beta+\int_\beta^\gamma+\dots+\int_\kappa^b\right)|\phi(x)|\,dx=\int_a^b|\phi(x)|\,dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    The reader should also attempt to prove this result directly from the definition of the integral as the limit of a sum <m>\Sigma_\nu</m> (<xref ref="ch7-art-138" text="custom">§ 138</xref>), showing that, if <m>\Sigma_\nu'</m> is the corresponding sum for the function <m>|\phi(x)|</m>, then <m>|\Sigma_\nu| \leqq \Sigma_\nu'</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVII-14">
+                <p>
+                    If <m>|f(x)| \leqq M</m>, then <m>\displaystyle\left|\int_a^b f(x)\phi(x)\,dx\right| \leqq M\int_a^b|\phi(x)|\,dx</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 145 -->
+    <section xml:id="ch7-art-145">
+        <title>Integration by parts and by substitution</title>
+
+        <p>
+            It follows from Theorem (3) of § 94<!-- XREF: ch6, § 94, Theorem (3) --> that
+            <md>
+                \int_a^b f(x)\phi'(x)\,dx=f(b)\phi(b)-f(a)\phi(a)-\int_a^b f'(x)\phi(x)\,dx.
+            </md>
+        </p>
+
+        <p>
+            This formula is known as the formula for <term>integration by parts</term>, as applied to definite integrals.
+            Again we know (§ 108<!-- XREF: ch6, § 108 -->) that if <m>F(t)</m> is the integral function of <m>f(t)</m>, then
+            <md>
+                \int f\{\phi(x)\}\phi'(x)\,dx=F\{\phi(x)\}.
+            </md>
+            Hence if <m>\phi(a)=c</m>, <m>\phi(b)=d</m>, we have
+            <md>
+                \int_c^d f(t)\,dt=F(d)-F(c)=F\{\phi(b)\}-F\{\phi(a)\}=\int_a^b f\{\phi(x)\}\phi'(x)\,dx;
+            </md>
+            which is the formula for the transformation of a definite integral by <term>substitution</term>.
+        </p>
+
+        <p>
+            The formulae for integration by parts and for transformation often enable us to evaluate a definite integral without the labour of actually finding the integral function of the subject of integration, and sometimes even when the integral function cannot be found.
+            Some instances of this will be found in the following examples.
+            That the value of a definite integral may sometimes be found without a knowledge of the integral function is only to be expected, for the fact that we cannot determine the general form of a function <m>F(x)</m> in no way precludes the possibility that we may be able to determine the difference <m>F(b)-F(a)</m> between two of its particular values.
+            But as a rule this can only be effected by the use of more advanced methods than are at present at our disposal.
+        </p>
+
+        <!-- page 285 (PDF 305) -->
+        <!-- Original: Examples LXVIII. -->
+        <exercises xml:id="ch7-examples-LXVIII">
+            <title>Examples LXVIII</title>
+            <exercise xml:id="ch7-ex-LXVIII-1">
+                <p>
+                    Prove that
+                    <md>
+                        \int_a^b xf''(x)\,dx=\{bf'(b)-f(b)\}-\{af'(a)-f(a)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-2">
+                <p>
+                    More generally, <m>\displaystyle\int_a^b x^mf^{(m+1)}(x)\,dx=F(b)-F(a)</m>, where
+                    <!-- The second and third terms are printed f^(m-1) x and f^(m-2) x, without brackets round the argument. -->
+                    <md>
+                        F(x)=x^mf^{(m)}(x)-mx^{m-1}f^{(m-1)}x+m(m-1)x^{m-2}f^{(m-2)}x-\dots+(-1)^mm!\,f(x).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-3">
+                <p>
+                    Prove that <m>\displaystyle\int_0^1\arc\sin x\,dx=\tfrac{1}{2}\pi-1</m>, <m>\displaystyle\int_0^1 x\arc\tan x\,dx=\tfrac{1}{4}\pi-\tfrac{1}{2}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-4">
+                <p>
+                    Prove that
+                    <md>
+                        \int_0^{\frac{1}{2}\pi}\frac{x\cos x\sin x\,dx}{(a^2\cos^2x+b^2\sin^2x)^2}=\frac{\pi}{4ab^2(a+b)}.
+                    </md>
+                </p>
+                <p>
+                    [Integrate by parts and use Ex. lv. 9<!-- XREF: ch6, Ex. LV. 9 -->.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-5">
+                <p>
+                    <md>
+                        <mrow>\text{If}\quad f_1(x)=\int_0^x f(t)\,dt,\quad f_2(x)=\int_0^x f_1(t)\,dt,\quad \dots f_k(x)=\int_0^x f_{k-1}(t)\,dt,</mrow>
+                        <mrow>\text{then}\quad f_k(x)=\frac{1}{(k-1)!}\int_0^x f(t)(x-t)^{k-1}\,dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [Integrate repeatedly by parts.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-6">
+                <p>
+                    If <m>\displaystyle u_{m,n}=\int_0^1 x^m(1-x)^n\,dx</m>, where <m>m</m> and <m>n</m> are positive integers, prove by integration by parts that <m>(m+n+1)u_{m,n}=nu_{m,n-1}</m>, and deduce that
+                    <md>
+                        u_{m,n}=\frac{m!\,n!}{(m+n+1)!}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-7">
+                <p>
+                    If <m>\displaystyle u_n=\int_0^{\frac{1}{4}\pi}(\tan\theta)^n\,d\theta</m>, prove that <m>u_n+u_{n-2}=1/(n-1)</m>.
+                    Hence evaluate the integral for all positive integral values of <m>n</m>.
+                </p>
+                <p>
+                    [Put <m>(\tan\theta)^n=(\tan\theta)^{n-2}(\sec^2\theta-1)</m> and integrate by parts.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-8">
+                <p>
+                    Deduce from the last example that <m>u_n</m> lies between <m>1/\{2(n-1)\}</m> and <m>1/\{2(n+1)\}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-9">
+                <p>
+                    If <m>\displaystyle u_n=\int_0^{\frac{1}{2}\pi}(\sin x)^n\,dx</m>, prove that <m>u_n=\{(n-1)/n\}u_{n-2}</m>.
+                    [Write <m>(\sin x)^{n-1}\sin x</m> for <m>(\sin x)^n</m> and integrate by parts.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-10">
+                <p>
+                    Deduce that <m>u_n</m> is equal to
+                    <md>
+                        \frac{2\,.\,4\,.\,6\,..\,(n-1)}{3\,.\,5\,.\,7\,..\,n},\quad \tfrac{1}{2}\pi\frac{1\,.\,3\,.\,5\,..\,(n-1)}{2\,.\,4\,.\,6\,..\,n}
+                    </md>
+                    according as <m>n</m> is odd or even.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-11">
+                <title>The Second Mean Value Theorem</title>
+                <p>
+                    If <m>f(x)</m> is a function of <m>x</m> which has a differential coefficient of constant sign for all values of <m>x</m> from <m>x=a</m> to <m>x=b</m>, then there is a number <m>\xi</m> between <m>a</m> and <m>b</m> such that
+                    <md>
+                        \int_a^b f(x)\phi(x)\,dx=f(a)\int_a^\xi\phi(x)\,dx+f(b)\int_\xi^b\phi(x)\,dx.
+                    </md>
+                </p>
+                <p>
+                    [Let <m>\displaystyle\int_a^x\phi(t)\,dt=\Phi(x)</m>.
+                    Then
+                    <!-- page 286 (PDF 306) -->
+                    <md>
+                        <mrow>\int_a^b f(x)\phi(x)\,dx=\int_a^b f(x)\Phi'(x)\,dx=f(b)\Phi(b)-\int_a^b f'(x)\Phi(x)\,dx</mrow>
+                        <mrow>\qquad=f(b)\Phi(b)-\Phi(\xi)\int_a^b f'(x)\,dx,</mrow>
+                    </md>
+                    by the generalised Mean-value Theorem of <xref ref="ch7-art-144" text="custom">§ 144</xref>: i.e.
+                    <md>
+                        \int_a^b f(x)\phi(x)\,dx=f(b)\Phi(b)-\{f(b)-f(a)\}\Phi(\xi),
+                    </md>
+                    which is equivalent to the result given.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-12">
+                <title>Bonnet's form of the Second Mean Value Theorem</title>
+                <p>
+                    If <m>f'(x)</m> is of constant sign, and <m>f(b)</m> and <m>f(a)-f(b)</m> have the same sign, then
+                    <md>
+                        \int_a^b f(x)\phi(x)\,dx=f(a)\int_a^X\phi(x)\,dx
+                    </md>
+                    where <m>X</m> lies between <m>a</m> and <m>b</m>.
+                    [For <m>f(b)\Phi(b)+\{f(a)-f(b)\}\Phi(\xi)=\mu f(a)</m>, where <m>\mu</m> lies between <m>\Phi(\xi)</m> and <m>\Phi(b)</m>, and so is the value of <m>\Phi(x)</m> for a value of <m>x</m> such as <m>X</m>.
+                    The important case is that in which <m>0 \leqq f(b) \leqq f(x) \leqq f(a)</m>.]
+                </p>
+                <p>
+                    Prove similarly that if <m>f(a)</m> and <m>f(b)-f(a)</m> have the same sign
+                    <md>
+                        \int_a^b f(x)\phi(x)\,dx=f(b)\int_X^b\phi(x)\,dx
+                    </md>
+                    where <m>X</m> lies between <m>a</m> and <m>b</m>.
+                    [Use the function <m>\displaystyle\psi(\xi)=\int_\xi^b\phi(x)\,dx</m>.
+                    It will be found that the integral can be expressed in the form
+                    <md>
+                        f(a)\psi(a)+\{f(b)-f(a)\}\psi(\xi).
+                    </md>
+                    The important case is that in which <m>0 \leqq f(a) \leqq f(x) \leqq f(b)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-13">
+                <p>
+                    Prove that <m>\displaystyle\left|\int_X^{X'}\frac{\sin x}{x}\,dx\right| \lt \frac{2}{X}</m>, if <m>X' \gt X \gt 0</m>.
+                    [Apply the first formula of <xref ref="ch7-ex-LXVIII-12" text="custom">Ex. 12</xref>, and note that the integral of <m>\sin x</m> over any interval whatever is numerically less than 2.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-14">
+                <p>
+                    Establish the results of <xref ref="ch7-ex-LXVII-1" text="custom">Ex. lxvii. 1</xref> by means of the rule for substitution.
+                </p>
+                <p>
+                    [In (i) divide the range of integration into the two parts <m>(-a, 0)</m>, <m>(0, a)</m>, and put <m>x=-y</m> in the first.
+                    In (ii) use the substitution <m>x=\frac{1}{2}\pi-y</m> to obtain the first equation: to obtain the second divide the range <m>(0, \pi)</m> into two equal parts and use the substitution <m>x=\frac{1}{2}\pi+y</m>.
+                    In (iii) divide the range into <m>m</m> equal parts and use the substitutions <m>x=\pi+y</m>, <m>2\pi+y</m>, etc.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-15">
+                <p>
+                    Prove that <m>\displaystyle\int_a^b F(x)\,dx=\int_a^b F(a+b-x)\,dx</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-16">
+                <p>
+                    Prove that <m>\displaystyle\int_0^{\frac{1}{2}\pi}(\cos x\sin x)^m\,dx=2^{-m}\int_0^{\frac{1}{2}\pi}(\cos x)^m\,dx</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-17">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\pi x\phi(\sin x)\,dx=\tfrac{1}{2}\pi\int_0^\pi\phi(\sin x)\,dx</m>.
+                    [Put <m>x=\pi-y</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-18">
+                <p>
+                    Prove that <m>\displaystyle\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,dx=\tfrac{1}{4}\pi^2</m>.
+                </p>
+            </exercise>
+            <!-- page 287 (PDF 307) -->
+            <exercise xml:id="ch7-ex-LXVIII-19">
+                <p>
+                    Show by means of the transformation <m>x=a\cos^2\theta+b\sin^2\theta</m> that <m>\displaystyle\int_a^b\surd\{(x-a)(b-x)\}\,dx=\tfrac{1}{8}\pi(b-a)^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-20">
+                <p>
+                    Show by means of the substitution <m>(a+b\cos x)(a-b\cos y)=a^2-b^2</m> that
+                    <md>
+                        \int_0^\pi(a+b\cos x)^{-n}\,dx=(a^2-b^2)^{-(n-\frac{1}{2})}\int_0^\pi(a-b\cos y)^{n-1}\,dy,
+                    </md>
+                    if <m>n</m> is a positive integer and <m>a \gt |b|</m>, and evaluate the integral when <m>n=1, 2, 3</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch7-ex-LXVIII-21">
+                <p>
+                    If <m>m</m> and <m>n</m> are positive integers, then
+                    <md>
+                        \int_a^b(x-a)^m(b-x)^n\,dx=(b-a)^{m+n+1}\frac{m!\,n!}{(m+n+1)!}.
+                    </md>
+                </p>
+                <p>
+                    [Put <m>x=a+(b-a)y</m>, and use <xref ref="ch7-ex-LXVIII-6" text="custom">Ex. 6</xref>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 146 -->
+    <section xml:id="ch7-art-146">
+        <title>Proof of Taylor's Theorem by Integration by Parts</title>
+
+        <p>
+            We shall conclude this chapter by giving the alternative form of the proof of Taylor's Theorem to which we alluded in <xref ref="ch7-art-129" text="custom">§ 129</xref>.
+        </p>
+
+        <p>
+            Let <m>f(x)</m> be a function whose first <m>n</m> derivatives are continuous, and consider the integral
+            <md>
+                R_n=\frac{h^n}{(n-1)!}\int_0^1(1-t)^{n-1}f^{(n)}(a+th)\,dt.
+            </md>
+        </p>
+
+        <p>
+            Integrating repeatedly by parts we find that
+            <md>
+                <mrow>R_n=\frac{h^{n-1}}{(n-1)!}\int_0^1(1-t)^{n-1}\frac{d}{dt}\{f^{(n-1)}(a+th)\}\,dt</mrow>
+                <mrow>=-\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)+\frac{h^{n-1}}{(n-2)!}\int_0^1(1-t)^{n-2}f^{(n-1)}(a+th)\,dt</mrow>
+                <mrow>=-\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)-\frac{h^{n-2}}{(n-2)!}f^{(n-2)}(a)-\dots</mrow>
+                <mrow>\qquad-hf'(a)+\int_0^1 f'(a+th)\,dt</mrow>
+                <mrow>=f(a+h)-f(a)-hf'(a)-\dots-\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>f(a+h)=f(a)+hf'(a)+\dots+\frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)</mrow>
+                <mrow xml:id="ch7-art-146-eq-1">\qquad+\frac{h^n}{(n-1)!}\int_0^1(1-t)^{n-1}f^{(n)}(a+th)\,dt, \tag{1}</mrow>
+            </md>
+            which may be regarded as another form of Taylor's Theorem.
+        </p>
+
+        <p>
+            <!-- page 288 (PDF 308) -->
+            Now, by Theorem <xref ref="ch7-art-144-9" text="custom">(9)</xref> of <xref ref="ch7-art-144" text="custom">§ 144</xref>,
+            <md>
+                <mrow>\int_0^1(1-t)^{n-1}f^{(n)}(a+th)\,dt=\int_0^1(1-t)^{n-p}(1-t)^{p-1}f^{(n)}(a+th)\,dt</mrow>
+                <mrow>\qquad=(1-\theta)^{n-p}f^{(n)}(a+\theta h)\int_0^1(1-t)^{p-1}\,dt,</mrow>
+            </md>
+            where <m>0 \lt \theta \lt 1</m>, <m>p</m> being any positive integer not greater than <m>n</m>.
+            Hence
+            <md>
+                <mrow xml:id="ch7-art-146-eq-2">R_n=(1-\theta)^{n-p}f^{(n)}(a+\theta h)h^n/p(n-1)!. \tag{2}</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we take <m>p=n</m> we obtain Lagrange's form of <m>R_n</m>.
+            If on the other hand we take <m>p=1</m> we obtain <term>Cauchy's form</term>, viz.<!-- Original: footnote * on page 288 --><fn xml:id="ch7-fn-10">The method used in <xref ref="ch7-art-129" text="custom">§ 129</xref> can also be modified so as to obtain these alternative forms.</fn>
+            <md>
+                <mrow xml:id="ch7-art-146-eq-3">R_n=(1-\theta)^{n-1}f^{(n)}(a+\theta h)h^n/(n-1)!. \tag{3}</mrow>
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The truth of the equation <xref ref="ch7-art-146-eq-1" text="custom">(1)</xref> may also be proved as follows.
+            Let (in the notation of <xref ref="ch7-art-129" text="custom">§ 129</xref>)
+            <md>
+                F_n(x)=f(b)-f(x)-(b-x)f'(x)-\dots-\frac{(b-x)^{n-1}}{(n-1)!}f^{(n-1)}(x).
+            </md>
+            Then
+            <md>
+                F_n'(x)=-\frac{(b-x)^{n-1}}{(n-1)!}f^{(n)}(x),
+            </md>
+            by differentiation, and so
+            <md>
+                F_n(a)=F_n(b)-\int_a^b F_n'(x)\,dx=\frac{1}{(n-1)!}\int_a^b(b-x)^{n-1}f^{(n)}(x)\,dx;
+            </md>
+            and the equation <xref ref="ch7-art-146-eq-1" text="custom">(1)</xref> above follows at once on writing <m>b=a+h</m>, <m>x=a+th</m>.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 147 (the whole article is set in small type) -->
+    <section xml:id="ch7-art-147">
+        <title>Application of Cauchy's form to the binomial series</title>
+
+        <!-- small type begins -->
+        <p>
+            If <m>f(x)=(1+x)^m</m>, where <m>m</m> is not a positive integer, Cauchy's form of the remainder is
+            <md>
+                R_n=\frac{m(m-1)\dots(m-n+1)}{1\,.\,2\dots(n-1)}\,\frac{(1-\theta)^{n-1}x^n}{(1+\theta x)^{n-m}}.
+            </md>
+        </p>
+
+        <p>
+            Now <m>(1-\theta)/(1+\theta x)</m> is less than unity, so long as <m>-1 \lt x \lt 1</m>, whether <m>x</m> is positive or negative (it will be remembered that the difficulty in using Lagrange's form, in <xref ref="ch7-ex-LVIII-2" text="custom">Ex. lviii. 2</xref>, arose in connection with negative values of <m>x</m>); and <m>(1+\theta x)^{m-1}</m> is less than a constant <m>K</m> for all values of <m>n</m>, being in fact less than <m>(1+|x|)^{m-1}</m> if <m>m \gt 1</m> and than <m>(1-|x|)^{m-1}</m> if <m>m \lt 1</m>.
+            Hence
+            <md>
+                |R_n| \lt K|m|\left|\binom{m-1}{n-1}\right||x^n|=\rho_n,
+            </md>
+            say.
+            But (<xref ref="ch4" text="custom">Ch. iv</xref>, <xref ref="ch4-misc-5" text="custom">Misc. Ex. 5</xref>) <m>\rho_n\to 0</m>, and so <m>R_n\to 0</m>, as <m>n\to\infty</m>.
+            The truth of the Binomial Theorem is thus established for all real values of <m>m</m> and all values of <m>x</m> between <m>-1</m> and <m>+1</m>.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- page 289 (PDF 309) -->
+    <!-- Original: Miscellaneous Examples on Chapter VII. -->
+    <exercises xml:id="ch7-misc-examples">
+        <title>Miscellaneous Examples on Chapter VII</title>
+        <exercise xml:id="ch7-misc-1">
+            <p>
+                Verify the terms given of the following Taylor's Series:
+                <!-- The labels (1) to (4) are printed at the left. -->
+                <md>
+                    <mrow>\tan x=x+\tfrac{1}{3}x^3+\tfrac{2}{15}x^5+\tfrac{17}{315}x^7+\dots, \tag{1}</mrow>
+                    <mrow>\sec x=1+\tfrac{1}{2}x^2+\tfrac{5}{24}x^4+\tfrac{61}{720}x^6+\dots, \tag{2}</mrow>
+                    <mrow>x\operatorname{cosec}x=1+\tfrac{1}{6}x^2+\tfrac{7}{360}x^4+\dots, \tag{3}</mrow>
+                    <mrow>x\cot x=1-\tfrac{1}{3}x^2-\tfrac{1}{45}x^4-\dots. \tag{4}</mrow>
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-2">
+            <p>
+                If <m>f(x)</m> and its first <m>n+2</m> derivatives are continuous, and <m>f^{(n+1)}(0) \neq 0</m>, and <m>\theta_n</m> is the value of <m>\theta</m> which occurs in Lagrange's form of the remainder after <m>n</m> terms of Taylor's Series, show that
+                <md>
+                    \theta_n=\frac{1}{n+1}+\frac{n}{2(n+1)^2(n+2)}\,\frac{f^{(n+2)}(0)}{f^{(n+1)}(0)}\,x(1+\epsilon_x),
+                </md>
+                where <m>\epsilon_x\to 0</m> with <m>x</m>.
+                [Follow the method of <xref ref="ch7-ex-LVII-12" text="custom">Ex. lvii. 12</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-3">
+            <p>
+                Verify the last result when <m>f(x)=1/(1+x)</m>.
+                [Here <m>(1+\theta_nx)^{n+1}=1+x</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-4">
+            <p>
+                <!-- In Misc. Exs. 4-7 the point between a and b, and the argument of the last derivative, are read as α: the glyph is the bold, round one (checked at 600 dpi). -->
+                Show that if <m>f(x)</m> has derivatives of the first three orders
+                <md>
+                    f(b)=f(a)+\tfrac{1}{2}(b-a)\{f'(a)+f'(b)\}-\tfrac{1}{12}(b-a)^3f'''(\alpha),
+                </md>
+                where <m>a \lt \alpha \lt b</m>.
+                [Apply to the function
+                <md>
+                    <mrow>f(x)-f(a)-\tfrac{1}{2}(x-a)\{f'(a)+f'(x)\}</mrow>
+                    <mrow>\qquad-\left(\frac{x-a}{b-a}\right)^3[f(b)-f(a)-\tfrac{1}{2}(b-a)\{f'(a)+f'(b)\}]</mrow>
+                </md>
+                arguments similar to those of <xref ref="ch7-art-129" text="custom">§ 129</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-5">
+            <p>
+                Show that under the same conditions
+                <md>
+                    f(b)=f(a)+(b-a)f'\{\tfrac{1}{2}(a+b)\}+\tfrac{1}{24}(b-a)^3f'''(\alpha).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-6">
+            <p>
+                Show that if <m>f(x)</m> has derivatives of the first five orders
+                <md>
+                    f(b)=f(a)+\tfrac{1}{6}(b-a)\left\{f'(a)+f'(b)+4f'\left(\frac{a+b}{2}\right)\right\}-\tfrac{1}{2880}(b-a)^5f^{(5)}(\alpha).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-7">
+            <p>
+                Show that under the same conditions
+                <md>
+                    f(b)=f(a)+\tfrac{1}{2}(b-a)\{f'(a)+f'(b)\}-\tfrac{1}{12}(b-a)^2\{f''(b)-f''(a)\}+\tfrac{1}{720}(b-a)^5f^{(5)}(\alpha).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-8">
+            <p>
+                Establish the formulae
+                <md>
+                    <mrow>\begin{vmatrix} f(a) \amp f(b) \\ g(a) \amp g(b) \end{vmatrix}=(a-b)\begin{vmatrix} f(a) \amp f'(\beta) \\ g(a) \amp g'(\beta) \end{vmatrix}, \tag{i}</mrow>
+                </md>
+                where <m>\beta</m> lies between <m>a</m> and <m>b</m>, and
+                <md>
+                    <mrow>\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}=\tfrac{1}{2}(b-c)(c-a)(a-b)\begin{vmatrix} f(a) \amp f'(\beta) \amp f''(\gamma) \\ g(a) \amp g'(\beta) \amp g''(\gamma) \\ h(a) \amp h'(\beta) \amp h''(\gamma) \end{vmatrix}, \tag{ii}</mrow>
+                </md>
+                <!-- page 290 (PDF 310) -->
+                where <m>\beta</m> and <m>\gamma</m> lie between the least and greatest of <m>a</m>, <m>b</m>, <m>c</m>.
+                [To prove <xref ref="ch7-misc-8" text="custom">(ii)</xref> consider the function
+                <md>
+                    \phi(x)=\begin{vmatrix} f(a) \amp f(b) \amp f(x) \\ g(a) \amp g(b) \amp g(x) \\ h(a) \amp h(b) \amp h(x) \end{vmatrix}-\frac{(x-a)(x-b)}{(c-a)(c-b)}\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}
+                </md>
+                which vanishes for <m>x=a, b, c</m>.
+                Its first derivative, by Th. B of § 102<!-- XREF: ch6, § 102, Theorem B -->, must vanish for two distinct values of <m>x</m> lying between the least and greatest of <m>a</m>, <m>b</m>, <m>c</m>; and its second derivative must therefore vanish for a value <m>\gamma</m> of <m>x</m> satisfying the same condition.
+                We thus obtain the formula
+                <md>
+                    \begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}=\tfrac{1}{2}(c-a)(c-b)\begin{vmatrix} f(a) \amp f(b) \amp f''(\gamma) \\ g(a) \amp g(b) \amp g''(\gamma) \\ h(a) \amp h(b) \amp h''(\gamma) \end{vmatrix}.
+                </md>
+                The reader will now complete the proof without difficulty.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-9">
+            <p>
+                If <m>F(x)</m> is a function which has continuous derivatives of the first <m>n</m> orders, of which the first <m>n-1</m> vanish for <m>x=0</m>, and <m>A \leqq F^{(n)}(x) \leqq B</m> for <m>0 \leqq x \leqq h</m>, then <m>A(x^n/n!) \leqq F(x) \leqq B(x^n/n!)</m> for <m>0 \leqq x \leqq h</m>.
+            </p>
+            <p>
+                Apply this result to
+                <md>
+                    f(x)-f(0)-xf'(0)-\dots-\frac{x^{n-1}}{(n-1)!}f^{(n-1)}(0),
+                </md>
+                and deduce Taylor's Theorem.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-10">
+            <p>
+                If <m>\Delta_h\phi(x)=\phi(x)-\phi(x+h)</m>, <m>\Delta_h{}^2\phi(x)=\Delta_h\{\Delta_h\phi(x)\}</m>, and so on, and <m>\phi(x)</m> has derivatives of the first <m>n</m> orders, show that
+                <md>
+                    \Delta_h{}^n\phi(x)=\sum_{r=0}^n(-1)^r\binom{n}{r}\phi(x+rh)=(-h)^n\phi^{(n)}(\xi),
+                </md>
+                where <m>\xi</m> lies between <m>x</m> and <m>x+nh</m>.
+                Deduce that, if <m>\phi^{(n)}(x)</m> is continuous, <m>\{\Delta_h{}^n\phi(x)\}/h^n\to\phi^{(n)}(x)</m> as <m>h\to 0</m>.
+                [This has already been proved when <m>n=2</m> (<xref ref="ch7-ex-LVII-13" text="custom">Ex. lvii. 13</xref>).]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-11">
+            <p>
+                Deduce from <xref ref="ch7-misc-10" text="custom">Ex. 10</xref> that <m>x^{n-m}\Delta_h{}^nx^m\to m(m-1)\dots(m-n+1)h^n</m> as <m>x\to+\infty</m>, <m>m</m> being any rational number and <m>n</m> any positive integer.
+                In particular prove that
+                <md>
+                    x\surd x\{\surd x-2\surd(x+1)+\surd(x+2)\}\to-\tfrac{1}{4}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-12">
+            <p>
+                Suppose that <m>y=\phi(x)</m> is a function of <m>x</m> with continuous derivatives of at least the first four orders, and that <m>\phi(0)=0</m>, <m>\phi'(0)=1</m>, so that
+                <md>
+                    y=\phi(x)=x+a_2x^2+a_3x^3+(a_4+\epsilon_x)x^4,
+                </md>
+                where <m>\epsilon_x\to 0</m> with <m>x</m>.
+                Establish the formula
+                <md>
+                    x=\psi(y)=y-a_2y^2+(2a_2{}^2-a_3)y^3-(5a_2{}^3-5a_2a_3+a_4+\epsilon_y)y^4,
+                </md>
+                where <m>\epsilon_y\to 0</m> with <m>y</m>, for that value of <m>x</m> which vanishes with <m>y</m>; and prove that, as <m>x\to 0</m>,
+                <md>
+                    \frac{\phi(x)\psi(x)-x^2}{x^4}\to a_2{}^2.
+                </md>
+            </p>
+        </exercise>
+        <!-- page 291 (PDF 311) -->
+        <exercise xml:id="ch7-misc-13">
+            <p>
+                The coordinates <m>(\xi, \eta)</m> of the centre of curvature, at the point <m>(x, y)</m>, of the curve <m>x=f(t)</m>, <m>y=F(t)</m> are given by
+                <md>
+                    -(\xi-x)/y'=(\eta-y)/x'=(x'^2+y'^2)/(x'y''-x''y'),
+                </md>
+                and its radius of curvature is
+                <md>
+                    (x'^2+y'^2)^{3/2}/(x'y''-x''y'),
+                </md>
+                dashes denoting differentiations with respect to <m>t</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-14">
+            <p>
+                The coordinates <m>(\xi, \eta)</m> of the centre of curvature, at the point <m>(x, y)</m>, of the curve <m>27ay^2=4x^3</m> are given by
+                <md>
+                    3a(\xi+x)+2x^2=0,\quad \eta=4y+(9ay)/x.
+                </md>
+                (<em>Math. Trip.</em> 1899.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-15">
+            <p>
+                Prove that the circle of curvature at a point <m>(x, y)</m> will have contact of the third order with the curve if at that point <m>y_3(1+y_1{}^2)=3y_1y_2{}^2</m>.
+            </p>
+            <p>
+                Also prove that the circle is the only curve which possesses this property at every point; and that the only points on a conic which possess the property are the extremities of the axes.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-16">
+            <p>
+                The conic of closest contact with the curve <m>y=ax^2+bx^3+cx^4+\dots+kx^n</m>, at the origin, is <m>a^3y=a^4x^2+a^2bxy+(ac-b^2)y^2</m>.
+                Deduce that the conic of closest contact at the point <m>(\xi, \eta)</m> of the curve <m>y=f(x)</m> is
+                <md>
+                    18\eta_2{}^3T=9\eta_2{}^4(x-\xi)^2+6\eta_2{}^2\eta_3(x-\xi)T+(3\eta_2\eta_4-4\eta_3{}^2)T^2,
+                </md>
+                where <m>T=(y-\eta)-\eta_1(x-\xi)</m>.
+                (<em>Math. Trip.</em> 1907.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-17">
+            <title>Homogeneous functions</title>
+            <p>
+                <!-- The footnote mark is printed after the title "Homogeneous functions"; PreTeXt allows no footnote in a title, so the note hangs on the first word. -->
+                If<!-- Original: footnote * on page 291 --><fn xml:id="ch7-fn-11">In this and the following examples the reader is to assume the continuity of all the derivatives which occur.</fn> <m>u=x^nf(y/x, z/x, \dots)</m>, <m>u</m> is unaltered, save for a factor <m>\lambda^n</m>, if <m>x</m>, <m>y</m>, <m>z</m>, <m>\dots</m> are all increased in the ratio <m>\lambda:1</m>.
+                In these circumstances <m>u</m> is called a <em>homogeneous function of degree <m>n</m></em> in the variables <m>x</m>, <m>y</m>, <m>z</m>, <m>\dots</m>.
+                Prove that if <m>u</m> is homogeneous and of degree <m>n</m>, then
+                <md>
+                    x\frac{du}{dx}+y\frac{du}{dy}+z\frac{du}{dz}+\dots=nu.
+                </md>
+                This result is known as <term>Euler's Theorem</term> on homogeneous functions.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-18">
+            <p>
+                If <m>u</m> is homogeneous and of degree <m>n</m>, <m>du/dx</m>, <m>du/dy</m>, <m>\dots</m> are homogeneous and of degree <m>n-1</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-19">
+            <p>
+                Let <m>f(x, y)=0</m> be an equation in <m>x</m> and <m>y</m> (e.g. <m>x^n+y^n-x=0</m>), and let <m>F(x, y, z)=0</m> be the form it assumes when made homogeneous by the introduction of a third variable <m>z</m> in place of unity (e.g. <m>x^n+y^n-xz^{n-1}=0</m>).
+                Show that the equation of the tangent at the point <m>(\xi, \eta)</m> of the curve <m>f(x, y)=0</m> is
+                <md>
+                    xF_\xi+yF_\eta+zF_\zeta=0,
+                </md>
+                where <m>F_\xi</m>, <m>F_\eta</m>, <m>F_\zeta</m> denote the values of <m>F_x</m>, <m>F_y</m>, <m>F_z</m> when <m>x=\xi</m>, <m>y=\eta</m>, <m>z=\zeta=1</m>.
+            </p>
+        </exercise>
+        <!-- page 292 (PDF 312) -->
+        <exercise xml:id="ch7-misc-20">
+            <p>
+                If <m>u</m> and <m>v</m> are functions of <m>\xi</m> and <m>\eta</m>, which are themselves functions of <m>x</m> and <m>y</m>, and the Jacobian (<xref ref="ch7-ex-LXIV-11" text="custom">Ex. lxiv. 11</xref>) of <m>u</m> and <m>v</m> with respect to <m>\xi</m> and <m>\eta</m> is denoted by <m>\dfrac{d(u, v)}{d(\xi, \eta)}</m>, then
+                <md>
+                    \frac{d(u, v)}{d(x, y)}=\frac{d(u, v)}{d(\xi, \eta)}\cdot\frac{d(\xi, \eta)}{d(x, y)}.
+                </md>
+                Extend the result to any number of variables.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-21">
+            <p>
+                Let <m>f(x)</m> be a function of <m>x</m> whose derivative is <m>1/x</m> and which vanishes for <m>x=1</m>.
+                Show that if <m>u=f(x)+f(y)</m>, <m>v=xy</m>, then <m>u_xv_y-u_yv_x=0</m>, and hence that <m>u</m> and <m>v</m> are connected by a functional relation.
+                By putting <m>y=1</m>, show that this relation must be <m>f(x)+f(y)=f(xy)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-22">
+            <p>
+                Prove in a similar manner that if the derivative of <m>f(x)</m> is <m>1/(1+x^2)</m>, and <m>f(0)=0</m>, then <m>f(x)</m> must satisfy the equation
+                <md>
+                    f(x)+f(y)=f\{(x+y)/(1-xy)\}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-23">
+            <p>
+                Show that if a functional relation exists between
+                <md>
+                    u=f(x)+f(y)+f(z),\quad v=f(y)f(z)+f(z)f(x)+f(x)f(y),\quad w=f(x)f(y)f(z),
+                </md>
+                then <m>f</m> must reduce to a constant.
+                [The condition for a functional relation will be found to be
+                <md>
+                    f'(x)f'(y)f'(z)\{f(y)-f(z)\}\{f(z)-f(x)\}\{f(x)-f(y)\}=0.]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-24">
+            <p>
+                <!-- The first variable is read as α: it is paired with β throughout, though its glyph is close to an italic a. -->
+                Suppose that <m>x</m> and <m>y</m> are functions of two variables <m>\alpha</m> and <m>\beta</m>, and that the equation of a curve is given by a relation between <m>\alpha</m> and <m>\beta</m>, say <m>f(\alpha, \beta)=0</m>.
+                Then we may regard <m>\alpha</m>, <m>\beta</m> (and therefore <m>x</m>, <m>y</m>) as functions of an auxiliary variable <m>t</m>.
+                If dashes denote differentiations with respect to <m>t</m>, we have <m>f_\alpha\alpha'+f_\beta\beta'=0</m>, so that <m>\alpha'</m> and <m>\beta'</m> are proportional to <m>-f_\beta</m> and <m>f_\alpha</m>; and by choosing <m>t</m> appropriately we can reduce this proportionality to equality, so that <m>\alpha'=-f_\beta</m>, <m>\beta'=f_\alpha</m>.
+                Then
+                <md>
+                    x'=f_\alpha x_\beta-f_\beta x_\alpha=J,\quad y'=f_\alpha y_\beta-f_\beta y_\alpha=K,
+                </md>
+                say.
+                Show that the measure of curvature of the curve is
+                <md>
+                    \left\{J\frac{d(K, f)}{d(\alpha, \beta)}-K\frac{d(J, f)}{d(\alpha, \beta)}\right\}\bigg/(J^2+K^2)^{3/2}.
+                </md>
+                (<em>Math. Trip.</em> 1899.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-25">
+            <p>
+                If <m>u=0</m>, <m>v=0</m>, <m>w=0</m> are the equations of three circles, rendered homogeneous as in <xref ref="ch7-misc-19" text="custom">Ex. 19</xref>, the equation
+                <md>
+                    \frac{d(u, v, w)}{d(x, y, z)}=0,
+                </md>
+                represents the circle which cuts them all orthogonally.
+                (<em>Math. Trip.</em> 1900.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-26">
+            <p>
+                If <m>A</m>, <m>B</m>, <m>C</m> are three functions of <m>x</m> such that
+                <md>
+                    \begin{vmatrix} A \amp A' \amp A'' \\ B \amp B' \amp B'' \\ C \amp C' \amp C'' \end{vmatrix}
+                </md>
+                vanishes identically, we can find constants <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> such that <m>\lambda A+\mu B+\nu C</m> vanishes identically: and conversely.
+                <!-- The letter defined as BC′ − B′C is read as α: its glyph is the bold one, and it is paired with β and γ on the next page. -->
+                [The converse is almost obvious.
+                To prove the direct theorem let <m>\alpha=BC'-B'C</m>, etc.
+                Then <m>\alpha'=BC''-B''C</m>, etc.,
+                <!-- page 293 (PDF 313) -->
+                and in virtue of the vanishing of the determinant <m>\beta\gamma'-\beta'\gamma</m>, <m>\gamma\alpha'-\alpha'\gamma</m>, <m>\alpha\beta'-\alpha'\beta</m> all vanish; from which it follows that the ratios <m>\alpha:\beta:\gamma</m> are constant.
+                But <m>\alpha A+\beta B+\gamma C=0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-27">
+            <p>
+                Let <m>z</m> be a function of <m>x</m> and <m>y</m>, and <m>z_x</m>, <m>z_y</m> its two first derivatives.
+                Now let <m>x</m> be expressed as a function of <m>y</m> and <m>z</m>, and let <m>x_y</m>, <m>x_z</m> denote its first derivatives.
+                Prove that
+                <md>
+                    x_y=-z_y/z_x,\quad x_z=1/z_x.
+                </md>
+            </p>
+            <p>
+                [We have the approximate equations
+                <md>
+                    \delta z=z_x\delta x+z_y\delta y,\quad \delta x=x_y\delta y+x_z\delta z.
+                </md>
+                The result of substituting for <m>\delta x</m> in the first is
+                <md>
+                    \delta z=(z_xx_y+z_y)\delta y+z_xx_z\delta z.
+                </md>
+                Since <m>\delta y</m> and <m>\delta z</m> are independent this can be true only if <m>z_xx_y+z_y=0</m>, <m>z_xx_z=1</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-28">
+            <p>
+                Four variables <m>x</m>, <m>y</m>, <m>z</m>, <m>u</m> are connected by two relations.
+                Show that
+                <md>
+                    y_z{}^uz_x{}^ux_y{}^u=-y_z{}^xz_x{}^yx_y{}^z=1,\quad x_z{}^uz_x{}^y+y_z{}^uz_y{}^x=1,
+                </md>
+                where <m>y_z{}^u</m> denotes the derivative of <m>y</m>, when expressed as a function of <m>z</m> and <m>u</m>, with respect to <m>z</m>.
+                (<em>Math. Trip.</em> 1897.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-29">
+            <p>
+                Prove the formulae
+                <md>
+                    \frac{d}{dx}\int_a^x f(t)\,dt=f(x),\quad \frac{d}{dx}\int_a^{\phi(x)}f(t)\,dt=f(x)\phi'(x).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-30">
+            <p>
+                Find <m>A</m>, <m>B</m>, <m>C</m>, <m>\lambda</m> so that the first four derivatives of
+                <md>
+                    \int_a^{a+x}f(t)\,dt-x[Af(a)+Bf(a+\lambda x)+Cf(a+x)],
+                </md>
+                vanish for <m>x=0</m>; and <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>\lambda</m>, <m>\mu</m> so that the first six derivatives of
+                <md>
+                    \int_a^{a+x}f(t)\,dt-x[Af(a)+Bf(a+\lambda x)+Cf(a+\mu x)+Df(a+x)]
+                </md>
+                vanish for <m>x=0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-31">
+            <p>
+                If <m>a \gt 0</m>, <m>ac-b^2 \gt 0</m>, and <m>x_1 \gt x_0</m>, then
+                <md>
+                    \int_{x_0}^{x_1}\frac{dx}{ax^2+2bx+c}=\frac{1}{\surd(ac-b^2)}\arc\tan\left\{\frac{(x_1-x_0)\surd(ac-b^2)}{ax_1x_0+b(x_1+x_0)+c}\right\},
+                </md>
+                the inverse tangent lying between 0 and <m>\pi</m><!-- Original: footnote * on page 293 --><fn xml:id="ch7-fn-12">In connection with Exs. <xref ref="ch7-misc-31" text="custom">31</xref><ndash/><xref ref="ch7-misc-33" text="custom">33</xref> see Mr Bromwich's paper quoted on p. 236<!-- XREF: ch6, page 236 (PDF 256), the footnote there that quotes a paper by Mr Bromwich -->.</fn>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-32">
+            <p>
+                <!-- The letter is read as α throughout: an angle, with the bold, round glyph. -->
+                Evaluate the integral <m>\displaystyle\int_{-1}^1\frac{\sin\alpha\,dx}{1-2x\cos\alpha+x^2}</m>.
+                For what values of <m>\alpha</m> is the integral a discontinuous function of <m>\alpha</m>?
+                (<em>Math. Trip.</em> 1904.)
+            </p>
+            <p>
+                [The value of the integral is <m>\frac{1}{2}\pi</m> if <m>2n\pi \lt \alpha \lt (2n+1)\pi</m>, and <m>-\frac{1}{2}\pi</m> if <m>(2n-1)\pi \lt \alpha \lt 2n\pi</m>, <m>n</m> being any integer; and 0 if <m>\alpha</m> is a multiple of <m>\pi</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-33">
+            <p>
+                If <m>ax^2+2bx+c \gt 0</m> for <m>x_0 \leqq x \leqq x_1</m>, <m>f(x)=\surd(ax^2+2bx+c)</m>, and
+                <md>
+                    y=f(x),\quad y_0=f(x_0),\quad y_1=f(x_1),\quad X=(x_1-x_0)/(y_1+y_0),
+                </md>
+                <!-- page 294 (PDF 314) -->
+                then
+                <md>
+                    \int_{x_0}^{x_1}\frac{dx}{y}=\frac{1}{\surd a}\log\frac{1+X\surd a}{1-X\surd a},\quad \frac{2}{\surd(-a)}\arc\tan\{X\surd(-a)\},
+                </md>
+                according as <m>a</m> is positive or negative.
+                In the latter case the inverse tangent lies between 0 and <m>\frac{1}{2}\pi</m>.
+                [It will be found that the substitution <m>t=(x-x_0)/(y+y_0)</m> reduces the integral to the form <m>\displaystyle 2\int_0^X\frac{dt}{1-at^2}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-34">
+            <p>
+                Prove that
+                <md>
+                    \int_0^1\surd\left(\frac{1-x}{1+x}\right)dx=\tfrac{1}{2}\pi-1.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-35">
+            <p>
+                If <m>a \gt 1</m>, then
+                <md>
+                    \int_{-1}^1\frac{\surd(1-x^2)}{a-x}\,dx=\pi\{a-\surd(a^2-1)\}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-36">
+            <p>
+                If <m>p \gt 1</m>, <m>0 \lt q \lt 1</m>, then
+                <md>
+                    \int_0^1\frac{dx}{\surd[\{1+(p^2-1)x\}\{1-(1-q^2)x\}]}=\frac{2\omega}{(p+q)\sin\omega}
+                </md>
+                where <m>\omega</m> is the positive acute angle whose cosine is <m>(1+pq)/(p+q)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-37">
+            <p>
+                If <m>a \gt b \gt 0</m>, then <m>\displaystyle\int_0^{2\pi}\frac{\sin^2\theta\,d\theta}{a-b\cos\theta}=\frac{2\pi}{b^2}\{a-\surd(a^2-b^2)\}</m>.
+                (<em>Math. Trip.</em> 1904.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-38">
+            <p>
+                Prove that, if <m>a \gt \surd(b^2+c^2)</m> and <m>c \gt 0</m>, then
+                <md>
+                    \int_0^\pi\frac{d\theta}{a+b\cos\theta+c\sin\theta}=\frac{2}{\surd(a^2-b^2-c^2)}\arc\tan\{(1/c)\surd(a^2-b^2-c^2)\},
+                </md>
+                while if <m>c \lt 0</m> we must add <m>2\pi/\surd(a^2-b^2-c^2)</m> to the result, the inverse tangent in each case being in absolute value less than <m>\frac{1}{2}\pi</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-39">
+            <p>
+                If <m>f(x)</m> is continuous and never negative, and <m>\displaystyle\int_a^b f(x)\,dx=0</m>, then <m>f(x)=0</m> for <m>a \leqq x \leqq b</m>.
+                [If <m>f(x)</m> were equal to <m>k</m> (<m>k \gt 0</m>) for <m>x=\xi</m>, say, we could, in virtue of the continuity of <m>f</m>, find an interval <m>(\xi-\delta, \xi+\delta)</m> throughout which <m>f(x) \gt \frac{1}{2}k</m>; and then the value of the integral would be greater than <m>\delta k</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-40">
+            <p>
+                <!-- In Misc. Exs. 40-42 the lower end-point is read as α: it is paired with β, and its glyph is the bold one. -->
+                If <m>\displaystyle P_n(x)=\frac{1}{(\beta-\alpha)^nn!}\left(\frac{d}{dx}\right)^n\{(x-\alpha)(\beta-x)\}^n</m>, <m>P_n(x)</m> is a polynomial of degree <m>n</m>, which possesses the property that
+                <md>
+                    \int_\alpha^\beta P_n(x)\theta(x)\,dx=0,
+                </md>
+                if <m>\theta(x)</m> is any polynomial of degree less than <m>n</m>.
+                [Integrate by parts <m>m+1</m> times, if <m>m</m> is the degree of <m>\theta(x)</m>, and observe that <m>\theta^{(m+1)}(x)\equiv 0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-41">
+            <p>
+                Prove that <m>\displaystyle\int_\alpha^\beta P_m(x)P_n(x)\,dx=0</m>, if <m>m \neq n</m>, but that if <m>m=n</m> the value of the integral is <m>(\beta-\alpha)/(2n+1)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-42">
+            <p>
+                If <m>Q_n(x)</m> is a polynomial of degree <m>n</m>, which possesses the property that <m>\displaystyle\int_\alpha^\beta Q_n(x)\theta(x)\,dx=0</m> if <m>\theta(x)</m> is any polynomial of degree less than <m>n</m>, then <m>Q_n(x)</m> is a constant multiple of <m>P_n(x)</m>.
+                <!-- page 295 (PDF 315) -->
+                [We can choose <m>\kappa</m> so that <m>Q_n-\kappa P_n</m> is of degree <m>n-1</m>: then
+                <md>
+                    \int_\alpha^\beta Q_n(Q_n-\kappa P_n)\,dx=0,\quad \int_\alpha^\beta P_n(Q_n-\kappa P_n)\,dx=0,
+                </md>
+                and so
+                <md>
+                    \int_\alpha^\beta(Q_n-\kappa P_n)^2\,dx=0.
+                </md>
+                Now apply <xref ref="ch7-misc-39" text="custom">Ex. 39</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-43">
+            <title>Approximate Values of definite integrals</title>
+            <p>
+                Show that the error in taking <m>\frac{1}{2}(b-a)\{\phi(a)+\phi(b)\}</m> as the value of the integral <m>\displaystyle\int_a^b\phi(x)\,dx</m> is less than <m>\frac{1}{12}M(b-a)^3</m>, where <m>M</m> is the maximum of <m>|\phi''(x)|</m> in the interval <m>(a, b)</m>; and the error in taking <m>(b-a)\phi\{\frac{1}{2}(a+b)\}</m> is less than <m>\frac{1}{24}M(b-a)^3</m>.
+            </p>
+            <p>
+                [Write <m>f'(x)=\phi(x)</m> in Exs. <xref ref="ch7-misc-4" text="custom">4</xref>, <xref ref="ch7-misc-5" text="custom">5</xref>.]
+            </p>
+            <p>
+                <!-- A reader's pencil mark stands over the fraction 1/6; it is not transcribed. -->
+                Show that the error in taking <m>\frac{1}{6}(b-a)\left\{\phi(a)+\phi(b)+4\phi\left(\dfrac{a+b}{2}\right)\right\}</m> as the value is less than <m>\frac{1}{2880}M(b-a)^5</m>, where <m>M</m> is the maximum of <m>\phi^{(4)}(x)</m>.
+            </p>
+            <p>
+                [Use <xref ref="ch7-misc-6" text="custom">Ex. 6</xref>.
+                This rule, which gives a very good approximation, is known as <term>Simpson's Rule</term>.
+                It amounts to taking one-third of the first approximation given above and two-thirds of the second.]
+            </p>
+            <p>
+                Show that the approximation assigned by Simpson's Rule is the area bounded by the lines <m>x=a</m>, <m>x=b</m>, <m>y=0</m> and a parabola with its axis parallel to <m>OY</m> and passing through the three points on the curve <m>y=\phi(x)</m> whose abscissae are <m>a</m>, <m>\frac{1}{2}(a+b)</m>, <m>b</m>.
+            </p>
+            <p>
+                <!-- The first coefficient of the cubic is read as α: it is paired with β, γ, δ, and its glyph is the bold one. -->
+                It should be observed that if <m>\phi(x)</m> is any cubic polynomial, <m>\phi^{(4)}(x)\equiv 0</m>, and Simpson's Rule is exact.
+                That is to say, given three points whose abscissae are <m>a</m>, <m>\frac{1}{2}(a+b)</m>, <m>b</m>, we can draw through them an infinity of curves of the type <m>y=\alpha+\beta x+\gamma x^2+\delta x^3</m>; and <em>all such curves give the same area</em>.
+                For one curve <m>\delta=0</m>, and this curve is a parabola.
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-44">
+            <p>
+                Apply Simpson's Rule to the calculation of <m>\pi</m> from the formula <m>\displaystyle\tfrac{1}{4}\pi=\int_0^1\frac{dx}{1+x^2}</m>.
+                [The result is <m>\cdot 7833\dots</m>
+                If we divide the integral into two, from 0 to <m>\frac{1}{2}</m> and <m>\frac{1}{2}</m> to 1, and apply Simpson's Rule to the two integrals separately, we obtain <m>\cdot 7853916\dots</m>.
+                The correct value is <m>\cdot 7853981\dots</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-45">
+            <p>
+                Show that <m>\displaystyle 8\cdot 9 \lt \int_3^5\surd(4+x^2)\,dx \lt 9</m>.
+                (<em>Math. Trip.</em> 1903.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch7-misc-46">
+            <p>
+                Calculate the integrals
+                <md>
+                    \int_0^1\frac{dx}{1+x},\quad \int_0^1\frac{dx}{\surd(1+x^4)},\quad \int_0^\pi\surd(\sin x)\,dx,\quad \int_0^\pi\frac{\sin x}{x}\,dx,
+                </md>
+                to two places of decimals.
+                [In the last integral the subject of integration is not defined for <m>x=0</m>: but if we assign to it, when <m>x=0</m>, the value 1, it becomes continuous throughout the range of integration.]
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

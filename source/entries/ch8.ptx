@@ -1141,6 +1141,7 @@
                 <p>
                     <!-- page 313 (PDF 333) -->
                     The integral
+                    <!-- The leading coefficient of the numerator is small (fraction size) and its shape does not decide between a and α; the text's 'where α and A are positive' (bold α) names it, so it is read as α. -->
                     <md>
                         \int_a^\infty\frac{\alpha x^r+\beta x^{r-1}+\dots+\lambda}{Ax^s+Bx^{s-1}+\dots+L}\,dx,
                     </md>
@@ -1162,8 +1163,9 @@
             <exercise xml:id="ch8-ex-LXXV-4">
                 <p>
                     The integrals
+                    <!-- The coefficient of x in cos(ax+β) is printed as an italic a (with a hook at the top), not the bolder α, although it stands with β; transcribed as a. -->
                     <md>
-                        \int_a^\xi\cos x\,dx,\quad \int_a^\xi\sin x\,dx,\quad \int_a^\xi\cos(\alpha x+\beta)\,dx,
+                        \int_a^\xi\cos x\,dx,\quad \int_a^\xi\sin x\,dx,\quad \int_a^\xi\cos(ax+\beta)\,dx,
                     </md>
                     oscillate finitely as <m>\xi\to+\infty</m>.
                 </p>
@@ -1171,8 +1173,9 @@
             <exercise xml:id="ch8-ex-LXXV-5">
                 <p>
                     The integrals
+                    <!-- The coefficient of x in cos(ax+β) is printed as an italic a (with a hook at the top), not the bolder α, although it stands with β; transcribed as a. -->
                     <md>
-                        \int_a^\xi x\cos x\,dx,\quad \int_a^\xi x^2\sin x\,dx,\quad \int_a^\xi x^n\cos(\alpha x+\beta)\,dx
+                        \int_a^\xi x\cos x\,dx,\quad \int_a^\xi x^2\sin x\,dx,\quad \int_a^\xi x^n\cos(ax+\beta)\,dx
                     </md>
                     (where <m>n</m> is any positive integer) oscillate infinitely as <m>\xi\to+\infty</m>.
                 </p>
@@ -2743,7 +2746,8 @@
         <exercise xml:id="ch8-misc-5">
             <p>
                 Show that, if <m>R(n)</m> is any rational function of <m>n</m>, we can determine a polynomial <m>P(n)</m> and a constant <m>A</m> such that <m>\Sigma\{R(n)-P(n)-(A/n)\}</m> is convergent.
-                Consider in particular the cases in which <m>R(n)</m> is one of the functions <m>1/(an+b)</m>, <m>(an^2+2bn+c)/(\alpha n^2+2\beta n+\gamma)</m>.
+                <!-- The first coefficient of the denominator is printed as an italic a, the same glyph as the numerator's a, although it stands with β and γ; transcribed as a. -->
+                Consider in particular the cases in which <m>R(n)</m> is one of the functions <m>1/(an+b)</m>, <m>(an^2+2bn+c)/(an^2+2\beta n+\gamma)</m>.
             </p>
         </exercise>
         <exercise xml:id="ch8-misc-6">
@@ -2757,8 +2761,9 @@
                 [For if <m>(u_1+u_2+\dots+u_n)/n=v_n</m>, then <m>v_1, v_2, v_3, \dots</m> is also a decreasing sequence whose limit is zero (see <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-9" text="custom">Misc. Ex. 9</xref>).
                 This shows that the first series is convergent; the second we leave to the reader.
                 In particular the series
+                <!-- Misprint kept as printed: the first bracket of the second series reads (1+1/5) on the page; with u_n = 1/n it should be (1+1/3). -->
                 <md>
-                    1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{3})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
+                    1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{5})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
                 </md>
                 are convergent.]
             </p>

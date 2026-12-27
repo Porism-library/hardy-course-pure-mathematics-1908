@@ -1,0 +1,9 @@
+entry: ch10
+decisions:
+  - pdf_page: 398
+    where: "§ 201, paragraph beginning 'The functions φ, ψ are of course ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At the largest zoom the mark after 'course' is a tiny dot with no tail, unlike the comma after 'please' a line below. It is a speck, not a comma, and a lone comma there would not suit the grammar. The text is unchanged; a comment now records what the page shows."
+summary: "The single finding, a faint baseline mark after 'of course' on PDF 398, is a speck rather than a comma. The reading stays as it was, with an XML comment noting the mark. Nothing else needed changing."

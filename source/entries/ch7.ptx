@@ -2038,7 +2038,7 @@
 
         <!-- small type begins -->
         <p>
-            The reader will find it an instructive exercise to write out formal proofs of these properties, in each case giving a proof starting from (<m>\alpha</m>) the definition by means of the integral function (<m>\beta</m>) the direct definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+            The reader will find it an instructive exercise to write out formal proofs of these properties, in each case giving a proof starting from (<m>a</m>)<!-- sic: the page prints an italic a here, paired with (β); probably a misprint for α --> the definition by means of the integral function (<m>\beta</m>) the direct definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
         </p>
         <!-- small type ends -->
 
@@ -2678,11 +2678,11 @@
                 </md>
                 where <m>\beta</m> lies between <m>a</m> and <m>b</m>, and
                 <md>
-                    <mrow>\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}=\tfrac{1}{2}(b-c)(c-a)(a-b)\begin{vmatrix} f(a) \amp f'(\beta) \amp f''(\gamma) \\ g(a) \amp g'(\beta) \amp g''(\gamma) \\ h(a) \amp h'(\beta) \amp h''(\gamma) \end{vmatrix}, \tag{ii}</mrow>
+                    <mrow xml:id="ch7-misc-8-eq-ii">\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}=\tfrac{1}{2}(b-c)(c-a)(a-b)\begin{vmatrix} f(a) \amp f'(\beta) \amp f''(\gamma) \\ g(a) \amp g'(\beta) \amp g''(\gamma) \\ h(a) \amp h'(\beta) \amp h''(\gamma) \end{vmatrix}, \tag{ii}</mrow>
                 </md>
                 <!-- page 290 (PDF 310) -->
                 where <m>\beta</m> and <m>\gamma</m> lie between the least and greatest of <m>a</m>, <m>b</m>, <m>c</m>.
-                [To prove <xref ref="ch7-misc-8" text="custom">(ii)</xref> consider the function
+                [To prove <xref ref="ch7-misc-8-eq-ii" text="custom">(ii)</xref> consider the function
                 <md>
                     \phi(x)=\begin{vmatrix} f(a) \amp f(b) \amp f(x) \\ g(a) \amp g(b) \amp g(x) \\ h(a) \amp h(b) \amp h(x) \end{vmatrix}-\frac{(x-a)(x-b)}{(c-a)(c-b)}\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}
                 </md>

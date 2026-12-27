@@ -1,8 +1,314 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. The proof that every equation has a root -->
 <appendix xml:id="appendix-1" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The proof that every equation has a root</title>
+    <!-- page 415 (PDF 435) -->
+    <!-- The heading prints "APPENDIX I." in capitals, then "(To Chapters III, IV, V.)" with -->
+    <!-- "Chapters" in small capitals, then the title in italics with this capitalization.  -->
+    <title>The Proof that every Equation has a Root</title>
+
     <p>
-        Not yet transcribed (printed pages 415-419).
+        (To Chapters <xref ref="ch3" text="custom">III</xref>, <xref ref="ch4" text="custom">IV</xref>, <xref ref="ch5" text="custom">V</xref>.)
     </p>
+
+    <p>
+        <!-- "Let" is set in small capitals. -->
+        Let
+        <md>
+            Z = P(z) \equiv a_0z^n + a_1z^{n-1} + \dots + a_n
+        </md>
+        be any polynomial in <m>z</m>, with real or complex coefficients.
+        We can represent the values of <m>z</m> and <m>Z</m> by points in two planes, which we may call the <m>z</m>-plane and the <m>Z</m>-plane respectively.
+        If <m>z</m> describes a closed path <m>\gamma</m> in the <m>z</m>-plane it is evident that <m>Z</m> describes a corresponding closed path <m>\Gamma</m> in the <m>Z</m>-plane.
+        When <m>Z</m> returns to its original position its amplitude may be the same as before, as will certainly be the case if <m>\Gamma</m> does not enclose the origin, like path (<m>a</m>) in <xref ref="appendix-1-figure-B" text="custom">Fig. B</xref>, or it may differ from its original value by any multiple of <m>2\pi</m>.
+        Thus if its path is like (<m>b</m>) in <xref ref="appendix-1-figure-B" text="custom">Fig. B</xref>, winding once round the origin in the positive direction, its amplitude will have increased by <m>2\pi</m>.
+    </p>
+
+    <!-- The two figures stand side by side in the middle of the paragraph above, after "Thus". -->
+    <sidebyside widths="47% 47%" margins="0%">
+        <!-- Original: Fig. A. (label only, no caption) -->
+        <figure xml:id="appendix-1-figure-A">
+            <caption/>
+            <image source="appendix-1-figure-1">
+                <description><p>The z-plane with its two axes and a closed path gamma, shaped like a leaf, that begins and ends at the point z at its upper right, crosses both axes, and carries arrows showing that it is described from z downwards to the left, round the lower left, and back up to z along the upper side.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Fig. B. (label only, no caption) -->
+        <figure xml:id="appendix-1-figure-B">
+            <caption/>
+            <image source="appendix-1-figure-2">
+                <description><p>The Z-plane with its two axes and two closed paths from the point Z at the upper right.  Path (a), drawn solid and labelled Gamma, is a loop that crosses the vertical axis but does not go round the origin.  Path (b), drawn dashed, is a longer loop that winds once round the origin, with arrows showing the positive direction.</p></description>
+            </image>
+        </figure>
+    </sidebyside>
+
+    <p>
+        We shall now prove that <em>if the amplitude of <m>Z</m> is not the same when <m>Z</m> returns to its original position, the path of <m>z</m> must contain inside or on it at least one point at which <m>Z = 0</m>.</em>
+    </p>
+
+    <p>
+        We can divide <m>\gamma</m> into a number of smaller contours by drawing parallels to the axes at a distance <m>\delta_1</m> from one another (see <xref ref="appendix-1-figure-C" text="custom">Fig. C</xref>).
+        If there is, on the boundary of any one of these contours, any point for which <m>Z = 0</m>, what we wish to prove is already established.
+        We may therefore suppose that this is not the case.
+        Then the increment of <m>\operatorname{am} Z</m>, when <m>z</m> describes <m>\gamma</m>, is equal to the sum of all the increments of <m>\operatorname{am} Z</m> obtained by supposing <m>z</m> to describe each of these smaller contours separately in the same sense as <m>\gamma</m>.
+        <!-- The full stop after the last gamma is a faint speck on the page. -->
+        <!-- page 416 (PDF 436) -->
+        For if <m>z</m> describes each of the smaller contours in turn, in the same sense, it will ultimately (see <xref ref="appendix-1-figure-D" text="custom">Fig. D</xref>) have described the boundary of <m>\gamma</m> once, and each part of each of the dividing parallels twice and in opposite directions.
+        Thus <m>PQ</m> will have been described twice, once from <m>P</m> to <m>Q</m> and once from <m>Q</m> to <m>P</m>.
+        As <m>z</m> moves from <m>P</m> to <m>Q</m>, <m>\operatorname{am} Z</m> varies continuously (since <m>Z</m> does not pass through the origin); and if the increment of <m>\operatorname{am} Z</m> is <m>\theta</m> its increment when <m>z</m> moves from <m>Q</m> to <m>P</m> will be <m>-\theta</m>; so that when we add up the increments of <m>\operatorname{am} Z</m> due to the description of the various parts of the smaller contours all cancel one another save the increments due to the description of parts of <m>\gamma</m> itself.
+    </p>
+
+    <!-- The two figures stand side by side in the middle of the paragraph above, after "and each". -->
+    <sidebyside widths="52% 36%" margins="0%">
+        <!-- Original: Fig. C. (label only, no caption) -->
+        <figure xml:id="appendix-1-figure-C">
+            <caption/>
+            <image source="appendix-1-figure-3">
+                <description><p>The closed path gamma of Fig. A, from the point z, divided into smaller contours by a grid of equally spaced horizontal and vertical lines.  Arrows on the boundary and round one small square in the middle show each contour described in the same sense.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Fig. D. (label only, no caption) -->
+        <figure xml:id="appendix-1-figure-D">
+            <caption/>
+            <image source="appendix-1-figure-4">
+                <description><p>A piece of the boundary of gamma, a slanting line at the top, above two adjacent cells formed by two vertical parallels and two horizontal parallels.  The common side PQ of the upper and lower cells carries two arrows in opposite directions, one from P to Q and one from Q to P, and each vertical side carries an arrow on either side of it, pointing opposite ways.</p></description>
+            </image>
+        </figure>
+    </sidebyside>
+
+    <p>
+        Hence, if <m>\operatorname{am} Z</m> is changed when <m>z</m> describes <m>\gamma</m>, there must be <em>at least one</em> of the smaller contours (say <m>\gamma_1</m>) such that <m>\operatorname{am} Z</m> is changed when <m>z</m> describes <m>\gamma_1</m>.
+        This contour may be a square bounded wholly by the auxiliary parallels or may be bounded in part by the boundary of <m>\gamma</m>.
+        In any case it is entirely included within a square <m>\Delta_1</m> whose sides are of length <m>\delta_1</m> and parallel to the axes.
+    </p>
+
+    <p>
+        We can now further subdivide <m>\gamma_1</m> by the help of parallels to the axes at a smaller distance <m>\delta_2</m> from one another, and we can find a contour <m>\gamma_2</m>, entirely included in a square <m>\Delta_2</m> of side <m>\delta_2</m> (itself included inside <m>\Delta_1</m>), and such that <m>\operatorname{am} Z</m> is changed when <m>z</m> describes it.
+    </p>
+
+    <p>
+        Now let us take an infinite sequence of decreasing numbers <m>\delta_1</m>, <m>\delta_2</m>, ..., <m>\delta_m</m>, ..., whose limit is zero.
+        By repeating the argument used above we can determine a series of squares <m>\Delta_1</m>, <m>\Delta_2</m>, ..., <m>\Delta_m</m>, ... and a series of contours <m>\gamma_1</m>, <m>\gamma_2</m>, ..., <m>\gamma_m</m>, ... such that (i) <m>\Delta_{m+1}</m> lies entirely inside <m>\Delta_m</m>, (ii) <m>\gamma_m</m> lies entirely inside <m>\Delta_m</m>, (iii) <m>\operatorname{am} Z</m> is changed when <m>z</m> describes <m>\gamma_m</m>.
+    </p>
+
+    <p>
+        If <m>(x_m, y_m)</m> and <m>(x_m + \delta_m, y_m + \delta_m)</m> are the lower left-hand and upper right-hand corners of <m>\Delta_m</m>, it is clear that <m>x_1</m>, <m>x_2</m>, ..., <m>x_m</m>, ... is an increasing and <m>x_1 + \delta_1</m>, <m>x_2 + \delta_2</m>, ..., <m>x_m + \delta_m</m>, ... a decreasing sequence, and that they have a common limit <m>x_0</m>.
+        Similarly <m>y_m</m> and <m>y_m + \delta_m</m> approach a common limit <m>y_0</m>, and <m>(x_0, y_0)</m> is the one and only point situated inside every square.
+        However small be <m>\delta</m>, we can draw a square which includes <m>(x_0, y_0)</m>, and whose sides are parallel to the axes and of length <m>\delta</m>, and inside this square a closed contour such that <m>\operatorname{am} Z</m> is changed when <m>z</m> describes the contour.
+    </p>
+
+    <p>
+        <!-- page 417 (PDF 437) -->
+        It can now be shown that
+        <md>
+            P(x_0 + iy_0) = 0.
+        </md>
+        For if not let <m>P(x_0 + iy_0) = a</m>, where <m>a \neq 0</m>, and let <m>|a| = \rho</m>.
+        Since <m>P(x + iy)</m> is a continuous function of <m>x</m> and <m>y</m> we can draw a square whose centre is <m>(x_0, y_0)</m> and whose sides are parallel to the axes, and which is such that
+        <md>
+            |P(x + iy) - P(x_0 + iy_0)| \lt \tfrac{1}{2}\rho
+        </md>
+        for all points <m>x + iy</m> inside it or on its boundary.
+        For all such points
+        <md>
+            P(x + iy) = a + \phi,
+        </md>
+        where <m>|\phi| \lt \tfrac{1}{2}\rho</m>.
+        Now let us take any closed contour lying entirely inside this square.
+        As <m>z</m> describes it, <m>Z = a + \phi</m> describes a closed contour.
+        But this contour evidently lies inside the circle whose centre is <m>a</m> and whose radius is <m>\tfrac{1}{2}\rho</m>, and this circle does not include the origin.
+        Hence the amplitude of <m>Z</m> is unchanged.
+    </p>
+
+    <p>
+        But this contradicts what was proved above, viz. that inside each square <m>\Delta_m</m> we can find a closed contour the description of which by <m>z</m> changes <m>\operatorname{am} Z</m>.
+        Hence <m>P(x_0 + iy_0) = 0</m>.
+    </p>
+
+    <p>
+        All that remains now is to show that we can always find <em>some</em> contour the description of which by <m>z</m> changes <m>\operatorname{am} Z</m>.
+        Now
+        <md>
+            Z = a_0z^n\left(1 + \frac{a_1}{a_0z} + \frac{a_2}{a_0z^2} + \dots + \frac{a_n}{a_0z^n}\right).
+        </md>
+        We can choose <m>R</m> so that
+        <md>
+            \frac{|a_1|}{|a_0|R} + \frac{|a_2|}{|a_0|R^2} + \dots + \frac{|a_n|}{|a_0|R^n} \lt \epsilon,
+        </md>
+        where <m>\epsilon</m> is any positive number, however small; and then, if <m>\gamma</m> is the circle whose centre is the origin and whose radius is <m>R</m>,
+        <md>
+            Z = a_0z^n(1 + \rho),
+        </md>
+        where <m>|\rho| \lt \epsilon</m>, for all points on <m>\gamma</m>.
+        But so long as <m>|\rho| \lt 1</m> it follows, by an argument similar to that used above, that <m>\operatorname{am}(1 + \rho)</m> is unchanged as <m>z</m> describes <m>\gamma</m> in the positive sense, while <m>\operatorname{am} z^n</m> on the other hand is increased by <m>2n\pi</m>.
+        Hence <m>\operatorname{am} Z</m> is increased by <m>2n\pi</m>, and the proof that <m>Z = 0</m> has a root is completed.
+    </p>
+
+    <p>
+        We leave it as an exercise to the reader to infer, from the discussion which precedes and that of § 34<!-- XREF: ch3, § 34 -->, that <em>when <m>z</m> describes any contour <m>\gamma</m> in the positive sense the increment of <m>\operatorname{am} Z</m> is <m>2k\pi</m>, where <m>k</m> is the number of roots of <m>Z = 0</m> inside <m>\gamma</m>, multiple roots being counted multiply.</em>
+    </p>
+
+    <p>
+        There is another proof, proceeding on different lines, which is often given.
+        It depends, however, on an extension to functions of two or more variables of the results of § 89<!-- XREF: ch5, § 89 -->.
+    </p>
+
+    <p>
+        We define, precisely on the lines of § 89<!-- XREF: ch5, § 89 -->, the <em>upper and lower limits</em> of a function <m>f(x, y)</m>, for all pairs of values of <m>x</m> and <m>y</m> corresponding to any point of any region in the plane of <m>(x, y)</m> bounded by an ordinary closed curve.
+        And we can prove, much as in § 89<!-- XREF: ch5, § 89 -->, that a continuous function <m>f(x, y)</m> attains its upper and lower limits in any such region.
+    </p>
+
+    <p>
+        <!-- page 418 (PDF 438) -->
+        Now
+        <md>
+            |Z| = |P(x + iy)|
+        </md>
+        is a continuous and positive function of <m>x</m> and <m>y</m>.
+        If <m>m</m> is its lower limit for points on and inside <m>\gamma</m>, there must be a point <m>z_0</m> for which <m>|Z| = m</m>, and this must be the <em>least</em> value assumed by <m>|Z|</m>.
+    </p>
+
+    <p>
+        If <m>m = 0</m>, <m>P(z_0) = 0</m>, and we have proved what we want.
+        Suppose, therefore, that <m>m \gt 0</m>.
+    </p>
+
+    <p>
+        <!-- "rearrange": a speck above the first r looks like an accent; it is not part of the word. -->
+        If we put <m>z = z_0 + \zeta</m>, and rearrange <m>P(z)</m> according to powers of <m>\zeta</m>, we obtain
+        <md>
+            P(z) = P(z_0) + A_1\zeta + A_2\zeta^2 + \dots + A_n\zeta^n,
+        </md>
+        say.
+        Let <m>A_k</m> be the first of the coefficients which does not vanish, and let <m>|A_k| = \mu</m>, <m>|\zeta| = \rho</m>.
+        We can choose <m>\rho</m> so small that
+        <md>
+            |A_{k+1}|\rho + |A_{k+2}|\rho^2 + \dots + |A_n|\rho^{n-k} \lt \tfrac{1}{2}\mu.
+        </md>
+        Then
+        <md>
+            |P(z) - P(z_0) - A_k\zeta^k| \lt \tfrac{1}{2}\mu\rho^k,
+        </md>
+        and
+        <md>
+            |P(z)| \lt |P(z_0) + A_k\zeta^k| + \tfrac{1}{2}\mu\rho^k.
+        </md>
+    </p>
+
+    <p>
+        Now suppose that <m>z</m> moves round the circle whose centre is <m>z_0</m> and radius <m>\rho</m>.
+        Then
+        <md>
+            P(z_0) + A_k\zeta^k
+        </md>
+        moves <m>k</m> times round the circle whose centre is <m>P(z_0)</m> and radius <m>|A_k\zeta^k| = \mu\rho^k</m>, and passes <m>k</m> times through the point in which this circle is intersected by the line joining <m>P(z_0)</m> to the origin.
+        Hence there are <m>k</m> points on the circle described by <m>z</m> for which <m>|P(z_0) + A_k\zeta^k| = |P(z_0)| - \mu\rho^k</m> and so
+        <md>
+            |P(z)| \lt |P(z_0)| - \tfrac{1}{2}\mu\rho^k = m - \tfrac{1}{2}\mu\rho^k;
+        </md>
+        and this contradicts the hypothesis that <m>m</m> is the lower limit of <m>|P(z)|</m>.
+    </p>
+
+    <p>
+        The preceding argument would fail if <m>z_0</m> were on the boundary of <m>\gamma</m>: but if <m>\gamma</m> is a circle whose centre is the origin, and whose radius <m>R</m> is large enough, the last hypothesis is untenable, since <m>|P(z)| \to +\infty</m> with <m>|z|</m>.
+        In this case it must therefore be true that <m>m = 0</m>, and our conclusion follows.
+    </p>
+
+    <!-- Original: Examples on Appendix I. (heading in capitals) -->
+    <exercises xml:id="appendix-1-examples">
+        <title>Examples on Appendix I</title>
+        <exercise xml:id="appendix-1-ex-1">
+            <p>
+                Show that the number of roots of <m>f(z) = 0</m>, which lie within a closed contour which does not pass through any root, is equal to the increment of
+                <md>
+                    \{\log f(z)\}/2\pi i
+                </md>
+                when <m>z</m> describes the contour.
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-2">
+            <p>
+                Show that if <m>R</m> is any number such that
+                <md>
+                    \frac{|a_1|}{R} + \frac{|a_2|}{R^2} + \dots + \frac{|a_n|}{R^n} \lt 1,
+                </md>
+                then all the roots of <m>x^n + a_1x^{n-1} + \dots + a_n = 0</m> are in absolute value less than <m>R</m>.
+                In particular show that all the roots of <m>x^5 - 13x - 7 = 0</m> are in absolute value less than <m>2\frac{1}{67}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-3">
+            <p>
+                Determine the numbers of the roots of the equation <m>x^{2p} + ax + b = 0</m>, where <m>a</m> and <m>b</m> are real and <m>p</m> odd, which have their real parts positive and negative.
+                Show that if <m>a \gt 0</m>, <m>b \gt 0</m> the numbers are <m>p - 1</m> and <m>p + 1</m>, if <m>a \lt 0</m>, <m>b \gt 0</m> they are <m>p + 1</m> and <m>p - 1</m>, and if <m>b \lt 0</m> they are <m>p</m> and <m>p</m>.
+                Discuss the
+                <!-- page 419 (PDF 439) -->
+                particular cases in which <m>a = 0</m> or <m>b = 0</m>.
+                Verify the results when <m>p = 1</m>.
+                [Trace the variation of <m>\operatorname{am}(x^{2p} + ax + b)</m> as <m>x</m> describes the contour formed by a large semicircle whose centre is the origin and whose radius is <m>R</m>, and the part of the imaginary axis intercepted by the semicircle.]
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-4">
+            <p>
+                Consider similarly the equations
+                <md>
+                    x^{4q} + ax + b = 0,\quad x^{4q-1} + ax + b = 0,\quad x^{4q+1} + ax + b = 0.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-5">
+            <p>
+                <!-- alpha: read as Greek, beside beta; the glyph is rounder and heavier than the italic a of Ex. 3. -->
+                Show that, if <m>\alpha</m> and <m>\beta</m> are real, the numbers of the roots of the equation <m>x^{2n} + \alpha^2x^{2n-1} + \beta^2 = 0</m> which have their real parts positive and negative are <m>n - 1</m> and <m>n + 1</m> or <m>n</m> and <m>n</m> respectively, according as <m>n</m> is odd or even.
+                (<em>Math. Trip.</em> 1891.)
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-6">
+            <p>
+                Show that when <m>z</m> moves along the straight line joining the points <m>z = z_1</m>, <m>z = z_2</m>, from a point near <m>z_1</m> to a point near <m>z_2</m>, the increment of
+                <md>
+                    \operatorname{am}\left(\frac{1}{z - z_1} + \frac{1}{z - z_2}\right)
+                </md>
+                is nearly equal to <m>\pi</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-7">
+            <p>
+                A contour enclosing the three points <m>z = z_1</m>, <m>z = z_2</m>, <m>z = z_3</m> is defined by parts of the sides of the triangle formed by <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, and the parts exterior to the triangle of three small circles with their centres at those points.
+                Show that when <m>z</m> describes the contour the increment of
+                <md>
+                    \operatorname{am}\left(\frac{1}{z - z_1} + \frac{1}{z - z_2} + \frac{1}{z - z_3}\right)
+                </md>
+                is equal to <m>-2\pi</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-8">
+            <p>
+                Prove that a closed oval path which surrounds all the roots of a cubic equation <m>f(z) = 0</m> also surrounds those of the derived equation <m>f'(z) = 0</m>.
+                [Use the equation
+                <md>
+                    f'(z) = f(z)\left(\frac{1}{z - z_1} + \frac{1}{z - z_2} + \frac{1}{z - z_3}\right),
+                </md>
+                where <m>z_1</m>, <m>z_2</m>, <m>z_3</m> are the roots of <m>f(z) = 0</m>, and the result of <xref ref="appendix-1-ex-7" text="custom">Ex. 7</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-9">
+            <p>
+                Show that the roots of <m>f'(z) = 0</m> are the foci of the ellipse which touches the sides of the triangle <m>(z_1, z_2, z_3)</m> at their middle points.
+                [For a proof see Cesàro's <pubtitle>Elementares Lehrbuch der Algebraischen Analysis</pubtitle>, p. 352.]
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-10">
+            <p>
+                Extend the result of <xref ref="appendix-1-ex-8" text="custom">Ex. 8</xref> to equations of any degree.
+            </p>
+        </exercise>
+        <exercise xml:id="appendix-1-ex-11">
+            <p>
+                If <m>f(z)</m> and <m>\phi(z)</m> are two polynomials in <m>z</m>, and <m>\gamma</m> is a contour which does not pass through any root of either, and <m>|\phi(z)| \lt |f(z)|</m> for all points on <m>\gamma</m>, then the numbers of the roots of the equations
+                <md>
+                    f(z) = 0,\quad f(z) + \phi(z) = 0
+                </md>
+                which lie inside <m>\gamma</m> are the same.
+            </p>
+        </exercise>
+    </exercises>
 </appendix>

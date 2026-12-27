@@ -321,7 +321,7 @@
         <!-- small type ends -->
 
         <!-- Original: Examples LXXXVI. -->
-        <!-- In the small type of these examples the Greek alpha is printed with a glyph that looks like a heavy upright a; Misc. Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha wherever it has that form (here Exs. 2, 3, 4, 9). -->
+        <!-- In the small type of these examples the Greek alpha is printed with a glyph that looks like a heavy upright a; Misc. Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha wherever it has that form (the exponents in Exs. 2, 3, 4, 9). The letters on the line that name the same quantity ("where a is any rational number" in Exs. 2 and 3; "If a = beta", "a' = beta'", "a'' &lt; beta''" in Ex. 4; the numerators "a/{...}" in Ex. 9) are printed with the light italic a, not the heavy glyph; they are written alpha here to agree with the exponents, pending review (question in transcription/review/ch9/resolution.yml). -->
         <exercises xml:id="ch9-examples-LXXXVI">
             <title>Examples LXXXVI</title>
             <exercise xml:id="ch9-ex-LXXXVI-1">
@@ -2024,7 +2024,7 @@
     </section>
 
     <!-- Original: Miscellaneous Examples on Chapter IX. (from page 368; set in small type). The heading carries a footnote mark ("CHAPTER IX*."); PreTeXt allows no footnote in a title, so the footnote hangs on the first word of Ex. 1. -->
-    <!-- As in the Examples above, the small type prints Greek alpha with a heavy upright a-like glyph; Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha in Exs. 11, 23, 24, 26, 28, 36, 37, 38, 40, 48, 52. -->
+    <!-- As in the Examples above, the small type prints Greek alpha with a heavy upright a-like glyph; Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha in Exs. 11, 23, 24, 26, 28, 36, 37, 38, 40, 48, 52. Exceptions: in Ex. 28 the second letter of "L cosh(ax - alpha)" and, in Ex. 48, every alpha inside the formulae (beta^2 &gt; alpha gamma, the denominator, the surds) are printed with the light italic a; they are written alpha to agree with the exponents and the prose, pending review. In Ex. 44 the exponent of e has the heavy glyph but is written a (see the comment there). -->
     <exercises xml:id="ch9-misc-examples">
         <title>Miscellaneous Examples on Chapter IX</title>
         <exercise xml:id="ch9-misc-1">

@@ -1,8 +1,2653 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: X. The general theory of the logarithmic, exponential, and circular functions -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 376 (PDF 396) -->
+    <!-- The heading prints "CHAPTER X." and "THE GENERAL THEORY OF THE LOGARITHMIC, EXPONENTIAL, AND CIRCULAR FUNCTIONS." in capitals. -->
     <title>The general theory of the logarithmic, exponential, and circular functions</title>
-    <p>
-        Not yet transcribed (printed pages 376-414).
-    </p>
+
+    <!-- Original: § 199 -->
+    <section xml:id="ch10-art-199">
+        <title>Functions of a complex variable</title>
+
+        <p>
+            In <xref ref="ch3" text="custom">Ch. III</xref> we defined the complex variable
+            <md>
+                z = x + yi,
+            </md>
+            and we considered a few simple properties of some classes of expressions involving <m>z</m>, such as the polynomial <m>P(z)</m>.
+            It is natural to describe such expressions as <term>functions</term> of <m>z</m>, and in fact we did describe the quotient <m>P(z)/Q(z)</m>, where <m>P(z)</m> and <m>Q(z)</m> are polynomials, as a <sq>rational function.</sq>
+            <!-- The comma after "polynomials" is faint on the page (it could be read as a semicolon). -->
+            We have however given no general definition of what is meant by a function of <m>z</m>.
+        </p>
+
+        <p>
+            It might seem natural to define a function of <m>z</m> in the same way as that in which we defined a function of the real variable <m>x</m>; i.e. to say that <m>Z</m> is a function of <m>z</m> if any relation subsists between <m>z</m> and <m>Z</m> in virtue of which a value or values of <m>Z</m> corresponds to some or all values of <m>z</m>.
+            But it will be found, on closer examination, that this definition is not one from which any profit can be derived.
+            For if <m>z</m> is given, so are <m>x</m> and <m>y</m>, and conversely: to assign a value of <m>z</m> is precisely the same thing as to assign a pair of values of <m>x</m> and <m>y</m>.
+            Thus the <sq>function of <m>z</m>,</sq> according to the definition suggested, is precisely the same thing as <em>a complex function</em>
+            <md>
+                f(x, y) + ig(x, y),
+            </md>
+            <em>of the two real variables <m>x</m> and <m>y</m>.</em>
+            For example
+            <md>
+                x - yi,\quad xy,\quad |z| = \surd(x^2 + y^2),\quad \operatorname{am} z = \operatorname{arc\,tan}(y/x)
+            </md>
+            are <sq>functions of <m>z</m>.</sq>
+            The definition, although perfectly legitimate, is futile because it does not really define a new idea at all.
+            <!-- page 377 (PDF 397) -->
+            It is therefore more convenient to use the expression <sq>function of the complex variable <m>z</m></sq> in a more restricted sense: in other words to pick out, from the general class of complex functions of the two real variables <m>x</m> and <m>y</m>, a special class to which the expression shall be restricted.
+            But if we were to attempt to explain how this selection is made, and what are the characteristic properties of the special class of functions selected, we should be led far beyond the limits of this book.
+            We shall therefore not attempt to give any general definitions, but shall confine ourselves entirely to special functions defined directly.
+        </p>
+    </section>
+
+    <!-- Original: § 200 (no title printed) -->
+    <section xml:id="ch10-art-200">
+        <title/>
+
+        <p>
+            We have already defined <em>polynomials</em> in <m>z</m> (§ 34<!-- XREF: ch3, § 34 -->), <em>rational functions</em> of <m>z</m> (§ 37<!-- XREF: ch3, § 37 -->), and <em>roots</em> of <m>z</m> (§ 40<!-- XREF: ch3, § 40 -->).
+            There is no difficulty in extending to the complex variable the definitions of <em>algebraical functions</em>, explicit and implicit, which we gave (§§ 16, 17<!-- XREF: ch2, §§ 16, 17 -->) in the case of the real variable <m>x</m>.
+            In all these cases we shall call the complex number <m>z</m>, the argument (§ 35<!-- XREF: ch3, § 35 -->) of the point <m>z</m>, the <em>argument</em> of the function <m>f(z)</m> under consideration.
+            The question which will occupy us in this chapter is that of defining, and determining the principal properties of, the logarithmic, exponential, and trigonometrical or circular functions of <m>z</m>.
+            These functions are of course so far defined for real values only, the logarithm indeed for positive values only.
+        </p>
+
+        <p>
+            We shall begin with the logarithmic function.
+            It is natural to attempt to define it by means of some extension of the definition
+            <md>
+                \log x = \int_1^x \frac{dt}{t}\quad (x \gt 0);
+            </md>
+            and in order to do this we shall find it necessary to consider briefly some extensions of the notion of an integral.
+        </p>
+    </section>
+
+    <!-- Original: § 201 -->
+    <section xml:id="ch10-art-201">
+        <title>Integrals along a curve</title>
+
+        <p>
+            Let <m>AB</m> be an arc <m>C</m> of a curve defined by the equations
+            <md>
+                x = \phi(t),\quad y = \psi(t);
+            </md>
+            and suppose that as <m>t</m> varies from <m>t_0</m> to <m>t_1</m> the point <m>(x, y)</m> moves along the curve, in the same direction, from <m>A</m> to <m>B</m>.
+        </p>
+
+        <p>
+            Then we define the <em>curvilinear integral</em>
+            <md>
+                <mrow xml:id="ch10-art-201-eq-1">\int_C \{g(x, y)\, dx + h(x, y)\, dy\} \quad\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            <!-- page 378 (PDF 398) -->
+            as being equivalent to the ordinary integral obtained by effecting the formal substitutions <m>x = \phi(t)</m>, <m>y = \psi(t)</m>, i.e. to
+            <md>
+                \int_{t_0}^{t_1} \{g(\phi, \psi)\, \phi' + h(\phi, \psi)\, \psi'\}\, dt.
+            </md>
+            In giving this definition we tacitly assume that all the functions involved satisfy the restrictions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em><mdash/>viz. that they are continuous and have only a finite number of maxima and minima.
+            We call <m>C</m> the <em>path of integration</em>.
+        </p>
+
+        <p>
+            The functions <m>\phi</m>, <m>\psi</m> are of course essentially real.
+            But we may suppose <m>g</m> and <m>h</m> complex, if we please, the integral of a complex function of a real variable <m>t</m> being naturally defined by the equation
+            <md>
+                \int_{t_0}^{t_1} \{G(t) + iH(t)\}\, dt = \int_{t_0}^{t_1} G(t)\, dt + i\int_{t_0}^{t_1} H(t)\, dt.
+            </md>
+        </p>
+
+        <p>
+            We now define
+            <md>
+                <mrow xml:id="ch10-art-201-eq-2">\int_C f(z)\, dz \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(2)," -->
+            where <m>z = x + iy</m>, <m>f(z) = u + iv</m>, as being equivalent to
+            <md>
+                \int_C (u + iv)(dx + i\, dy),
+            </md>
+            which is itself defined as being equivalent to
+            <md>
+                \int_C (u\, dx - v\, dy) + i\int_C (v\, dx + u\, dy),
+            </md>
+            each of these latter integrals being defined as above.
+        </p>
+    </section>
+
+    <!-- Original: § 202 (no title printed; the whole article is in small type) -->
+    <section xml:id="ch10-art-202">
+        <title/>
+        <!-- small type begins -->
+
+        <p>
+            It will not be necessary for us to consider in any detail the properties of curvilinear integrals in general or of those of the type <xref ref="ch10-art-201-eq-2" text="custom">(2)</xref> in particular.
+            If we were to attempt to do so we should be led beyond the range of this volume into what is known as the Theory of Functions of a Complex Variable.
+            But there are one or two simple properties of such integrals which we shall have occasion to use.
+        </p>
+
+        <p>
+            In the first place, if <m>F(t) = G(t) + iH(t)</m> is a complex function of the real variable <m>t</m>, and <m>t_0 \lt t_1</m>, we have
+            <md>
+                \left| \int_{t_0}^{t_1} F(t)\, dt \right| \leqq \int_{t_0}^{t_1} |F(t)|\, dt.
+            </md>
+            For the left-hand side is the limit (§ 139<!-- XREF: ch7, § 139 -->) of a sum of the type
+            <md>
+                \Sigma \{G(t_\nu) + iH(t_\nu)\}(t_{\nu+1} - t_\nu),
+            </md>
+            and the right-hand side is the limit of
+            <md>
+                \Sigma \surd[\{G(t_\nu)\}^2 + \{H(t_\nu)\}^2]\ (t_{\nu+1} - t_\nu),
+            </md>
+            and the second sum is at least as great as the modulus of the first (§ 36, (6)<!-- XREF: ch3, § 36, (6) -->).
+        </p>
+
+        <p>
+            <!-- page 379 (PDF 399) -->
+            We can now prove a relation of inequality satisfied by the modulus of the integral <xref ref="ch10-art-201-eq-2" text="custom">(2)</xref>.
+            For
+            <md>
+                <mrow>\left| \int_C f(z)\, dz \right| = \left| \int_{t_0}^{t_1} (u + iv)(\phi' + i\psi')\, dt \right| \amp \leqq \int_{t_0}^{t_1} \surd\{(u^2 + v^2)(\phi'^2 + \psi'^2)\}\, dt</mrow>
+                <mrow>\amp \leqq M\int_{t_2}^{t_1} \surd(\phi'^2 + \psi'^2)\, dt,</mrow>
+            </md>
+            <!-- The lower limit of the second line is printed t_2 (300 dpi zoom); kept as printed. -->
+            where <m>M</m> is the maximum of <m>|f| = \surd(u^2 + v^2)</m> for all points on the path of integration.
+            But the length of the path of integration is given by the integral
+            <md>
+                \int \sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx = \int \surd(\phi'^2 + \psi'^2)\, dt,
+            </md>
+            taken between the appropriate limits, and so the modulus of the integral <xref ref="ch10-art-201-eq-2" text="custom">(2)</xref> is certainly not greater than <m>Ml</m>, where <m>l</m> is the length of the path.
+        </p>
+
+        <p>
+            We shall also require the value of the integral <m>\displaystyle\int z^m\, dz</m>, where <m>m</m> is a positive integer, taken along any path in the plane of <m>z</m>.
+            In order to determine this we observe first that if <m>\phi</m> and <m>\psi</m> are real functions of the real variable <m>t</m>, then
+            <md>
+                <mrow xml:id="ch10-art-202-eq-1">\frac{d}{dt}(\phi + i\psi)^m = m(\phi + i\psi)^{m-1}(\phi' + i\psi') \quad\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a semicolon after the label: "(1);" -->
+            or in other words that the formulae
+            <md>
+                \frac{d}{dt}\{f(t)\}^m = m\{f(t)\}^{m-1} f'(t),\quad \int \{f(t)\}^m f'(t)\, dt = \frac{\{f(t)\}^{m+1}}{m+1}
+            </md>
+            still hold when <m>f(t)</m> is a complex function of <m>t</m>.
+            For suppose that <xref ref="ch10-art-202-eq-1" text="custom">(1)</xref> holds for <m>m = 1, 2, \dots, k</m>.
+            We know already (§ 95<!-- XREF: ch6, § 95 -->) that the rule for the differentiation of a product (§ 94<!-- XREF: ch6, § 94 -->) still holds when the functions involved are complex.
+            Thus
+            <md>
+                D_t(\phi + i\psi)^{m+1} = D_t\{(\phi + i\psi)(\phi + i\psi)^m\} = (m+1)(\phi + i\psi)^m(\phi' + i\psi');
+            </md>
+            and so <xref ref="ch10-art-202-eq-1" text="custom">(1)</xref>, which certainly holds for <m>m = 0</m> and <m>m = 1</m>, is established by induction.
+            Hence
+            <md>
+                \int_C z^m\, dz = \int_{t_0}^{t_1} (\phi + i\psi)^m(\phi' + i\psi')\, dt = \left[\frac{(\phi + i\psi)^{m+1}}{m+1}\right]_{t_0}^{t_1} = \frac{{z_1}^{m+1} - {z_0}^{m+1}}{m+1},
+            </md>
+            where <m>z_0</m> and <m>z_1</m> are the arguments of the ends of the path <m>C</m>.
+            The formula is the same as when the path is real, and it can be shown that all the ordinary formulae of integration are capable of similar extension: but this need not concern us at present.
+        </p>
+
+        <p>
+            Finally we shall have occasion to use the equation
+            <md>
+                \int_C f(z)\, dz = \int_{C_1} f(Z + a)\, dZ,
+            </md>
+            where <m>a</m> is any complex number and <m>C_1</m> is the path in the plane of <m>Z</m> obtained by copying the path <m>C</m> in the plane of <m>z</m> and then giving it the displacement represented by the complex number <m>-a</m>.
+            The truth of this equation follows immediately from the definitions.
+            In particular
+            <md>
+                \int_1^{1+\zeta} \frac{dz}{z} = \int_0^\zeta \frac{dZ}{1 + Z},
+            </md>
+            <!-- page 380 (PDF 400) -->
+            the paths of integration being the straight lines from 1 to <m>1 + \zeta</m> and from 0 to <m>\zeta</m> respectively.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 203 -->
+    <section xml:id="ch10-art-203">
+        <title>The definition of <m>\operatorname{Log} \zeta</m></title>
+
+        <p>
+            Now let <m>\zeta = \xi + i\eta</m> be any complex number.
+            We define <m>\operatorname{Log} \zeta</m>, the general logarithm of <m>\zeta</m>, by the equation
+            <md>
+                \operatorname{Log} \zeta = \int_1^\zeta \frac{dz}{z},
+            </md>
+            the path of integration being any curve <m>x = \phi(t)</m>, <m>y = \psi(t)</m> in the plane <m>(x, y)</m>, subject only to the restrictions (i) that it does not pass through the origin, (ii) that <m>\phi</m> and <m>\psi</m> satisfy the conditions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em>
+            The first condition is of course required because of the discontinuity of <m>1/z</m> for <m>z = 0</m>.
+            Thus (<xref ref="ch10-figure-69" text="custom">Fig. 69</xref>) the paths <m>(a)</m>, <m>(b)</m>, <m>(c)</m> are paths such as are contemplated in the definition.
+            The value of <m>\operatorname{Log} z</m> is thus defined when the particular path of integration has been chosen.
+            But at present it is not clear how far the value of <m>\operatorname{Log} z</m> resulting from the definition depends upon what path is chosen.
+            <!-- "Log z" twice, as printed (300 dpi zoom), where the article otherwise writes Log ζ. -->
+            Suppose for example that <m>\zeta</m> is real and positive, say equal to <m>\xi</m>.
+            Then one possible path of integration is the straight line from 1 to <m>\xi</m>, a path which we may suppose to be defined by the equations <m>x = t</m>, <m>y = 0</m>.
+            In this case and with this particular choice of the path of integration
+            <md>
+                \operatorname{Log} \xi = \int_1^\xi \frac{dt}{t},
+            </md>
+            i.e. <m>\operatorname{Log} \xi = \log \xi</m>, the ordinary arithmetical logarithm of <m>\xi</m> defined in the last chapter.
+            Thus one value at any rate of <m>\operatorname{Log} \xi</m>, when <m>\xi</m>
+            <!-- page 381 (PDF 401) -->
+            is real and positive, is <m>\log \xi</m>.
+            But in this case, as in the general case, there is an infinite variety of possible choice of the path of integration.
+            There is nothing to show that <em>every</em> value of <m>\operatorname{Log} \xi</m> is equal to <m>\log \xi</m>; and in point of fact we shall see that this is not the case.
+            This is why we have adopted the notation <m>\operatorname{Log} \zeta</m>, <m>\operatorname{Log} \xi</m> instead of <m>\log \zeta</m>, <m>\log \xi</m>.
+            <m>\operatorname{Log} \xi</m> is (possibly at any rate) a many valued function, and <m>\log \xi</m> is only one of its values.
+        </p>
+
+        <!-- Original: Fig. 69, printed in the middle of the paragraph above, after "the paths (a), (b), (c)" -->
+        <figure xml:id="ch10-figure-69">
+            <caption/>
+            <image source="ch10-figure-69" width="50%">
+                <description><p>Axes OX and OY with the point 1 on OX and a point zeta above and to the right of it. Path (a) is the straight segment from 1 to zeta. Path (b) is a solid curve from 1 that loops round the origin in a long ellipse and then rises and turns round to come to zeta from above. Path (c) is a dashed curve from 1 that passes below and to the left of the origin, crossing the negative y-axis, and returns to zeta from the left above the origin.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            To return to the general case: so far as we can see at present, three alternatives are equally possible:<mdash/>
+            <ol marker="(1)">
+                <li>we may always get the same value of <m>\operatorname{Log} \zeta</m>, by whatever path we go from 1 to <m>\zeta</m>;</li>
+                <li>we may get a different value corresponding to every different path;</li>
+                <li>we may get a number of different values each of which corresponds to a whole class of paths:<mdash/></li>
+            </ol>
+            and the truth or falsehood of any one of these alternatives is in no way implied by our definition.
+        </p>
+    </section>
+
+    <!-- Original: § 204 -->
+    <section xml:id="ch10-art-204">
+        <title>The values of <m>\operatorname{Log} \zeta</m></title>
+
+        <p>
+            Let us suppose that the polar coordinates of the point <m>z = \zeta</m> are <m>(\rho, \phi)</m>, so that
+            <md>
+                \zeta = \rho(\cos\phi + i\sin\phi).
+            </md>
+            We suppose for the present that <m>-\pi \lt \phi \lt \pi</m>, while <m>\rho</m> may have any positive value.
+            Thus <m>\zeta</m> may have any value other than real negative values.
+        </p>
+
+        <p>
+            Further, we suppose the coordinates <m>(x, y)</m> of any point on the path expressed as in § 23<!-- XREF: ch2, § 23 --> in terms of <m>t</m>.
+            Then <m>r</m> and <m>\theta</m>, the polar coordinates of <m>(x, y)</m>, may also be expressed in terms of <m>t</m>, by such equations as <m>r = f(t)</m>, <m>\theta = F(t)</m>.
+            Now
+            <md>
+                \operatorname{Log} \zeta = \int_1^\zeta \frac{dz}{z} = \int_{t_0}^{t_1} \frac{1}{x + iy}\left(\frac{dx}{dt} + i\frac{dy}{dt}\right) dt,
+            </md>
+            by the definition.
+            But if <m>x = r\cos\theta</m>, <m>y = r\sin\theta</m>, we have
+            <md>
+                <mrow>\frac{dx}{dt} + i\frac{dy}{dt} \amp = \left(\cos\theta\frac{dr}{dt} - r\sin\theta\frac{d\theta}{dt}\right) + i\left(\sin\theta\frac{dr}{dt} + r\cos\theta\frac{d\theta}{dt}\right)</mrow>
+                <mrow>\amp = (\cos\theta + i\sin\theta)\left(\frac{dr}{dt} + ir\frac{d\theta}{dt}\right),</mrow>
+            </md>
+            and so
+            <md>
+                \operatorname{Log} \zeta = \int_{t_0}^{t_1} \frac{1}{r}\frac{dr}{dt}\, dt + i\int_{t_0}^{t_1} \frac{d\theta}{dt}\, dt.
+            </md>
+            <!-- page 382 (PDF 402) -->
+            Since
+            <md>
+                \int \frac{1}{r}\frac{dr}{dt}\, dt = \log r,
+            </md>
+            (<m>r</m> being positive), we obtain
+            <md>
+                \operatorname{Log} \zeta = [\log r] + i[\theta],
+            </md>
+            where <m>[\log r]</m> and <m>[\theta]</m> denote the differences between the final and initial values of <m>\log r</m> and <m>\theta</m> respectively.
+        </p>
+
+        <p>
+            It is clear that
+            <md>
+                [\log r] = \log\rho - \log 1 = \log\rho;
+            </md>
+            but the value of <m>[\theta]</m> requires a little more consideration.
+            Let us suppose first that the path of integration is the straight line from 1 to <m>\zeta</m>.
+            The initial value of <m>\theta</m> is the amplitude of 1, or rather <em>one</em> of the amplitudes of 1 (viz. 0 and <m>2k\pi</m>, where <m>k</m> is any integer).
+            Let us suppose that initially <m>\theta = 2k\pi</m>.
+            It is evident from the figure that as <m>t</m> moves along the line <m>\theta</m> increases from <m>2k\pi</m> to <m>2k\pi + \phi</m>.
+            Thus
+            <md>
+                [\theta] = (2k\pi + \phi) - 2k\pi = \phi,
+            </md>
+            and, when the path of integration is a straight line, <m>\operatorname{Log} \zeta = \log\rho + i\phi</m>.
+        </p>
+
+        <!-- Original: Fig. 70, set beside the paragraph above -->
+        <figure xml:id="ch10-figure-70">
+            <caption/>
+            <image source="ch10-figure-70" width="30%">
+                <description><p>Axes OX and OY with the point 1 on OX. A straight segment runs from 1 up to the point zeta; a line from O to zeta makes the angle phi with OX, marked by a dashed arc, and a line from O to a point of the segment makes a smaller angle theta with OX.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            We shall denote this particular value of <m>\operatorname{Log} \zeta</m> the <term>principal value</term>.
+            When <m>\zeta</m> is real and positive, <m>\zeta = \rho</m> and <m>\phi = 0</m>, so that the principal value of <m>\operatorname{Log} \zeta</m> is the ordinary logarithm <m>\log \zeta</m>.
+            Hence it will be convenient in general to denote the principal value of <m>\operatorname{Log} \zeta</m> by <m>\log \zeta</m>.
+            Thus
+            <md>
+                \log \zeta = \log\rho + i\phi.
+            </md>
+        </p>
+
+        <p>
+            Next let us consider any path (such as those shown in <xref ref="ch10-figure-71" text="custom">Fig. 71</xref>) such that the area or areas included between the path and the straight line from 1 to <m>\zeta</m> does not include the origin.
+        </p>
+
+        <p>
+            It is easy to see that <m>[\theta]</m> is still equal to <m>\phi</m>.
+            Along the thick curve shown in the figure, for example, <m>\theta</m>, initially equal to <m>2k\pi</m>, first decreases to the value
+            <md>
+                2k\pi - X\hat{O}P
+            </md>
+            <!-- page 383 (PDF 403) -->
+            and then increases again, being equal to <m>2k\pi</m> at <m>Q</m>, and finally to <m>2k\pi + \phi</m>.
+            The dotted curve shows a similar but slightly more complicated case in which the straight line and the curve bound <em>two</em> areas, neither of which includes the origin.
+        </p>
+
+        <!-- Original: Fig. 71, set beside the two paragraphs above -->
+        <figure xml:id="ch10-figure-71">
+            <caption/>
+            <image source="ch10-figure-71" width="30%">
+                <description><p>Axes OX and OY with the point 1 on OX and the point zeta above and to the right. A thick solid path leaves 1, crosses below the origin to a point P in the third quadrant, sweeps round below the x-axis, crosses OX at a point Q beyond 1, and rises to zeta. A dashed path leaves 1, loops to the left above the origin and reaches zeta from the left. A straight segment joins 1 and zeta.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Thus <em>if the path of integration is such that the closed curve formed by it and the line from</em> 1 <em>to <m>\zeta</m> does not include the origin, then</em>
+            <md>
+                \operatorname{Log} \zeta = \log \zeta = \log\rho + i\phi.
+            </md>
+        </p>
+
+        <p>
+            On the other hand it is easy to construct paths of integration such that <m>[\theta]</m> is not equal to <m>\phi</m>.
+            Consider, for example, the thick curve shown in <xref ref="ch10-figure-72" text="custom">Fig. 72</xref>.
+        </p>
+
+        <p>
+            If <m>\theta</m> is initially equal to <m>2k\pi</m>, it will evidently have increased by <m>2\pi</m> when we get to <m>P</m> and by <m>4\pi</m> when we get to <m>Q</m>: its final value will be <m>2k\pi + 4\pi + \phi</m>, and so <m>[\theta] = 4\pi + \phi</m> and
+            <md>
+                \operatorname{Log} \zeta = \log\rho + i(4\pi + \phi).
+            </md>
+        </p>
+
+        <!-- Original: Fig. 72, set beside the two paragraphs above -->
+        <figure xml:id="ch10-figure-72">
+            <caption/>
+            <image source="ch10-figure-72" width="35%">
+                <description><p>Axes OX and OY. A thick solid path starts at the point 1 on OX, runs once round the origin on a small circle to cross OX at P, runs round again on a larger circle to cross OX at Q, and then rises to the point zeta in the first quadrant. A dashed path starts at 1, goes round the origin in the opposite (clockwise) sense, and reaches zeta from the left.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            In this case the path of integration <em>winds twice round the origin in the positive sense.</em>
+            If we had taken a path winding <m>m</m> times round the origin we should have found, in a precisely similar way, that <m>[\theta] = 2m\pi + \phi</m> and
+            <md>
+                \operatorname{Log} \zeta = \log\rho + i(2m\pi + \phi).
+            </md>
+            Here <m>m</m> is positive.
+            By making the path wind round the origin in the opposite direction (as shown in the dotted path in <xref ref="ch10-figure-72" text="custom">Fig. 72</xref>), we obtain a similar series of values in which <m>m</m> is negative.
+            Since <m>|\zeta| = \rho</m>, and the different angles <m>2m\pi + \phi</m> are the different values of <m>\operatorname{am} \zeta</m>, we conclude that every value of <m>\log|\zeta| + i\operatorname{am} \zeta</m> is a value of <m>\operatorname{Log} \zeta</m>: and it is clear from the preceding discussion that every value of <m>\operatorname{Log} \zeta</m> must be of this form.
+        </p>
+
+        <p>
+            We may summarise our conclusions as follows: <em>the general value of</em> <m>\operatorname{Log} \zeta</m> <em>is</em>
+            <md>
+                \log|\zeta| + i\operatorname{am} \zeta = \log\rho + i(2m\pi + \phi),
+            </md>
+            <em>where <m>m</m> is any positive or negative integer. The value of <m>m</m> is determined by the path of integration chosen. If this path is a</em>
+            <!-- page 384 (PDF 404) -->
+            <em>straight line <m>m = 0</m>, and</em> <m>\operatorname{Log} \zeta = \log\rho + i\phi</m>.
+            This particular value of <m>\operatorname{Log} \zeta</m>, which we denote by <m>\log \zeta</m>, is called the <em>principal value</em>; it is characterised by the fact that its imaginary part lies between <m>-\pi</m> and <m>+\pi</m>.
+        </p>
+
+        <p>
+            In what precedes we have used <m>\zeta</m> to denote the argument of the function <m>\operatorname{Log} \zeta</m>, and <m>(\xi, \eta)</m> or <m>(\rho, \phi)</m> for the coordinates of <m>\zeta</m>, and <m>z</m>, <m>(x, y)</m>, <m>(r, \theta)</m> for an arbitrary point on the path of integration and its coordinates.
+            There is however no reason now why we should not revert to the natural notation in which <m>z</m> is used as the argument of the function <m>\operatorname{Log} z</m>, and this we shall do in the following examples.
+        </p>
+
+        <!-- Original: Examples XCV. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch10-examples-XCV">
+            <title>Examples XCV</title>
+            <exercise xml:id="ch10-ex-XCV-1">
+                <p>
+                    We supposed above that <m>-\pi \lt \theta \lt \pi</m>, and so excluded the case in which <m>z</m> is <em>real and negative</em>.
+                    In this case the straight line from 1 to <m>z</m> passes through 0, and is therefore not admissible as a path of integration.
+                    Both <m>\pi</m> and <m>-\pi</m> are values of <m>\operatorname{am} z</m>, and <m>\theta</m> is equal to one or other of them: also <m>r = -z</m>.
+                    The values of <m>\operatorname{Log} z</m> are still the values of <m>\log|z| + i\operatorname{am} z</m>, viz.
+                    <md>
+                        \log(-z) + (2m+1)\pi i
+                    </md>
+                    where <m>m</m> is an integer.
+                    The values <m>\log(-z) \pm \pi i</m> correspond to paths from 1 to <m>z</m> lying respectively entirely above and below the real axis.
+                    Either of them may be taken as the principal value of <m>\operatorname{Log} z</m>, as convenience dictates.
+                    We shall choose the value <m>\log(-z) + \pi i</m> corresponding to the first path.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-2">
+                <p>
+                    Any value of <m>\operatorname{Log} z</m> is a continuous function of both <m>x</m> and <m>y</m>, except for <m>x = 0</m>, <m>y = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-3">
+                <title>The functional equation satisfied by <m>\operatorname{Log} z</m></title>
+                <p>
+                    The function <m>\operatorname{Log} z</m> satisfies the equation
+                    <md>
+                        <mrow xml:id="ch10-ex-XCV-3-eq-1">\operatorname{Log}(z_1z_2) = \operatorname{Log} z_1 + \operatorname{Log} z_2 \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    that is to say every value of either side of this equation is <em>one</em> of the values of the other side.
+                    This follows at once by putting
+                    <md>
+                        z_1 = r_1(\cos\theta_1 + i\sin\theta_1),\quad z_2 = r_2(\cos\theta_2 + i\sin\theta_2),
+                    </md>
+                    and applying the formula of <xref ref="ch10-art-204" text="custom">§ 204</xref>.
+                    It is not however true that
+                    <md>
+                        <mrow xml:id="ch10-ex-XCV-3-eq-2">\log(z_1z_2) = \log z_1 + \log z_2 \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+                    </md>
+                    in all circumstances.
+                    If, e.g.,
+                    <md>
+                        z_1 = z_2 = \tfrac{1}{2}(-1 + i\sqrt{3}) = \cos\tfrac{2}{3}\pi + i\sin\tfrac{2}{3}\pi,
+                    </md>
+                    then <m>\log z_1 = \log z_2 = \tfrac{2}{3}\pi i</m>, and <m>\log z_1 + \log z_2 = \tfrac{4}{3}\pi i</m>, which is one of the values of <m>\operatorname{Log}(z_1z_2)</m>, but not the principal value.
+                    In fact <m>\log(z_1z_2) = -\tfrac{2}{3}\pi i</m>.
+                </p>
+                <p>
+                    An equation such as <xref ref="ch10-ex-XCV-3-eq-1" text="custom">(1)</xref>, in which every value of either side is a value of the other, we shall call a <em>complete</em> equation, or an equation which is <em>completely true.</em>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-4">
+                <p>
+                    The equation <m>\operatorname{Log} z^m = m\operatorname{Log} z</m>, where <m>m</m> is an integer, is not completely true: every value of the right-hand side is a value of the left-hand side, but the converse is not true.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-5">
+                <p>
+                    <!-- page 385 (PDF 405) -->
+                    The equation <m>\operatorname{Log}(1/z) = -\operatorname{Log} z</m> is completely true.
+                    It is also true that <m>\log(1/z) = -\log z</m>, except when <m>z</m> is real and negative.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-6">
+                <p>
+                    Show that the equation <xref ref="ch10-ex-XCV-3-eq-2" text="custom">(2)</xref> of <xref ref="ch10-ex-XCV-3" text="custom">Ex. 3</xref> is true unless the line joining the points <m>z = z_1</m>, <m>z = z_2</m> cuts the negative half of the real axis.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-7">
+                <p>
+                    The equation
+                    <md>
+                        \log\left(\frac{z - a}{z - b}\right) = \log(z - a) - \log(z - b)
+                    </md>
+                    is true if <m>z</m> lies outside the region bounded by the line joining the points <m>z = a</m>, <m>z = b</m>, and lines through these points parallel to <m>OX</m> and extending to infinity in the negative direction.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-8">
+                <p>
+                    The equation
+                    <md>
+                        \log\left(\frac{a - z}{b - z}\right) = \log\left(1 - \frac{a}{z}\right) - \log\left(1 - \frac{b}{z}\right)
+                    </md>
+                    is true if <m>z</m> lies outside the triangle formed by the three points 0, <m>a</m>, <m>b</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-9">
+                <p>
+                    The function of the real variable <m>x</m> defined by
+                    <md>
+                        \pi f(x) = p\pi + (q - p)\, I(\log x),
+                    </md>
+                    (where <m>I(u)</m>, as usual, denotes the imaginary part of <m>u</m>) is equal to <m>p</m> when <m>x</m> is positive and to <m>q</m> when <m>x</m> is negative.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-10">
+                <p>
+                    The function of <m>x</m> defined by
+                    <md>
+                        \pi f(x) = p\pi + (q - p)\, I\{\log(x - 1)\} + (r - q)\, I(\log x)
+                    </md>
+                    is equal to <m>p</m> <m>(1 \lt x)</m>, to <m>q</m> <m>(0 \lt x \lt 1)</m>, and to <m>r</m> <m>(x \lt 0)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-11">
+                <p>
+                    Draw the graph of the function <m>I(\operatorname{Log} x)</m> of the real variable <m>x</m>.
+                    [The graph consists of the positive halves of the lines <m>y = 2k\pi</m> and the negative halves of the lines <m>y = (2k+1)\pi</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-12">
+                <p>
+                    For what values of <m>z</m> is (i) <m>\log z</m> (ii) any value of <m>\operatorname{Log} z</m> (<m>a</m>) real or (<m>b</m>) purely imaginary?
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCV-13">
+                <p>
+                    If <m>z = x + iy</m> then <m>\operatorname{Log}\operatorname{Log} z = \log R + (\Theta + 2k'\pi)\, i</m>, where
+                    <md>
+                        R^2 = (\log r)^2 + (\theta + 2k\pi)^2
+                    </md>
+                    and <m>\Theta</m> is the least positive angle determined by the equations
+                    <md>
+                        \cos\Theta : \sin\Theta : 1 :: \log r : \theta + 2k\pi : \surd\{(\log r)^2 + (\theta + 2k\pi)^2\}.
+                    </md>
+                    Plot roughly the doubly infinite set of values of <m>\operatorname{Log}\operatorname{Log}(1 + i\sqrt{3})</m>, indicating which of them are values of <m>\log\operatorname{Log}(1 + i\sqrt{3})</m> and which of <m>\operatorname{Log}\log(1 + i\sqrt{3})</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 205 (the whole article is in small type) -->
+    <section xml:id="ch10-art-205">
+        <title>Note on the logarithm of a real negative number</title>
+        <!-- small type begins -->
+
+        <p>
+            According to the definitions adopted in this chapter a negative number <m>x</m> has no real logarithm, but an infinite number of complex ones, whose values may be expressed in any one of the equivalent forms
+            <md>
+                \log(-x) + (2k+1)\pi i,\quad \log|x| + (2k+1)\pi i,\quad \tfrac{1}{2}\log x^2 + (2k+1)\pi i,
+            </md>
+            where <m>k</m> is an integer.
+            The question remains as to how this is to be reconciled with the definition which we gave in <xref ref="ch6" text="custom">Ch. VI</xref>.
+            We there defined <m>\log x</m>, or rather <m>\log x + C</m>, where <m>C</m> is an arbitrary constant, as the function whose derivative is <m>1/x</m>.
+            <!-- page 386 (PDF 406) -->
+            It follows from §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em> that when <m>x</m> is positive <m>\displaystyle\int_1^x \frac{dt}{t}</m> or <m>\displaystyle\int_a^x \frac{dt}{t}</m>, where <m>a</m> is any positive number, is such a function.
+            This function is, in virtue of the definition of <m>\log x</m> given in <xref ref="ch9" text="custom">Ch. IX</xref>, equal to <m>\log x - \log a</m> and so included in the form <m>\log x + C</m>.
+            If <m>x</m> is negative the integral ceases to have any meaning, but the integral <m>\displaystyle\int_b^x \frac{dt}{t}</m>, where <m>b</m> is any <em>negative</em> number, has a meaning, and its derivative is <m>1/x</m>.
+            Now, making the substitution <m>t = -u</m>, we obtain
+            <md>
+                \int_b^x \frac{dt}{t} = \int_{-b}^{-x} \frac{du}{u} = \log(-x) - \log(-b),
+            </md>
+            which is included in the form <m>\log(-x) + C</m>.
+            We therefore conclude that <em>the most general real function whose derivative is <m>1/x</m> is</em>
+            <md>
+                \log x + C\quad (x \gt 0),\qquad \log(-x) + C\quad (x \lt 0);
+            </md>
+            and we may write generally
+            <md>
+                \int \frac{dx}{x} = \log(\pm x) + C = \log|x| + C = \tfrac{1}{2}\log x^2 + C,
+            </md>
+            the last two forms applying equally to positive or negative values of <m>x</m>, while in the first that sign is to be chosen which makes <m>\pm x</m> positive.
+        </p>
+
+        <p>
+            In other words <m>\log x</m>, as defined in <xref ref="ch6" text="custom">Ch. VI</xref>, is really <m>\log|x|</m> or <m>\tfrac{1}{2}\log x^2</m> as defined in <xref ref="ch9" text="custom">Ch. IX</xref>.
+            The results of this chapter show that, when <m>x</m> is negative, <m>\log x</m> differs from <m>\log|x|</m> or <m>\tfrac{1}{2}\log x^2</m> by an imaginary constant, and so the two definitions are equivalent so far as the determination of integral functions is concerned.
+            In order, however, to preserve an absolute consistency between the notation of <xref ref="ch6" text="custom">Ch. VI</xref> and that of these later chapters, we should modify some of the formulae of <xref ref="ch6" text="custom">Ch. VI</xref> by the introduction of an ambiguous sign, or of the sign of the absolute value, before the arguments of the logarithms involved.
+            Thus we should write
+            <md>
+                <mrow>\int \frac{dx}{x} = \log(\pm x),\quad \int \frac{dx}{ax + b} = \frac{1}{a}\log\{\pm(ax + b)\},</mrow>
+                <mrow>\int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left\{\pm\left(\frac{x - a}{x + a}\right)\right\},\quad \int \sec x\, dx = \log\{\pm(\sec x + \tan x)\},</mrow>
+                <mrow>\int \operatorname{cosec} x\, dx = \log(\pm\tan\tfrac{1}{2}x),\quad \int \log(\pm x)\, dx = x\log(\pm x) - x,</mrow>
+            </md>
+            the ambiguous sign being in each case chosen so as to make the contents of the bracket positive: or, instead of <m>\log(\pm x)</m>, <m>\log\{\pm(ax + b)\}</m>, etc. we may write <m>\log|x|</m>, <m>\log|ax + b|</m>, etc. or <m>\tfrac{1}{2}\log x^2</m>, <m>\tfrac{1}{2}\log(ax + b)^2</m>, etc.
+            In § 118<!-- XREF: ch6, § 118 --> we did actually adopt this course (see equations (2)<!-- XREF: ch6, § 118, (2) --> <em>et seq.</em> on pp. 228<ndash/>9<!-- XREF: ch6, § 118, pages 228-229 (PDF 248-249), equations (2) et seq. -->).
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 206 -->
+    <section xml:id="ch10-art-206">
+        <title>The exponential function</title>
+
+        <p>
+            In <xref ref="ch9" text="custom">Ch. IX</xref> we defined a function <m>e^y</m> of the real variable <m>y</m> as the inverse of the function <m>y = \log x</m>.
+            It is naturally suggested that we should define a function which is the inverse of the function <m>\operatorname{Log} z</m>.
+        </p>
+
+        <!-- page 387 (PDF 407) -->
+        <!-- Original: Definition (unnumbered, headed "Definition." in small capitals), page 387 -->
+        <definition xml:id="ch10-def-exp">
+            <statement>
+                <p>
+                    If any value of <m>\operatorname{Log} z</m> is equal to <m>\zeta</m>, we shall call <m>z</m> the <term>exponential</term> of <m>\zeta</m> and write
+                    <md>
+                        z = \exp \zeta.
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Thus <m>z = \exp \zeta</m> if <m>\zeta = \operatorname{Log} z</m>.
+            It is certain that to any given value of <m>z</m> correspond infinitely many different values of <m>\zeta</m>.
+            It would not be unnatural to suppose that, conversely, to any given value of <m>\zeta</m> correspond infinitely many values of <m>z</m>, or in other words that <m>\exp \zeta</m> is an infinitely many-valued function of <m>\zeta</m>.
+            This is however not the case, as is proved by the following theorem.
+        </p>
+
+        <!-- Original: Theorem (unnumbered, headed "Theorem." in small capitals), page 387 -->
+        <theorem xml:id="ch10-theorem-exp-one-valued">
+            <statement>
+                <p>
+                    The exponential function <m>\exp \zeta</m> is a one-valued function of <m>\zeta</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For suppose that <m>z_1 = \exp \zeta</m> and <m>z_2 = \exp \zeta</m>.
+            Then
+            <md>
+                \zeta = \operatorname{Log} z_1 = \operatorname{Log} z_2.
+            </md>
+        </p>
+
+        <p>
+            If <m>z_1 = r_1(\cos\theta_1 + i\sin\theta_1)</m> and <m>z_2 = r_2(\cos\theta_2 + i\sin\theta_2)</m> we deduce
+            <md>
+                \log r_1 + (2m\pi + \theta_1)\, i = \log r_2 + (2n\pi + \theta_2)\, i,
+            </md>
+            where <m>m</m> and <m>n</m> are integers.
+            This involves
+            <md>
+                \log r_1 = \log r_2,\quad 2m\pi + \theta_1 = 2n\pi + \theta_2.
+            </md>
+            Thus <m>r_1 = r_2</m> and <m>\theta_1</m> and <m>\theta_2</m> differ by a multiple of <m>2\pi</m>.
+            Hence <m>z_1 = z_2</m>.
+        </p>
+
+        <!-- Original: Corollary (unnumbered, headed "Corollary." in small capitals), page 387 -->
+        <corollary xml:id="ch10-corollary-exp-real">
+            <statement>
+                <p>
+                    When <m>\zeta</m> is real <m>\exp \zeta = e^\zeta</m>, the real exponential function of <m>\zeta</m> defined in <xref ref="ch9" text="custom">Ch. IX</xref>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For if <m>z = e^\zeta</m>, <m>\log z = \zeta</m>, i.e. one of the values of <m>\operatorname{Log} z</m> is <m>\zeta</m>.
+            Hence <m>z = \exp \zeta</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 207 -->
+    <section xml:id="ch10-art-207">
+        <title>The value of <m>\exp \zeta</m></title>
+
+        <p>
+            Let <m>\zeta = \xi + i\eta</m> and
+            <md>
+                z = \exp \zeta = r(\cos\theta + i\sin\theta).
+            </md>
+            Then
+            <md>
+                \xi + i\eta = \operatorname{Log} z = \log r + (\theta + 2m\pi)\, i,
+            </md>
+            where <m>m</m> is an integer.
+            Hence <m>\xi = \log r</m>, <m>\eta = \theta + 2m\pi</m>, or
+            <md>
+                r = e^\xi,\quad \theta = \eta - 2m\pi;
+            </md>
+            and accordingly
+            <md>
+                \exp(\xi + i\eta) = e^\xi(\cos\eta + i\sin\eta).
+            </md>
+        </p>
+
+        <p>
+            If <m>\eta = 0</m>, <m>\exp \xi = e^\xi</m>, as we have already inferred (<xref ref="ch10-art-206" text="custom">§ 206</xref>).
+            It is clear that <m>\exp(\xi + i\eta)</m> is a continuous function of <m>\xi</m> and <m>\eta</m> for all values of <m>\xi</m> and <m>\eta</m>.
+        </p>
+    </section>
+
+    <!-- page 388 (PDF 408) -->
+    <!-- Original: § 208 -->
+    <section xml:id="ch10-art-208">
+        <title>The functional equation satisfied by <m>\exp \zeta</m></title>
+
+        <p>
+            Let <m>\zeta_1 = \xi_1 + i\eta_1</m>, <m>\zeta_2 = \xi_2 + i\eta_2</m>.
+            Then
+            <md>
+                <mrow>\exp \zeta_1 \times \exp \zeta_2 \amp = e^{\xi_1}(\cos\eta_1 + i\sin\eta_1) \times e^{\xi_2}(\cos\eta_2 + i\sin\eta_2)</mrow>
+                <mrow>\amp = e^{\xi_1 + \xi_2}\{\cos(\eta_1 + \eta_2) + i\sin(\eta_1 + \eta_2)\}</mrow>
+                <mrow>\amp = \exp(\zeta_1 + \zeta_2).</mrow>
+            </md>
+            The exponential function therefore satisfies the functional relation <m>f(\zeta_1 + \zeta_2) = f(\zeta_1)f(\zeta_2)</m>, as we have already seen (<xref ref="ch9" text="custom">Ch. IX</xref>, § 187<!-- XREF: ch9, § 187 -->) to be the case for real values of <m>\zeta_1</m> and <m>\zeta_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 209 -->
+    <section xml:id="ch10-art-209">
+        <title>The general power <m>a^\zeta</m></title>
+
+        <p>
+            It might seem natural, as <m>\exp \zeta = e^\zeta</m> when <m>\zeta</m> is real, to adopt the same notation when <m>\zeta</m> is complex and to drop the notation <m>\exp \zeta</m> altogether.
+            We shall not follow this course because we shall have to give a more general definition of the meaning of the symbol <m>e^\zeta</m>: we shall find then that <m>e^\zeta</m> represents a function with infinitely many values of which <m>\exp \zeta</m> is only one.
+        </p>
+
+        <p>
+            We have already defined the meaning of the symbol <m>a^\zeta</m> in a considerable variety of cases.
+            It is defined in elementary Algebra in the case in which <m>a</m> is real and positive and <m>\zeta</m> rational, or <m>a</m> real and negative and <m>\zeta</m> a rational fraction whose denominator is odd.
+            According to the definitions there given <m>a^\zeta</m> has at most two values.
+            In <xref ref="ch3" text="custom">Ch. III</xref> we extended our definitions to cover the case in which <m>a</m> is any real or complex number and <m>\zeta</m> any rational number <m>p/q</m>: according to the new definition <m>a^\zeta</m> had in all cases (unless <m>a = 0</m>) exactly <m>q</m> values, and we showed that this definition is consistent with and includes the previous definition.
+            In <xref ref="ch9" text="custom">Ch. IX</xref> we gave a new definition, expressed by the equation
+            <md>
+                a^\zeta = e^{\zeta\log a},
+            </md>
+            which applies whenever <m>\zeta</m> is real and <m>a</m> real and positive.
+        </p>
+
+        <p>
+            Thus we have, in one way or another, attached a meaning to such expressions as
+            <md>
+                3^{7/12},\ (-1)^{1/3},\ (\sqrt{3} + \tfrac{1}{2}i)^{-1/2},\ (3{\cdot}125)^{1+\sqrt{2}},
+            </md>
+            but we have as yet given no definitions which enable us to attach one to such expressions as
+            <md>
+                (1 + i)^{\sqrt{2}},\ i^i,\ (3 + 2i)^{2+3i}.
+            </md>
+        </p>
+
+        <p>
+            We shall now give a general definition of <m>a^\zeta</m> which applies to all values of <m>a</m> and <m>\zeta</m>, real or complex, with the one limitation that <m>a</m> must not be equal to 0.
+        </p>
+
+        <!-- page 389 (PDF 409) -->
+        <!-- Original: Definition (unnumbered, headed "Definition." in small capitals), page 389 -->
+        <definition xml:id="ch10-def-general-power">
+            <statement>
+                <p>
+                    The function <m>a^\zeta</m> is defined by the equation
+                    <md>
+                        a^\zeta = \exp(\zeta\operatorname{Log} a)
+                    </md>
+                    where <m>\operatorname{Log} a</m> is any value of the logarithm of <m>a</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We must first satisfy ourselves that this definition is consistent with the previous definitions and includes them all as particular cases.
+        </p>
+
+        <p>
+            (1) If <m>a</m> is positive and <m>\zeta</m> real one value of <m>\zeta\operatorname{Log} a</m>, viz. <m>\zeta\log a</m>, is real: and <m>\exp(\zeta\log a) = e^{\zeta\log a}</m>, which agrees with the definition adopted in <xref ref="ch9" text="custom">Ch. IX</xref>.
+            The definition of <xref ref="ch9" text="custom">Ch. IX</xref> was, as we then saw, consistent with the definition given in elementary Algebra; and so our new definition is so too.
+        </p>
+
+        <p>
+            (2) If <m>a = e^\alpha(\cos A + i\sin A)</m>, then
+            <md>
+                <mrow>\operatorname{Log} a = \alpha + (A + 2m\pi)\, i,</mrow>
+                <mrow>\exp\{(p/q)\operatorname{Log} a\} = e^{p\alpha/q}\operatorname{Cis}\{(p/q)(A + 2m\pi)\},</mrow>
+            </md>
+            where <m>m</m> may have any integral value.
+            It is easy to see that, if <m>m</m> assumes all possible integral values, this expression assumes <m>q</m> and only <m>q</m> different values, which are precisely the values of <m>a^{p/q}</m> found in <xref ref="ch3" text="custom">Ch. III</xref>, § 41<!-- XREF: ch3, § 41 -->.
+            Hence our new definition is consistent also with that of <xref ref="ch3" text="custom">Ch. III</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 210 -->
+    <section xml:id="ch10-art-210">
+        <title>The general value of <m>a^\zeta</m></title>
+
+        <p>
+            Let
+            <md>
+                \zeta = \xi + i\eta,\quad a = \rho(\cos A + i\sin A)
+            </md>
+            where <m>-\pi \lt A \leqq \pi</m>, so that, in the notation of <xref ref="ch10-art-209" text="custom">§ 209</xref>, <m>\rho = e^\alpha</m> or <m>\alpha = \log\rho</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                \zeta\operatorname{Log} a = (\xi + i\eta)\{\log\rho + (A + 2m\pi)\, i\} = L + iM,
+            </md>
+            where
+            <md>
+                L = \xi\log\rho - \eta(A + 2m\pi),\quad M = \eta\log\rho + \xi(A + 2m\pi);
+            </md>
+            and
+            <md>
+                a^\zeta = \exp(\zeta\operatorname{Log} a) = e^L(\cos M + i\sin M).
+            </md>
+        </p>
+
+        <p>
+            Thus the general value of <m>a^\zeta</m> is
+            <md>
+                <mrow>e^{\xi\log\rho - \eta(A + 2m\pi)}\, [\cos\{\eta\log\rho + \xi(A + 2m\pi)\}</mrow>
+                <mrow>\qquad + i\sin\{\eta\log\rho + \xi(A + 2m\pi)\}].</mrow>
+            </md>
+        </p>
+
+        <p>
+            In general <m>a^\zeta</m> is an infinitely many-valued function.
+            For
+            <md>
+                |a^\zeta| = e^{\xi\log\rho - \eta(A + 2m\pi)}
+            </md>
+            has a different value for every value of <m>m</m> unless <m>\eta = 0</m>.
+            If <m>\eta = 0</m>, on the other hand, the moduli of all the different values of <m>a^\zeta</m> are
+            <!-- page 390 (PDF 410) -->
+            the same.
+            But any two values differ unless their amplitudes also are the same.
+            This requires that <m>\xi(A + 2m\pi)</m> and <m>\xi(A + 2n\pi)</m>, where <m>m</m> and <m>n</m> are different integers, shall differ, if at all, by a multiple of <m>2\pi</m>.
+            But if
+            <md>
+                \xi(A + 2m\pi) - \xi(A + 2n\pi) = 2k\pi,
+            </md>
+            it is clear that <m>\xi = k/(m - n)</m> is rational.
+            We conclude that <em><m>a^\zeta</m> is infinitely many-valued unless <m>\zeta</m> is real and rational.</em>
+            If <m>\zeta</m> is complex the values have all different moduli: if <m>\zeta</m> is real and irrational there are infinitely many values, all of which have the same modulus, so that their representative points lie on a circle.
+            On the other hand we have already seen that when <m>\zeta</m> is real and rational <m>a^\zeta</m> has but a finite number of values.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The <em>principal value</em> of <m>a^\zeta = \exp(\zeta\operatorname{Log} a)</m> is obtained by giving <m>\operatorname{Log} a</m> its principal value, i.e. by supposing <m>m = 0</m> in the general formula.
+            Thus the principal value of <m>a^\zeta</m> is
+            <md>
+                e^{\xi\log\rho - \eta A}\{\cos(\eta\log\rho + \xi A) + i\sin(\eta\log\rho + \xi A)\}.
+            </md>
+        </p>
+
+        <p>
+            Two particular cases are of especial interest: (i) if <m>a</m> is real and positive and <m>\zeta</m> real, then <m>\rho = a</m>, <m>A = 0</m>, <m>\xi = \zeta</m>, <m>\eta = 0</m>, and the principal value of <m>a^\zeta</m> is <m>e^{\zeta\log a}</m>, which is the value defined in the last chapter: (ii) if <m>|a| = 1</m> and <m>\zeta</m> is real, then <m>\rho = 1</m>, <m>\xi = \zeta</m>, <m>\eta = 0</m>, and the principal value of <m>(\cos A + i\sin A)^\zeta</m> is <m>\cos\zeta A + i\sin\zeta A</m>.
+            This is a further generalisation of De Moivre's Theorem (<xref ref="ch3" text="custom">Ch. III</xref>, §§ 36, 42<!-- XREF: ch3, §§ 36, 42 -->).
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples XCVI. -->
+        <exercises xml:id="ch10-examples-XCVI">
+            <title>Examples XCVI</title>
+            <exercise xml:id="ch10-ex-XCVI-1">
+                <p>
+                    Find all the values of <m>i^i</m>.
+                    [By definition
+                    <md>
+                        i^i = \exp(i\operatorname{Log} i).
+                    </md>
+                    But
+                    <md>
+                        i = \cos\tfrac{1}{2}\pi + i\sin\tfrac{1}{2}\pi,\quad \operatorname{Log} i = (2k\pi + \tfrac{1}{2}\pi)\, i
+                    </md>
+                    where <m>k</m> is any integer.
+                    Hence
+                    <md>
+                        i^i = \exp\{-(2k + \tfrac{1}{2})\pi\} = e^{-(2k + \frac{1}{2})\pi}.
+                    </md>
+                    All the values of <m>i^i</m>, therefore, are real and positive.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-2">
+                <p>
+                    Find all the values of <m>(1 + i)^i</m>, <m>i^{1+i}</m>, <m>(1 + i)^{1+i}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-3">
+                <p>
+                    The values of <m>a^\zeta</m>, when plotted in the Argand diagram, are the vertices of an equiangular polygon inscribed in an equiangular spiral whose angle is independent of <m>a</m>.
+                    (<em>Math. Trip.</em> 1899.)
+                </p>
+                <p>
+                    [If <m>a^\zeta = r(\cos\theta + i\sin\theta)</m> we find
+                    <md>
+                        r = e^{\xi\log\rho - \eta(A + 2m\pi)},\quad \theta = \eta\log\rho + \xi(A + 2m\pi);
+                    </md>
+                    and all the points lie on the spiral <m>r = \rho^{(\xi^2 + \eta^2)/\xi}\, e^{-\eta\theta/\xi}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-4">
+                <title>The function <m>e^\zeta</m></title>
+                <p>
+                    If we write <m>e</m> for <m>a</m> in the general formula, so that <m>\log\rho = 1</m>, <m>A = 0</m>, we obtain
+                    <md>
+                        e^\zeta = e^{\xi - 2m\pi\eta}\{\cos(\eta + 2m\pi\xi) + i\sin(\eta + 2m\pi\xi)\}
+                    </md>
+                    <!-- page 391 (PDF 411) -->
+                    The principal value of <m>e^\zeta</m> is <m>e^\xi(\cos\eta + i\sin\eta)</m>, which is the same as <m>\exp \zeta</m> (<xref ref="ch10-art-207" text="custom">§ 207</xref>).
+                    In particular, if <m>\zeta</m> is real, so that <m>\eta = 0</m>, we obtain
+                    <md>
+                        e^\zeta(\cos 2m\pi\zeta + i\sin 2m\pi\zeta)
+                    </md>
+                    as the general and <m>e^\zeta</m> as the principal value, <m>e^\zeta</m> denoting here the positive value of the exponential defined in <xref ref="ch9" text="custom">Ch. IX</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-5">
+                <p>
+                    Show that <m>\operatorname{Log} e^\zeta = (1 + 2m\pi i)\zeta + 2n\pi i</m>, <m>m</m> and <m>n</m> being any integers, and that in general <m>\operatorname{Log} a^\zeta</m> has a double infinity of values.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-6">
+                <p>
+                    The equation <m>1/a^\zeta = a^{-\zeta}</m> is completely true (<xref ref="ch10-ex-XCV-3" text="custom">Ex. XCV. 3</xref>): it is also true of the principal values.
+                    <!-- "xcv" is printed in small capitals. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-7">
+                <p>
+                    The equation <m>a^\zeta \times b^\zeta = (ab)^\zeta</m> is completely true but not always true of the principal values.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-8">
+                <p>
+                    The equation <m>a^\zeta \times a^{\zeta'} = a^{\zeta + \zeta'}</m> is not completely true, but is true of the principal values.
+                    [Every value of the right-hand side is a value of the left-hand side, but the general value of <m>a^\zeta \times a^{\zeta'}</m>, viz.
+                    <md>
+                        \exp\{\zeta(\log a + 2m\pi i) + \zeta'(\log a + 2n\pi i)\},
+                    </md>
+                    is not as a rule a value of <m>a^{\zeta + \zeta'}</m> unless <m>m = n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-9">
+                <p>
+                    What are the corresponding results as regards the equations
+                    <md>
+                        \operatorname{Log} a^\zeta = \zeta\operatorname{Log} a,\quad (a^\zeta)^{\zeta'} = (a^{\zeta'})^\zeta = a^{\zeta\zeta'}\,?
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-10">
+                <p>
+                    For what values of <m>\zeta</m> is (<m>a</m>) any value (<m>b</m>) the principal value of <m>e^\zeta</m> (i) real (ii) purely imaginary (iii) of unit modulus?
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-11">
+                <p>
+                    The necessary and sufficient conditions that all the values of <m>a^\zeta</m> should be real are that
+                    <md>
+                        \xi,\quad \{\eta\log|a| + \xi\operatorname{am} a\}/\pi,
+                    </md>
+                    should both be integral.
+                    What are the corresponding conditions that all the values should be of unit modulus?
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-12">
+                <p>
+                    The general value of <m>|x^i + x^{-i}|</m>, where <m>x \gt 0</m>, is
+                    <md>
+                        e^{-(m-n)\pi}\surd[2\{\cosh 2(m+n)\pi + \cos(2\log x)\}].
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-13">
+                <p>
+                    Explain the fallacy in the following argument: since <m>e^{2m\pi i} = e^{2n\pi i} = 1</m>, where <m>m</m> and <m>n</m> are any integers, therefore, raising each side to the power <m>i</m>, we obtain <m>e^{-2m\pi} = e^{-2n\pi}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-14">
+                <p>
+                    In what circumstances are any of the values of <m>x^x</m>, where <m>x</m> is real, themselves real?
+                    [If <m>x \gt 0</m> then
+                    <md>
+                        x^x = \exp(x\operatorname{Log} x) = \exp(x\log x)\operatorname{Cis} 2m\pi x,
+                    </md>
+                    the first factor being real.
+                    The principal value, for which <m>m = 0</m>, is always real.
+                </p>
+                <p>
+                    If <m>x</m> is a rational fraction <m>p/(2q+1)</m>, or is irrational, there is no other real value.
+                    But if <m>x</m> is of the form <m>p/2q</m> there is one other value, viz. <m>-\exp(x\log x)</m>, given by <m>m = q</m>.
+                </p>
+                <p>
+                    <!-- page 392 (PDF 412) -->
+                    If <m>x = -\xi \lt 0</m> then
+                    <md>
+                        x^x = \exp\{-\xi\operatorname{Log}(-\xi)\} = \exp(-\xi\log\xi)\operatorname{Cis}\{-(2m+1)\pi\xi\}.
+                    </md>
+                    The only case in which any value is real is that in which <m>\xi = p/(2q+1)</m>, when <m>m = q</m> gives the real value
+                    <md>
+                        \exp(-\xi\log\xi)\operatorname{Cis}(-p\pi) = (-1)^p\xi^{-\xi}.
+                    </md>
+                    The cases of reality are illustrated by the examples
+                    <md>
+                        (\tfrac{1}{3})^{\frac{1}{3}} = 1/\sqrt[3]{3},\quad (\tfrac{1}{2})^{\frac{1}{2}} = \pm 1/\sqrt{2},\quad (-\tfrac{2}{3})^{-\frac{2}{3}} = {}^3\!\surd(\tfrac{3}{2})^2,\quad (-\tfrac{1}{3})^{-\frac{1}{3}} = -\sqrt[3]{3}.]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-15">
+                <title>Logarithms to any base</title>
+                <p>
+                    We may define <m>\zeta = \operatorname{Log}_a z</m> in two different ways: (i) we may say that <m>\zeta = \operatorname{Log}_a z</m> if the <em>principal</em> value of <m>a^\zeta</m> is equal to <m>z</m>; (ii) we may say that <m>\zeta = \operatorname{Log}_a z</m> if <em>any</em> value of <m>a^\zeta</m> is equal to <m>z</m>.
+                </p>
+                <p>
+                    Thus if <m>a = e</m>, then <m>\zeta = \operatorname{Log}_e z</m>, according to the first definition, if the principal value of <m>e^\zeta</m> is equal to <m>z</m>, or if <m>\exp \zeta = z</m>; and so <m>\operatorname{Log}_e z</m> is identical with <m>\operatorname{Log} z</m>.
+                    But, according to the second definition, <m>\zeta = \operatorname{Log}_e z</m> if
+                    <md>
+                        e^\zeta = \exp(\zeta\operatorname{Log} e) = z,\quad \zeta\operatorname{Log} e = \operatorname{Log} z,
+                    </md>
+                    or <m>\zeta = (\operatorname{Log} z)/(\operatorname{Log} e)</m>, any values of the logarithms being taken.
+                    Thus
+                    <md>
+                        \zeta = \operatorname{Log}_e z = \frac{\log|z| + (\operatorname{am} z + 2m\pi)\, i}{1 + 2n\pi i},
+                    </md>
+                    so that <m>\zeta</m> is a doubly infinitely many valued function of <m>z</m>.
+                    And generally, according to this definition, <m>\operatorname{Log}_a z = (\operatorname{Log} z)/(\operatorname{Log} a)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-16">
+                <p>
+                    <m>\operatorname{Log}_e 1 = 2m\pi i/(1 + 2n\pi i)</m>, <m>\operatorname{Log}_e(-1) = (2m+1)\pi i/(1 + 2n\pi i)</m>, where <m>m</m> and <m>n</m> are any integers.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-17">
+                <p>
+                    We know that, as <m>\zeta \to 0</m>, <m>\zeta</m> being real, <m>\{\log(1 + \zeta)\}/\zeta \to 1</m>.
+                    This result may be extended to complex values of <m>\zeta</m>.
+                    For
+                    <md>
+                        \log(1 + \zeta) = \int_1^{1+\zeta} \frac{dz}{z},
+                    </md>
+                    the path of integration being the straight line from 1 to <m>1 + \zeta</m>.
+                    This line may be represented by the equations
+                    <md>
+                        x = 1 + t\rho\cos\phi,\quad y = t\rho\sin\phi,\qquad (0 \leqq t \leqq 1),
+                    </md>
+                    where <m>\rho</m> is the modulus and <m>\phi</m> the amplitude of <m>\zeta</m>.
+                    Thus
+                    <md>
+                        \log(1 + \zeta) = \int_0^1 \frac{\rho\operatorname{Cis}\phi\, dt}{1 + t\rho\operatorname{Cis}\phi},
+                    </md>
+                    and
+                    <md>
+                        \frac{1}{\zeta}\log(1 + \zeta) = \int_0^1 \frac{dt}{1 + t\rho\operatorname{Cis}\phi} = 1 - \rho\int_0^1 \frac{t\operatorname{Cis}\phi\, dt}{1 + t\rho\operatorname{Cis}\phi}.
+                    </md>
+                    The modulus of the last term is less than
+                    <md>
+                        \rho\int_0^1 \frac{t\, dt}{\surd(1 + 2t\rho\cos\phi + t^2\rho^2)} \lt \rho\int_0^1 \frac{t\, dt}{1 - t\rho} \lt \frac{\rho}{1 - \rho}\int_0^1 t\, dt = \frac{\rho}{2(1 - \rho)},
+                    </md>
+                    which tends to zero with <m>\rho</m>, and so <m>\{\log(1 + \zeta)\}/\zeta \to 1</m>.
+                </p>
+                <p>
+                    If <m>\zeta = \xi + i\eta</m>, and <m>\xi</m> and <m>\eta</m> are each made to tend to zero, then <m>\zeta</m> approaches the origin along a path the nature of which depends on the way in which
+                    <!-- page 393 (PDF 413) -->
+                    <m>\xi</m> and <m>\eta</m> tend to zero, or on the relations which hold between them in the course of this process.
+                    Thus if <m>\xi</m> were always equal to <m>\eta</m> this path would be a straight line bisecting the angle between the axes.
+                    If a function <m>f(\zeta)</m> has the property of tending to a limit <m>l</m> as <m>\xi \to 0</m> and <m>\eta \to 0</m>, whatever these relations may be (cf. § 90<!-- XREF: ch5, § 90 -->) or along whatever path <m>\zeta</m> approaches the origin, we shall say that <m>\lim f(\zeta) = l</m> or <m>f(\zeta) \to l</m> as <m>\zeta \to 0</m>.
+                    Thus <m>\{\log(1 + \zeta)\}/\zeta \to 1</m> as <m>\zeta \to 0</m>.
+                    Similarly we define the meaning of <sq><m>f(\zeta) \to l</m> as <m>\zeta \to \zeta_0</m></sq>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-18">
+                <title>Generalisation of the exponential limit</title>
+                <p>
+                    In <xref ref="ch9" text="custom">Ch. IX</xref> we proved that
+                    <md>
+                        \lim_{n\to\infty} \left(1 + \frac{z}{n}\right)^n = \exp z
+                    </md>
+                    when <m>z</m> is real.
+                    We shall now prove that the result remains true for complex values of <m>z</m>.
+                    For, by the last example, <m>\{\log(1 + \zeta)\}/\zeta \to 1</m> as <m>\zeta \to 0</m>.
+                    If we put <m>\zeta = z/n</m>, where <m>n</m> is a positive integer, we see that, as <m>n \to \infty</m>, <m>n\log\left(1 + \dfrac{z}{n}\right) \to z</m>; and
+                    <md>
+                        \left(1 + \frac{z}{n}\right)^n = \exp\left\{n\log\left(1 + \frac{z}{n}\right)\right\} \to \exp z,
+                    </md>
+                    since <m>\exp z</m>, where <m>z = x + iy</m>, is a continuous function of <m>x</m> and <m>y</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-19">
+                <p>
+                    More generally, if <m>Z_n</m> is a function of <m>z</m>, such that <m>nZ_n \to z</m> as <m>n \to \infty</m>, then <m>(1 + Z_n)^n \to \exp z</m>.
+                    [For
+                    <md>
+                        n\log(1 + Z_n) = (nZ_n)\left\{\frac{\log(1 + Z_n)}{Z_n}\right\} \to z.]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-20">
+                <p>
+                    Prove that if <m>t</m> is real then <m>D_t\log(1 + tz) = z/(1 + tz)</m>, for all values of <m>z</m> real or complex.
+                    [This is of course the same formula as is given by Th. (8) of § 94<!-- XREF: ch6, § 94, Th. (8) --> when <m>z</m> is real.
+                    In the general case we have
+                    <md>
+                        \frac{d}{dt}\log(1 + tz) = \lim_{h\to 0} \frac{1}{h}\log\left(1 + \frac{hz}{1 + tz}\right) = \frac{z}{1 + tz}\lim_{h\to 0}\left\{\frac{1}{u}\log(1 + u)\right\},
+                    </md>
+                    where <m>u = hz/(1 + tz)</m>, and the result follows from <xref ref="ch10-ex-XCVI-17" text="custom">Ex. 17</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-21">
+                <p>
+                    Show that the formula <m>D_t\log\phi(t) = \phi'(t)/\phi(t)</m> holds generally when <m>\phi</m> is a complex function of the real variable <m>t</m>.
+                    [Write
+                    <md>
+                        \phi = \psi + i\chi,\quad \log\phi = \tfrac{1}{2}\log(\psi^2 + \chi^2) + i\operatorname{arc\,tan}(\chi/\psi)
+                    </md>
+                    and differentiate according to the ordinary rules.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-22">
+                <p>
+                    Prove the formula <m>D_t\exp\phi(t) = \phi'(t)\exp\phi(t)</m>.
+                    [Write
+                    <md>
+                        \phi = \psi + i\chi,\quad \exp\phi = \exp\psi(\cos\chi + i\sin\chi)
+                    </md>
+                    and differentiate according to the ordinary rules.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVI-23">
+                <p>
+                    Prove that <m>D_t(1 + tz)^m = mz(1 + tz)^{m-1}</m>, where <m>t</m> is real, <m>z</m> and <m>m</m> have any values, and the principal value of each side is taken.
+                    [Write
+                    <md>
+                        (1 + tz)^m = \exp\{m\log(1 + tz)\}
+                    </md>
+                    and apply the results of <xref ref="ch10-ex-XCVI-20" text="custom">Exs. 20</xref> and <xref ref="ch10-ex-XCVI-22" text="custom">22</xref>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 394 (PDF 414) -->
+    <!-- Original: § 211 -->
+    <section xml:id="ch10-art-211">
+        <title>The exponential values of the sine and cosine</title>
+
+        <p>
+            From the formula
+            <md>
+                \exp(\xi + i\eta) = \exp\xi(\cos\eta + i\sin\eta),
+            </md>
+            we can deduce a number of extremely important subsidiary formulae.
+            Taking <m>\xi = 0</m> we obtain <m>\exp(i\eta) = \cos\eta + i\sin\eta</m>; and changing the sign of <m>\eta</m>, <m>\exp(-i\eta) = \cos\eta - i\sin\eta</m>.
+            Hence
+            <md>
+                <mrow>\cos\eta \amp = \tfrac{1}{2}\{\exp(i\eta) + \exp(-i\eta)\},</mrow>
+                <mrow>\sin\eta \amp = -\tfrac{1}{2}i\{\exp(i\eta) - \exp(-i\eta)\}.</mrow>
+            </md>
+            We can of course deduce expressions for any of the trigonometrical ratios of <m>\eta</m> in terms of <m>\exp(i\eta)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 212 -->
+    <section xml:id="ch10-art-212">
+        <title>Definition of <m>\sin\zeta</m> and <m>\cos\zeta</m> for all values of <m>\zeta</m></title>
+
+        <p>
+            We saw in the last section that, when <m>\zeta</m> is real,
+            <md>
+                <mrow xml:id="ch10-art-212-eq-1">\left.\begin{aligned} \cos\zeta \amp = \tfrac{1}{2}\{\exp(i\zeta) + \exp(-i\zeta)\} \\ \sin\zeta \amp = -\tfrac{1}{2}i\{\exp(i\zeta) - \exp(-i\zeta)\} \end{aligned}\right\} \quad\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            The left-hand sides of these equations are defined, by the ordinary geometrical definitions adopted in elementary Trigonometry, only for real values of <m>\zeta</m>.
+            The right-hand sides have, on the other hand, been defined for all values of <m>\zeta</m>, real or complex.
+            We are therefore naturally led to adopt the formulae <xref ref="ch10-art-212-eq-1" text="custom">(1)</xref> as the <em>definitions</em> of <m>\cos\zeta</m> and <m>\sin\zeta</m> for all values of <m>\zeta</m>.
+            These definitions agree, in virtue of the results of <xref ref="ch10-art-211" text="custom">§ 211</xref>, with the elementary definitions for real values of <m>\zeta</m>.
+        </p>
+
+        <p>
+            Having defined <m>\cos\zeta</m> and <m>\sin\zeta</m> we define the other trigonometrical ratios by the equations
+            <md>
+                <mrow xml:id="ch10-art-212-eq-2">\tan\zeta = \frac{\sin\zeta}{\cos\zeta},\quad \cot\zeta = \frac{\cos\zeta}{\sin\zeta},\quad \sec\zeta = \frac{1}{\cos\zeta},\quad \operatorname{cosec}\zeta = \frac{1}{\sin\zeta} \quad\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <p>
+            It is evident that <m>\cos\zeta</m> and <m>\sec\zeta</m> are even functions of <m>\zeta</m>, and <m>\sin\zeta</m>, <m>\tan\zeta</m>, <m>\cot\zeta</m>, and <m>\operatorname{cosec}\zeta</m> odd functions.
+            Also, if <m>\exp(i\zeta) = t</m>, we have
+            <md>
+                <mrow>\cos\zeta = \tfrac{1}{2}\{t + (1/t)\},\quad \sin\zeta = -\tfrac{1}{2}i\{t - (1/t)\},</mrow>
+                <mrow xml:id="ch10-art-212-eq-3">\cos^2\zeta + \sin^2\zeta = \tfrac{1}{4}[\{t + (1/t)\}^2 - \{t - (1/t)\}^2] = 1 \quad\dots\dots \tag{3}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(3)." -->
+        </p>
+
+        <p>
+            Moreover we can express the trigonometrical functions of <m>\zeta + \zeta'</m> in terms of those of <m>\zeta</m> and <m>\zeta'</m> by precisely the same formulae as those which hold in elementary trigonometry.
+            For if <m>\exp(i\zeta) = t</m>, <m>\exp(i\zeta') = t'</m>, we have
+            <!-- page 395 (PDF 415) -->
+            <md>
+                <mrow>\cos(\zeta + \zeta') = \tfrac{1}{2}\left\{tt' + \frac{1}{tt'}\right\} \amp = \tfrac{1}{4}\left\{\left(t + \frac{1}{t}\right)\left(t' + \frac{1}{t'}\right) + \left(t - \frac{1}{t}\right)\left(t' - \frac{1}{t'}\right)\right\}</mrow>
+                <mrow xml:id="ch10-art-212-eq-4">\amp = \cos\zeta\cos\zeta' - \sin\zeta\sin\zeta' \quad\dots\dots\dots\dots \tag{4}</mrow>
+            </md>
+            <!-- The page prints a semicolon after the label: "(4);" -->
+            and similarly we can prove that
+            <md>
+                <mrow xml:id="ch10-art-212-eq-5">\sin(\zeta + \zeta') = \sin\zeta\cos\zeta' + \cos\zeta\sin\zeta' \quad\dots\dots\dots\dots \tag{5}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(5)." -->
+            In particular
+            <md>
+                <mrow xml:id="ch10-art-212-eq-6">\cos(\zeta + \tfrac{1}{2}\pi) = -\sin\zeta,\qquad \sin(\zeta + \tfrac{1}{2}\pi) = \cos\zeta \quad\dots\dots \tag{6}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(6)." -->
+        </p>
+
+        <p>
+            All the ordinary formulae of elementary trigonometry are algebraical corollaries of the equations <xref ref="ch10-art-212-eq-2" text="custom">(2)</xref><mdash/><xref ref="ch10-art-212-eq-6" text="custom">(6)</xref>; and so all such relations hold also for the generalised trigonometrical functions defined in this section.
+        </p>
+    </section>
+
+    <!-- Original: § 213 (the whole article is in small type) -->
+    <section xml:id="ch10-art-213">
+        <title>The generalised hyperbolic functions</title>
+        <!-- small type begins -->
+
+        <p>
+            In <xref ref="ch9" text="custom">Ch. IX</xref>, Ex. LXXXIX. 19<!-- XREF: ch9, Ex. LXXXIX. 19 -->, we defined <m>\cosh\zeta</m> and <m>\sinh\zeta</m>, for real values of <m>\zeta</m>, by the equations
+            <md>
+                <mrow xml:id="ch10-art-213-eq-1">\cosh\zeta = \tfrac{1}{2}\{\exp\zeta + \exp(-\zeta)\},\quad \sinh\zeta = \tfrac{1}{2}\{\exp\zeta - \exp(-\zeta)\} \quad\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)."; "lxxxix" is in small capitals. -->
+        </p>
+
+        <p>
+            We can now extend this definition to complex values of the variable; i.e. we can agree that the equations <xref ref="ch10-art-213-eq-1" text="custom">(1)</xref> are to define <m>\cosh\zeta</m> and <m>\sinh\zeta</m> for all values of <m>\zeta</m> real or complex.
+            The reader will easily verify the following relations:
+            <md>
+                \cos i\zeta = \cosh\zeta,\ \sin i\zeta = i\sinh\zeta,\ \cosh i\zeta = \cos\zeta,\ \sinh i\zeta = i\sin\zeta.
+            </md>
+        </p>
+
+        <p>
+            We have seen that any elementary trigonometrical formula, such as the formula <m>\cos 2\zeta = \cos^2\zeta - \sin^2\zeta</m>, remains true when <m>\zeta</m> is allowed to assume complex values.
+            It remains true therefore if we write <m>\cos i\zeta</m> for <m>\cos\zeta</m>, <m>\sin i\zeta</m> for <m>\sin\zeta</m> and <m>\cos 2i\zeta</m> for <m>\cos 2\zeta</m>; or, in other words, if we write <m>\cosh\zeta</m> for <m>\cos\zeta</m>, <m>\cosh 2\zeta</m> for <m>\cos 2\zeta</m>, and <m>i\sinh\zeta</m> for <m>\sin\zeta</m>.
+            Hence
+            <md>
+                \cosh 2\zeta = \cosh^2\zeta + \sinh^2\zeta.
+            </md>
+        </p>
+
+        <p>
+            The same process of transformation may be applied to any trigonometrical identity.
+            It is of course this fact which explains the correspondence noted in Ex. LXXXIX. 21<!-- XREF: ch9, Ex. LXXXIX. 21 --> between the formulae for the hyperbolic and those for the ordinary trigonometrical functions.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 214 (the article is in small type) -->
+    <section xml:id="ch10-art-214">
+        <title>Formulae for <m>\cos(\xi + i\eta)</m>, <m>\sin(\xi + i\eta)</m>, etc.</title>
+        <!-- small type begins -->
+
+        <p>
+            It follows from the addition formulae that
+            <md>
+                <mrow>\cos(\xi + i\eta) = \cos\xi\cos i\eta - \sin\xi\sin i\eta = \cos\xi\cosh\eta - i\sin\xi\sinh\eta,</mrow>
+                <mrow>\sin(\xi + i\eta) = \sin\xi\cos i\eta + \cos\xi\sin i\eta = \sin\xi\cosh\eta + i\cos\xi\sinh\eta.</mrow>
+            </md>
+            These formulae are true for all values of <m>\xi</m> and <m>\eta</m>.
+            The interesting case is that in which <m>\xi</m> and <m>\eta</m> are real.
+            They then give expressions for the real and imaginary parts of the cosine and sine of a complex number.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples XCVII. -->
+        <exercises xml:id="ch10-examples-XCVII">
+            <title>Examples XCVII</title>
+            <exercise xml:id="ch10-ex-XCVII-1">
+                <p>
+                    Determine the values of <m>\zeta</m> for which <m>\cos\zeta</m> and <m>\sin\zeta</m> are (i) real, (ii) purely imaginary.
+                    [For example <m>\cos\zeta</m> is real when <m>\eta = 0</m> or when <m>\xi</m> is any multiple of <m>\pi</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-2">
+                <p>
+                    <!-- page 396 (PDF 416) -->
+                    <md>
+                        <mrow>|\cos(\xi + i\eta)| = \surd(\cos^2\xi + \sinh^2\eta) = \surd\{\tfrac{1}{2}(\cosh 2\eta + \cos 2\xi)\},</mrow>
+                        <mrow>|\sin(\xi + i\eta)| = \surd(\sin^2\xi + \sinh^2\eta) = \surd\{\tfrac{1}{2}(\cosh 2\eta - \cos 2\xi)\}.</mrow>
+                    </md>
+                    [Use the equation <m>|\cos(\xi + i\eta)| = \surd\{\cos(\xi + i\eta)\cos(\xi - i\eta)\}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-3">
+                <p>
+                    <md>
+                        \tan(\xi + i\eta) = \frac{\sin 2\xi + i\sinh 2\eta}{\cosh 2\eta + \cos 2\xi},\qquad \cot(\xi + i\eta) = \frac{\sin 2\xi - i\sinh 2\eta}{\cosh 2\eta - \cos 2\xi}.
+                    </md>
+                    [For example
+                    <md>
+                        \tan(\xi + i\eta) = \frac{\sin(\xi + i\eta)\cos(\xi - i\eta)}{\cos(\xi + i\eta)\cos(\xi - i\eta)} = \frac{\sin 2\xi + \sin 2i\eta}{\cos 2\xi + \cos 2i\eta},
+                    </md>
+                    which leads at once to the result given.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-4">
+                <p>
+                    <md>
+                        <mrow>\sec(\xi + i\eta) \amp = \frac{\cos\xi\cosh\eta + i\sin\xi\sinh\eta}{\frac{1}{2}(\cosh 2\eta + \cos 2\xi)},</mrow>
+                        <mrow>\operatorname{cosec}(\xi + i\eta) \amp = \frac{\sin\xi\cosh\eta - i\cos\xi\sinh\eta}{\frac{1}{2}(\cosh 2\eta - \cos 2\xi)}.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-5">
+                <p>
+                    If <m>|\cos(\xi + i\eta)| = 1</m> then <m>\sin^2\xi = \sinh^2\eta</m>, and if <m>|\sin(\xi + i\eta)| = 1</m> then <m>\cos^2\xi = \sinh^2\eta</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-6">
+                <p>
+                    If <m>|\cos(\xi + i\eta)| = 1</m>, then
+                    <md>
+                        \sin\{\operatorname{am}\cos(\xi + i\eta)\} = \pm\sin^2\xi = \pm\sinh^2\eta.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-7">
+                <p>
+                    Prove that <m>\operatorname{Log}\cos(\xi + i\eta) = A + iB</m>, where
+                    <md>
+                        A = \tfrac{1}{2}\log\{\tfrac{1}{2}(\cosh 2\eta + \cos 2\xi)\}
+                    </md>
+                    and <m>B</m> is any angle such that
+                    <md>
+                        \frac{\cos B}{\cos\xi\cosh\eta} = -\frac{\sin B}{\sin\xi\sinh\eta} = \frac{1}{\surd\{\frac{1}{2}(\cosh 2\eta + \cos 2\xi)\}}.
+                    </md>
+                    Find a similar formula for <m>\operatorname{Log}\sin(\xi + i\eta)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-8">
+                <title>Solution of the equation <m>\cos\zeta = a</m>, where <m>a</m> is real</title>
+                <p>
+                    <!-- The zeta of the heading is partly covered by a blot on the page. -->
+                    Putting <m>\zeta = \xi + i\eta</m>, and equating real and imaginary parts, we obtain
+                    <md>
+                        \cos\xi\cosh\eta = a,\quad \sin\xi\sinh\eta = 0.
+                    </md>
+                    Hence either <m>\eta = 0</m> or <m>\xi</m> is a multiple of <m>\pi</m>.
+                    If (i) <m>\eta = 0</m> then <m>\cos\xi = a</m>, which is impossible unless <m>-1 \leqq a \leqq 1</m>.
+                    This hypothesis leads to the solution
+                    <md>
+                        \zeta = 2k\pi \pm \operatorname{arc\,cos} a,
+                    </md>
+                    where <m>\operatorname{arc\,cos} a</m> lies between 0 and <m>\pi</m>.
+                    If (ii) <m>\xi = m\pi</m> then <m>\cosh\eta = (-1)^m a</m>, so that either <m>a \geqq 1</m> and <m>m</m> is even, or <m>a \leqq -1</m> and <m>m</m> is odd.
+                    If <m>a = \pm 1</m> then <m>\eta = 0</m>, and we are led back to our first case.
+                    If <m>|a| \gt 1</m> then <m>\cosh\eta = |a|</m>, and we are led to the solutions
+                    <md>
+                        <mrow>\zeta \amp = 2k\pi \pm i\log\{a + \surd(a^2 - 1)\}\quad (a \gt 1),</mrow>
+                        <mrow>\zeta \amp = (2k+1)\pi \pm i\log\{-a + \surd(a^2 - 1)\}\quad (a \lt -1).</mrow>
+                    </md>
+                    For example, the general solution of <m>\cos\zeta = -\tfrac{5}{3}</m> is <m>\zeta = (2k+1)\pi \pm i\log 3</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-9">
+                <p>
+                    Solve <m>\sin\zeta = a</m>, where <m>a</m> is real.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-10">
+                <title>Solution of <m>\cos\zeta = a + i\beta</m>, where <m>\beta \neq 0</m></title>
+                <!-- a: the glyph is the Latin italic a (hooked top), not the alpha of PDF 409, although it is paired with beta; see the notes. The not-equal sign is the old form, = with a vertical stroke. -->
+                <p>
+                    We may suppose <m>\beta \gt 0</m>, since the results when <m>\beta \lt 0</m> may be deduced by merely changing the sign of <m>i</m>.
+                    In this case
+                    <md>
+                        <mrow xml:id="ch10-ex-XCVII-10-eq-1">\cos\xi\cosh\eta = a,\quad \sin\xi\sinh\eta = -\beta \quad\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    and
+                    <md>
+                        (a/\cosh\eta)^2 + (\beta/\sinh\eta)^2 = 1.
+                    </md>
+                    <!-- page 397 (PDF 417) -->
+                    If we put <m>\cosh^2\eta = x</m> we find that
+                    <md>
+                        x^2 - (1 + a^2 + \beta^2)\, x + a^2 = 0
+                    </md>
+                    or <m>x = (A_1 \pm A_2)^2</m>, where
+                    <md>
+                        A_1 = \tfrac{1}{2}\surd\{(a+1)^2 + \beta^2\},\qquad A_2 = \tfrac{1}{2}\surd\{(a-1)^2 + \beta^2\}.
+                    </md>
+                    Suppose <m>a \gt 0</m>.
+                    Then <m>A_1 \gt A_2 \gt 0</m> and <m>\cosh\eta = A_1 \pm A_2</m>.
+                    Also
+                    <md>
+                        \cos\xi = a/(\cosh\eta) = A_1 \mp A_2,
+                    </md>
+                    and since <m>\cosh\eta \gt \cos\xi</m> we must take
+                    <md>
+                        \cosh\eta = A_1 + A_2,\qquad \cos\xi = A_1 - A_2.
+                    </md>
+                    The general solutions of these equations are
+                    <md>
+                        <mrow xml:id="ch10-ex-XCVII-10-eq-2">\xi = 2k\pi \pm \operatorname{arc\,cos} M,\qquad \eta = \pm\log\{L + \surd(L^2 - 1)\} \quad\dots\dots\dots\dots \tag{2}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(2)," -->
+                    where <m>L = A_1 + A_2</m>, <m>M = A_1 - A_2</m>, and <m>\operatorname{arc\,cos} M</m> lies between 0 and <m>\tfrac{1}{2}\pi</m>.
+                </p>
+                <p>
+                    The values of <m>\eta</m> and <m>\xi</m> thus found above include, however, the solutions of the equations
+                    <md>
+                        <mrow xml:id="ch10-ex-XCVII-10-eq-3">\cos\xi\cosh\eta = a,\qquad \sin\xi\sinh\eta = \beta \quad\dots\dots\dots\dots\dots\dots \tag{3}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(3)," -->
+                    as well as those of the equations <xref ref="ch10-ex-XCVII-10-eq-1" text="custom">(1)</xref>, since we have only used the second of the latter equations after squaring it.
+                    To distinguish the two sets of solutions we observe that the sign of <m>\sin\xi</m> is the same as the ambiguous sign in the first of the equations <xref ref="ch10-ex-XCVII-10-eq-2" text="custom">(2)</xref>, and the sign of <m>\sinh\eta</m> is the same as the ambiguous sign in the second.
+                    Since <m>\beta \gt 0</m> these two signs must be different.
+                    Hence the general solution required is
+                    <md>
+                        \zeta = 2k\pi \pm [\operatorname{arc\,cos} M - i\log\{L + \surd(L^2 - 1)\}].
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-11">
+                <p>
+                    Work out the cases in which <m>a \lt 0</m> and <m>a = 0</m> in the same way.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-12">
+                <p>
+                    If <m>\beta = 0</m>, <m>L = \tfrac{1}{2}|a+1| + \tfrac{1}{2}|a-1|</m>, <m>M = \tfrac{1}{2}|a+1| - \tfrac{1}{2}|a-1|</m>.
+                    Verify that the results thus obtained agree with those of <xref ref="ch10-ex-XCVII-8" text="custom">Ex. 8</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-13">
+                <p>
+                    Show that, if <m>a</m> and <m>\beta</m> are positive, the general solution of <m>\sin\zeta = a + i\beta</m> is
+                    <md>
+                        \zeta = k\pi + (-1)^k[\operatorname{arc\,sin} M + i\log\{L + \surd(L^2 - 1)\}],
+                    </md>
+                    where <m>\operatorname{arc\,sin} M</m> lies between 0 and <m>\tfrac{1}{2}\pi</m>.
+                    Obtain the solution in the other possible cases.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-14">
+                <p>
+                    Solve <m>\tan\zeta = a</m>, where <m>a</m> is real.
+                    [All the roots are real.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-15">
+                <p>
+                    Show that the general solution of <m>\tan\zeta = a + i\beta</m>, where <m>\beta \neq 0</m>, is
+                    <md>
+                        \zeta = k\pi + \tfrac{1}{2}\theta + \tfrac{1}{4}i\log\left\{\frac{a^2 + (1 + \beta)^2}{a^2 + (1 - \beta)^2}\right\},
+                    </md>
+                    where <m>\theta</m> is the numerically least angle such that
+                    <md>
+                        \cos\theta : \sin\theta : 1 :: 1 - a^2 - \beta^2 : 2a : \surd\{(1 - a^2 - \beta^2)^2 + 4a^2\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-16">
+                <p>
+                    If <m>z = \xi\exp(\tfrac{1}{4}\pi i)</m>, where <m>\xi</m> is real, and <m>c</m> is also real, then the modulus of <m>\cos 2\pi z - \cos 2\pi c</m> is
+                    <md>
+                        <mrow>\surd[\tfrac{1}{2}\{1 + \cos 4\pi c + \cos(2\pi\xi\sqrt{2}) + \cosh(2\pi\xi\sqrt{2})</mrow>
+                        <mrow>\qquad - 4\cos 2\pi c\cos(\pi\xi\sqrt{2})\cosh(\pi\xi\sqrt{2})\}].</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-17">
+                <p>
+                    <!-- page 398 (PDF 418) -->
+                    Prove that
+                    <md>
+                        <mrow>|\exp\exp(\xi + i\eta)| \amp = \exp(\exp\xi\cos\eta),</mrow>
+                        <mrow>R\{\cos\cos(\xi + i\eta)\} \amp = \cos(\cos\xi\cosh\eta)\cosh(\sin\xi\sinh\eta),</mrow>
+                        <mrow>I\{\sin\sin(\xi + i\eta)\} \amp = \cos(\sin\xi\cosh\eta)\sinh(\cos\xi\sinh\eta).</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-18">
+                <p>
+                    Prove that <m>|\exp\zeta|</m> tends to <m>+\infty</m> if <m>\zeta</m> moves away towards infinity along any straight line through the origin making an angle less than <m>\tfrac{1}{2}\pi</m> with <m>OX</m>, and to 0 if <m>\zeta</m> moves away along a similar line making an angle greater than <m>\tfrac{1}{2}\pi</m> with <m>OX</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-19">
+                <p>
+                    Prove that <m>|\cos\zeta|</m> and <m>|\sin\zeta|</m> tend to <m>+\infty</m> if <m>\zeta</m> moves away towards infinity along any line through the origin other than either half of the real axis.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVII-20">
+                <p>
+                    Prove that <m>\tan\zeta \to \mp i</m>, according as the line lies above or below <m>OX</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 215 (the whole article is in small type) -->
+    <section xml:id="ch10-art-215">
+        <title>The connection between the logarithmic and the inverse trigonometrical functions</title>
+        <!-- small type begins -->
+
+        <p>
+            We found in <xref ref="ch6" text="custom">Ch. VI</xref> that the integral of a rational or algebraical function <m>\phi(x, a, \beta, \dots)</m>, where <m>a</m>, <m>\beta</m>, ... are constants, often assumes different forms according to the values of <m>a</m>, <m>\beta</m>, ...; sometimes it can be expressed by means of logarithms, and sometimes by means of inverse trigonometrical functions.
+            <!-- a: the glyph is read as the Latin italic a, as in the formulae below, although it is paired with beta; see the notes. -->
+            Thus
+            <md>
+                <mrow xml:id="ch10-art-215-eq-1">\int \frac{dx}{x^2 + a} = \frac{1}{\sqrt{a}}\operatorname{arc\,tan}\frac{x}{\sqrt{a}},\quad \int \frac{dx}{x^2 + a} = \frac{1}{2\surd(-a)}\log\left\{\pm\frac{x - \surd(-a)}{x + \surd(-a)}\right\} \quad\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            according as <m>a \gt 0</m> or <m>a \lt 0</m>, and
+            <md>
+                <mrow xml:id="ch10-art-215-eq-2">\int \frac{dx}{\surd(x^2 + a)} = \log\{x + \surd(x^2 + a)\},\quad \int \frac{dx}{\surd(x^2 - a)} = \operatorname{arc\,sin}\left\{\frac{x}{\surd(-a)}\right\} \quad\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(2),". The second integrand is printed with x^2 - a under the root, kept as printed (300 dpi zoom). -->
+            according as <m>a \gt 0</m> or <m>a \lt 0</m>.
+            These facts suggest the existence of some functional connection between the logarithmic and the inverse circular functions.
+            That there is such a connection may also be inferred from the facts that we have expressed the circular functions of <m>\zeta</m> in terms of <m>\exp i\zeta</m>, and that the logarithm is the inverse of the exponential function.
+        </p>
+
+        <p>
+            Let us consider more particularly the equation
+            <md>
+                \int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left(\frac{x - a}{x + a}\right),
+            </md>
+            which holds when <m>a</m> is real and <m>(x - a)/(x + a)</m> is positive.
+            If we could write <m>ia</m> instead of <m>a</m> in this equation we should be led to the formula
+            <md>
+                <mrow xml:id="ch10-art-215-eq-3">\operatorname{arc\,tan}\left(\frac{x}{a}\right) = \frac{1}{2i}\log\left(\frac{x - ia}{x + ia}\right) + \text{const.} \quad\dots\dots\dots\dots\dots\dots \tag{3}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(3)," -->
+            and the question is suggested whether, now that we have defined the logarithm of a complex number, this equation will not be found to be actually true.
+        </p>
+
+        <p>
+            Now (<xref ref="ch10-art-204" text="custom">§ 204</xref>)
+            <md>
+                \operatorname{Log}(x \pm ia) = \tfrac{1}{2}\log(x^2 + a^2) \pm (\phi + 2k\pi)\, i,
+            </md>
+            where <m>k</m> is an integer and <m>\phi</m> is the numerically least angle such that <m>\cos\phi = x/\surd(x^2 + a^2)</m> and <m>\sin\phi = a/\surd(x^2 + a^2)</m>.
+            Thus
+            <md>
+                \frac{1}{2i}\operatorname{Log}\left(\frac{x - ia}{x + ia}\right) = -(\phi + l\pi),
+            </md>
+            where <m>l</m> is an integer, and this does in fact differ by a constant from any value of <m>\operatorname{arc\,tan}(x/a)</m>.
+        </p>
+
+        <p>
+            <!-- page 399 (PDF 419) -->
+            The standard formula connecting the logarithmic and inverse circular functions is
+            <md>
+                <mrow xml:id="ch10-art-215-eq-4">\operatorname{arc\,tan} x = \frac{1}{2i}\operatorname{Log}\left(\frac{1 + ix}{1 - ix}\right) \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{4}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(4)," -->
+            where <m>x</m> is real.
+            It is most easily verified by putting <m>x = \tan y</m>, when the right-hand side reduces to
+            <md>
+                \frac{1}{2i}\operatorname{Log}\left(\frac{\cos y + i\sin y}{\cos y - i\sin y}\right) = \frac{1}{2i}\operatorname{Log}(\exp 2iy) = y + k\pi,
+            </md>
+            <m>k</m> being any integer, so that the equation <xref ref="ch10-art-215-eq-4" text="custom">(4)</xref> is <sq>completely</sq> true.
+            The reader should also verify the formulae
+            <md>
+                <mrow xml:id="ch10-art-215-eq-5">\operatorname{arc\,cos} x = -i\operatorname{Log}\{x \pm i\surd(1 - x^2)\},\quad \operatorname{arc\,sin} x = -i\operatorname{Log}\{ix \pm \surd(1 - x^2)\} \quad\dots \tag{5}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(5)," -->
+            where <m>-1 \leqq x \leqq 1</m>, each of which is also <sq>completely</sq> true.
+        </p>
+
+        <!-- Original: Example (unnumbered, headed "Example." in italics), page 399 -->
+        <example xml:id="ch10-example-arccos">
+            <p>
+                Solving the equation
+                <md>
+                    c = \cos x = \tfrac{1}{2}\{y + (1/y)\},
+                </md>
+                where <m>y = \exp(ix)</m>, with respect to <m>y</m>, we obtain <m>y = c \pm i\surd(1 - c^2)</m>.
+                Thus
+                <md>
+                    x = -i\operatorname{Log} y = -i\operatorname{Log}\{c \pm i\surd(1 - c^2)\},
+                </md>
+                which is equivalent to the first of the equations <xref ref="ch10-art-215-eq-5" text="custom">(5)</xref>.
+                Obtain the remaining equations <xref ref="ch10-art-215-eq-4" text="custom">(4)</xref>, <xref ref="ch10-art-215-eq-5" text="custom">(5)</xref> by similar reasoning.
+            </p>
+        </example>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 216 -->
+    <section xml:id="ch10-art-216">
+        <title>The power series for <m>\exp z</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading, after "exp z"; PreTeXt allows no footnote in a title, so the note hangs on the first words of the article. -->
+            We saw<!-- Original: footnote * on page 399 --><fn xml:id="ch10-fn-1">It will be convenient now to use <m>z</m> instead of <m>\zeta</m> as the argument of the exponential function.</fn> in <xref ref="ch9" text="custom">Ch. IX</xref>, § 194<!-- XREF: ch9, § 194 -->, that when <m>z</m> is real
+            <md>
+                <mrow xml:id="ch10-art-216-eq-1">\exp z = 1 + z + \frac{z^2}{2!} + \dots \quad\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            Moreover we saw in <xref ref="ch8" text="custom">Ch. VIII</xref>, § 173<!-- XREF: ch8, § 173 -->, that the series on the right-hand side remains convergent (indeed absolutely convergent) when <m>z</m> is complex.
+            It is naturally suggested that the equation <xref ref="ch10-art-216-eq-1" text="custom">(1)</xref> remains true, and we shall now prove that this is the case.
+        </p>
+
+        <p>
+            Let the series <xref ref="ch10-art-216-eq-1" text="custom">(1)</xref> be denoted by <m>F(z)</m>.
+            The series being absolutely convergent, it follows by direct multiplication (as in Ex. LXXXIII. 7<!-- XREF: ch8, Ex. LXXXIII. 7 (probably; the chapter is not printed) -->) that <m>F(z)</m> satisfies the functional equation
+            <!-- "lxxxiii" is printed in small capitals. -->
+            <md>
+                <mrow xml:id="ch10-art-216-eq-2">F(z)F(z') = F(z + z') \quad\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <p>
+            Now let <m>z = iy</m>, where <m>y</m> is real, and <m>F(z) = f(y)</m>.
+            Then
+            <md>
+                f(y)f(y') = f(y + y');
+            </md>
+            and so
+            <md>
+                \frac{f(y + y') - f(y)}{y'} = f(y)\left\{\frac{f(y') - 1}{y'}\right\}.
+            </md>
+            <!-- page 400 (PDF 420) -->
+            But
+            <md>
+                \frac{f(y') - 1}{y'} = i\left\{1 + \frac{iy'}{2!} + \frac{(iy')^2}{3!} + \dots\right\};
+            </md>
+            and so, if <m>|y'| \lt 1</m>,
+            <md>
+                \left|\frac{f(y') - 1}{y'} - i\right| \lt |y'|\left(\frac{1}{2!} + \frac{1}{3!} + \dots\right) \lt |y'|(e - 2).
+            </md>
+        </p>
+
+        <p>
+            Hence <m>\{f(y') - 1\}/y' \to i</m> as <m>y' \to 0</m>, and so
+            <md>
+                \frac{d}{dy}f(y) = \lim_{y'\to 0}\frac{f(y + y') - f(y)}{y'} = if(y).
+            </md>
+        </p>
+
+        <p>
+            Incidentally we have proved that <m>f(y)</m> is a continuous function of <m>y</m>.
+            Now
+            <md>
+                |f(y)| = |F(iy)| = \surd\{F(iy)F(-iy)\} = \surd\{F(0)\} = 1,
+            </md>
+            and therefore
+            <md>
+                f(y) = \cos Y + i\sin Y
+            </md>
+            where <m>Y</m> is an angle depending on <m>y</m>.
+            Since <m>f(y)</m> is continuous and has a differential coefficient, its real and imaginary parts must satisfy the same conditions; and so <m>Y</m> must satisfy them.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                f'(y) = (-\sin Y + i\cos Y)\, D_yY.
+            </md>
+            But we have already seen that
+            <md>
+                f'(y) = if(y) = -\sin Y + i\cos Y.
+            </md>
+            Hence
+            <md>
+                D_yY = 1,\quad Y = y + C,
+            </md>
+            where <m>C</m> is a constant, and
+            <md>
+                f(y) = \cos(y + C) + i\sin(y + C).
+            </md>
+        </p>
+
+        <p>
+            But when <m>y = 0</m>, <m>f(0) = 1</m>; hence <m>C</m> is a multiple of <m>2\pi</m> and <m>f(y) = \cos y + i\sin y</m>.
+            Thus <m>F(iy) = \cos y + i\sin y</m> for all real values of <m>y</m>.
+            And if <m>x</m> also is real
+            <md>
+                F(x + iy) = F(x)F(iy) = \exp x(\cos y + i\sin y) = \exp(x + iy),
+            </md>
+            or
+            <md>
+                \exp z = 1 + z + \frac{z^2}{2!} + \dots,
+            </md>
+            for all values of <m>z</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 217 -->
+    <section xml:id="ch10-art-217">
+        <title>The power series for <m>\cos z</m> and <m>\sin z</m></title>
+
+        <p>
+            From the result of the last section and the equations <xref ref="ch10-art-212-eq-1" text="custom">(1)</xref> of <xref ref="ch10-art-212" text="custom">§ 212</xref> it follows at once that
+            <md>
+                \cos z = 1 - \frac{z^2}{2!} + \frac{z^4}{4!} - \dots,\quad \sin z = z - \frac{z^3}{3!} + \frac{z^5}{5!} - \dots
+            </md>
+            <!-- page 401 (PDF 421) -->
+            for all values of <m>z</m>.
+            These results were proved for real values of <m>z</m> in Ex. LVIII. 1<!-- XREF: ch7, Ex. LVIII. 1 (probably; the chapter is not printed) -->.
+            <!-- "lviii" is printed in small capitals. -->
+            This is of course by far the most interesting case.
+        </p>
+
+        <!-- Original: Examples XCVIII. -->
+        <exercises xml:id="ch10-examples-XCVIII">
+            <title>Examples XCVIII</title>
+            <exercise xml:id="ch10-ex-XCVIII-1">
+                <p>
+                    Calculate <m>\cos i</m>, <m>\sin(1 + i)</m>, and <m>\sin(\pi - 1 - i)</m> to two places of decimals by means of the power series for <m>\cos z</m> and <m>\sin z</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-2">
+                <p>
+                    Prove that <m>|\cos z| \leqq \cosh|z|</m> and <m>|\sin z| \leqq \sinh|z|</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-3">
+                <p>
+                    Prove that if <m>|z| \lt 1</m> then <m>|\cos z| \lt 2</m> and <m>|\sin z| \lt \tfrac{6}{5}|z|</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-4">
+                <p>
+                    Since <m>\sin 2z = 2\sin z\cos z</m> we have
+                    <md>
+                        (2z) - \frac{(2z)^3}{3!} + \frac{(2z)^5}{5!} - \dots = 2\left(z - \frac{z^3}{3!} + \dots\right)\left(1 - \frac{z^2}{2!} + \dots\right).
+                    </md>
+                    Prove by multiplying the two series on the right-hand side (§ 177<!-- XREF: ch8, § 177 -->) and equating coefficients (§ 176<!-- XREF: ch8, § 176 -->) that
+                    <md>
+                        \binom{2n+1}{1} + \binom{2n+1}{3} + \dots + \binom{2n+1}{2n+1} = 2^{2n}.
+                    </md>
+                    Verify the result by means of the binomial theorem.
+                    Derive similar identities from the equations
+                    <md>
+                        \cos^2 z + \sin^2 z = 1,\quad \cos 2z = 2\cos^2 z - 1 = 1 - 2\sin^2 z.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-5">
+                <p>
+                    Show that
+                    <md>
+                        \exp\{(1 + i)z\} = \sum_0^\infty 2^{\frac{1}{2}n}\exp(\tfrac{1}{4}n\pi i)\frac{z^n}{n!}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-6">
+                <p>
+                    Expand <m>\cos z\cosh z</m> in powers of <m>z</m>.
+                    [We have
+                    <md>
+                        <mrow>\cos z\cosh z - i\sin z\sinh z = \cos(1 + i)z \amp = \tfrac{1}{2}[\exp\{(1 + i)z\} + \exp\{-(1 + i)z\}]</mrow>
+                        <mrow>\amp = \tfrac{1}{2}\sum_0^\infty 2^{\frac{1}{2}n}\{1 + (-1)^n\}\exp(\tfrac{1}{4}n\pi i)\frac{z^n}{n!},</mrow>
+                    </md>
+                    and similarly
+                    <md>
+                        <mrow>\cos z\cosh z + i\sin z\sinh z \amp = \cos(1 - i)z</mrow>
+                        <mrow>\amp = \tfrac{1}{2}\sum_0^\infty 2^{\frac{1}{2}n}\{1 + (-1)^n\}\exp(-\tfrac{1}{4}n\pi i)\frac{z^n}{n!}.</mrow>
+                    </md>
+                    Hence
+                    <md>
+                        \cos z\cosh z = \tfrac{1}{2}\sum_0^\infty 2^{\frac{1}{2}n}\{1 + (-1)^n\}\cos\tfrac{1}{4}n\pi\frac{z^n}{n!} = 1 - \frac{2^2z^4}{4!} + \frac{2^4z^8}{8!} - \dots\dots
+                    </md>
+                    <!-- As printed: the line ends in a run of dots and the hint opened by "[We have" has no closing bracket (600 dpi zoom). -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-7">
+                <p>
+                    Expand <m>\sin z\sinh z</m>, <m>\cos z\sinh z</m>, and <m>\sin z\cosh z</m> in powers of <m>z</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-8">
+                <p>
+                    Expand <m>\sin^2 z</m> and <m>\sin^3 z</m> in powers of <m>z</m>.
+                    [Use the formulae
+                    <md>
+                        \sin^2 z = \tfrac{1}{2}(1 - \cos 2z),\quad \sin^3 z = \tfrac{1}{4}(3\sin z - \sin 3z),\ \dots.
+                    </md>
+                    It is clear that the same method may be used to expand <m>\cos^n z</m> and <m>\sin^n z</m>, where <m>n</m> is any integer.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-9">
+                <p>
+                    Sum the series
+                    <md>
+                        C = 1 + \frac{\cos z}{1!} + \frac{\cos 2z}{2!} + \frac{\cos 3z}{3!} + \dots,\quad S = \frac{\sin z}{1!} + \frac{\sin 2z}{2!} + \frac{\sin 3z}{3!} + \dots.
+                    </md>
+                    <!-- page 402 (PDF 422) -->
+                    [Here
+                    <md>
+                        <mrow>C + iS = 1 + \frac{\exp(iz)}{1!} + \frac{\exp(2iz)}{2!} + \dots \amp = \exp\{\exp(iz)\}</mrow>
+                        <mrow>\amp = \exp(\cos z)\{\cos(\sin z) + i\sin(\sin z)\},</mrow>
+                    </md>
+                    and similarly
+                    <md>
+                        C - iS = \exp\{\exp(-iz)\} = \exp(\cos z)\{\cos(\sin z) - i\sin(\sin z)\}.
+                    </md>
+                    Hence
+                    <md>
+                        C = \exp(\cos z)\cos(\sin z),\quad S = \exp(\cos z)\sin(\sin z).]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-10">
+                <p>
+                    Sum
+                    <md>
+                        1 + \frac{a\cos z}{1!} + \frac{a^2\cos 2z}{2!} + \dots,\quad \frac{a\sin z}{1!} + \frac{a^2\sin 2z}{2!} + \dots.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-11">
+                <p>
+                    Sum
+                    <md>
+                        1 - \frac{\cos 2z}{2!} + \frac{\cos 4z}{4!} - \dots,\quad \frac{\cos z}{1!} - \frac{\cos 3z}{3!} + \dots
+                    </md>
+                    and the corresponding series involving sines.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-12">
+                <p>
+                    Show that
+                    <md>
+                        1 + \frac{\cos 4z}{4!} + \frac{\cos 8z}{8!} + \dots = \tfrac{1}{2}\{\cos(\cos z)\cosh(\sin z) + \cos(\sin z)\cosh(\cos z)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCVIII-13">
+                <p>
+                    Show that the expansions of <m>\cos(x + h)</m> and <m>\sin(x + h)</m> in powers of <m>h</m> (Ex. LVIII. 1<!-- XREF: ch7, Ex. LVIII. 1 (probably; the chapter is not printed) -->) are valid for all values of <m>x</m> and <m>h</m>, real or complex.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 218 -->
+    <section xml:id="ch10-art-218">
+        <title>The logarithmic series</title>
+
+        <p>
+            We found that when <m>z</m> is real and numerically less than unity
+            <md>
+                <mrow xml:id="ch10-art-218-eq-1">\log(1 + z) = z - \tfrac{1}{2}z^2 + \tfrac{1}{3}z^3 - \dots \quad\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            The series on the right-hand side is convergent (indeed absolutely convergent) when <m>z</m> has any complex value whose modulus is less than unity.
+            It is naturally suggested that the equation <xref ref="ch10-art-218-eq-1" text="custom">(1)</xref> remains true for such complex values of <m>z</m>.
+        </p>
+
+        <p>
+            That this is in fact true may be proved by an easy modification of the argument of § 195<!-- XREF: ch9, § 195 -->.
+            It will be remembered that <m>\log(1 + z)</m> is the principal value of <m>\operatorname{Log}(1 + z)</m>, and that
+            <md>
+                \log(1 + z) = \int_1^{1+z}\frac{dt}{t} = \int_0^z \frac{du}{1 + u},
+            </md>
+            the paths of integration in the planes of <m>t</m> and <m>u</m> being the straight lines from 1 to <m>1 + z</m> and from 0 to <m>z</m> respectively.
+            But, as in § 195<!-- XREF: ch9, § 195 -->, we have
+            <md>
+                \frac{1}{1 + u} = 1 - u + u^2 - \dots + (-1)^{m-1}u^{m-1} + \frac{(-1)^m u^m}{1 + u},
+            </md>
+            and from this (using the results of <xref ref="ch10-art-202" text="custom">§ 202</xref>) we deduce
+            <md>
+                \log(1 + z) = z - \tfrac{1}{2}z^2 + \tfrac{1}{3}z^3 - \dots + \frac{(-1)^m}{m}z^m + R_m,
+            </md>
+            <!-- The page prints (-1)^m over m in the last term (the pattern would give (-1)^{m-1}); kept as printed. -->
+            where
+            <md>
+                R_m = (-1)^m\int_0^z \frac{u^m\, du}{1 + u}.
+            </md>
+        </p>
+
+        <p>
+            <!-- page 403 (PDF 423) -->
+            Now <m>|1 + u|</m>, which is equal to the length of the line drawn from the point <m>z = -1</m> to the position of <m>u</m>, is, as a reference to <xref ref="ch10-figure-73" text="custom">Fig. 73</xref> shows, always greater than <m>\varpi</m>, the perpendicular from <m>A</m> on to the line <m>OP</m>.
+            Hence, if <m>z = r\operatorname{Cis}\theta</m> and <m>u = \rho\operatorname{Cis}\phi</m>, we have, by <xref ref="ch10-art-202" text="custom">§ 202</xref>,
+            <md>
+                |R_m| \lt \frac{1}{\varpi}\int_0^r \rho^m\, d\rho = \frac{r^{m+1}}{(m + 1)\varpi}.
+            </md>
+            Hence <m>R_m \to 0</m> as <m>m \to \infty</m>, and therefore
+            <md>
+                <mrow xml:id="ch10-art-218-eq-2">\log(1 + z) = z - \tfrac{1}{2}z^2 + \tfrac{1}{3}z^3 - \dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <!-- Original: Fig. 73, set beside the paragraph above -->
+        <figure xml:id="ch10-figure-73">
+            <caption/>
+            <image source="ch10-figure-73" width="40%">
+                <description><p>The unit circle about O, cutting the real axis at A, marked minus 1, on the left and at 1 on the right. Two positions of the point z, each labelled P, are joined to O: one above and to the right, with a point u on the segment OP joined to A by a dashed line; the other below and to the left of O. Solid lines join A to each position of P.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            If <m>|z| = 1</m> the real and imaginary parts of the logarithmic series are each conditionally convergent (unless <m>z = -1</m>).
+            The proof given above is applicable in this case also.
+            Thus the equation <xref ref="ch10-art-218-eq-2" text="custom">(2)</xref> holds for all points inside or on the circle <m>|z| = 1</m>, except <m>z = -1</m>.
+        </p>
+
+        <p>
+            Changing <m>z</m> into <m>-z</m> we obtain
+            <md>
+                <mrow xml:id="ch10-art-218-eq-3">\log\left(\frac{1}{1 - z}\right) = -\log(1 - z) = z + \tfrac{1}{2}z^2 + \tfrac{1}{3}z^3 + \dots \quad\dots\dots \tag{3}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(3)." -->
+        </p>
+    </section>
+
+    <!-- Original: § 219 (no title printed) -->
+    <section xml:id="ch10-art-219">
+        <title/>
+
+        <p>
+            Now let <m>z = r(\cos\theta + i\sin\theta)</m> where <m>0 \leqq r \leqq 1</m>.
+            Then
+            <md>
+                <mrow>\log(1 + z) \amp = \log\{(1 + r\cos\theta) + ir\sin\theta\}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\log(1 + 2r\cos\theta + r^2) + i\operatorname{arc\,tan}\left(\frac{r\sin\theta}{1 + r\cos\theta}\right).</mrow>
+            </md>
+            That value of the inverse tangent must be taken which lies between <m>-\tfrac{1}{2}\pi</m> and <m>\tfrac{1}{2}\pi</m>.
+            For since <m>1 + z</m> is the vector represented by the line from <m>-1</m> to <m>z</m>, the principal value of <m>\operatorname{am}(1 + z)</m> always lies between these limits when <m>z</m> lies within the unit circle.
+        </p>
+
+        <p>
+            Since <m>z^m = r^m(\cos m\theta + i\sin m\theta)</m> we obtain, on equating the real and imaginary parts in <xref ref="ch10-art-218-eq-2" text="custom">(2)</xref>,
+            <md>
+                <mrow>\tfrac{1}{2}\log(1 + 2r\cos\theta + r^2) \amp = r\cos\theta - \tfrac{1}{2}r^2\cos 2\theta + \tfrac{1}{3}r^3\cos 3\theta - \dots,</mrow>
+                <mrow>\operatorname{arc\,tan}\left(\frac{r\sin\theta}{1 + r\cos\theta}\right) \amp = r\sin\theta - \tfrac{1}{2}r^2\sin 2\theta + \tfrac{1}{3}r^3\sin 3\theta - \dots.</mrow>
+            </md>
+            These equations hold for <m>0 \leqq r \leqq 1</m> and all values of <m>\theta</m>, except that, when <m>r = 1</m>, <m>\theta</m> must not be equal to an odd multiple of <m>\pi</m>.
+            It is easy to see that they also hold for <m>-1 \leqq r \leqq 0</m> and all values of <m>\theta</m>,
+            <!-- page 404 (PDF 424) -->
+            except that, when <m>r = -1</m>, <m>\theta</m> must not be equal to an even multiple of <m>\pi</m>.
+        </p>
+
+        <p>
+            A particularly interesting case is that in which <m>r = 1</m>.
+            In this case, if <m>-\pi \lt \theta \lt \pi</m>, we have
+            <md>
+                <mrow>\log(1 + z) = \log(1 + \operatorname{Cis}\theta) \amp = \tfrac{1}{2}\log(2 + 2\cos\theta) + i\operatorname{arc\,tan}\left(\frac{\sin\theta}{1 + \cos\theta}\right)</mrow>
+                <mrow>\amp = \tfrac{1}{2}\log(4\cos^2\tfrac{1}{2}\theta) + \tfrac{1}{2}i\theta,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\cos\theta - \tfrac{1}{2}\cos 2\theta + \tfrac{1}{3}\cos 3\theta - \dots \amp = \tfrac{1}{2}\log(4\cos^2\tfrac{1}{2}\theta)</mrow>
+                <mrow>\sin\theta - \tfrac{1}{2}\sin 2\theta + \tfrac{1}{3}\sin 3\theta - \dots \amp = \tfrac{1}{2}\theta.</mrow>
+            </md>
+            The sums of the series, for other values of <m>\theta</m>, are easily found from the consideration that they are periodic functions of <m>\theta</m> with the period <m>2\pi</m>.
+            Thus the sum of the cosine series is <m>\tfrac{1}{2}\log(4\cos^2\tfrac{1}{2}\theta)</m> for all values of <m>\theta</m> save odd multiples of <m>\pi</m> (for which the series is divergent), while the sum of the sine series is <m>\tfrac{1}{2}(\theta - 2k\pi)</m> if <m>(2k - 1)\pi \lt \theta \lt (2k + 1)\pi</m>, and zero if <m>\theta</m> is an odd multiple of <m>\pi</m>.
+            The graph of the function represented by the sine series is shown in <xref ref="ch10-figure-74" text="custom">Fig. 74</xref>.
+            It is discontinuous for <m>\theta = (2k + 1)\pi</m>.
+        </p>
+
+        <!-- Original: Fig. 74 -->
+        <figure xml:id="ch10-figure-74">
+            <caption/>
+            <image source="ch10-figure-74" width="70%">
+                <description><p>A saw-tooth graph over a horizontal axis marked minus pi, O, pi, 2 pi and 3 pi. On each interval between consecutive odd multiples of pi a straight segment rises, crossing the axis at the even multiple of pi; at each odd multiple of pi a vertical dashed line joins the top of one segment to the bottom of the next, and a dot on the axis marks the value zero there.</p></description>
+            </image>
+        </figure>
+
+        <!-- small type begins -->
+        <p>
+            If we write <m>\pm iz</m> for <m>z</m> in <xref ref="ch10-art-218-eq-2" text="custom">(2)</xref> we obtain
+            <md>
+                \log(1 \pm iz) = \pm iz - \tfrac{1}{2}z^2 \mp \tfrac{1}{3}iz^3 + \tfrac{1}{4}z^4 \pm \tfrac{1}{5}iz^5 - \dots.
+            </md>
+            <!-- The term +1/4 z^4 is printed with a plus sign (300 dpi zoom); kept as printed. -->
+            Hence
+            <md>
+                -\tfrac{1}{2}i\{\log(1 + iz) - \log(1 - iz)\} = z - \tfrac{1}{3}z^3 + \tfrac{1}{5}z^5 - \dots.
+            </md>
+        </p>
+
+        <p>
+            If <m>z</m> is real and numerically less than unity we are led, by the results of <xref ref="ch10-art-215" text="custom">§ 215</xref>, to the formula
+            <md>
+                \operatorname{arc\,tan} z = z - \tfrac{1}{3}z^3 + \tfrac{1}{5}z^5 - \dots,
+            </md>
+            already proved in a different manner in § 196<!-- XREF: ch9, § 196 -->.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples XCIX. -->
+        <exercises xml:id="ch10-examples-XCIX">
+            <title>Examples XCIX</title>
+            <exercise xml:id="ch10-ex-XCIX-1">
+                <p>
+                    Prove that, in any triangle for which <m>a \gt b</m>,
+                    <md>
+                        \log c = \log a - \frac{b}{a}\cos C - \frac{b^2}{2a^2}\cos 2C - \dots.
+                    </md>
+                    [Use the formula <m>\log c = \tfrac{1}{2}\log(a^2 + b^2 - 2ab\cos C)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCIX-2">
+                <p>
+                    Prove that if <m>-1 \lt r \lt 1</m> and <m>-\tfrac{1}{2}\pi \lt \theta \lt \tfrac{1}{2}\pi</m> then
+                    <md>
+                        r\sin 2\theta - \tfrac{1}{2}r^2\sin 4\theta + \tfrac{1}{3}r^3\sin 6\theta - \dots = \theta - \operatorname{arc\,tan}\left\{\left(\frac{1 - r}{1 + r}\right)\tan\theta\right\},
+                    </md>
+                    the inverse tangent lying between <m>-\tfrac{1}{2}\pi</m> and <m>\tfrac{1}{2}\pi</m>.
+                    Determine the sum of the series for all other values of <m>\theta</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCIX-3">
+                <p>
+                    <!-- page 405 (PDF 425) -->
+                    Prove, by considering the expansions of <m>\log(1 + iz)</m> and <m>\log(1 - iz)</m> in powers of <m>z</m>, that if <m>-1 \lt r \lt 1</m> then
+                    <md>
+                        <mrow>r\sin\theta \pm \tfrac{1}{2}r^2\cos 2\theta - \tfrac{1}{3}r^3\sin 3\theta \mp \tfrac{1}{4}r^4\cos 4\theta + \dots = \pm\tfrac{1}{2}\log(1 \pm 2r\sin\theta + r^2),</mrow>
+                        <mrow>r\cos\theta \pm \tfrac{1}{2}r^2\sin 2\theta - \tfrac{1}{3}r^3\cos 3\theta \mp \tfrac{1}{4}r^4\sin 4\theta + \dots = \operatorname{arc\,tan}\left(\frac{r\cos\theta}{1 \mp r\sin\theta}\right),</mrow>
+                        <mrow>r\sin\theta - \tfrac{1}{3}r^3\sin 3\theta + \dots = \tfrac{1}{4}\log\left(\frac{1 + 2r\sin\theta + r^2}{1 - 2r\sin\theta + r^2}\right),</mrow>
+                        <mrow>r\cos\theta - \tfrac{1}{3}r^3\cos 3\theta + \dots = \tfrac{1}{2}\operatorname{arc\,tan}\left(\frac{2r\cos\theta}{1 - r^2}\right),</mrow>
+                    </md>
+                    the inverse tangents lying between <m>-\tfrac{1}{2}\pi</m> and <m>\tfrac{1}{2}\pi</m><!-- Original: footnote * on page 405 --><fn xml:id="ch10-fn-2">Some examples of the cases in which <m>r = \pm 1</m> will be found in the Miscellaneous Examples at the end of the chapter.</fn>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-XCIX-4">
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\cos\theta\cos\theta - \tfrac{1}{2}\cos 2\theta\cos^2\theta + \tfrac{1}{3}\cos 3\theta\cos^3\theta - \dots \amp = \tfrac{1}{2}\log(1 + 3\cos^2\theta),</mrow>
+                        <mrow>\sin\theta\sin\theta - \tfrac{1}{2}\sin 2\theta\sin^2\theta + \tfrac{1}{3}\sin 3\theta\sin^3\theta - \dots \amp = \operatorname{arc\,cot}(1 + \cot\theta + \cot^2\theta),</mrow>
+                    </md>
+                    the inverse cotangent lying between <m>-\tfrac{1}{2}\pi</m> and <m>\tfrac{1}{2}\pi</m>; and find similar expressions for the sums of the series
+                    <md>
+                        \cos\theta\sin\theta - \tfrac{1}{2}\cos 2\theta\sin^2\theta + \dots,\quad \sin\theta\cos\theta - \tfrac{1}{2}\sin 2\theta\cos^2\theta + \dots.
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 220 -->
+    <section xml:id="ch10-art-220">
+        <title>The general form of the Binomial Theorem</title>
+
+        <p>
+            We have already proved (§ 197<!-- XREF: ch9, § 197 -->) that the sum of the series
+            <md>
+                1 + \binom{m}{1}z + \binom{m}{2}z^2 + \dots
+            </md>
+            is <m>(1 + z)^m = \exp\{m\log(1 + z)\}</m>, for all real values of <m>m</m> and all real values of <m>z</m> between <m>-1</m> and <m>+1</m>.
+            If <m>a_n</m> is the coefficient of <m>z^n</m> then
+            <md>
+                \left|\frac{a_{n+1}}{a_n}\right| = \left|\frac{m - n}{n + 1}\right| \to 1
+            </md>
+            whether <m>m</m> is real or complex.
+            Hence (Ex. LXXXII. 3<!-- XREF: ch8, Ex. LXXXII. 3 (probably; the chapter is not printed) -->) the series is always convergent if the modulus of <m>z</m> is less than unity, and we shall now prove that its sum is still <m>\exp\{m\log(1 + z)\}</m>, i.e. the <em>principal value</em> of <m>(1 + z)^m</m>.
+            <!-- "lxxxii" is printed in small capitals. -->
+        </p>
+
+        <p>
+            For (<xref ref="ch10-ex-XCVI-23" text="custom">Ex. XCVI. 23</xref>) we know that if <m>t</m> is real then
+            <md>
+                D_t(1 + tz)^m = mz(1 + tz)^{m-1},
+            </md>
+            <m>z</m> and <m>m</m> having any real or complex values and each side having its principal value.
+            Hence, if <m>\phi(t) = (1 + tz)^m</m>, we have
+            <md>
+                \phi^{(n)}(t) = m(m - 1)\dots(m - n + 1)z^n(1 + tz)^{m-n}.
+            </md>
+            This formula still holds if <m>t = 0</m>, so that <m>\phi^{(n)}(0)/n! = \dbinom{m}{n}z^n</m>.
+        </p>
+
+        <p>
+            <!-- page 406 (PDF 426) -->
+            Now
+            <md>
+                \phi(1) = \phi(0) + \phi'(0) + \frac{\phi''(0)}{2!} + \dots + \frac{\phi^{(n-1)}(0)}{(n - 1)!} + R_n,
+            </md>
+            where
+            <md>
+                R_n = \frac{1}{(n - 1)!}\int_0^1 (1 - t)^{n-1}\phi^{(n)}(t)\, dt;
+            </md>
+            for (§ 146<!-- XREF: ch7, § 146 -->) this formula holds for either the real or the imaginary parts of <m>\phi(t)</m>, and therefore, by addition, for <m>\phi(t)</m> itself.
+            But, if <m>z = r\operatorname{Cis}\theta</m>, we have
+            <md>
+                |1 + tz| = \surd(1 + 2tr\cos\theta + t^2r^2) \geqq (1 - tr),
+            </md>
+            and therefore
+            <md>
+                <mrow>|R_n| \amp \lt \left|\frac{m(m - 1)\dots(m - n + 1)}{(n - 1)!}\right| r^n\int_0^1 \frac{(1 - t)^{n-1}}{(1 - tr)^{n-m}}\, dt</mrow>
+                <mrow>\amp \lt \left|\frac{m(m - 1)\dots(m - n + 1)}{(n - 1)!}\right| \frac{r^n(1 - \theta)^{n-1}}{(1 - \theta r)^{n-m}},</mrow>
+            </md>
+            where <m>0 \lt \theta \lt 1</m>; and it follows, exactly as in § 147<!-- XREF: ch7, § 147 -->, that <m>R_n \to 0</m> as <m>n \to \infty</m>.
+        </p>
+
+        <p>
+            Hence we arrive at the following theorem:
+        </p>
+
+        <!-- Original: Theorem (unnumbered, headed "Theorem." in small capitals), page 406 -->
+        <theorem xml:id="ch10-theorem-binomial">
+            <statement>
+                <p>
+                    The sum of the binomial series
+                    <md>
+                        1 + \binom{m}{1}z + \binom{m}{2}z^2 + \dots
+                    </md>
+                    is <m>\exp\{m\log(1 + z)\}</m>, where the logarithm has its principal value, for all values of <m>m</m>, real or complex, and all values of <m>z</m> such that <m>|z| \lt 1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            A more complete discussion of the binomial series, including a discussion of the more difficult case in which <m>|z| = 1</m>, will be found on pp. 225 <em>et seq.</em> of Mr Bromwich's <pubtitle>Infinite Series</pubtitle>.
+        </p>
+
+        <!-- Original: Examples C. -->
+        <exercises xml:id="ch10-examples-C">
+            <title>Examples C</title>
+            <exercise xml:id="ch10-ex-C-1">
+                <p>
+                    Suppose <m>m</m> real.
+                    Then since
+                    <md>
+                        \log(1 + z) = \tfrac{1}{2}\log(1 + 2r\cos\theta + r^2) + i\operatorname{arc\,tan}\left(\frac{r\sin\theta}{1 + r\cos\theta}\right),
+                    </md>
+                    we obtain
+                    <md>
+                        <mrow>\sum_0^\infty \binom{m}{n}z^n \amp = \exp\{\tfrac{1}{2}m\log(1 + 2r\cos\theta + r^2)\}\operatorname{Cis}\left\{m\operatorname{arc\,tan}\left(\frac{r\sin\theta}{1 + r\cos\theta}\right)\right\}</mrow>
+                        <mrow>\amp = (1 + 2r\cos\theta + r^2)^{\frac{1}{2}m}\operatorname{Cis}\left\{m\operatorname{arc\,tan}\left(\frac{r\sin\theta}{1 + r\cos\theta}\right)\right\},</mrow>
+                    </md>
+                    <!-- page 407 (PDF 427) -->
+                    all the inverse tangents lying between <m>-\tfrac{1}{2}\pi</m> and <m>\tfrac{1}{2}\pi</m>.
+                    In particular, if we suppose <m>\theta = \tfrac{1}{2}\pi</m>, <m>z = ir</m>, and equate the real and imaginary parts, we obtain
+                    <md>
+                        <mrow>1 - \binom{m}{2}r^2 + \binom{m}{4}r^4 - \dots \amp = (1 + r^2)^{\frac{1}{2}m}\cos(m\operatorname{arc\,tan} r),</mrow>
+                        <mrow>\binom{m}{1}r - \binom{m}{3}r^3 + \binom{m}{5}r^5 - \dots \amp = (1 + r^2)^{\frac{1}{2}m}\sin(m\operatorname{arc\,tan} r).</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-C-2">
+                <p>
+                    Verify the formulae of <xref ref="ch10-ex-C-1" text="custom">Ex. 1</xref> when <m>m = 1, 2, 3</m>.
+                    [Of course when <m>m</m> is a positive integer the series is finite.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-C-3">
+                <p>
+                    Prove that if <m>-1 \lt r \lt 1</m> then
+                    <md>
+                        <mrow>1 - \frac{1\,.\,3}{2\,.\,4}r^2 + \frac{1\,.\,3\,.\,5\,.\,7}{2\,.\,4\,.\,6\,.\,8}r^4 - \dots \amp = \sqrt{\left\{\frac{\surd(1 + r^2) + 1}{2(1 + r^2)}\right\}},</mrow>
+                        <mrow>\frac{1}{2}r - \frac{1\,.\,3\,.\,5}{2\,.\,4\,.\,6}r^3 + \frac{1\,.\,3\,.\,5\,.\,7\,.\,9}{2\,.\,4\,.\,6\,.\,8\,.\,10}r^5 - \dots \amp = \sqrt{\left\{\frac{\surd(1 + r^2) - 1}{2(1 + r^2)}\right\}}.</mrow>
+                    </md>
+                    [Take <m>m = -\tfrac{1}{2}</m> in the last two formulae of <xref ref="ch10-ex-C-1" text="custom">Ex. 1</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-C-4">
+                <p>
+                    Prove that if <m>-\tfrac{1}{4}\pi \lt \theta \lt \tfrac{1}{4}\pi</m> then
+                    <md>
+                        <mrow>\cos m\theta \amp = \cos^m\theta\left\{1 - \binom{m}{2}\tan^2\theta + \binom{m}{4}\tan^4\theta - \dots\right\},</mrow>
+                        <mrow>\sin m\theta \amp = \cos^m\theta\left\{\binom{m}{1}\tan\theta - \binom{m}{3}\tan^3\theta + \dots\right\},</mrow>
+                    </md>
+                    for all real values of <m>m</m>.
+                    [These results follow at once from the equations
+                    <md>
+                        \cos m\theta + i\sin m\theta = (\cos\theta + i\sin\theta)^m = \cos^m\theta(1 + i\tan\theta)^m.]
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-C-5">
+                <p>
+                    We proved (Ex. LXXXIII. 6<!-- XREF: ch8, Ex. LXXXIII. 6 (probably; the chapter is not printed) -->), by direct multiplication of series, that <m>f(m, z) = \Sigma\dbinom{m}{n}z^n</m> (where <m>|z| \lt 1</m>) satisfies the functional equation
+                    <!-- "lxxxiii" is printed in small capitals. -->
+                    <md>
+                        f(m, z)f(m', z) = f(m + m', z).
+                    </md>
+                    Deduce, by an argument similar to that of § 198<!-- XREF: ch9, § 198 -->, and without assuming the general result of <xref ref="ch10-art-220" text="custom">§ 220</xref>, that if <m>m</m> is real and rational then
+                    <md>
+                        f(m, z) = \exp\{m\log(1 + z)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch10-ex-C-6">
+                <p>
+                    If <m>z</m> and <m>\mu</m> are real, and <m>-1 \lt z \lt 1</m>, then
+                    <md>
+                        \Sigma\binom{i\mu}{n}z^n = \cos\{\mu\log(1 + z)\} + i\sin\{\mu\log(1 + z)\}.
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter X. (from page 407) -->
+    <exercises xml:id="ch10-misc-examples">
+        <title>Miscellaneous Examples on Chapter X</title>
+        <exercise xml:id="ch10-misc-1">
+            <p>
+                Show that the real part of <m>i^{\log(1+i)}</m> is
+                <md>
+                    e^{-\frac{1}{8}(4k+1)\pi^2}\cos\{\tfrac{1}{4}(4k + 1)\pi\log 2\},
+                </md>
+                where <m>k</m> is any integer.
+                Find a general formula for the real part of <m>i^{\operatorname{Log}(1+i)}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-2">
+            <p>
+                <!-- page 408 (PDF 428) -->
+                If <m>a\cos\theta + b\sin\theta + c = 0</m>, where <m>a</m>, <m>b</m>, <m>c</m> are real and <m>c^2 \gt a^2 + b^2</m>, then
+                <md>
+                    \theta = m\pi + a \pm i\log\frac{|c| + \surd(c^2 - a^2 - b^2)}{\surd(a^2 + b^2)},
+                </md>
+                where <m>m</m> is any odd or any even integer, according as <m>c</m> is positive or negative, and <m>a</m> is the least angle whose cosine and sine are <m>a/\surd(a^2 + b^2)</m> and <m>b/\surd(a^2 + b^2)</m>.
+                <!-- a / alpha: the angle is printed with an italic a (600 dpi zoom), not the alpha of PDF 409, although the words keep it apart from the coefficient a; written a, as printed. Raised in the notes. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-3">
+            <p>
+                Prove that if <m>\theta</m> is real and <m>\sin\theta\sin\phi = 1</m> then
+                <md>
+                    \phi = (k + \tfrac{1}{2})\pi + i\log\cot\tfrac{1}{2}(k\pi + \theta),
+                </md>
+                where <m>k</m> is any even or any odd integer, according as <m>\sin\theta</m> is positive or negative.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-4">
+            <p>
+                Show that if <m>x</m> is real then
+                <md>
+                    \frac{d}{dx}\exp\{(a + ib)x\} = (a + ib)\, e^{(a+ib)x},\quad \int \exp\{(a + ib)x\}\, dx = \frac{\exp\{(a + ib)x\}}{a + ib}.
+                </md>
+                Deduce the results of Ex. LXXXIX. 4<!-- XREF: ch9, Ex. LXXXIX. 4 -->.
+                <!-- "lxxxix" is printed in small capitals, here and in Misc. Ex. 5. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-5">
+            <p>
+                Show that if <m>a \gt 0</m> then <m>\displaystyle\int_0^\infty \exp\{-(a + ib)x\}\, dx = \frac{1}{a + ib}</m>, and deduce the results of Ex. LXXXIX. 5<!-- XREF: ch9, Ex. LXXXIX. 5 -->.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-6">
+            <p>
+                Show that if <m>x</m> is real then
+                <md>
+                    e^{ax}\cos bx = \sum_0^\infty \frac{x^n}{n!}\left\{a^n - \binom{n}{2}a^{n-2}b^2 + \binom{n}{4}a^{n-4}b^4 - \dots\right\},
+                </md>
+                where there are <m>\tfrac{1}{2}(n + 1)</m> or <m>\tfrac{1}{2}(n + 2)</m> terms in the brackets.
+                Find a similar series for <m>e^{ax}\sin bx</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-7">
+            <p>
+                If <m>(x/a)^2 + (y/b)^2 = 1</m> is the equation of an ellipse, and <m>f(x, y)</m> denotes the terms of highest degree in the equation of any other algebraic curve, show that the sum of the eccentric angles of the points of intersection of the ellipse and the curve differs by a multiple of <m>2\pi</m> from
+                <md>
+                    -i\{\log f(a, ib) - \log f(a, -ib)\}.
+                </md>
+            </p>
+            <p>
+                [The eccentric angles are given by <m>f(a\cos a, b\sin a) + \dots = 0</m> or by
+                <md>
+                    f\left\{\tfrac{1}{2}a\left(u + \frac{1}{u}\right),\ -\tfrac{1}{2}ib\left(u - \frac{1}{u}\right)\right\} + \dots = 0,
+                </md>
+                if <m>u = \exp ia</m>; and <m>\Sigma a</m> is equal to one of the values of <m>-i\operatorname{Log} P</m>, where <m>P</m> is the product of the roots of this equation.]
+                <!-- a / alpha: the eccentric angle is printed with an italic a, as the semi-axis a is, not with the alpha of PDF 409; written a, as printed. Raised in the notes. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-8">
+            <p>
+                Determine the number and approximate positions of the roots of the equation <m>\tan z = az</m>, where <m>a</m> is real.
+            </p>
+            <p>
+                [We know already (Ex. XVIII. 5<!-- XREF: ch2, Ex. XVIII. 5 (probably; the chapter is not printed) -->) that the equation has infinitely many real roots.
+                <!-- "xviii" is printed in small capitals. -->
+                Now let <m>z = x + iy</m>, and equate real and imaginary parts.
+                We obtain
+                <md>
+                    \sin 2x/(\cos 2x + \cosh 2y) = ax,\quad \sinh 2y/(\cos 2x + \cosh 2y) = ay,
+                </md>
+                so that, unless <m>x</m> or <m>y</m> is zero, we have
+                <md>
+                    (\sin 2x)/2x = (\sinh 2y)/2y.
+                </md>
+                This is impossible, the left-hand side being numerically less, and the right-hand side numerically greater than unity.
+                Thus <m>x = 0</m> or <m>y = 0</m>.
+                If <m>y = 0</m> we come back to the real roots of the equation, which have already been discussed.
+                <!-- page 409 (PDF 429) -->
+                If <m>x = 0</m>, <m>\tanh y = ay</m>.
+                It is easy to see by graphical methods that this equation has no real root other than zero if <m>a \leqq 0</m> or <m>a \geqq 1</m>, and two such roots if <m>0 \lt a \lt 1</m>.
+                Thus there are two purely imaginary roots if <m>0 \lt a \lt 1</m>; otherwise all the roots are real.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-9">
+            <p>
+                The equation <m>\tan z = az + b</m>, where <m>a</m> and <m>b</m> are real and <m>b \neq 0</m>, has no complex roots if <m>a \leqq 0</m>.
+                If <m>a \gt 0</m> the real parts of all the complex roots are numerically greater than <m>|b/2a|</m>.
+                <!-- The not-equal sign is the old form, = with a vertical stroke. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-10">
+            <p>
+                The equation <m>\tan z = a/z</m>, where <m>a</m> is real, has no complex roots, but has one purely imaginary root if <m>a \lt 0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-11">
+            <p>
+                The equation <m>\tan z = a\tanh(cz)</m>, where <m>a</m> and <m>c</m> are real, has an infinity of real and of purely imaginary roots, but no complex roots.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-12">
+            <title>Transformations</title>
+            <p>
+                In <xref ref="ch3" text="custom">Ch. III</xref> (Exs. 21<!-- XREF: ch3, Exs. 21 --> <em>et seq.</em>, and Misc. Exs. 29<!-- XREF: ch3, Miscellaneous Examples on Chapter III, 29 --> <em>et seq.</em>) we considered some simple cases of the geometrical relations between figures in the planes of two variables <m>z</m>, <m>Z</m> connected by a relation <m>z = f(Z)</m>.
+                We shall now consider some cases in which the relation involves logarithmic, exponential, or circular functions.
+            </p>
+            <p>
+                Suppose firstly that
+                <md>
+                    z = \exp(\pi Z/a),\quad Z = (a/\pi)\operatorname{Log} z
+                </md>
+                where <m>a</m> is positive.
+                To one value of <m>Z</m> corresponds one of <m>z</m>, but to one of <m>z</m> infinitely many of <m>Z</m>.
+                If <m>x</m>, <m>y</m>, <m>r</m>, <m>\theta</m> are the coordinates of <m>z</m> and <m>X</m>, <m>Y</m>, <m>R</m>, <m>\Theta</m> those of <m>Z</m>, we have the relations
+                <md>
+                    \left.\begin{aligned} x \amp = e^{\pi X/a}\cos(\pi Y/a) \\ y \amp = e^{\pi X/a}\sin(\pi Y/a) \end{aligned}\right\}\qquad \left.\begin{aligned} X \amp = (a/\pi)\log r \\ Y \amp = (a\theta/\pi) + 2ka \end{aligned}\right\},
+                </md>
+                where <m>k</m> is any integer.
+                If we suppose that <m>-\pi \lt \theta \leqq \pi</m> and that <m>\operatorname{Log} z</m> has its principal value <m>\log z</m>, then <m>k = 0</m>, and <m>Z</m> is confined to a strip of its plane parallel to the axis <m>OX</m> and extending to a distance <m>a</m> from it on each side, one point of this strip corresponding to one of the whole <m>z</m>-plane, and conversely.
+                By taking a value of <m>\operatorname{Log} z</m> other than the principal value we obtain a similar relation between the <m>z</m>-plane and another strip of breadth <m>2a</m> in the <m>Z</m>-plane.
+            </p>
+            <p>
+                To the lines in the <m>Z</m>-plane for which <m>X</m> and <m>Y</m> are constant correspond the circles and radii vectores in the <m>z</m>-plane for which <m>r</m> and <m>\theta</m> are constant.
+                To one of the latter lines corresponds the whole of a parallel to <m>OX</m>, but to a circle for which <m>r</m> is constant corresponds only a part (of length <m>2a</m>) of a parallel to <m>OY</m>.
+                To make <m>Z</m> describe the whole of the latter line we must make <m>z</m> move continually round and round the circle.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-13">
+            <p>
+                Show that to a straight line in the <m>Z</m>-plane corresponds an equiangular spiral in the <m>z</m>-plane.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-14">
+            <p>
+                Discuss similarly the transformation <m>z = c\cosh(\pi Z/a)</m>, showing in particular that the whole <m>z</m>-plane corresponds to any one of an infinite number of strips in the <m>Z</m>-plane, each parallel to the axis <m>OX</m> and of breadth <m>2a</m>.
+                Show also that to the line <m>X = X_0</m> corresponds the ellipse
+                <md>
+                    \left\{\frac{x}{c\cosh(\pi X_0/a)}\right\}^2 + \left\{\frac{y}{c\sinh(\pi X_0/a)}\right\}^2 = 1,
+                </md>
+                <!-- page 410 (PDF 430) -->
+                and that for different values of <m>X_0</m> these ellipses form a confocal system; and that the lines <m>Y = Y_0</m> correspond to the associated system of confocal hyperbolas.
+                Trace the variation of <m>z</m> as <m>Z</m> describes the whole of a line <m>X = X_0</m> or <m>Y = Y_0</m>.
+                How does <m>Z</m> vary as <m>z</m> describes the degenerate ellipse and hyperbola formed by the segment between the foci of the confocal system and the remaining segments of the axis of <m>x</m>?
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-15">
+            <p>
+                Verify that the results of <xref ref="ch10-misc-14" text="custom">Ex. 14</xref> are in agreement with those of <xref ref="ch10-misc-12" text="custom">Ex. 12</xref> and those of <xref ref="ch3" text="custom">Ch. III</xref>, Misc. Ex. 34<!-- XREF: ch3, Miscellaneous Examples on Chapter III, 34 -->.
+                [The transformation <m>z = c\cosh(\pi Z/a)</m> may be regarded as compounded from the transformations
+                <md>
+                    z = cz_1,\quad z_1 = \tfrac{1}{2}\{z_2 + (1/z_2)\},\quad z_2 = \exp(\pi Z/a).]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-16">
+            <p>
+                Discuss similarly the transformation <m>z = c\tanh(\pi Z/a)</m>, showing that to the lines <m>X = X_0</m> correspond the coaxal circles
+                <md>
+                    \{x - c\coth(\pi X_0/a)\}^2 + y^2 = c^2\operatorname{cosech}^2(\pi X_0/a)
+                </md>
+                and to the lines <m>Y = Y_0</m> the orthogonal system of coaxal circles.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-17">
+            <title>The Stereographic and Mercator's Projections</title>
+            <p>
+                The points of a unit sphere whose centre is the origin are projected from the S. pole (whose coordinates are 0, 0, <m>-1</m>) on to the tangent plane at the N. pole.
+                The coordinates of a point on the sphere are <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and Cartesian axes <m>OX</m>, <m>OY</m> are taken on the tangent plane, parallel to the axes of <m>\xi</m> and <m>\eta</m>.
+                Show that the coordinates of the projection of the point are
+                <md>
+                    x = 2\xi/(1 + \zeta),\quad y = 2\eta/(1 + \zeta),
+                </md>
+                and that <m>x + iy = 2\tan\tfrac{1}{2}\theta\operatorname{Cis}\phi</m>, where <m>\phi</m> is the longitude (measured from the plane <m>\eta = 0</m>) and <m>\theta</m> the north polar distance of the point on the sphere.
+            </p>
+            <p>
+                This projection gives a map of the sphere on the tangent plane, generally known as the <em>Stereographic Projection</em>.
+                If now we introduce a new complex variable
+                <md>
+                    Z = X + iY = -i\log\tfrac{1}{2}z = -i\log\tfrac{1}{2}(x + iy)
+                </md>
+                so that <m>X = \phi</m>, <m>Y = \log\cot\tfrac{1}{2}\theta</m>, we obtain another map in the plane of <m>Z</m>, usually called <em>Mercator's Projection</em>.
+                In this map parallels of latitude and longitude are represented by straight lines parallel to the axes of <m>X</m> and <m>Y</m> respectively.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-18">
+            <p>
+                Discuss the transformation given by the equation
+                <md>
+                    z = \operatorname{Log}\{(Z - a)/(Z - b)\},
+                </md>
+                showing that the straight lines for which <m>x</m> and <m>y</m> are constant correspond to two orthogonal systems of coaxal circles in the <m>Z</m>-plane.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-19">
+            <p>
+                Discuss the transformation
+                <md>
+                    z = \operatorname{Log}\left\{\frac{\surd(Z - a) + \surd(Z - b)}{\surd(b - a)}\right\},
+                </md>
+                showing that the straight lines for which <m>x</m> and <m>y</m> are constant correspond to sets of confocal ellipses and hyperbolas whose foci are the points <m>Z = a</m> and <m>Z = b</m>.
+            </p>
+            <p>
+                <!-- page 411 (PDF 431) -->
+                [We have
+                <md>
+                    <mrow>\surd(Z - a) + \surd(Z - b) \amp = \surd(b - a)\exp(x + iy),</mrow>
+                    <mrow>\surd(Z - a) - \surd(Z - b) \amp = \surd(b - a)\exp(-x - iy);</mrow>
+                </md>
+                and it will be found that
+                <md>
+                    |Z - a| + |Z - b| = |b - a|\cosh 2x,\quad |Z - a| - |Z - b| = |b - a|\cos 2y.]
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-20">
+            <title>The transformation <m>z = Z^i</m></title>
+            <p>
+                If <m>z = Z^i</m>, where the imaginary power has its principal value, we have
+                <md>
+                    \exp(\log r + i\theta) = z = \exp(i\log Z) = \exp(i\log R - \Theta),
+                </md>
+                so that <m>\log r = -\Theta</m>, <m>\theta = \log R + 2k\pi</m>, where <m>k</m> is an integer.
+                As all values of <m>k</m> give the same point <m>z</m> we shall suppose <m>k = 0</m>, so that
+                <md>
+                    <mrow xml:id="ch10-misc-20-eq-1">\log r = -\Theta,\quad \theta = \log R \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+                </md>
+                <!-- The page prints a full stop after the label: "(1)." -->
+            </p>
+            <p>
+                The whole plane of <m>Z</m> is covered if we allow <m>R</m> to vary from 0 to <m>\infty</m> and <m>\Theta</m> from <m>-\pi</m> to <m>\pi</m>: then <m>r</m> has the range <m>e^{-\pi}</m> to <m>e^\pi</m> and <m>\theta</m> ranges through all real values.
+                Thus to the <m>Z</m>-plane corresponds the ring in the <m>z</m>-plane bounded by the circles <m>r = e^{-\pi}</m>, <m>r = e^\pi</m>; but this ring is covered infinitely often.
+            </p>
+            <p>
+                If however we restrict the variation of <m>\theta</m> to the range <m>(-\pi, +\pi)</m>, so that the ring is covered only once, then <m>R</m> is restricted to the range <m>(e^{-\pi}, e^\pi)</m>, so that the variation of <m>Z</m> is restricted to a ring similar in all respects to that within which <m>z</m> varies.
+                Each ring, moreover, must be regarded as having a barrier along the negative real axis which <m>z</m> (or <m>Z</m>) must not cross, as its amplitude must not transgress the limits <m>-\pi</m>, <m>+\pi</m>.
+            </p>
+            <p>
+                We thus obtain a correspondence between two rings, given by the pair of equations
+                <md>
+                    z = Z^i,\quad Z = z^{-i},
+                </md>
+                where each power has its principal value.
+                To circles whose centre is the origin in one plane correspond straight lines through the origin in the other.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-21">
+            <p>
+                If <m>Z</m>, starting at the point <m>e^\pi</m> moves round the larger circle in the positive direction to <m>-e^\pi</m>, along the barrier, round the smaller circle in the negative direction, back along the barrier, and round the remainder of the larger circle to its original position, trace the corresponding variation of <m>z</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-22">
+            <p>
+                Suppose each plane to be divided up into an infinite series of rings by circles of radii
+                <md>
+                    \dots,\quad e^{-(2n+1)\pi},\quad \dots,\quad e^{-\pi},\quad e^\pi,\quad e^{3\pi},\quad \dots,\quad e^{(2n+1)\pi},\quad \dots.
+                </md>
+                Show how, by taking suitable values of the powers in the equations <m>z = Z^i</m>, <m>Z = z^{-i}</m>, to make any ring in one plane correspond to any ring in the other.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-23">
+            <p>
+                If <m>z = Z^i</m> (any value of the power being taken) and <m>Z</m> moves along an equiangular spiral whose pole is the origin in its plane, then <m>z</m> moves along an equiangular spiral whose pole is the origin in its plane.
+                <!-- A small stray mark is printed just below the exponent i of Z^i. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-24">
+            <p>
+                How does <m>Z = z^{ai}</m>, where <m>a</m> is real, behave as <m>z</m> approaches the origin along the real axis.
+                [<m>Z</m> moves round and round a circle whose centre is the origin (the unit circle if <m>z^{ai}</m> has its principal value), and the real and imaginary parts of <m>Z</m> both oscillate finitely.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-25">
+            <p>
+                <!-- page 412 (PDF 432) -->
+                Discuss the same question for <m>Z = z^{a+bi}</m>, where <m>a</m> and <m>b</m> are any real numbers.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-26">
+            <p>
+                Show that the region of convergence of a series of the type <m>\displaystyle\sum_{-\infty}^\infty a_nz^{nai}</m>, where <m>a</m> is real, is an angle, i.e. a region bounded by inequalities of the type <m>\theta_0 \lt \operatorname{am} z \lt \theta_1</m>.
+                [The angle may vanish, or include all possible values of <m>\operatorname{am} z</m>.]
+                <!-- a: the a of "a is real" and of the exponent is a rounder, heavier italic a than that of a_n, but not the alpha of PDF 409; read a, as in Misc. Ex. 24. See the notes. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-27">
+            <title>Level Curves</title>
+            <p>
+                If <m>f(z)</m> is any function of the complex variable <m>z</m>, we shall call the curves for which <m>|f(z)|</m> is constant the <em>level curves</em> of <m>f(z)</m>.
+                Sketch the forms of the level curves of
+                <md>
+                    <mrow>z - a\quad (\textit{concentric circles}),\qquad (z - a)(z - b)\quad (\textit{Cartesian ovals}),</mrow>
+                    <mrow>(z - a)/(z - b)\quad (\textit{coaxal circles}),\qquad \exp z\quad (\textit{straight lines}).</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 75, page 412 (PDF 432), printed between Misc. Exs. 27 and 28 -->
+            <figure xml:id="ch10-figure-75">
+                <caption/>
+                <image source="ch10-figure-75" width="70%">
+                    <description><p>Level curves of the function (1 + z root 3 + z squared) over z, drawn on axes marked from minus 6 to 3 along the real axis and from minus 5 to 5 along the imaginary axis. The curves are marked I to VII where they cross the real axis. Small closed curves surround two points to the left of the imaginary axis, one above and one below the real axis, and a figure of eight encloses both; a small closed loop, marked VII, surrounds the origin; larger closed curves surround everything, the thick one being heart-shaped with its notch at the point 1.</p></description>
+                </image>
+            </figure>
+        </exercise>
+        <exercise xml:id="ch10-misc-28">
+            <p>
+                Sketch the forms of the level curves of <m>(z - a)(z - b)(z - c)</m>, <m>(1 + z\sqrt{3} + z^2)/z</m>.
+                [Some of the level curves of the latter function are drawn in <xref ref="ch10-figure-75" text="custom">Fig. 75</xref>, the curves marked I<ndash/>VII corresponding to the values
+                <!-- "i-vii" is printed in small capitals, here and in Misc. Exs. 29-31. -->
+                <md>
+                    {\cdot}10,\ 2 - \sqrt{3} = {\cdot}27,\ {\cdot}40,\ 1{\cdot}00,\ 2{\cdot}00,\ 2 + \sqrt{3} = 3{\cdot}73,\ 4{\cdot}53
+                </md>
+                <!-- page 413 (PDF 433) -->
+                of <m>|f(z)|</m>.
+                The reader will probably find but little difficulty in arriving at a general idea of the forms of the level curves of any given rational function; but to enter into details would carry us into the general theory of functions of a complex variable.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-29">
+            <p>
+                Sketch the forms of the level curves of (i) <m>z\exp z</m>, (ii) <m>\sin z</m>.
+                [See <xref ref="ch10-figure-76" text="custom">Fig. 76</xref>, which represents the level curves of <m>\sin z</m>.
+                The curves marked I<ndash/>VIII correspond to <m>k = {\cdot}35,\ {\cdot}50,\ {\cdot}71,\ 1{\cdot}00,\ 1{\cdot}41,\ 2{\cdot}00,\ 2{\cdot}83,\ 4{\cdot}00</m>.]
+            </p>
+            <!-- Original: Figs. 76 and 77, page 413 (PDF 433), printed side by side between Misc. Exs. 29 and 30 -->
+            <figure xml:id="ch10-figure-76">
+                <caption/>
+                <image source="ch10-figure-76" width="25%">
+                    <description><p>Level curves of sin z, drawn about the origin O between the points minus pi over 2 and pi over 2 on the real axis. The curves marked I to III are closed ovals round the origin; curve IV is an eye-shaped curve through the crossing points at minus pi over 2 and pi over 2; the curves V to VIII are wavy lines above and below, running across the figure.</p></description>
+                </image>
+            </figure>
+            <figure xml:id="ch10-figure-77">
+                <caption/>
+                <image source="ch10-figure-77" width="35%">
+                    <description><p>Level curves of the modulus of exp z minus 1 in the strip between the horizontal lines at height pi and minus pi, with the real axis marked minus 3, minus 2, minus 1, 0 and 1. Curves I and II are closed curves round the origin; curves III and IV are longer closed curves extending to the left; curves V, VI and VII run from the top line of the strip to the bottom line, bowing to the right round the origin.</p></description>
+                </image>
+            </figure>
+        </exercise>
+        <exercise xml:id="ch10-misc-30">
+            <p>
+                Sketch the forms of the level curves of <m>\exp z - c</m>, where <m>c</m> is a real constant.
+                [<xref ref="ch10-figure-77" text="custom">Fig. 77</xref> shows the level curves of <m>|\exp z - 1|</m>, the curves I<ndash/>VII corresponding to the values of <m>k</m> given by <m>\log k = -1{\cdot}00,\ -{\cdot}20,\ -{\cdot}05,\ 0{\cdot}00,\ {\cdot}05,\ {\cdot}20,\ 1{\cdot}00</m>.]
+            </p>
+            <!-- Original: Figs. 78 and 79, page 413 (PDF 433), printed side by side after Misc. Ex. 30 -->
+            <figure xml:id="ch10-figure-78">
+                <caption/>
+                <image source="ch10-figure-78" width="40%">
+                    <description><p>Level curves of sin z minus one half, drawn on axes with the points minus pi over 2, 0, pi over 2, pi and 3 pi over 2 marked on the real axis. Small closed curves surround two points on the real axis, one between 0 and pi over 2 and one between pi over 2 and pi; a figure of eight crossing at pi over 2 encloses both; larger closed curves surround it, the largest passing through the crossing points at minus pi over 2 and 3 pi over 2; and wavy lines above and below run across the figure. The curves are marked I to VIII along the vertical axis.</p></description>
+                </image>
+            </figure>
+            <figure xml:id="ch10-figure-79">
+                <caption/>
+                <image source="ch10-figure-79" width="40%">
+                    <description><p>Level curves of sin z minus 2, drawn on axes with the points minus pi over 2, 0, pi over 2 and 3 pi over 2 marked on the real axis. Two small circles, marked I, lie one above and one below the point pi over 2; curve II is a figure of eight crossing at pi over 2 and enclosing them; curve III is an oval round it; curve IV is a lozenge-shaped curve through the crossing points at minus pi over 2 and 3 pi over 2; and the curves V to VII are wavy lines above and below running across the figure.</p></description>
+                </image>
+            </figure>
+        </exercise>
+        <exercise xml:id="ch10-misc-31">
+            <p>
+                <!-- page 414 (PDF 434) -->
+                The level curves of <m>\sin z - c</m>, where <m>c</m> is a positive constant, are sketched in <xref ref="ch10-figure-78" text="custom">Figs. 78</xref>, <xref ref="ch10-figure-79" text="custom">79</xref>.
+                [There are two kinds of curves corresponding to the cases in which <m>c \lt 1</m> and <m>c \gt 1</m>.
+                In <xref ref="ch10-figure-78" text="custom">Fig. 78</xref> <m>c = {\cdot}5</m>, and the curves I<ndash/>VIII correspond to <m>k = {\cdot}29,\ {\cdot}37,\ {\cdot}50,\ {\cdot}87,\ 1{\cdot}50,\ 2{\cdot}60,\ 4{\cdot}50,\ 7{\cdot}79</m>.
+                In <xref ref="ch10-figure-79" text="custom">Fig. 79</xref> <m>c = 2</m>, and the curves I<ndash/>VII correspond to <m>k = {\cdot}58,\ 1{\cdot}00,\ 1{\cdot}73,\ 3{\cdot}00,\ 5{\cdot}20,\ 9{\cdot}00,\ 15{\cdot}59</m>.
+                If <m>c = 1</m> the curves are the same as those of <xref ref="ch10-figure-76" text="custom">Fig. 76</xref>, except that the origin and scale are different.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-32">
+            <p>
+                Prove that if <m>0 \lt \theta \lt \pi</m> then
+                <md>
+                    <mrow>\cos\theta + \tfrac{1}{3}\cos 3\theta + \tfrac{1}{5}\cos 5\theta + \dots \amp = \tfrac{1}{4}\log\cot^2\tfrac{1}{2}\theta,</mrow>
+                    <mrow>\sin\theta + \tfrac{1}{3}\sin 3\theta + \tfrac{1}{5}\sin 5\theta + \dots \amp = \tfrac{1}{4}\pi,</mrow>
+                </md>
+                and determine the sums of the series for all other values of <m>\theta</m> for which they are convergent.
+                [Use the equation
+                <md>
+                    z + \tfrac{1}{3}z^3 + \tfrac{1}{5}z^5 + \dots = \tfrac{1}{2}\log\left(\frac{1 + z}{1 - z}\right)
+                </md>
+                where <m>z = \cos\theta + i\sin\theta</m>.
+                When <m>\theta</m> is increased by <m>\pi</m> the sum of each series simply changes its sign.
+                It follows that the first formula holds for all values of <m>\theta</m> save multiples of <m>\pi</m> (for which the series diverges), while the sum of the second series is <m>\tfrac{1}{4}\pi</m> if <m>2k\pi \lt \theta \lt (2k + 1)\pi</m>, <m>-\tfrac{1}{4}\pi</m> if <m>(2k + 1)\pi \lt \theta \lt (2k + 2)\pi</m>, and 0 if <m>\theta</m> is a multiple of <m>\pi</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-33">
+            <p>
+                Prove that if <m>0 \lt \theta \lt \tfrac{1}{2}\pi</m> then
+                <md>
+                    <mrow>\cos\theta - \tfrac{1}{3}\cos 3\theta + \tfrac{1}{5}\cos 5\theta - \dots \amp = \tfrac{1}{4}\pi,</mrow>
+                    <mrow>\sin\theta - \tfrac{1}{3}\sin 3\theta + \tfrac{1}{5}\sin 5\theta - \dots \amp = \tfrac{1}{4}\log(\sec\theta + \tan\theta)^2;</mrow>
+                </md>
+                and determine the sums of the series for all other values of <m>\theta</m> for which they are convergent.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-34">
+            <p>
+                Prove that
+                <md>
+                    \cos\theta\cos a + \tfrac{1}{2}\cos 2\theta\cos 2a + \tfrac{1}{3}\cos 3\theta\cos 3a + \dots = -\tfrac{1}{4}\log\{4(\cos\theta - \cos a)^2\},
+                </md>
+                unless <m>\theta - a</m> or <m>\theta + a</m> is a multiple of <m>2\pi</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-35">
+            <p>
+                Prove that if neither <m>a</m> nor <m>b</m> is real then
+                <md>
+                    \int_0^\infty \frac{dx}{(x - a)(x - b)} = \frac{\log a - \log b}{a - b},
+                </md>
+                each logarithm having its principal value.
+                Verify the result when <m>a = ci</m>, <m>b = -ci</m>, where <m>c</m> is positive.
+                Discuss also the cases in which <m>a</m> or <m>b</m> or both are real and negative.
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-36">
+            <p>
+                Prove that if <m>a</m> and <m>\beta</m> are real, and <m>\beta \gt 0</m>, then
+                <md>
+                    \int_0^\infty \frac{dx}{x^2 - (a + i\beta)^2} = \frac{\pi i}{2(a + i\beta)}.
+                </md>
+                What is the value of the integral when <m>\beta \lt 0</m>?
+                <!-- a / alpha: read a, though paired with beta, as in Ex. XCVII. 10; see the notes. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch10-misc-37">
+            <p>
+                Prove that
+                <md>
+                    \int_{-\infty}^\infty \frac{dx}{Ax^2 + 2Bx + C} = \frac{\pi i}{\surd(B^2 - AC)},
+                </md>
+                the sign of <m>\surd(B^2 - AC)</m> being so chosen that the real part of <m>\{\surd(B^2 - AC)\}/Ai</m> is positive.
+            </p>
+        </exercise>
+    </exercises>
+
 </chapter>

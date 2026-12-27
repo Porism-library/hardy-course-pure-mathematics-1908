@@ -1,8 +1,2631 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Functions of real variables -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 25 (PDF 45) -->
+    <!-- The heading prints "CHAPTER II." and "FUNCTIONS OF REAL VARIABLES." in capitals. -->
     <title>Functions of real variables</title>
-    <p>
-        Not yet transcribed (printed pages 25-65).
-    </p>
+
+    <!-- Original: § 9 -->
+    <section xml:id="ch2-art-9">
+        <title>The idea of a function</title>
+
+        <p>
+            Suppose that <m>x</m> and <m>y</m> are two continuous real variables, which we may suppose to be represented geometrically by distances <m>A_0P = x</m>, <m>B_0Q = y</m> measured from fixed points <m>A_0</m>, <m>B_0</m> along two straight lines <m>L</m>, <m>M</m>.
+            And let us suppose that the positions of the points <m>P</m> and <m>Q</m> are not independent, but connected by a relation which we can imagine to be expressed as a relation between <m>x</m> and <m>y</m>: so that, when <m>P</m> and <m>x</m> are known, <m>Q</m> and <m>y</m> are also known.
+            We might, for example, suppose that <m>y = x</m>, or <m>y = 2x</m>, or <m>\frac{1}{2}x</m>, or <m>x^2 + 1</m>.
+            In all of these cases the value of <m>x</m> determines that of <m>y</m>.
+            Or again, we might suppose that the relation between <m>x</m> and <m>y</m> is given, not by means of an explicit formula for <m>y</m> in terms of <m>x</m>, but by means of a geometrical construction which enables us to determine <m>Q</m> when <m>P</m> is known.
+        </p>
+
+        <!-- Original: Fig. 5 (no caption printed); printed inside the paragraph, after "along two straight lines L, M. And" -->
+        <figure xml:id="ch2-figure-5">
+            <caption/>
+            <image source="ch2-figure-5" width="80%">
+                <description><p>Two parallel horizontal lines. On the upper line, L, the point A sub 0 and, to its right, the point P; the distance between them is marked x. On the lower line, M, the point B sub 0 and, to its right, the point Q; the distance between them is marked y.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            In these circumstances <m>y</m> is said to be a <em>function</em> of <m>x</m>.
+            This notion of functional dependence of one variable upon another is perhaps the most important in the whole range of higher mathematics.
+            In order to enable the reader to be certain that he understands it clearly we shall, in this chapter, illustrate it by means of a large number of examples.
+        </p>
+
+        <p>
+            <!-- page 26 (PDF 46) -->
+            But before we proceed to do this, we must point out that the simple examples of functions mentioned above possess three characteristics which are by no means involved in the general idea of a function, viz.:
+            <ol marker="(1)">
+                <li xml:id="ch2-art-9-char-1"><m>y</m> is determined <em>for every value of <m>x</m></em>;</li>
+                <li xml:id="ch2-art-9-char-2">to each value of <m>x</m> for which <m>y</m> is given corresponds <em>one and only one value of <m>y</m></em>;</li>
+                <li xml:id="ch2-art-9-char-3">the relation between <m>x</m> and <m>y</m> is expressed by means of <em>an analytical formula</em>.</li>
+            </ol>
+        </p>
+
+        <p>
+            It is indeed the case that these particular characteristics are possessed by <em>many of the most important</em> functions.
+            But the consideration of the following examples will make it clear that they are by no means essential to a function.
+            All that is essential is that there should be some relation between <m>x</m> and <m>y</m> such that to some values of <m>x</m> at any rate correspond values of <m>y</m>.
+        </p>
+
+        <!-- Original: Examples VII. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch2-examples-VII">
+            <title>Examples VII</title>
+            <exercise xml:id="ch2-ex-VII-1">
+                <p>
+                    Let <m>y=x</m> or <m>2x</m> or <m>\frac{1}{2}x</m> or <m>x^2+1</m>.
+                    Nothing further need be said at present about cases such as these.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-2">
+                <p>
+                    Let <m>y=0</m> <em>whatever be the value of <m>x</m></em>.
+                    Then <m>y</m> is a function of <m>x</m>, for we can give <m>x</m> any value, and the corresponding value of <m>y</m> (viz. 0) is known.
+                    In this case the functional relation makes the same value of <m>y</m> correspond to all values of <m>x</m>.
+                    The same would be true were <m>y</m> equal to 1 or <m>-\frac{1}{2}</m> or <m>\sqrt{2}</m> instead of 0.
+                    Such a function of <m>x</m> is called <em>a constant</em>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-3">
+                <p>
+                    Let <m>y^2=x</m>.
+                    Then if <m>x</m> is positive this equation defines <em>two</em> values of <m>y</m> corresponding to each value of <m>x</m>, viz. <m>\pm\sqrt{x}</m>.
+                    If <m>x=0</m>, <m>y=0</m>.
+                    Hence to the particular value 0 of <m>x</m> corresponds <em>one</em> and only one value of <m>y</m>.
+                    But if <m>x</m> is negative there is <em>no</em> value of <m>y</m> which satisfies the equation.
+                    That is to say, <em>the function <m>y</m> is not defined for negative values of <m>x</m></em>.
+                </p>
+                <p>
+                    This function therefore possesses the characteristic <xref ref="ch2-art-9-char-3" text="custom">(3)</xref>, but not <xref ref="ch2-art-9-char-1" text="custom">(1)</xref> or <xref ref="ch2-art-9-char-2" text="custom">(2)</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-4">
+                <p>
+                    Consider a volume of gas maintained at a constant temperature and contained in a cylinder closed by a sliding piston<!-- Original: footnote * on page 26 --><fn xml:id="ch2-fn-1">I borrow this instructive example from Prof. H. S. Carslaw's <pubtitle>Introduction to the Calculus</pubtitle>.</fn>.
+                </p>
+                <p>
+                    Let <m>A</m> be the area of the cross section of the piston and <m>W</m> its weight.
+                    The gas, held in a state of compression by the piston, exerts a certain pressure <m>p_0</m> per unit of area on the piston, which balances the weight <m>W</m>, so that
+                    <md>
+                        W=Ap_0.
+                    </md>
+                </p>
+                <p>
+                    Let <m>v_0</m> be the volume of the gas when the system is thus in equilibrium.
+                    If additional weight is placed upon the piston the latter is forced downwards.
+                    The volume <m>(v)</m> of the gas diminishes; the pressure <m>(p)</m> which it exerts
+                    <!-- page 27 (PDF 47) -->
+                    upon unit area of the piston increases.
+                    Boyle's experimental law asserts that the product of <m>p</m> and <m>v</m> is very nearly constant, a correspondence which, if exact, would be represented by an equation of the type
+                    <md>
+                        <mrow xml:id="ch2-ex-VII-4-eq-i">pv=a \tag{i}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(i)," -->
+                    where <m>a</m> is a number which can be determined approximately by experiment.
+                </p>
+                <p>
+                    Boyle's law, however, only gives a reasonable approximation to the facts provided the gas is not compressed too much.
+                    When <m>v</m> is decreased and <m>p</m> increased beyond a certain point the relation between them is no longer expressed with tolerable exactness by the equation <xref ref="ch2-ex-VII-4-eq-i" text="custom">(i)</xref>.
+                    It is known that a much better approximation to the true relation can then be found by means of what is known as <sq>van der Waals' law,</sq> expressed by the equation
+                    <md>
+                        <mrow xml:id="ch2-ex-VII-4-eq-ii">\left(p+\frac{\alpha}{v^2}\right)(v-\beta)=\gamma \tag{ii}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(ii),". The alpha here and in "where α, β, γ" is bolder and rounder than the Latin a of "pv = a" above (zoom p47-vdw, p47-pva). -->
+                    where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are numbers which can also be determined approximately by experiment.
+                </p>
+                <p>
+                    Of course the two equations, even taken together, do not give anything like a complete account of the relation between <m>p</m> and <m>v</m>.
+                    This relation is no doubt in reality much more complicated, and its form changes, as <m>v</m> varies, from a form nearly equivalent to <xref ref="ch2-ex-VII-4-eq-i" text="custom">(i)</xref> to a form nearly equivalent to <xref ref="ch2-ex-VII-4-eq-ii" text="custom">(ii)</xref>.
+                    But, from a mathematical point of view, there is nothing to prevent us from contemplating an ideal state of things in which, for all values of <m>v</m> above a certain limit, <m>V</m> say, <xref ref="ch2-ex-VII-4-eq-i" text="custom">(i)</xref> would be exactly true, and <xref ref="ch2-ex-VII-4-eq-ii" text="custom">(ii)</xref> exactly true for all values of <m>v</m> less than <m>V</m>.
+                    And then we might regard the two equations as together defining <m>p</m> as a function of <m>v</m>.
+                    It is an example of a function which <em>for some values of <m>v</m> is defined by one formula and for other values of <m>v</m> is defined by another</em>.
+                </p>
+                <p>
+                    This function possesses the characteristic <xref ref="ch2-art-9-char-2" text="custom">(2)</xref>: to any value of <m>v</m> only one value of <m>p</m> corresponds: but it does not possess <xref ref="ch2-art-9-char-1" text="custom">(1)</xref>.
+                    For <m>p</m> is at any rate not defined as a function of <m>v</m> for negative values of <m>v</m>; a <em>negative volume</em> means nothing, and so negative values of <m>v</m> do not present themselves for consideration at all.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-5">
+                <p>
+                    Suppose that a perfectly elastic ball is dropped (without rotation) from a height <m>\frac{1}{2}g\tau^2</m> on to a fixed horizontal plane, and rebounds continually.
+                </p>
+                <p>
+                    The ordinary formulae of elementary dynamics, with which the reader is probably familiar, show that
+                    <md>
+                        h=\tfrac{1}{2}gt^2
+                    </md>
+                    if <m>0 \leqq t \leqq \tau</m>,
+                    <md>
+                        h=\tfrac{1}{2}g(2\tau-t)^2
+                    </md>
+                    if <m>\tau \leqq t \leqq 3\tau</m>, and generally
+                    <md>
+                        h=\tfrac{1}{2}g(2n\tau-t)^2
+                    </md>
+                    if <m>(2n-1)\tau \leqq t \leqq (2n+1)\tau</m>, <m>h</m> being the depth of the ball, at time <m>t</m>, below its original position.
+                    Obviously <m>h</m> is a function of <m>t</m> which is only defined for positive values of <m>t</m>.
+                </p>
+                <p>
+                    The reader should construct other examples of functions which occur in physical problems.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-6">
+                <p>
+                    <!-- page 28 (PDF 48) -->
+                    Suppose that <m>y</m> is defined as being <em>the largest prime factor of <m>x</m></em>.
+                    This is an instance of a definition which only applies to a particular class of values of <m>x</m>, viz., <em>integral</em> values.
+                    <sq>The largest prime factor of <m>\frac{11}{3}</m> or of <m>\sqrt{2}</m> or of <m>\pi</m></sq> means nothing, and so our defining relation fails to define for such values of <m>x</m> as these.
+                    Thus this function does not possess the characteristic <xref ref="ch2-art-9-char-1" text="custom">(1)</xref>.
+                    It does possess <xref ref="ch2-art-9-char-2" text="custom">(2)</xref>, but not <xref ref="ch2-art-9-char-3" text="custom">(3)</xref>, as there is no simple formula which expresses <m>y</m> in terms of <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-7">
+                <p>
+                    Let <m>y</m> be defined as <em>the denominator of <m>x</m> when <m>x</m> is expressed in its lowest terms</em>.
+                    This is an example of a function which is defined if and only if <m>x</m> is <em>rational</em>.
+                    Thus <m>y=7</m> if <m>x=-11/7</m>: but <m>y</m> is not defined for <m>x=\sqrt{2}</m>, <sq>the denominator of <m>\sqrt{2}</m></sq> being a meaningless expression.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VII-8">
+                <p>
+                    Let <m>y</m> be defined as <em>the height in inches of policeman <m>C.x</m>, in the Metropolitan Police, at</em> 5.30 <em>p.m. on</em> 8 <em>Aug.</em> 1907.
+                    Then <m>y</m> is defined for a certain number of integral values of <m>x</m>, viz. <m>1, 2, \dots, N</m>, where <m>N</m> is the total number of policemen in division <m>C</m> at that particular moment of time.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="ch2-art-10">
+        <title>The graphical representation of functions. Coordinate geometry of two dimensions</title>
+        <!-- The heading is hyphenated at the line end, "Co-ordinate"; the entry prints "coordinates" unhyphenated elsewhere (page 29). -->
+
+        <p>
+            Suppose that the variable <m>y</m> is a function of the variable <m>x</m>.
+            It will generally be open to us also to regard <m>x</m> as a function of <m>y</m>, in virtue of the functional relation between <m>x</m> and <m>y</m>.
+            But for the present we shall look at this relation from the first point of view.
+            We shall then call <m>x</m> the <em>independent variable</em> and <m>y</m> the <em>dependent variable</em>; and, when the particular form of the functional relation is not specified, we shall express it by the general form of equation
+            <md>
+                y=f(x)
+            </md>
+            (or <m>F(x)</m>, <m>\phi(x)</m>, <m>\psi(x)</m>, ... as the case may be).
+        </p>
+
+        <p>
+            The nature of particular functions may, in very many cases, be illustrated and made easily intelligible as follows: draw two lines <m>OX</m>, <m>OY</m> at right angles to one another and produced indefinitely in both directions.
+            We can represent values of <m>x</m> and <m>y</m> by distances measured from <m>O</m> along the lines <m>OX</m>, <m>OY</m> respectively, regard being paid, of course, to sign, and the positive directions of measurement being those indicated by arrows in <xref ref="ch2-figure-6" text="custom">Fig. 6</xref>.
+        </p>
+
+        <p>
+            Let <m>a</m> be any value of <m>x</m> for which <m>y</m> is defined and has (let us suppose) the single value <m>b</m>.
+            Take <m>OA = a</m>, <m>OB = b</m>, and complete the rectangle <m>OAPB</m>.
+            Imagine the point <m>P</m> marked on the diagram.
+            This marking of the point <m>P</m> may be regarded as showing that the value of <m>y</m> for <m>x = a</m> is <m>b</m>.
+        </p>
+
+        <p>
+            <!-- page 29 (PDF 49) -->
+            If to the value <m>a</m> of <m>x</m> corresponded <em>several</em> values of <m>y</m> (say <m>b</m>, <m>b'</m>, <m>b''</m>) we should have, instead of the single point <m>P</m>, a number of points <m>P</m>, <m>P'</m>, <m>P''</m>.
+        </p>
+
+        <!-- Original: Fig. 6 (no caption printed) -->
+        <figure xml:id="ch2-figure-6">
+            <caption/>
+            <image source="ch2-figure-6" width="45%">
+                <description><p>Axes OX (horizontal, arrow to the right) and OY (vertical, arrow upwards) meeting at O. The point A lies on OX at distance a from O. Above OX, the points B and B prime on OY, at heights b, with the points P and P prime level with them above A, so that OAPB is a rectangle. Below OX, the point B double prime on the line of OY and P double prime below A.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            We shall call <m>P</m> the <em>point</em> <m>(a, b)</m>; <m>a</m> and <m>b</m> the <em>coordinates of <m>P</m> referred to the axes <m>OX</m>, <m>OY</m></em>; <m>a</m> the <em>abscissa</em>, <m>b</m> the <em>ordinate of <m>P</m></em>; <m>OX</m> and <m>OY</m> the <em>axis of <m>x</m></em> and the <em>axis of <m>y</m></em>, or together the <em>axes of coordinates</em>, and <m>O</m> the <em>origin of coordinates</em>, or simply the <em>origin</em>.
+        </p>
+
+        <!-- Original: Examples VIII. -->
+        <exercises xml:id="ch2-examples-VIII">
+            <title>Examples VIII</title>
+            <exercise xml:id="ch2-ex-VIII-1">
+                <p>
+                    Let <m>P</m> be the point <m>(a, b)</m>, <m>Q</m> the point <m>(\alpha, \beta)</m>.
+                    Complete the parallelogram <m>OPRQ</m>.
+                    Show that <m>R</m> is the point <m>(a+\alpha, b+\beta)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-2">
+                <p>
+                    The middle point of <m>PQ</m> is the point <m>\frac{1}{2}(a+\alpha)</m>, <m>\frac{1}{2}(b+\beta)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-3">
+                <p>
+                    More generally, the line which divides <m>PQ</m> in the ratio <m>\mu : \lambda</m> is the point <m>(\lambda a+\mu\alpha)/(\lambda+\mu)</m>, <m>(\lambda b+\mu\beta)/(\lambda+\mu)</m>.
+                    These expressions give, if the ratio <m>\mu : \lambda</m> is properly chosen, the coordinates of any point on the line <m>PQ</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-4">
+                <p>
+                    The centre of mass of equal particles at the points <m>(a_1, b_1)</m>, <m>(a_2, b_2)</m>, ... <m>(a_n, b_n)</m> is the point <m>(a_1+a_2+\dots+a_n)/n</m>, <m>(b_1+b_2+\dots+b_n)/n</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-5">
+                <title>Change of axes</title>
+                <p>
+                    Draw through <m>O</m> lines <m>OX'</m>, <m>OY'</m> making angles <m>\theta</m> with <m>OX</m>, <m>OY</m> (<xref ref="ch2-figure-7" text="custom">Fig. 7</xref>).
+                    Draw <m>PA'</m>, <m>PB'</m> perpendicular to <m>OX'</m>, <m>OY'</m>.
+                    It is clear that <m>P</m> is determined if <m>OA'</m> and <m>OB'</m> are given just as much as if <m>OA</m> and <m>OB</m> are given.
+                    Let <m>OA=x</m>, <m>OB=y</m>, <m>OA'=x'</m>, <m>OB'=y'</m>.
+                    Then <m>x'</m> and <m>y'</m> are <em>the coordinates of <m>P</m> referred to the new axes <m>OX'</m>, <m>OY'</m></em>.
+                </p>
+                <p>
+                    Prove that <m>x'=x\cos\theta+y\sin\theta</m>, <m>y'=-x\sin\theta+y\cos\theta</m>, and express <m>x</m> and <m>y</m> in terms of <m>x'</m> and <m>y'</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-6">
+                <p>
+                    <!-- page 30 (PDF 50) -->
+                    In <xref ref="ch2-ex-VIII-5" text="custom">Ex. 5</xref>, the origin was left unchanged, but the new axes were inclined to the old ones.
+                    We might have taken new axes parallel to the old ones, but passing through a new origin <m>O'</m>.
+                    Let the coordinates of <m>O'</m> referred to the old axes be <m>\alpha</m>, <m>\beta</m>.
+                    Express <m>x'</m> and <m>y'</m> in terms of <m>x</m> and <m>y</m>, and conversely.
+                </p>
+                <!-- Original: Fig. 7 (no caption printed); printed inside Ex. 6, after "parallel to the old"; it belongs to Ex. 5. -->
+                <figure xml:id="ch2-figure-7">
+                    <caption/>
+                    <image source="ch2-figure-7" width="60%">
+                        <description><p>Axes OX and OY at right angles meeting at O, with a second pair of axes OX prime and OY prime through O, OX prime making the angle theta with OX. A point P in the first quadrant; PA is perpendicular to OX at A and PB perpendicular to OY at B; PA prime is perpendicular to OX prime at A prime, and PB prime meets OY prime at B prime. Arrows mark the directions of the four axes.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-VIII-7">
+                <p>
+                    A new origin <m>O'</m> is taken, and new axes <m>O'X'</m>, <m>O'Y'</m> inclined at any angle to the old ones.
+                    Show, by means of the results of <xref ref="ch2-ex-VIII-5" text="custom">Exs. 5</xref> and <xref ref="ch2-ex-VIII-6" text="custom">6</xref>, that <m>x'</m> and <m>y'</m> may be expressed in terms of <m>x</m> and <m>y</m> by formulae of the type <m>x'=ax+by+c</m>, <m>y'=dx+ey+f</m>, where <m>a</m>, <m>b</m>, ... are numbers independent of <m>x</m> and <m>y</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 11 -->
+    <section xml:id="ch2-art-11">
+        <title>The equation of a straight line</title>
+
+        <p>
+            Let us now suppose that for all values <m>a</m> of <m>x</m> for which <m>y</m> is defined, the value <m>b</m> (or values <m>b</m>, <m>b'</m>, <m>b''</m>, ...) of <m>y</m>, and the corresponding point <m>P</m> (or points <m>P</m>, <m>P'</m>, <m>P''</m>, ...) have been determined.
+            We call the aggregate of all these points the <term>graph</term> of the function <m>y</m>.
+        </p>
+
+        <p>
+            To take a very simple example, suppose that <m>y</m> is defined as a function of <m>x</m> by the equation
+            <md>
+                <mrow xml:id="ch2-art-11-eq-1">ax + by + c = 0 \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            where <m>a</m>, <m>b</m>, <m>c</m> are any fixed numbers.
+            Then <m>y</m> is a function of <m>x</m> which possesses all the characteristics <xref ref="ch2-art-9-char-1" text="custom">(1)</xref>, <xref ref="ch2-art-9-char-2" text="custom">(2)</xref>, <xref ref="ch2-art-9-char-3" text="custom">(3)</xref> of <xref ref="ch2-art-9" text="custom">§ 9</xref>.
+            It is easy to show that <em>the graph of <m>y</m> is a straight line</em>.
+        </p>
+
+        <p>
+            First suppose <m>a = 0</m>.
+            Then <m>y</m> has the constant value <m>-c/b</m>, and the graph is obviously a straight line parallel to <m>OX</m>.
+        </p>
+
+        <p>
+            Next suppose <m>a</m> different from zero, and suppose that <m>(x_1, y_1)</m> <m>(x_2, y_2)</m> are any two points on the graph, so that
+            <md>
+                <mrow xml:id="ch2-art-11-eq-2">ax_1 + by_1 + c = 0,\quad ax_2 + by_2 + c = 0 \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <p>
+            <!-- page 31 (PDF 51) -->
+            The coordinates of any point <m>P</m> on the line joining <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> may (<xref ref="ch2-ex-VIII-3" text="custom">Ex. VIII. 3</xref>) be expressed in the form
+            <md>
+                \xi = (\lambda x_1 + \mu x_2)/(\lambda + \mu),\quad \eta = (\lambda y_1 + \mu y_2)/(\lambda + \mu).
+            </md>
+            But if we multiply the two equations <xref ref="ch2-art-11-eq-2" text="custom">(2)</xref> by <m>\lambda</m> and <m>\mu</m> respectively, add the results, and divide by <m>\lambda + \mu</m>, we obtain
+            <md>
+                a\xi + b\eta + c = 0,
+            </md>
+            which shows that <m>P</m> lies on the graph.
+            Hence the graph includes all the points of the line.
+            And it cannot include any other points.
+            For the line is not parallel to <m>OX</m>, since if it were <m>y</m> would be constant for all points on it, which is not the case.
+            Hence there is one point on the line for which <m>y</m> has any value we like to assign.
+            And so, if the graph contained a point <m>(x', y')</m> which did not lie on the line, there would be <em>two</em> values of <m>x</m> given by the equation <m>ax + by + c = 0</m> when <m>y</m> had the value <m>y'</m>: and this is obviously untrue.
+            Thus the graph includes all the points of the line and no others.
+        </p>
+
+        <p>
+            We shall sometimes use another mode of expression.
+            We shall say that when <m>x</m> and <m>y</m> vary in such a way that equation <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> is always true, <em>the locus of the point <m>(x, y)</m> is a straight line</em>, and we shall call <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> <em>the equation of the locus</em>, and say that the equation <em>represents</em> the locus.
+            This use of the terms <sq>locus,</sq> <sq>equation of the locus</sq> is quite general, and may be applied whenever the graph of <m>y</m> is, in the ordinary sense of the word, a curve<!-- Original: footnote * on page 31 --><fn xml:id="ch2-fn-2"><sq>Curve</sq> of course includes straight line as a particular case. Some examples in which the <sq>graph</sq> is <em>not</em>, in the ordinary sense of the word, a curve, will be found in <xref ref="ch2-examples-XVI" text="custom">Exs. XVI</xref>.</fn>, and the relation between <m>x</m> and <m>y</m> is capable of being represented by an analytical formula.
+        </p>
+
+        <p>
+            The preceding work does not apply when <m>b = 0</m>.
+            The equation then reduces to <m>x = -c/a</m>, so that the distance of <m>P</m> from <m>OY</m> is constant<mdash/>i.e. <m>P</m> lies on a line parallel to <m>OY</m>.
+            In this case <m>y</m> does not occur in the equation at all, and so the latter cannot be regarded as defining <m>y</m> as a function of <m>x</m>.
+            But it may be regarded as defining <m>x</m> as a function of <m>y</m>, viz. the constant <m>-c/a</m>.
+        </p>
+
+        <p>
+            The equation <m>ax + by + c = 0</m> is <em>the general equation of the first degree</em>, for <m>ax + by + c</m> is the most general polynomial in <m>x</m> and <m>y</m> which does not involve any terms of degree higher than the first
+            <!-- page 32 (PDF 52) -->
+            in <m>x</m> and <m>y</m>.
+            Hence <em>the general equation of the first degree represents a straight line</em>.
+            It is equally easy to prove the converse proposition, <em>the equation of any straight line is of the first degree</em>.
+            After the discussion which precedes we may leave this as an exercise for the reader.
+        </p>
+
+        <!-- § 11 closes with two sets, Examples IX and Examples X. PreTeXt allows one exercises division in a section, so they are two subexercises of one division, whose title is not printed. -->
+        <exercises xml:id="ch2-art-11-examples">
+            <title>Examples IX and X</title>
+        <!-- Original: Examples IX. -->
+        <subexercises xml:id="ch2-examples-IX">
+            <title>Examples IX</title>
+            <exercise xml:id="ch2-ex-IX-1">
+                <p>
+                    The angles which the line <m>ax+by+c=0</m> makes with <m>OX</m> are <m>\arc\tan(-a/b)</m> and <m>\pi-\arc\tan(-a/b)</m>, where <m>\arc\tan\lambda</m> denotes the numerically least angle whose tangent is <m>\lambda</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-2">
+                <p>
+                    If <m>P</m> is a point on the line, and <m>x'</m>, <m>y'</m> are defined as in <xref ref="ch2-ex-VIII-5" text="custom">Ex. VIII. (5)</xref>, show that
+                    <md>
+                        Ax' + By' + C=0,
+                    </md>
+                    where
+                    <md>
+                        A=a\cos\theta+b\sin\theta,\quad B=b\cos\theta-a\sin\theta.
+                    </md>
+                </p>
+                <p>
+                    We call this equation <em>the equation of the line referred to the new axes <m>OX'</m>, <m>OY'</m></em><mdash/>it is the relation which connects the new coordinates <m>x'</m>, <m>y'</m>.
+                    It will be observed that this equation also is of the first degree, as it obviously should be, since the proof that the equation of a straight line is of the first degree in no way depends upon what particular axes are chosen.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-3">
+                <p>
+                    The coordinates of the point of intersection of <m>ax+by+c=0</m> and <m>a'x+b'y+c'=0</m> are
+                    <md>
+                        \frac{bc'-b'c}{ab'-a'b},\qquad -\frac{ac'-a'c}{ab'-a'b};
+                    </md>
+                    unless <m>a/b=a'/b'</m>, in which case the lines are parallel.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-4">
+                <p>
+                    The tangents of the angles between the lines in <xref ref="ch2-ex-IX-3" text="custom">Ex. 3</xref> are
+                    <md>
+                        \pm(ab'-a'b)/(aa'+bb'),
+                    </md>
+                    and the lines are perpendicular if <m>aa'+bb'=0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-5">
+                <p>
+                    The length of the perpendicular from <m>(\xi, \eta)</m> on to <m>ax+by+c=0</m> is
+                    <md>
+                        \frac{a\xi+b\eta+c}{\surd(a^2+b^2)},
+                    </md>
+                    the perpendicular being regarded as positive or negative according to the side of the line on which the point lies.
+                    <!-- "the same side as 0": the page prints an upright 0 (zero), where the origin O is meant. -->
+                    [Positive when it is on the same side as 0, if <m>c \gt 0</m>: negative in the same circumstances if <m>c \lt 0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-6">
+                <p>
+                    The equation <m>(ax+by+c)+\lambda(\alpha x+\beta y+\gamma)=0</m> represents a line through the intersection of <m>ax+by+c=0</m> and <m>\alpha x+\beta y+\gamma=0</m>, and, by proper choice of <m>\lambda</m>, may be made to represent any such line.
+                    Discuss the particular case in which <m>a/\alpha=\beta/b</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-7">
+                <p>
+                    Hence show how to find the equation of a line through the intersection of two given lines and parallel or perpendicular to a third.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-8">
+                <p>
+                    The equation of the circle whose centre is <m>(a, b)</m> and radius <m>r</m> is
+                    <md>
+                        (x-a)^2+(y-b)^2=r^2.
+                    </md>
+                </p>
+                <p>
+                    Conversely, any equation of this form represents a circle.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-9">
+                <p>
+                    <!-- page 33 (PDF 53) -->
+                    The most general equation of the <em>second</em> degree in <m>x</m> and <m>y</m>, in which there is no term in <m>xy</m>, and <m>x^2</m> and <m>y^2</m> have equal coefficients, viz.
+                    <md>
+                        a(x^2+y^2)+2gx+2fy+c=0
+                    </md>
+                    represents a circle if <m>f^2+g^2 \gt ac</m>.
+                    Discuss the cases in which <m>f^2+g^2 \leqq ac</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-10">
+                <p>
+                    Verify that the characteristic form of the equation of a circle (<xref ref="ch2-ex-IX-9" text="custom">Ex. 9</xref>) is not altered by change of axes.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-11">
+                <p>
+                    The general equation of a circle which passes through the points of intersection of two intersecting circles
+                    <md>
+                        (x-a)^2+(y-b)^2=r^2,\quad (x-\alpha)^2+(y-\beta)^2=\rho^2
+                    </md>
+                    is
+                    <md>
+                        (x-a)^2+(y-b)^2-r^2+\lambda\,\{(x-\alpha)^2+(y-\beta)^2-\rho^2\}=0.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-12">
+                <p>
+                    If <m>\lambda=-1</m> this last equation is of the first degree only, and represents the <em>common chord</em> of the two circles.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-13">
+                <p>
+                    The two circles
+                    <md>
+                        x^2+y^2+2dx+2ey+k^2=0,\quad x^2+y^2+2\delta x+2\epsilon y+\kappa^2=0,
+                    </md>
+                    will represent a pair of intersecting circles if
+                    <md>
+                        d^2+e^2-k^2 \gt 0,\quad \delta^2+\epsilon^2-\kappa^2 \gt 0
+                    </md>
+                    and
+                    <md>
+                        4(d^2+e^2-k^2)(\delta^2+\epsilon^2-\kappa^2) \gt (2d\delta+2e\epsilon-k^2-\kappa^2)^2.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-14">
+                <p>
+                    Show that the two circles in <xref ref="ch2-ex-IX-13" text="custom">Ex. 13</xref> will cut at right angles if
+                    <md>
+                        2d\delta+2e\epsilon=k^2+\kappa^2.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-IX-15">
+                <p>
+                    The area of the triangle formed by the points <m>(x_1, y_1)</m>, <m>(x_2, y_2)</m>, <m>(x_3, y_3)</m> is
+                    <md>
+                        \frac{1}{2}\begin{vmatrix} x_1 \amp y_1 \amp 1 \\ x_2 \amp y_2 \amp 1 \\ x_3 \amp y_3 \amp 1 \end{vmatrix},
+                    </md>
+                    taken positively.
+                    Hence deduce the result of <xref ref="ch2-art-11" text="custom">§ 11</xref>.
+                </p>
+            </exercise>
+        </subexercises>
+
+        <!-- Original: Examples X. -->
+        <subexercises xml:id="ch2-examples-X">
+            <title>Examples X</title>
+            <exercise xml:id="ch2-ex-X-1">
+                <p>
+                    A point moves <m>(a)</m> so that its distance from a given line is constant, <m>(b)</m> so that its distances from two given lines are equal.
+                    <!-- "(α) by geometrical reasoning": read as alpha because it is paired with (β); at 300 dpi the glyph is hard to tell from the (a) at the start of the example. -->
+                    Show that in each case the locus of the point is two straight lines <m>(\alpha)</m> by geometrical reasoning, <m>(\beta)</m> by means of the results of <xref ref="ch2-art-11" text="custom">§ 11</xref> and <xref ref="ch2-ex-IX-5" text="custom">Ex. IX. 5</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-X-2">
+                <p>
+                    The distances of a variable point <m>P</m> from a number of lines are <m>p</m>, <m>p'</m>, <m>p''</m>, ..., and <m>P</m> moves so that
+                    <md>
+                        ap+bp'+cp''+\dots=0
+                    </md>
+                    where <m>a</m>, <m>b</m>, <m>c</m>, ... are constants.
+                    Show that the locus of <m>P</m> consists of a number of straight lines.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-X-3">
+                <p>
+                    <m>A</m>, <m>B</m> are fixed points, and <m>P</m> a variable point which moves so that <m>(a)</m> <m>\lambda\,.\,AP^2+\mu\,.\,BP^2=\text{const.}</m>, <m>(b)</m> <m>AP/BP=\text{const.}</m>
+                    Show that the locus of <m>P</m> is in either case a circle.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-X-4">
+                <p>
+                    <!-- page 34 (PDF 54) -->
+                    A line of fixed length moves with its ends upon <m>OX</m> and <m>OY</m>.
+                    Find the equation of the locus of the point which divides the line in the ratio <m>\mu : \lambda</m>.
+                </p>
+                <p>
+                    [Let the line be <m>AB</m>, meeting <m>OX</m>, <m>OY</m> in <m>A</m>, <m>B</m>, and let <m>OA=a</m>, <m>OB=b</m>.
+                    The coordinates of the point <m>P</m> in question (<xref ref="ch2-ex-VIII-3" text="custom">Ex. VIII. 3</xref>) are <m>\lambda a/(\lambda+\mu)</m> and <m>\mu b/(\lambda+\mu)</m>.
+                    Also <m>a^2+b^2=\text{const.}=c^2</m>, say.
+                    Thus if <m>x=\lambda a/(\lambda+\mu)</m>, <m>y=\mu b/(\lambda+\mu)</m>, we deduce <m>\dfrac{x^2}{\lambda^2}+\dfrac{y^2}{\mu^2}=\dfrac{c^2}{(\lambda+\mu)^2}</m>.
+                </p>
+                <p>
+                    If <m>\lambda=\mu</m>, i.e. if <m>P</m> is the middle point of <m>AB</m>, this is the equation of a circle.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-X-5">
+                <p>
+                    A line of constant length moves with its ends on a fixed circle.
+                    Prove that the locus of the point which divides the line in a fixed ratio is a concentric circle.
+                </p>
+            </exercise>
+        </subexercises>
+        </exercises>
+    </section>
+
+    <!-- Original: § 12 -->
+    <section xml:id="ch2-art-12">
+        <title>Polar coordinates</title>
+
+        <p>
+            In what precedes we have determined the position of <m>P</m> by the lengths of <m>OM = x</m>, <m>MP = y</m>.
+            If <m>OP = r</m> and <m>MOP = \theta</m>, <m>\theta</m> being an angle between 0 and <m>2\pi</m> (measured in the positive direction), it is evident that
+            <md>
+                <mrow>x = r\cos\theta, \amp\qquad y = r\sin\theta,</mrow>
+                <mrow>r = \surd(x^2 + y^2), \amp\qquad \cos\theta : \sin\theta : 1 :: x : y : r,</mrow>
+            </md>
+            and that the position of <m>P</m> is equally well determined by a knowledge of <m>r</m> and <m>\theta</m>.
+            We call <m>r</m> and <m>\theta</m> the <em>polar coordinates</em> of <m>P</m>.
+            <!-- "polar co-ordinates" is hyphenated at the line end; the entry prints "coordinates" elsewhere. -->
+            The former, it should be observed, is essentially positive.
+        </p>
+
+        <!-- Original: Fig. 8 (no caption printed); set beside the opening lines of § 12 -->
+        <figure xml:id="ch2-figure-8">
+            <caption/>
+            <image source="ch2-figure-8" width="35%">
+                <description><p>Axes meeting at O. A point P in the first quadrant, with PM perpendicular to the horizontal axis at M and PN perpendicular to the vertical axis at N. OM is marked x, MP is marked y, OP is marked r, and the angle MOP is marked theta.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            If <m>P</m> moves on a curve there will be some relation between <m>r</m> and <m>\theta</m>, say <m>r = f(\theta)</m> or <m>\theta = F(r)</m>.
+            This we call the <em>polar equation</em> of the locus.
+            The polar equation may be deduced from the <m>(x, y)</m> equation (or <foreign>vice versa</foreign>) by the formulae above.
+        </p>
+
+        <p>
+            It should be observed that <m>(x, y)</m> and <m>(r, \theta)</m> are only two out of an infinite variety of <sq>systems of coordinates</sq> which may be used to fix the position of <m>P</m>.
+        </p>
+
+        <!-- Original: Examples XI. -->
+        <exercises xml:id="ch2-examples-XI">
+            <title>Examples XI</title>
+            <exercise xml:id="ch2-ex-XI-1">
+                <p>
+                    The polar equation of a straight line is of the form
+                    <md>
+                        r\cos(\theta-\alpha)=p,
+                    </md>
+                    where <m>p</m> and <m>\alpha</m> are constants.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XI-2">
+                <p>
+                    The equation <m>r=2a\cos\theta</m> represents a circle passing through the origin.
+                    So do <m>r=2a\sin\theta</m> or <m>r=\lambda\cos\theta+\mu\sin\theta</m>.
+                    Find the radius of each circle.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XI-3">
+                <p>
+                    The general equation of a circle is of the form
+                    <md>
+                        r^2+c^2-2rc\cos(\theta-\alpha)=a^2,
+                    </md>
+                    where <m>a</m>, <m>c</m>, and <m>\alpha</m> are constants.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 35 (PDF 55) -->
+    <!-- Original: § 13 -->
+    <section xml:id="ch2-art-13">
+        <title>Further examples of functions and their graphical representation</title>
+
+        <p>
+            In all of <xref ref="ch2-examples-IX" text="custom">Exs. IX.</xref> and <xref ref="ch2-examples-X" text="custom">X.</xref> we were concerned with two very simple functions of <m>x</m>, viz. the functions <m>y</m> defined by the equations <m>\alpha x + \beta y + \gamma = 0</m> or <m>(x-a)^2 + (y-b)^2 = r^2</m>.
+            Only in <xref ref="ch2-ex-X-4" text="custom">Ex. X. 4</xref> did we meet for a moment a slightly more general type of functional relation.
+            The examples which follow will give the reader a better notion of the infinite variety of possible types of functions.
+        </p>
+
+        <!-- Original: run-in heading "A. Polynomials." (the letters A, B, C, ... head the kinds of function in §§ 13, 14, 16, ...); part A runs to the end of § 13 -->
+        <paragraphs xml:id="ch2-art-13-A">
+            <title>A. Polynomials</title>
+            <p>
+                The meaning of the term <em>polynomial in <m>x</m></em> was explained in <xref ref="ch1" text="custom">Ch. I.</xref>
+                It denotes a function of the form
+                <md>
+                    a_0x^m + a_1x^{m-1} + \dots + a_m
+                </md>
+                where <m>a_0</m>, <m>a_1</m>, ... <m>a_m</m> are constants.
+                The simplest polynomials are the <em>simple powers</em>
+                <md>
+                    y = x,\ x^2,\ x^3,\ \dots,\ x^m,\ \dots.
+                </md>
+                The graph of the function <m>x^m</m> is of two distinct types, according as <m>m</m> is even or odd.
+            </p>
+
+            <p>
+                First let <m>m = 2</m>.
+                Then three points on the graph are
+                <md>
+                    (0, 0),\quad (1, 1),\quad (-1, 1).
+                </md>
+            </p>
+
+            <p>
+                Any number of additional points on the graph may be found by assigning other special values to <m>x</m>: thus the values
+                <!-- The last value of x is printed "3", without a minus sign (zoom p55-a). -->
+                <md>
+                    x = \tfrac{1}{2},\ 2,\ 3,\ -\tfrac{1}{2},\ -2,\ 3
+                </md>
+                give
+                <md>
+                    y = \tfrac{1}{4},\ 4,\ 9,\quad \tfrac{1}{4},\quad 4,\ 9.
+                </md>
+            </p>
+
+            <!-- Original: Fig. 9 (no caption printed) -->
+            <figure xml:id="ch2-figure-9">
+                <caption/>
+                <image source="ch2-figure-9" width="70%">
+                    <description><p>The parabola y equals x squared, touching the horizontal axis at the origin (0, 0), with the vertical axis through the origin. The points (1, 1) and (minus 1, 1) are marked on the curve. Further up the right-hand branch are the points P sub 0 and P sub 1, joined by a chord; a horizontal line from P sub 0 meets at N the vertical line through P sub 1. The curve is labelled y equals x squared.</p></description>
+                </image>
+            </figure>
+
+            <p>
+                <!-- page 36 (PDF 56) -->
+                If the reader will plot off a fair number of points on the graph he will be led to conjecture that the form of the graph is something like that shown in <xref ref="ch2-figure-9" text="custom">Fig. 9</xref>.
+                If he draws a curve through the special points which he has proved to lie on the graph and then tests its accuracy by giving <m>x</m> new values, and calculating the corresponding values of <m>y</m>, he will find that they lie as near to the curve as it is reasonable to expect, when the inevitable inaccuracies of drawing are considered.
+            </p>
+
+            <p>
+                There is, however, one fundamental question which we cannot answer adequately at present.
+                The reader has no doubt some notions as to what is meant by a <em>continuous</em> curve, a curve without breaks or jumps<mdash/>such a curve, in fact, as is roughly represented in <xref ref="ch2-figure-9" text="custom">Fig. 9</xref>.
+                The question is whether the graph of the function <m>y = x^2</m> is in fact such a curve.
+                This cannot be <em>proved</em> by merely constructing any number of isolated points on the curve, although the more such points we construct the more probable it will appear.
+            </p>
+
+            <p>
+                This question cannot be discussed properly until <xref ref="ch4" text="custom">Ch. IV</xref>.
+                In that chapter we shall consider in detail what our common sense idea of continuity really means, and how we can prove that such graphs as the one now considered, and others which we shall consider later on in this chapter, are really continuous curves.
+                For the present the reader may be content to draw his curves as common sense dictates.
+            </p>
+
+            <!-- small type begins (to the end of the next paragraph) -->
+            <p>
+                It is easy to see that the curve <m>y=x^2</m> is everywhere <em>convex</em> to the axis of <m>x</m>.
+                Let <m>P_0</m>, <m>P_1</m> (<xref ref="ch2-figure-9" text="custom">Fig. 9</xref>) be the points <m>(x_0, x_0^2)</m>, <m>(x_1, x_1^2)</m>.
+                Then
+                <md>
+                    \tan NP_0P_1=\frac{NP_1}{P_0N}=\frac{x_1^2-x_0^2}{x_1-x_0}=x_0+x_1,
+                </md>
+                and, if <m>P_0</m> is kept fixed, this increases as <m>x_1</m> increases<mdash/>i.e. the slope of <m>P_0P_1</m> becomes steeper and steeper.
+            </p>
+            <!-- small type ends -->
+
+            <p>
+                The curve <m>y = x^4</m> is similar to <m>y = x^2</m> in general appearance, but flatter near <m>O</m>, and steeper beyond the points <m>A</m>, <m>A'</m> (<xref ref="ch2-figure-10" text="custom">Fig. 10</xref>).
+                And <m>y = x^m</m>, where <m>m</m> is even and greater than 4, is still more so.
+                And as <m>m</m> gets larger and larger the flatness and steepness grow more and more pronounced, until the curve is practically indistinguishable from the thick broken line in the figure.
+            </p>
+
+            <p>
+                The reader should next consider the curves given by <m>y = x^m</m>, when <m>m</m> is odd.
+                The fundamental difference between the two
+                <!-- page 37 (PDF 57) -->
+                cases is that whereas when <m>m</m> is even <m>(-x)^m = x^m</m>, so that the curve is symmetrical about <m>OY</m>, when <m>m</m> is odd <m>(-x)^m = -x^m</m>, so that <m>y</m> is negative when <m>x</m> is negative.
+                <xref ref="ch2-figure-11" text="custom">Fig. 11</xref> shows the curves <m>y = x</m>, <m>y = x^3</m>, and the form to which <m>y = x^m</m> approximates for larger odd values of <m>m</m>.
+            </p>
+
+            <!-- Original: Figs. 10 and 11 (no captions printed), side by side, printed inside the paragraph, after "Fig. 11 shows the curves" -->
+            <figure xml:id="ch2-figure-10">
+                <caption/>
+                <image source="ch2-figure-10" width="40%">
+                    <description><p>The curves y equals x squared (thin line) and y equals x to the fourth (dotted line), both touching the horizontal axis at O and crossing at the points A and A prime, one on each side of the vertical axis. A thick broken line runs from M on the horizontal axis to N along the axis, with vertical lines rising from M and N through A prime and A.</p></description>
+                </image>
+            </figure>
+
+            <figure xml:id="ch2-figure-11">
+                <caption/>
+                <image source="ch2-figure-11" width="40%">
+                    <description><p>The straight line y equals x and the curve y equals x cubed, both passing through O and crossing at A, above and to the right of O, and A prime, below and to the left. A thick broken line runs horizontally from a vertical line through A prime to a vertical line through A, along the horizontal axis through O, with the vertical lines rising upwards on the right and downwards on the left.</p></description>
+                </image>
+            </figure>
+
+            <p>
+                It is now easy to see how (theoretically at any rate) the graph of any polynomial may be constructed.
+                In the first place, from the graph of <m>y = x^m</m> we can at once derive that of <m>Cx^m</m>, where <m>C</m> is a constant, by multiplying the ordinate of every point of the curve by <m>C</m>.
+                And if we know the graphs of <m>f(x)</m> and <m>F(x)</m> we can find that of <m>f(x) + F(x)</m> by taking the ordinate of every point to be the sum of the ordinates of the corresponding points on the two original curves.
+            </p>
+
+            <!-- Original: Fig. 12 (no caption printed) -->
+            <figure xml:id="ch2-figure-12">
+                <caption/>
+                <image source="ch2-figure-12" width="55%">
+                    <description><p>Three curves through the origin, with the axes. A thin parabola, y equals 2 x squared, opens upwards. A dotted curve, y equals minus x cubed, falls from upper left to lower right, flat at the origin. A thick curve, y equals 2 x squared minus x cubed, comes down from the upper left, touches the horizontal axis at the origin, rises to a low hump on the right, and then falls steeply, crossing the axis.</p></description>
+                </image>
+            </figure>
+
+            <!-- small type begins (to the end of the next two paragraphs) -->
+            <p>
+                <!-- page 38 (PDF 58) -->
+                <xref ref="ch2-figure-12" text="custom">Fig. 12</xref> shows the graph of <m>y=2x^2-x^3</m>, constructed in this way.
+                The thin line is <m>y=2x^2</m>, the dotted line <m>y=-x^3</m>.
+                In order to prevent the figure becoming of an awkward size, the scale for measurements along the axis of <m>y</m> has been taken to be one-quarter of that for measurements along the axis of <m>x</m>.
+                This is often convenient: of course any ratio of the scales may be chosen.
+            </p>
+
+            <p>
+                The drawing of graphs of polynomials is however so much facilitated by the use of more advanced methods, which will be explained later on, that we shall not pursue the subject further here.
+            </p>
+            <!-- small type ends -->
+        </paragraphs>
+
+        <!-- Original: Examples XII. -->
+        <exercises xml:id="ch2-examples-XII">
+            <title>Examples XII</title>
+            <exercise xml:id="ch2-ex-XII-1">
+                <p>
+                    Trace the curves <m>y=7x^4</m>, <m>y=3x^5</m>, <m>y=x^{10}</m>.
+                </p>
+                <p>
+                    [The reader should draw the curves carefully, choosing the scales of measurement along <m>OX</m> and <m>OY</m> so as to get a convenient figure: but all three curves should be drawn <em>in one figure</em>.
+                    The reader will then realise how rapidly the higher powers of <m>x</m> increase, as <m>x</m> gets larger and larger, and will see that, in such a polynomial as
+                    <md>
+                        x^{10}+3x^5+7x^4,
+                    </md>
+                    (or even <m>x^{10}+30x^5+700x^4</m>) it is the <em>first</em> term which is of really preponderant importance when <m>x</m> is fairly large.
+                    Thus even when <m>x=4</m>, <m>x^{10} \gt 1{,}000{,}000</m>, while <m>30x^5 \lt 35{,}000</m> and <m>700x^4 \lt 180{,}000</m>; while if <m>x=10</m> the preponderance of the first term is still more marked.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XII-2">
+                <p>
+                    Compare the relative magnitudes of <m>x^{12}</m>, <m>1{,}000{,}000x^6</m>, <m>1{,}000{,}000{,}000{,}000x</m> when <m>x=1</m>, 10, 100, etc.
+                </p>
+                <p>
+                    [The reader should make up a number of examples of this type for himself.
+                    This idea of the <em>relative rate of growth</em> of different functions of <m>x</m> is one with which we shall often be concerned in the following chapters.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XII-3">
+                <p>
+                    Draw the graph of <m>ax^2+2bx+c</m>.
+                </p>
+                <p>
+                    [Here <m>y-\{(ac-b^2)/a\}=a\{x+(b/a)\}^2</m>.
+                    If we take new axes parallel to the old and passing through the point <m>-b/a</m>, <m>(ac-b^2)/a</m>, the new equation is <m>y'=ax'^2</m>.
+                    The reader should consider a few different cases in which <m>a</m>, <m>b</m>, <m>c</m> have numerical values, sometimes positive and sometimes negative.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XII-4">
+                <p>
+                    Trace the curves <m>y=x^3-3x+1</m>, <m>y=x^2(x-1)</m>, <m>y=x(x-1)^2</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 14 -->
+    <section xml:id="ch2-art-14">
+        <title>B. Rational Functions</title>
+        <!-- The heading prints the letter B in roman type before the bold words "Rational Functions." -->
+
+        <p>
+            The class of functions which ranks next to that of polynomials in simplicity and importance is that of rational functions.
+            In <xref ref="ch1" text="custom">Ch. I.</xref> we defined a rational function as the quotient of one polynomial by another: thus if <m>P(x)</m>, <m>Q(x)</m> are polynomials we may denote the general rational function by
+            <md>
+                R(x)=\frac{P(x)}{Q(x)}.
+            </md>
+        </p>
+
+        <p>
+            <!-- page 39 (PDF 59) -->
+            In the particular case when <m>Q(x)</m> reduces to unity or any other constant (i.e. does not involve <m>x</m>), <m>R(x)</m> reduces to a polynomial: thus the class of rational functions includes that of polynomials as a sub-class.
+            The following points concerning the definition should be noticed.
+        </p>
+
+        <!-- small type begins (points (1) to (6) and the two paragraphs after them, to the end of § 14) -->
+        <p>
+            <ol marker="(1)">
+                <li xml:id="ch2-art-14-1">
+                    <p>
+                        We usually suppose that <m>P(x)</m> and <m>Q(x)</m> have no common factor <m>x+a</m> or <m>x^p+ax^{p-1}+bx^{p-2}+\dots+k</m>, all such factors being removed by division.
+                    </p>
+                </li>
+                <li xml:id="ch2-art-14-2">
+                    <p>
+                        It should however be observed that this removal of common factors <em>does as a rule change the function</em>.
+                        Consider for example the function <m>x/x</m>, which is a rational function.
+                        On removing the common factor <m>x</m> we obtain <m>1/1=1</m>.
+                        But the original function is not <em>always</em> equal to 1: it is equal to 1 only so long as <m>x \neq 0</m>.
+                        If <m>x=0</m> it takes the form <m>0/0</m>, which is meaningless.
+                        Thus the function <m>x/x</m> is equal to 1 if <m>x \neq 0</m> and is undefined when <m>x=0</m>.
+                        <!-- The page's not-equal sign is the old form, = with a vertical stroke; written \neq. -->
+                        It therefore differs from the function 1 which is <em>always</em> equal to 1.
+                    </p>
+                </li>
+                <li xml:id="ch2-art-14-3">
+                    <p>
+                        Such a function as
+                        <md>
+                            \left(\frac{1}{x+1}+\frac{1}{x-1}\right)\bigg/\left(\frac{1}{x}+\frac{1}{x-2}\right)
+                        </md>
+                        may be reduced, by the ordinary rules of algebra, to the form
+                        <md>
+                            \frac{x^2(x-2)}{(x-1)^2(x+1)},
+                        </md>
+                        which is a rational function of the standard form.
+                        But here again it must be noticed that the reduction is not <em>always</em> legitimate.
+                        In order to calculate the value of a function for a given value of <m>x</m> we must substitute the value for <m>x</m> in the function <em>in the form in which it is given</em>.
+                        In the case of this function the values <m>x=-1</m>, 1, 0, 2 all lead to a meaningless expression, and so the function is not defined for these values.
+                        The same is true of the reduced form, so far as the values <m>\pm 1</m> are concerned.
+                        But <m>x=0</m> or 2 gives the value 0.
+                        Thus once more the two functions are not strictly equivalent.
+                    </p>
+                </li>
+                <li xml:id="ch2-art-14-4">
+                    <p>
+                        But, as appears from the particular example considered under <xref ref="ch2-art-14-3" text="custom">(3)</xref>, even when the function has been reduced to a rational function of the standard form there will generally be a certain number of values of <m>x</m> for which it is not defined.
+                        These are the values of <m>x</m> (if any) for which the denominator vanishes.
+                        Thus <m>(x^2-7)/(x^2-3x+2)</m> is not defined when <m>x=1</m> or 2.
+                    </p>
+                </li>
+                <li xml:id="ch2-art-14-5">
+                    <p>
+                        Generally we agree, in dealing with expressions such as those considered in <xref ref="ch2-art-14-2" text="custom">(2)</xref> and <xref ref="ch2-art-14-3" text="custom">(3)</xref>, to disregard the exceptional values of <m>x</m> for which such processes of simplification as were used there are illegitimate, and to reduce our function to the standard form of rational function.
+                        The reader will easily verify that (on this understanding) the sum, product, or quotient of two rational functions may themselves be reduced to rational functions of the standard type.
+                        And generally <em>a rational function of a rational function is itself a rational function</em>: i.e. if in <m>z=P(y)/Q(y)</m>, where <m>P</m> and <m>Q</m> are
+                        <!-- page 40 (PDF 60) -->
+                        polynomials, we substitute <m>y=P_1(x)/Q_1(x)</m>, we obtain on simplification an equation of the form <m>z=P_2(x)/Q_2(x)</m>.
+                    </p>
+                </li>
+                <li xml:id="ch2-art-14-6">
+                    <p>
+                        It is in no way presupposed in the definition of a rational <em>function</em> that the <em>constants</em> which occur as coefficients should be rational <em>numbers</em>.
+                        The word rational has reference solely to the way in which the variable <m>x</m> appears in the function.
+                        Thus
+                        <md>
+                            \frac{x^2+x+\sqrt{3}}{x\sqrt[3]{2}-\pi}
+                        </md>
+                        is a rational function.
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            The use of the word rational arises as follows.
+            The rational function <m>P(x)/Q(x)</m> may be generated from <m>x</m> by a definite number of operations upon <m>x</m>, including only multiplication of <m>x</m> by itself or a constant, addition of terms thus obtained, and division of one function, obtained by such multiplications and additions, by another.
+            In so far as the variable <m>x</m> is concerned, this procedure is very much like that by which all rational numbers can be obtained from unity, a procedure exemplified in the equation
+            <md>
+                \frac{5}{3}=\frac{1+1+1+1+1}{1+1+1}.
+            </md>
+        </p>
+
+        <p>
+            Again, <em>any</em> function which can be deduced from <m>x</m> by the elementary operations mentioned above, using at each stage of the process functions which have already been obtained from <m>x</m> in the same way, can be reduced to the standard type of rational function.
+            The most general kind of function which can be obtained in this way is sufficiently illustrated by the example
+            <md>
+                \left(\frac{x}{x^2+1}+\cfrac{2x+7}{x^2+\cfrac{11x-3\sqrt{2}}{9x+1}}\right)\bigg/\left(17+\frac{2}{x^3}\right),
+            </md>
+            which can obviously be reduced to the standard type of rational function.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 15 (no title printed) -->
+    <section xml:id="ch2-art-15">
+        <title/>
+
+        <p>
+            The drawing of graphs of rational functions, even more than that of polynomials, is immensely facilitated by the use of
+            <!-- page 41 (PDF 61) -->
+            methods depending upon the differential calculus.
+            We shall therefore content ourselves at present with a very few examples.
+        </p>
+
+        <!-- Original: Figs. 13 and 14 (no captions printed), side by side at the foot of page 40, inside the sentence above; they belong to Ex. XIII. 1 -->
+        <figure xml:id="ch2-figure-13">
+            <caption/>
+            <image source="ch2-figure-13" width="40%">
+                <description><p>The rectangular hyperbola y equals 1 over x, with the axes: one branch in the first quadrant through the point (1, 1), the other in the third quadrant through the point (minus 1, minus 1), each approaching both axes.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="ch2-figure-14">
+            <caption/>
+            <image source="ch2-figure-14" width="40%">
+                <description><p>The curve y equals 1 over x squared, with the axes: two branches above the horizontal axis, symmetrical about the vertical axis, each rising steeply near the vertical axis and approaching the horizontal axis far from it.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: Examples XIII. -->
+        <exercises xml:id="ch2-examples-XIII">
+            <title>Examples XIII</title>
+            <exercise xml:id="ch2-ex-XIII-1">
+                <p>
+                    Draw the graphs of <m>y=1/x</m>, <m>y=1/x^2</m>, <m>y=1/x^3</m>, ....
+                </p>
+                <p>
+                    [The figure shows the graphs of the first two curves.
+                    It should be observed that, since <m>1/0</m>, <m>1/0^2</m>, ... are meaningless expressions, these functions are not defined for <m>x=0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIII-2">
+                <p>
+                    Trace <m>y=x+(1/x)</m>, <m>x-(1/x)</m>, <m>x^2+(1/x^2)</m>, <m>x^2-(1/x^2)</m> and <m>ax+(b/x)</m>, taking various values, positive and negative, for <m>a</m> and <m>b</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIII-3">
+                <p>
+                    Trace
+                    <md>
+                        y=\frac{x+1}{x-1},\quad \left(\frac{x+1}{x-1}\right)^2,\quad \frac{x^2+1}{x^2-1},\quad \frac{1}{(x-1)^2},\quad (x+1)^2-\frac{1}{(x-1)^2}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIII-4">
+                <p>
+                    Trace <m>y=1/(x-a)(x-b)</m>, <m>1/(x-a)(x-b)(x-c)</m>, where <m>a \lt 0 \lt b \lt c</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIII-5">
+                <p>
+                    Sketch the general form assumed by the curves <m>y=1/x^m</m> as <m>m</m> becomes larger and larger, considering separately the cases in which <m>m</m> is odd or even.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 16 -->
+    <section xml:id="ch2-art-16">
+        <title>C. Explicit Algebraical Functions</title>
+        <!-- The heading prints the letter C in roman type before the bold words. -->
+
+        <p>
+            The next important class of functions is that of <em>explicit algebraical functions</em>.
+            These are functions which can be generated from <m>x</m> by a definite number of operations such as those used in generating rational functions, together with a definite number of operations of root extraction.
+            Thus
+            <md>
+                <mrow>\frac{\surd(1+x)-{}^3\!\surd(1-x)}{\surd(1+x)+{}^3\!\surd(1-x)},\qquad \sqrt{x}+\surd(x+\sqrt{x}),</mrow>
+                <mrow>\left(\frac{x^2+x+\sqrt{3}}{x\sqrt[3]{2}-\pi}\right)^{\frac{2}{3}},</mrow>
+            </md>
+            are explicit algebraical functions, and so is <m>x^{m/n}</m> (i.e. <m>\sqrt[n]{x^m}</m>) where <m>m</m> and <m>n</m> are any integers.
+        </p>
+
+        <p>
+            Functions such as these differ fundamentally from rational functions in two respects.
+            In the first place, a rational function is always defined for all values of <m>x</m> with a certain number of isolated exceptions.
+            But such a function as <m>\sqrt{x}</m> is undefined for <em>a whole range</em> of values of <m>x</m> (i.e. all negative values).
+            Secondly, the function, when <m>x</m> has a value for which it is defined, has generally several values.
+            Thus, if <m>x \gt 0</m>, <m>\sqrt{x}</m> has <em>two</em> values, of opposite signs.
+        </p>
+
+        <!-- Original: Examples XIV. -->
+        <exercises xml:id="ch2-examples-XIV">
+            <title>Examples XIV</title>
+            <exercise xml:id="ch2-ex-XIV-1">
+                <p>
+                    <!-- page 42 (PDF 62) -->
+                    <m>\surd\{(x-a)(b-x)\}</m>, where <m>a \lt b</m>, is defined only for <m>a \leqq x \leqq b</m>.
+                    If <m>a \lt x \lt b</m> it has two values: if <m>x=a</m> or <m>b</m> only one, viz. 0.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIV-2">
+                <p>
+                    Consider similarly
+                    <md>
+                        <mrow>\sqrt{(x-a)(x-b)(c-x)}\quad (a \lt b \lt c),</mrow>
+                        <mrow>\sqrt{x(x^2-a^2)},\quad \sqrt[3]{(x-a)^2(b-x)}\quad (a \lt b),</mrow>
+                        <mrow>\frac{\sqrt{1+x}-\sqrt{1-x}}{\sqrt{1+x}+\sqrt{1-x}},\quad \surd\{x+\sqrt{x}\}.</mrow>
+                    </md>
+                    <!-- The first line of the display begins on the line of "Consider similarly". -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIV-3">
+                <p>
+                    Trace
+                    <md>
+                        y=\sqrt{x},\quad \sqrt[3]{x},\quad \sqrt[3]{x^2},\quad (1+\sqrt{x})/(1-\sqrt{x}).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIV-4">
+                <p>
+                    Trace
+                    <md>
+                        y=\surd(a^2-x^2),\quad y=b\surd\{1-(x^2/a^2)\}.
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 17 -->
+    <section xml:id="ch2-art-17">
+        <title>D. Implicit Algebraical Functions</title>
+        <!-- The heading prints the letter D in roman type before the bold words. -->
+
+        <p>
+            It is easy to verify that if
+            <md>
+                y=\frac{\surd(1+x)-{}^3\!\surd(1-x)}{\surd(1+x)+{}^3\!\surd(1-x)}
+            </md>
+            then
+            <md>
+                \left(\frac{1+y}{1-y}\right)^6=\frac{(1+x)^3}{(1-x)^2}
+            </md>
+            or if
+            <md>
+                y=\sqrt{x}+\surd(x+\sqrt{x})
+            </md>
+            then
+            <md>
+                y^4-(4y^2+4y+1)x=0.
+            </md>
+            Each of these equations is of the form
+            <md>
+                <mrow xml:id="ch2-art-17-eq-1">y^m+R_1y^{m-1}+\dots+R_m=0 \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            where <m>R_1</m>, <m>R_2</m>, ..., <m>R_m</m> are rational functions of <m>x</m>: and the reader will easily verify that, if <m>y</m> is any one of the functions considered in the last set of examples, <m>y</m> satisfies an equation of this form.
+            It is naturally suggested that the same is true of any explicit algebraic function.
+            And this is in fact true, and indeed not difficult to prove, though we shall not delay to write out a formal proof here.
+        </p>
+
+        <p>
+            An example should make clear to the reader the lines on which such a proof would proceed.
+            Let
+            <md>
+                y=\frac{x+\sqrt{x}+\surd\{x+\sqrt{x}\}+{}^3\!\surd(1+x)}{x-\sqrt{x}+\surd\{x+\sqrt{x}\}-{}^3\!\surd(1+x)}.
+            </md>
+            Then we have the equations
+            <md>
+                <mrow>y=\frac{x+u+v+w}{x-u+v-w},</mrow>
+                <mrow>u^2=x,\quad v^2=x+u,\quad w^3=1+x,</mrow>
+            </md>
+            and we have only to eliminate <m>u</m>, <m>v</m>, <m>w</m> between these equations in order to obtain an equation of the form desired.
+        </p>
+
+        <p>
+            <!-- page 43 (PDF 63) -->
+            We are therefore led to give the following definition: <em>a function <m>y=f(x)</m> will be said to be an algebraical function of <m>x</m> if it is the root of an equation such as <xref ref="ch2-art-17-eq-1" text="custom">(1)</xref>, i.e. the root of an equation of the <m>m^{\text{th}}</m> degree in <m>y</m>, whose coefficients are rational functions of <m>x</m></em>.
+        </p>
+
+        <p>
+            This class of functions includes all the explicit algebraical functions considered in <xref ref="ch2-art-16" text="custom">§ 16</xref>.
+            But it also includes other functions which cannot be expressed as explicit algebraical functions.
+            For it is known that such an equation as <xref ref="ch2-art-17-eq-1" text="custom">(1)</xref> cannot <em>as a rule</em> be solved explicitly for <m>y</m> in terms of <m>x</m>, when <m>m</m> is greater than 4, though such a solution is always possible if <m>m = 1</m>, 2, 3, or 4 and in special cases for higher values of <m>m</m>.
+        </p>
+
+        <p>
+            The definition of an algebraical function should be compared with that of an algebraical number given in the last chapter (<xref ref="ch1-misc-30" text="custom">Misc. Exs. 30</xref>).
+        </p>
+
+        <!-- Original: Examples XV. -->
+        <exercises xml:id="ch2-examples-XV">
+            <title>Examples XV</title>
+            <exercise xml:id="ch2-ex-XV-1">
+                <p>
+                    If <m>m=1</m>, <m>y</m> is a <em>rational</em> function.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-2">
+                <p>
+                    If <m>m=2</m> the equation is <m>y^2+R_1y+R_2=0</m>, so that
+                    <md>
+                        y=\tfrac{1}{2}\{-R_1\pm\surd(R_1^2-4R_2)\}.
+                    </md>
+                    This function is defined for all values of <m>x</m> for which <m>R_1^2 \geqq 4R_2</m>.
+                    It has two values if <m>R_1^2 \gt 4R_2</m> and one if <m>R_1^2=4R_2</m>.
+                </p>
+                <p>
+                    If <m>m=3</m> or 4 we can use the methods explained in treatises on Algebra for the solution of cubic and biquadratic equations.
+                    But as a rule the process is complicated and the results inconvenient in form, and we can generally study the properties of the function better by means of the original equation.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-3">
+                <p>
+                    Consider the functions defined by the equations
+                    <md>
+                        y^2-2y-x^2=0,\quad y^2-2y+x^2=0,\quad y^4-2y^2+x^2=0,
+                    </md>
+                    in each case obtaining <m>y</m> as an explicit function of <m>x</m>, and stating for what values of <m>x</m> it is defined.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-4">
+                <p>
+                    Find algebraical equations, with coefficients rational in <m>x</m>, satisfied by each of the functions
+                    <md>
+                        <mrow>\sqrt{x}+\surd(1/x),\quad \sqrt[3]{x}+{}^3\!\surd(1/x),\quad \sqrt[4]{x}+{}^4\!\surd(1/x),\quad {}^3\!\surd(1+x)+{}^3\!\surd(1-x),</mrow>
+                        <mrow>\surd\{x+\sqrt{x}\},\quad \surd[x+\surd\{x+\sqrt{x}\}].</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-5">
+                <p>
+                    Consider the equation <m>y^4=x^2</m>.
+                </p>
+                <p>
+                    [Here <m>y^2=\pm x</m>.
+                    If <m>x</m> is positive <m>y=\pm\sqrt{x}</m>: if negative <m>y=\pm\surd(-x)</m>.
+                    Thus the function has two values for all values of <m>x</m> save <m>x=0</m>, when it has the one value 0.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-6">
+                <p>
+                    <!-- page 44 (PDF 64) -->
+                    An algebraical function of an algebraical function of <m>x</m> is itself an algebraical function of <m>x</m>.
+                </p>
+                <p>
+                    [For we have
+                    <md>
+                        y^m+R_1(z)y^{m-1}+\dots+R_m(z)=0,
+                    </md>
+                    where
+                    <md>
+                        z^n+S_1(x)z^{n-1}+\dots+S_n(x)=0.
+                    </md>
+                    Eliminating <m>z</m> we find an equation of the form
+                    <md>
+                        y^p+T_1(x)y^{p-1}+\dots+T_p(x)=0.
+                    </md>
+                    Here all the capital letters denote rational functions.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XV-7">
+                <p>
+                    An example should perhaps be given of an algebraical function which <em>cannot</em> be expressed in an explicit algebraical form.
+                    Such an example is the function <m>y</m> defined by the equation
+                    <md>
+                        y^5-y-x=0.
+                    </md>
+                    But a proof that we cannot find an explicit algebraical expression for <m>y</m> in terms of <m>x</m> is difficult, and cannot be attempted here.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 18 -->
+    <section xml:id="ch2-art-18">
+        <title>Transcendental Functions</title>
+
+        <p>
+            All functions of <m>x</m> which are not rational or even algebraical are called <em>transcendental</em> functions.
+            This class of functions, being defined in so purely negative a manner, naturally includes an infinite variety of whole kinds of functions of varying degrees of simplicity and importance.
+            Among these we can at present distinguish two kinds which are particularly interesting.
+        </p>
+
+        <!-- Original: run-in heading "E. The direct and inverse trigonometrical or circular functions." -->
+        <paragraphs xml:id="ch2-art-18-E">
+            <title>E. The direct and inverse trigonometrical or circular functions</title>
+            <p>
+                These are the sine and cosine functions of elementary trigonometry, and their inverses, and the functions derived from them.
+                We may assume that the reader is familiar with their most important properties.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Examples XVI. -->
+        <exercises xml:id="ch2-examples-XVI">
+            <title>Examples XVI</title>
+            <exercise xml:id="ch2-ex-XVI-1">
+                <p>
+                    Draw the graphs of <m>\sin x</m>, <m>\cos x</m>, and <m>a\cos x+b\sin x</m>.
+                </p>
+                <p>
+                    [Since <m>a\cos x+b\sin x=\beta\cos(x-\alpha)</m>, where <m>\beta=\surd(a^2+b^2)</m>, and <m>\alpha</m> is an angle whose cosine and sine are <m>a/\surd(a^2+b^2)</m> and <m>b/\surd(a^2+b^2)</m>, the graphs of these three functions are similar in character.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-2">
+                <p>
+                    Draw the graphs of <m>\cos^2 x</m>, <m>\sin^2 x</m>, <m>a\cos^2 x+b\sin^2 x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-3">
+                <p>
+                    Suppose the graphs of <m>f(x)</m> and <m>F(x)</m> drawn.
+                    Then the graph of
+                    <md>
+                        f(x)\cos^2 x+F(x)\sin^2 x
+                    </md>
+                    is a wavy curve which oscillates between the curves <m>y=f(x)</m>, <m>y=F(x)</m>.
+                    Draw the graph when <m>f(x)</m>, <m>F(x)</m> are any pair of the functions
+                    <md>
+                        1/x^2,\quad 1/x,\quad 1,\quad x,\quad x^2,\quad ax+b,\quad x+(1/x).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-4">
+                <p>
+                    Discuss in the same manner the form of the graph of
+                    <md>
+                        f(x)\cos x+F(x)\sin x.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-5">
+                <p>
+                    <!-- page 45 (PDF 65) -->
+                    Draw the graphs of <m>x+\sin x</m>, <m>x^2+\sin x</m>, <m>(1/x)+\sin x</m>, <m>x\sin x</m>, <m>x^2\sin x</m>, <m>(\sin x)/x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-6">
+                <p>
+                    Draw the graph of <m>\sin(1/x)</m>.
+                </p>
+                <p>
+                    [If <m>y=\sin(1/x)</m>, <m>y=0</m> when <m>x=1/m\pi</m>, where <m>m</m> is any integer.
+                    Similarly <m>y=1</m> when <m>x=1/(2m+\frac{1}{2})\pi</m> and <m>y=-1</m> when <m>x=1/(2m-\frac{1}{2})\pi</m>.
+                    The curve is entirely comprised between the lines <m>y=\pm 1</m>.
+                    It oscillates up and down, the rapidity of the oscillations becoming greater and greater as <m>x</m> approaches 0.
+                    For <m>x=0</m> the function is undefined.
+                    When <m>x</m> is large <m>y</m> is small.
+                    The negative half of the curve is an inversion of the positive half (<xref ref="ch2-figure-15" text="custom">Fig. 15</xref>).]
+                </p>
+                <!-- Original: Fig. 15 (no caption printed) -->
+                <figure xml:id="ch2-figure-15">
+                    <caption/>
+                    <image source="ch2-figure-15" width="55%">
+                        <description><p>The graph of y equals sine of 1 over x for positive x, drawn between the horizontal lines y equals 1 and y equals minus 1, with the horizontal axis between them and the vertical axis on the left. Far to the right the curve lies just above the axis, approaching it slowly; moving left it rises to touch y equals 1, falls to touch y equals minus 1, and then oscillates between the two lines faster and faster as it nears the vertical axis.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-7">
+                <p>
+                    Draw the graph of <m>x\sin(1/x)</m>.
+                </p>
+                <p>
+                    [This curve is comprised between the lines <m>y=\pm x</m> just as the last curve was comprised between the lines <m>y=\pm 1</m> (<xref ref="ch2-figure-16" text="custom">Fig. 16</xref>).]
+                </p>
+                <!-- Original: Fig. 16 (no caption printed) -->
+                <figure xml:id="ch2-figure-16">
+                    <caption/>
+                    <image source="ch2-figure-16" width="55%">
+                        <description><p>The graph of y equals x times sine of 1 over x for positive x, with the lines y equals x and y equals minus x crossing at the origin, the horizontal axis, and a horizontal line y equals 1 above it. Far to the right the curve rises slowly towards the line y equals 1; moving left it dips below the axis and then oscillates between the lines y equals x and y equals minus x, ever faster and with smaller swings, as it nears the origin.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-8">
+                <p>
+                    Draw the graphs of <m>x^2\sin(1/x)</m>, <m>(1/x)\sin(1/x)</m>, <m>\sin^2(1/x)</m>, <m>\{x\sin(1/x)\}^2</m>, <m>a\cos^2(1/x)+b\sin^2(1/x)</m>, <m>\sin x+\sin(1/x)</m>, <m>\sin x\sin(1/x)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-9">
+                <p>
+                    Draw the graphs of <m>\cos x^2</m>, <m>\sin x^2</m>, <m>a\cos x^2+b\sin x^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-10">
+                <p>
+                    Draw the graphs of <m>\arc\cos x</m> and <m>\arc\sin x</m>.
+                </p>
+                <p>
+                    <!-- page 46 (PDF 66) -->
+                    [If <m>y=\arc\cos x</m>, <m>x=\cos y</m>.
+                    This enables us to draw the graph of <m>x</m>, considered as a function of <m>y</m>, and the same curve shows <m>y</m> as a function of <m>x</m>.
+                    It is clear that <m>y</m> is only defined for <m>-1 \leqq x \leqq 1</m>, and is infinitely many valued for these values of <m>x</m>.
+                    As the reader no doubt remembers, there is, when <m>-1 \lt x \lt 1</m>, a value of <m>y</m> between 0 and <m>\pi</m>, say <m>\alpha</m>, and the other values of <m>y</m> are given by the formula <m>2n\pi\pm\alpha</m>, where <m>n</m> is any integer, positive or negative.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-11">
+                <p>
+                    Draw the graphs of
+                    <md>
+                        \tan x,\quad \cot x,\quad \sec x,\quad \operatorname{cosec} x,\quad \tan^2 x,\quad \cot^2 x,\quad \sec^2 x,\quad \operatorname{cosec}^2 x.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-12">
+                <p>
+                    Draw the graphs of <m>\arc\tan x</m>, <m>\arc\cot x</m>, <m>\arc\sec x</m>, <m>\arc\operatorname{cosec} x</m>.
+                    Give formulae expressing all the values of each of these functions in terms of any particular value.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-13">
+                <p>
+                    Draw the graphs of <m>\tan(1/x)</m>, <m>\cot(1/x)</m>, <m>\sec(1/x)</m>, <m>\operatorname{cosec}(1/x)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-14">
+                <p>
+                    Show that <m>\sin x</m> and <m>\cos x</m> are not rational functions of <m>x</m>.
+                </p>
+                <p>
+                    [It is easy to see that no function which, like the sine or cosine, has a <em>period</em>, can possibly be a rational function.
+                    For suppose that
+                    <md>
+                        f(x)=P(x)/Q(x),
+                    </md>
+                    where <m>P</m> and <m>Q</m> are polynomials, and <m>f(x)=f(x+2\pi)</m>, each of these equations holding for all values of <m>x</m>.
+                    Let <m>f(0)=k</m>.
+                    Then the equation
+                    <md>
+                        P(x)-kQ(x)=0
+                    </md>
+                    is satisfied by an infinite number of values of <m>x</m>, viz. <m>x=0</m>, <m>2\pi</m>, <m>4\pi</m>, etc., and so it is an <em>identity</em>.
+                    Thus <m>f(x)=k</m> for all values of <m>x</m>, i.e. <m>f(x)</m> is a mere constant.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-15">
+                <p>
+                    Show, more generally, that no function with a period can be an algebraical function of <m>x</m>.
+                </p>
+                <p>
+                    [Let the equation which defines the algebraical function be
+                    <md>
+                        <mrow xml:id="ch2-ex-XVI-15-eq-1">y^m+R_1y^{m-1}+\dots+R_m=0 \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a comma after the label: "(1)," -->
+                    where <m>R_1</m>, ... are rational functions of <m>x</m>.
+                    This may be put in the form
+                    <md>
+                        P_0y^m+P_1y^{m-1}+\dots+P_m=0,
+                    </md>
+                    where <m>P_0</m>, <m>P_1</m>, ... are polynomials in <m>x</m>.
+                    Arguing as above we see that
+                    <md>
+                        P_0k^m+P_1k^{m-1}+\dots+P_m=0
+                    </md>
+                    is an identity.
+                    Hence <m>y=k</m> satisfies the equation <xref ref="ch2-ex-XVI-15-eq-1" text="custom">(1)</xref> for all values of <m>x</m>, and one set of values of our algebraical function reduces to a constant.
+                </p>
+                <p>
+                    Now divide <xref ref="ch2-ex-XVI-15-eq-1" text="custom">(1)</xref> by <m>y-k</m> and repeat the argument <m>m</m> times.
+                    Our final conclusion is that our algebraical function has, for any value of <m>x</m>, the same <m>m</m> values <m>k</m>, <m>k'</m>, ...; i.e. it is composed of <m>m</m> mere constants.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVI-16">
+                <p>
+                    The inverse sine and inverse cosine are not rational or algebraical functions.
+                </p>
+                <p>
+                    [This follows from the fact that for any value of <m>x</m> between <m>-1</m> and <m>+1</m>, <m>\arc\sin x</m> and <m>\arc\cos x</m> have infinitely many values.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 47 (PDF 67) -->
+    <!-- Original: § 19 -->
+    <section xml:id="ch2-art-19">
+        <title>F. Other classes of transcendental functions</title>
+        <!-- The heading prints the letter F in roman type before the bold words. -->
+
+        <p>
+            Next in importance to the trigonometrical functions come the exponential and logarithmic functions, which will be discussed in <xref ref="ch9" text="custom">Chh. IX.</xref> and <xref ref="ch10" text="custom">X.</xref>
+            But these functions are beyond our range at present.
+            And most of the other classes of transcendental functions whose properties have been studied, such as the elliptic functions, Bessel's and Legendre's functions, Gamma-functions, and so forth, lie altogether beyond the range of this book.
+            There are however some elementary types of functions which, though of much less importance theoretically than the rational, algebraical, or trigonometrical functions, are particularly instructive as illustrations of the possible varieties of the functional relation.
+        </p>
+
+        <!-- Original: Examples XVII. -->
+        <exercises xml:id="ch2-examples-XVII">
+            <title>Examples XVII</title>
+            <exercise xml:id="ch2-ex-XVII-1">
+                <p>
+                    Let <m>y=[x]</m>, where <m>[x]</m> denotes the algebraically greatest integer contained in <m>x</m>.
+                    The graph is shown in <xref ref="ch2-figure-17a" text="custom">Fig. 17 (<em>a</em>)</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-2">
+                <p>
+                    <m>y=x-[x]</m>.
+                    (<xref ref="ch2-figure-17b" text="custom">Fig. 17 (<em>b</em>)</xref>.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-3">
+                <p>
+                    <m>y=\surd\{x-[x]\}</m>.
+                    (<xref ref="ch2-figure-17c" text="custom">Fig. 17 (<em>c</em>)</xref>.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-4">
+                <p>
+                    <m>y=[x]+\surd\{x-[x]\}</m>.
+                    (<xref ref="ch2-figure-17d" text="custom">Fig. 17 (<em>d</em>)</xref>.)
+                </p>
+                <!-- Original: Fig. 17 a, b, c, d (no captions beyond "Fig. 17 a." and so on), four graphs in two rows -->
+                <figure xml:id="ch2-figure-17">
+                    <caption/>
+                    <sbsgroup widths="45% 45%">
+                        <sidebyside>
+                            <figure xml:id="ch2-figure-17a">
+                                <caption/>
+                                <image source="ch2-figure-17a">
+                                    <description><p>Graph of y equals the integer part of x: a staircase of horizontal steps of unit length, each including its left end, at heights 0 for x from 0 to 1, 1 from 1 to 2, 2 from 2 to 3, and minus 1 and minus 2 to the left of the origin; dotted vertical lines join the steps. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                </image>
+                            </figure>
+                            <figure xml:id="ch2-figure-17b">
+                                <caption/>
+                                <image source="ch2-figure-17b">
+                                    <description><p>Graph of y equals x minus the integer part of x: a saw-tooth of parallel straight segments, each rising from height 0 at an integer to height 1 just before the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                </image>
+                            </figure>
+                        </sidebyside>
+                        <sidebyside>
+                            <figure xml:id="ch2-figure-17c">
+                                <caption/>
+                                <image source="ch2-figure-17c">
+                                    <description><p>Graph of y equals the square root of x minus the integer part of x: a row of identical arcs, each rising steeply from height 0 at an integer and flattening towards height 1 just before the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                </image>
+                            </figure>
+                            <figure xml:id="ch2-figure-17d">
+                                <caption/>
+                                <image source="ch2-figure-17d">
+                                    <description><p>Graph of y equals the integer part of x plus the square root of x minus the integer part: a chain of arcs, each starting on the dotted line y equals x at an integer and bulging above it to rejoin the line at the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                </image>
+                            </figure>
+                        </sidebyside>
+                    </sbsgroup>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-5">
+                <p>
+                    <!-- page 48 (PDF 68) -->
+                    <m>y=(x-[x])^2</m>, <m>[x]+(x-[x])^2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-6">
+                <p>
+                    <m>y=[\sqrt{x}]</m>, <m>[x^2]</m>, <m>\sqrt{x}-[\sqrt{x}]</m>, <m>x^2-[x^2]</m>, <m>[1-x^2]</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-7">
+                <p>
+                    Let <m>y</m> be defined as <em>the largest prime factor of <m>x</m></em> (cf. <xref ref="ch2-ex-VII-6" text="custom">Exs. VII. 6</xref>).
+                    Then <m>y</m> is defined only for integral values of <m>x</m>.
+                    When
+                    <md>
+                        <mrow>x \amp = \pm 1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9,\ 10,\ 11,\ 12,\ 13,\ \dots</mrow>
+                        <mrow>y \amp = \phantom{\pm{}} 1,\ 2,\ 3,\ 2,\ 5,\ 3,\ 7,\ 2,\ 3,\ \phantom{1}5,\ 11,\ \phantom{1}3,\ 13,\ \dots</mrow>
+                    </md>
+                    The graph consists of a number of isolated points.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-8">
+                <p>
+                    Let <m>y</m> be <em>the denominator of <m>x</m></em> (<xref ref="ch2-ex-VII-7" text="custom">Exs. VII. 7</xref>).
+                    In this case <m>y</m> is defined only for rational values of <m>x</m>.
+                    We can mark off as many points on the graph as we please, but the result is not in any ordinary sense of the word a curve, and there are no points corresponding to any irrational values of <m>x</m>.
+                </p>
+                <p>
+                    Draw the straight line joining the points <m>(N-1, N)</m>, <m>(N, N)</m>.
+                    Show that the number of points of the locus which lie on this line is equal to the number of numbers less than and prime to <m>N</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-9">
+                <p>
+                    Let <m>y=0</m> when <m>x</m> is an integer, <m>y=x</m> when <m>x</m> is not an integer.
+                    The graph is derived from the straight line <m>y=x</m> by taking out the points
+                    <md>
+                        \dots(-1, -1),\quad (0, 0),\quad (1, 1),\quad (2, 2),\ \dots,
+                    </md>
+                    and adding the points <m>(-1, 0)</m>, <m>(0, 0)</m>, <m>(1, 0)</m>, ... on the axis of <m>x</m>.
+                </p>
+                <p>
+                    The reader may possibly regard this as an <em>unreasonable</em> function.
+                    <em>Why</em>, he may ask, if <m>y</m> is equal to <m>x</m> for all values of <m>x</m> save integral values, should it not be equal to <m>x</m> for integral values too?
+                    The answer is simply, <em>why should it?</em>
+                    The function <m>y</m> does in point of fact answer to the definition of a function: there is a relation between <m>x</m> and <m>y</m> such that when <m>x</m> is known <m>y</m> is known.
+                    We are perfectly at liberty to take this relation to be what we please, however arbitrary and apparently futile.
+                    This function <m>y</m> is, of course, a quite different function from that one which is <em>always</em> equal to <m>x</m>, whatever value, integral or otherwise, <m>x</m> may have.
+                    Let us take an apparently still more arbitrary example.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-10">
+                <p>
+                    Let
+                    <md>
+                        <mrow>y \amp =0 \text{ when } x=-2\tfrac{1}{2},</mrow>
+                        <mrow>y^2 \amp =1 \text{ when } x=-1,</mrow>
+                        <mrow>y \amp =\sin x \text{ if } -\tfrac{1}{2} \leqq x \leqq \tfrac{1}{2},</mrow>
+                    </md>
+                    and
+                    <md>
+                        y^2=x^2\quad \text{if}\quad 1 \lt x \leqq 2,
+                    </md>
+                    <!-- The four lines are one aligned display on the page, with "and" at the margin of the fourth. -->
+                    except that <m>y=-1</m> when <m>x=1\frac{1}{2}</m>.
+                    And for <m>x=3</m> let <m>y</m> have all values between <m>-1</m> and <m>+1</m>.
+                    Finally, suppose that <m>y</m> is not defined at all except for the various values just enumerated.
+                    The graph is shown in <xref ref="ch2-figure-18" text="custom">Fig. 18</xref>.
+                    It consists of the curved arc <m>L</m>, the line <m>P</m>, the lines <m>M</m> and <m>N</m>, from which however the middle points and the ends nearest the axis of <m>x</m> must be taken out, and the four isolated points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>.
+                    We notice further that <m>y</m> has <em>infinitely many</em> values for <m>x=3</m>, <em>two</em> for <m>x=-1</m> and <m>1 \lt x \lt 1\frac{1}{2}</m> and <m>1\frac{1}{2} \lt x \leqq 2</m>, <em>one</em> for <m>x=-2\frac{1}{2}</m>, <m>-\frac{1}{2} \leqq x \leqq \frac{1}{2}</m> and <m>x=1\frac{1}{2}</m>, and <em>none</em> for any other value of <m>x</m>.
+                </p>
+                <p>
+                    This example is given merely to illustrate <em>possibilities</em>; it is not suggested that such functions as these are likely to be of any practical importance.
+                    The reader should however not be too ready to assume that even from the practical point of view it is only what is obvious and straightforward which is
+                    <!-- page 49 (PDF 69) -->
+                    important.
+                    If he turns back to <xref ref="ch2-ex-VII-4" text="custom">Exs. VII. 4</xref>, <xref ref="ch2-ex-VII-5" text="custom">5</xref>, for instance, he will see examples of functions suggested by physical considerations and defined by different formulae for different ranges of values of <m>x</m>.
+                </p>
+                <!-- Original: Fig. 18 (no caption printed); printed inside the sentence above, after "straightforward which is" -->
+                <figure xml:id="ch2-figure-18">
+                    <caption/>
+                    <image source="ch2-figure-18" width="55%">
+                        <description><p>Axes crossing at the origin. A short curved arc L through the origin. A vertical line P standing on the horizontal axis to the right, crossing it. A straight segment M sloping upwards in the first quadrant and a segment N sloping downwards in the fourth quadrant. Isolated points: A at (minus 2.5, 0) on the horizontal axis, B at (minus 1, 1), C at (minus 1, minus 1), and D at (1.5, minus 1).</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-11">
+                <p>
+                    Let <m>y=1</m> when <m>x</m> is rational, but <m>y=0</m> when <m>x</m> is irrational.
+                    The graph consists of two series of points arranged upon the lines <m>y=1</m> and <m>y=0</m>.
+                    To the eye it is not distinguishable from two continuous straight lines, but in reality an infinite number of points are missing from each line.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVII-12">
+                <p>
+                    Let <m>y=x</m> when <m>x</m> is irrational and <m>y=\surd\{(1+p^2)/(1+q^2)\}</m> when <m>x</m> is a rational fraction <m>p/q</m>.
+                </p>
+                <!-- Original: Fig. 19 (no caption printed) -->
+                <figure xml:id="ch2-figure-19">
+                    <caption/>
+                    <image source="ch2-figure-19" width="65%">
+                        <description><p>Axes crossing at the origin, and the straight line y equals x drawn through the origin from lower left to upper right. Above the line in the first quadrant, a swarm of isolated dots crowds round the line, densest near it; in the second quadrant a similar swarm of dots crowds round the undrawn line y equals minus x.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    <!-- page 50 (PDF 70) -->
+                    The irrational values of <m>x</m> contribute to the graph a curve in reality discontinuous, but apparently not to be distinguished from the straight line <m>y=x</m>.
+                </p>
+                <p>
+                    Now consider the rational values of <m>x</m>.
+                    First let <m>x</m> be positive.
+                    Then <m>\surd\{(1+p^2)/(1+q^2)\}</m> cannot be equal to <m>p/q</m> unless <m>p=q</m>, i.e. <m>x=1</m>.
+                    Thus all the points which correspond to rational values of <m>x</m> lie off the line, except the one point <m>(1, 1)</m>.
+                    Again, if <m>p \lt q</m>, <m>\surd\{(1+p^2)/(1+q^2)\} \gt p/q</m>; if <m>p \gt q</m>, <m>\surd\{(1+p^2)/(1+q^2)\} \lt p/q</m>.
+                    Thus the points lie above the line <m>y=x</m> if <m>0 \lt x \lt 1</m>, below if <m>x \gt 1</m>.
+                    If <m>p</m> and <m>q</m> are large <m>\surd\{(1+p^2)/(1+q^2)\}</m> is nearly equal to <m>p/q</m>.
+                    Near any value of <m>x</m> we can find any number of rational fractions with large numerators and denominators.
+                    Hence the graph contains a large number of points which crowd round the line <m>y=x</m>.
+                    Its general appearance (for positive values of <m>x</m>) is that of a line surrounded by a swarm of isolated points which gets denser and denser as the points approach the line.
+                </p>
+                <p>
+                    The part of the graph which corresponds to negative values of <m>x</m> consists of the rest of the discontinuous line together with the reflections of all these isolated points in the axis of <m>y</m>.
+                    Thus to the left of the axis of <m>y</m> the swarm of points is not round <m>y=x</m> but round <m>y=-x</m>, which is not itself part of the graph.
+                    See <xref ref="ch2-figure-19" text="custom">Fig. 19</xref>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 20 -->
+    <section xml:id="ch2-art-20">
+        <title>Graphical solution of Equations containing a single unknown quantity</title>
+
+        <p>
+            Many equations can be expressed in the form
+            <md>
+                <mrow xml:id="ch2-art-20-eq-1">f(x) = \phi(x) \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            where <m>f(x)</m> and <m>\phi(x)</m> are functions whose graphs are easy to draw.
+            And it is obvious that if the curves
+            <md>
+                y = f(x),\quad y = \phi(x)
+            </md>
+            intersect in a point <m>P</m> whose abscissa is <m>\xi</m>, then <m>\xi</m> is a root of the equation <xref ref="ch2-art-20-eq-1" text="custom">(1)</xref>.
+        </p>
+
+        <!-- Original: Examples XVIII. -->
+        <exercises xml:id="ch2-examples-XVIII">
+            <title>Examples XVIII</title>
+            <exercise xml:id="ch2-ex-XVIII-1">
+                <title>The quadratic equation <m>ax^2+2bx+c=0</m></title>
+                <p>
+                    This may be solved graphically in a variety of ways.
+                    For instance we may draw the graphs of
+                    <md>
+                        y=ax+2b,\quad y=-c/x,
+                    </md>
+                    whose intersections give the roots, if any.
+                    Or we may take
+                    <md>
+                        y=x^2,\quad y=-(2bx+c)/a.
+                    </md>
+                    But the simplest method is probably to draw the circle
+                    <md>
+                        a(x^2+y^2)+2bx+c=0,
+                    </md>
+                    whose centre is <m>(-b/a, 0)</m> and radius <m>\{\surd(b^2-ac)\}/a</m>.
+                    The abscissae of its intersections with the axis of <m>x</m> are the roots of the equation.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-2">
+                <p>
+                    Solve by any of these methods
+                    <md>
+                        x^2+2x-3=0,\quad x^2-7x+4=0,\quad 3x^2+2x-2=0.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-3">
+                <title>The equation <m>x^m+ax+b=0</m></title>
+                <p>
+                    <!-- page 51 (PDF 71) -->
+                    This may be solved by constructing the curves <m>y=x^m</m>, <m>y=-ax-b</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-4">
+                <p>
+                    Verify the following table for the number of real roots (if any) of
+                    <md>
+                        x^m+ax+b=0:
+                    </md>
+                    <md>
+                        <mrow>(a)\quad m\ \text{even}\ \begin{cases} b \text{ positive, } \textit{two or none}, \\ b \text{ negative, } \textit{two}; \end{cases}</mrow>
+                        <mrow>(b)\quad m\ \text{odd}\ \begin{cases} a \text{ positive, } \textit{one}, \\ a \text{ negative, } \textit{three or one}. \end{cases}</mrow>
+                    </md>
+                    <!-- "m even", "m odd" are italic on the page. -->
+                    Construct numerical examples to illustrate all possible cases.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-5">
+                <p>
+                    Show that the equation <m>\tan x=ax+b</m> has always an infinite number of real roots.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-6">
+                <p>
+                    Determine the number of real roots of
+                    <md>
+                        \sin x=x,\quad \sin x=x/3,\quad \sin x=x/8,\quad \sin x=x/120.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XVIII-7">
+                <p>
+                    Show that if <m>a</m> is small and positive (e.g. <m>a={\cdot}01</m>) the equation
+                    <md>
+                        x-a=\tfrac{1}{2}\pi\sin^2 x
+                    </md>
+                    has three real roots.
+                    Consider also the case in which <m>a</m> is small and negative.
+                    Explain how the number of roots varies as <m>a</m> varies.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 21 -->
+    <section xml:id="ch2-art-21">
+        <title>Functions of two variables and their graphical representation</title>
+
+        <p>
+            In <xref ref="ch2-art-9" text="custom">§ 9</xref> we considered two variables connected by a relation.
+            We may similarly consider <em>three</em> variables (<m>x</m>, <m>y</m>, and <m>z</m>) connected by a relation such that when the values of <m>x</m> and <m>y</m> are both given, the value or values of <m>z</m> are known.
+            In this case we call <m>z</m> a <em>function of the two variables <m>x</m> and <m>y</m></em>; <m>x</m> and <m>y</m> the <em>independent</em> variables, <m>z</m> the <em>dependent</em> variable; and we express this dependence of <m>z</m> upon <m>x</m> and <m>y</m> by writing
+            <md>
+                z = f(x, y).
+            </md>
+            The remarks of <xref ref="ch2-art-9" text="custom">§ 9</xref> may all be applied, <foreign>mutatis mutandis</foreign>, to this more complicated case.
+        </p>
+
+        <p>
+            The method of representing such functions of two variables graphically is exactly the same in principle as in the case of functions of a single variable.
+            We must take <em>three</em> axes <m>OX</m>, <m>OY</m>, <m>OZ</m> in space of three dimensions, each axis being perpendicular to the other two.
+            The point <m>(a, b, c)</m> is the point whose distances from the planes <m>YOZ</m>, <m>ZOX</m>, <m>XOY</m>, measured parallel to <m>OX</m>, <m>OY</m>, <m>OZ</m>, are <m>a</m>, <m>b</m>, and <m>c</m>.
+            Regard must of course be paid to sign, lengths measured in the directions <m>OX</m>, <m>OY</m>, <m>OZ</m> being regarded as positive.
+            The definitions of <em>coordinates</em>, <em>axes</em>, <em>origin</em> are the same as before.
+        </p>
+
+        <p>
+            <!-- page 52 (PDF 72) -->
+            Now let
+            <md>
+                z = f(x, y).
+            </md>
+            As <m>x</m> and <m>y</m> vary the point <m>(x, y, z)</m> will move in space.
+            The aggregate of all these points is called the <em>locus</em> of the point <m>(x, y, z)</m> or the <em>graph</em> of the function <m>z = f(x, y)</m>.
+            When the relation between <m>x</m>, <m>y</m>, and <m>z</m> which defines <m>z</m> can be expressed in an analytical formula this formula is called the <em>equation</em> of the locus.
+        </p>
+    </section>
+
+    <!-- Original: § 22 -->
+    <section xml:id="ch2-art-22">
+        <title>Equation of a plane</title>
+
+        <p>
+            It may be shown without difficulty that the coordinates of the point which divides <m>PQ</m> in a given ratio <m>\mu : \lambda</m> are
+            <md>
+                \frac{\lambda a + \mu\alpha}{\lambda + \mu},\qquad \frac{\lambda b + \mu\beta}{\lambda + \mu},\qquad \frac{\lambda c + \mu\gamma}{\lambda + \mu},
+            </md>
+            where <m>(a, b, c)</m> are the coordinates of <m>P</m> and <m>(\alpha, \beta, \gamma)</m> those of <m>Q</m> (cf. <xref ref="ch2-ex-VIII-3" text="custom">Ex. VIII. 3</xref>).
+        </p>
+
+        <p>
+            From this we can at once deduce the following important theorem: <em>the general equation of the first degree represents a plane</em>.
+            For let
+            <md>
+                ax + by + cz + d = 0
+            </md>
+            be the equation; and let <m>(x_1, y_1, z_1)</m>, <m>(x_2, y_2, z_2)</m> be two points <m>P</m>, <m>Q</m> on the graph of the function <m>z</m> (or the locus represented by the equation).
+            Then
+            <md>
+                <mrow>ax_1 + by_1 + cz_1 + d = 0,</mrow>
+                <mrow>ax_2 + by_2 + cz_2 + d = 0,</mrow>
+            </md>
+            and so, multiplying by <m>\lambda</m> and <m>\mu</m>, adding, and dividing by <m>\lambda + \mu</m>,
+            <md>
+                a\,\frac{\lambda x_1 + \mu x_2}{\lambda + \mu} + b\,\frac{\lambda y_1 + \mu y_2}{\lambda + \mu} + c\,\frac{\lambda z_1 + \mu z_2}{\lambda + \mu} + d = 0.
+            </md>
+            Thus the locus is such that if <m>P</m> and <m>Q</m> lie upon it, the point <m>R</m> which divides <m>PQ</m> in any ratio lies upon it.
+            That is to say every point of the line <m>PQ</m> lies in the locus.
+            The locus therefore satisfies Euclid's definition of a plane.
+            Conversely <em>the equation of any plane is of the first degree</em>.
+            For let <m>(x_1, y_1, z_1)</m>, <m>(x_2, y_2, z_2)</m>, <m>(x_3, y_3, z_3)</m> be any three points on the plane.
+            We can choose <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> so that
+            <md>
+                <mrow>ax_1 + by_1 + cz_1 + d = 0,</mrow>
+                <mrow>ax_2 + by_2 + cz_2 + d = 0,</mrow>
+                <mrow>ax_3 + by_3 + cz_3 + d = 0.</mrow>
+            </md>
+            We can therefore determine a locus represented by an equation of the type
+            <md>
+                ax + by + cz + d = 0,
+            </md>
+            <!-- page 53 (PDF 73) -->
+            which passes through the three points.
+            But we have already seen that this locus is a plane; and it can obviously only be the original plane.
+            The equation of that plane is therefore of the first degree.
+        </p>
+
+        <!-- Original: Examples XIX. -->
+        <exercises xml:id="ch2-examples-XIX">
+            <title>Examples XIX</title>
+            <exercise xml:id="ch2-ex-XIX-1">
+                <p>
+                    Prove that if <m>(a_1, b_1, c_1)</m>, <m>(a_2, b_2, c_2)</m>, <m>(a_3, b_3, c_3)</m> are three points on a plane, the point whose coordinates are <m>\dfrac{\lambda a_1+\mu a_2+\nu a_3}{\lambda+\mu+\nu}</m>, etc. lies on the plane; and that it may, by choosing the ratios <m>\lambda : \mu : \nu</m> appropriately, be made to coincide with any point in the plane.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIX-2">
+                <p>
+                    Hence, by an argument similar to that of <xref ref="ch2-art-11" text="custom">§ 11</xref>, deduce that the general equation of the first degree represents a plane, and conversely.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIX-3">
+                <p>
+                    The equation of the sphere whose centre is <m>(a, b, c)</m> and radius <m>r</m> is
+                    <md>
+                        (x-a)^2+(y-b)^2+(z-c)^2=r^2.
+                    </md>
+                    Conversely, this equation always represents a sphere.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XIX-4">
+                <p>
+                    Establish results for planes and spheres corresponding to those of <xref ref="ch2-ex-IX-3" text="custom">Exs. IX. 3</xref><ndash/><xref ref="ch2-ex-IX-9" text="custom">9</xref>, <xref ref="ch2-ex-IX-11" text="custom">11</xref><ndash/><xref ref="ch2-ex-IX-14" text="custom">14</xref>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 23 -->
+    <section xml:id="ch2-art-23">
+        <title>Curves in a plane</title>
+
+        <p>
+            We have hitherto used the notation
+            <md>
+                <mrow xml:id="ch2-art-23-eq-1">y = f(x) \tag{1}</mrow>
+            </md>
+            to express functional dependence of <m>y</m> upon <m>x</m>.
+            It is evident that this notation is most appropriate in the case in which <m>y</m> is expressed explicitly by means of some formula involving <m>x</m> alone, as when for example
+            <md>
+                y = x^2,\quad \sin x,\quad a\cos^2 x + b\sin^2 x.
+            </md>
+        </p>
+
+        <p>
+            We have however very often to deal with functional relations which cannot be or are most conveniently not expressed in this form.
+            If, for example, <m>y^5 - y - x = 0</m> or <m>x^5 + y^5 - ay = 0</m> it is known to be impossible to express <m>y</m> explicitly as a simple function of <m>x</m>.
+            If
+            <md>
+                x^2 + y^2 + 2gx + 2fy + c = 0
+            </md>
+            <m>y</m> can indeed be so expressed, viz. by the formula
+            <md>
+                y = -f \pm \sqrt{f^2 - x^2 - 2gx - c};
+            </md>
+            but the functional dependence of <m>y</m> upon <m>x</m> is better and more simply expressed by the original equation.
+        </p>
+
+        <p>
+            It will be observed that in these two cases the functional relation is fully expressed <em>by equating a function of the two variables <m>x</m> and <m>y</m> to zero</em>, i.e. by means of an equation
+            <md>
+                <mrow xml:id="ch2-art-23-eq-2">f(x, y) = 0 \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <p>
+            <!-- page 54 (PDF 74) -->
+            We shall adopt this equation as the standard method of expressing the functional relation.
+            It includes the equation <xref ref="ch2-art-23-eq-1" text="custom">(1)</xref> as a special case, since <m>y - f(x)</m> is a special form of a function of <m>x</m> and <m>y</m>.
+            We can then speak of the locus of the point <m>(x, y)</m> subject to <m>f(x, y) = 0</m>, the graph of the function <m>y</m> defined by <m>f(x, y) = 0</m>, the curve or locus <m>f(x, y) = 0</m>, and the equation of this curve or locus.
+        </p>
+
+        <p>
+            There is another method of representing curves which is often useful.
+            Suppose that <m>x</m> and <m>y</m> are both functions of a third variable <m>t</m>, which is to be regarded as essentially auxiliary and devoid of any particular geometrical significance.
+            We may write
+            <md>
+                <mrow xml:id="ch2-art-23-eq-3">x = f(t),\quad y = F(t) \tag{3}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(3)." -->
+            If <m>t</m> has any arbitrary value assigned to it, the value (or values) of <m>x</m> and of <m>y</m> are known.
+            Each pair of such values defines a point <m>(x, y)</m>.
+            If we construct all the points which thus correspond to all the different values of <m>t</m> we obtain <em>the graph of the locus defined by the equations</em> <xref ref="ch2-art-23-eq-3" text="custom">(3)</xref>.
+            Suppose for example
+            <md>
+                x = a\cos t,\quad y = a\sin t.
+            </md>
+        </p>
+
+        <p>
+            Let <m>t</m> vary from 0 to <m>2\pi</m>.
+            Then it is easy to see that the point <m>(x, y)</m> describes the circle whose centre is the origin and radius is <m>a</m>.
+            If <m>t</m> varies beyond these limits <m>(x, y)</m> describes the circle over and over again.
+            We can in this case at once obtain a direct relation between <m>x</m> and <m>y</m> by squaring and adding: we find that <m>x^2 + y^2 = a^2</m>, <m>t</m> being now eliminated.
+        </p>
+
+        <!-- Original: Examples XX. -->
+        <exercises xml:id="ch2-examples-XX">
+            <title>Examples XX</title>
+            <exercise xml:id="ch2-ex-XX-1">
+                <p>
+                    The points of intersection of the two curves whose equations are <m>f(x, y)=0</m>, <m>\phi(x, y)=0</m> are given by solving this pair of simultaneous equations.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XX-2">
+                <p>
+                    Trace the curves <m>(x+y)^2=1</m>, <m>xy=1</m>, <m>x^2-y^2=1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XX-3">
+                <p>
+                    The curve <m>f(x, y)+\lambda\phi(x, y)=0</m> represents a curve passing through the points of intersection of <m>f=0</m>, <m>\phi=0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XX-4">
+                <p>
+                    What loci are represented by
+                    <md>
+                        (\alpha)\quad x=at+b,\quad y=ct+d,\qquad (\beta)\quad x/a=2t/(1+t^2),\quad y/a=(1-t^2)/(1+t^2),
+                    </md>
+                    <!-- "(α)" is bolder and rounder than the Latin a of "at + b" beside it (zoom p74-ex20), and is paired with (β). -->
+                    when <m>t</m> varies through all real values?
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 24 -->
+    <section xml:id="ch2-art-24">
+        <title>Loci in space</title>
+
+        <p>
+            In space of three dimensions there are two fundamentally different kinds of loci, of which the simplest examples are the plane and the straight line.
+        </p>
+
+        <p>
+            <!-- page 55 (PDF 75) -->
+            A particle which moves along a straight line has only <em>one degree of freedom</em>.
+            Its direction of motion is fixed; if its velocity is given (velocity being regarded as a quantity capable of sign) its mode of motion is completely determined.
+            Or again the position of a point on a line can be completely fixed by one measurement of position, e.g. by its distance from a fixed point on the line.
+            If we take the line as our fundamental line <m>L</m> of <xref ref="ch1" text="custom">Ch. I.</xref>, the position of any of its points is determined by a <em>single coordinate <m>x</m></em>.
+            A particle which moves in a plane, on the other hand, has <em>two</em> degrees of freedom.
+            In order to determine its mode of motion completely we require a knowledge of its component velocities in <em>two</em> different directions.
+            Or again the position of a point on a plane requires the determination of <em>two</em> coordinates in order to fix it.
+        </p>
+
+        <p>
+            Now let us look at these loci from the point of view of their equations.
+            The plane is represented by a single equation <m>\alpha x + \beta y + \gamma z + \delta = 0</m>.
+            <em>Two</em> of the three coordinates <m>y</m> and <m>z</m> may be chosen arbitrarily, and the third is then fixed.
+            The straight line on the other hand is the intersection of two planes.
+            Let these two planes be
+            <md>
+                <mrow xml:id="ch2-art-24-eq-1">ax + by + cz + d = 0,\quad \alpha x + \beta y + \gamma z + \delta = 0 \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+            Then if <em>one</em> of the three coordinates is chosen arbitrarily, both of the others and the position of the point are fixed.
+        </p>
+
+        <!-- small type begins (to the end of the next paragraph) -->
+        <p>
+            We can of course draw <em>any number</em> of planes through the line.
+            Hence it might appear that the coordinates of the point on the line are subject to <em>more than two relations</em>.
+            And so in fact they are, but the relations are not all independent.
+            Any other plane through the line could be expressed in the form
+            <md>
+                ax+by+cz+d+\lambda(\alpha x+\beta y+\gamma z+\delta)=0
+            </md>
+            and any equation of this type is a mere consequence of the equations <xref ref="ch2-art-24-eq-1" text="custom">(1)</xref>.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            The locus represented by a single equation
+            <md>
+                z = f(x, y)
+            </md>
+            is called a <em>surface</em>.
+            It may or may not (in the obvious simple cases it will) satisfy our common-sense notion of what a surface should be.
+        </p>
+
+        <p>
+            The considerations of <xref ref="ch2-art-21" text="custom">§ 21</xref> may evidently be generalised so as to give definitions of a function <m>f(x, y, z)</m> of <em>three</em> variables (or of functions of any number of variables).
+            And as in <xref ref="ch2-art-23" text="custom">§ 23</xref> we
+            <!-- page 56 (PDF 76) -->
+            agreed to adopt <m>f(x, y) = 0</m> as the standard form of the equation of a plane curve, so now we shall agree to adopt
+            <md>
+                f(x, y, z) = 0,
+            </md>
+            as the standard form of equation of a surface.
+        </p>
+
+        <p>
+            The locus represented by <em>two</em> equations of the form <m>z = f(x, y)</m> or <m>f(x, y, z) = 0</m> is called a <em>curve</em>.
+            Thus a <em>straight line</em> may be represented by two equations of the type <m>\alpha x + \beta y + \gamma z + \delta = 0</m>.
+            A <em>circle</em> in space may be regarded as the intersection of a sphere and a plane; it may therefore be represented by two equations of the forms
+            <md>
+                (x - a)^2 + (y - b)^2 + (z - c)^2 = r^2,\quad \alpha x + \beta y + \gamma z + \delta = 0.
+            </md>
+        </p>
+
+        <!-- Original: Examples XXI. -->
+        <exercises xml:id="ch2-examples-XXI">
+            <title>Examples XXI</title>
+            <exercise xml:id="ch2-ex-XXI-1">
+                <p>
+                    What is represented by <em>three</em> equations of the type <m>f(x, y, z)=0</m>?
+                </p>
+                <p>
+                    [Three equations in three variables are capable of solution (practically or theoretically).
+                    The solution consists of a finite or infinite number of isolated sets of values <m>(x, y, z)</m>.
+                    The three equations therefore represent a number of isolated points.
+                </p>
+                <p>
+                    Or we may regard the question thus.
+                    <em>Two</em> of the equations determine a <em>curve</em>, which meets the <em>surface</em> represented by the third equation in a number of points.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-2">
+                <p>
+                    Three linear equations represent a single point.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-3">
+                <p>
+                    The equations of a curve differ from the equation of a surface in that their mode of expression is not unique, since either may be transformed by means of the other.
+                    Thus the curve <m>y=1</m>, <m>x^2+y^2+z^2=2</m>, (a circle) may also be represented by <m>y=1</m>, <m>x^2+z^2=1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-4">
+                <p>
+                    What are the equations of a plane curve <m>f(x, y)=0</m> in the plane <m>XOY</m>, when regarded as a curve in space?
+                    [<m>f(x, y)=0</m>, <m>z=0</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-5">
+                <title>Cylinders</title>
+                <p>
+                    What is the meaning of a single equation <m>f(x, y)=0</m>, considered as a locus in space of three dimensions?
+                </p>
+                <p>
+                    [All points on the surface satisfy <m>f(x, y)=0</m> <em>whatever be the value of</em> <m>z</m>.
+                    The curve <m>f(x, y)=0</m>, <m>z=0</m> is the curve in which the locus cuts the plane <m>XOY</m>.
+                    Draw the plane <m>z=a</m>, cutting <m>ZOX</m>, <m>YOZ</m> in <m>OX'</m>, <m>OY'</m>, and take <m>OX'</m>, <m>OY'</m> as axes of coordinates in this plane (<xref ref="ch2-figure-20" text="custom">Fig. 20</xref>).
+                    Obviously <m>x'=x</m>, <m>y'=y</m> and so <m>f(x', y')=0</m>.
+                    The curves in which the two planes <m>z=0</m>, <m>z=a</m> cut the locus are therefore repetitions of the same plane curve: if one curve were moved a distance <m>a</m> parallel to the axis of <m>z</m> it would coincide with the other.
+                    The locus is the surface formed by drawing lines parallel to <m>OZ</m> through all points of the plane curve <m>f(x, y)=0</m>, <m>z=0</m>.
+                    Such a surface is called a <em>cylinder</em>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-6">
+                <p>
+                    Interpret the equations: <m>(a)</m> <m>y = mx + c</m>, <m>(b)</m> <m>y = mx + c</m>, <m>z = a</m>, <m>(c)</m> <m>x^2+y^2=1</m>, <m>(d)</m> <m>x^2+y^2=1</m>, <m>z=a</m>, as loci in three-dimensional space.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-7">
+                <title>Graphical representation of a surface on a plane. Contour Maps</title>
+                <p>
+                    <!-- page 57 (PDF 77) -->
+                    It might seem to be impossible to adequately represent a surface by a drawing on a plane; and so indeed it is: but a very fair notion of the nature of the surface may often be obtained as follows.
+                    Let the equation of the surface be <m>z=f(x, y)</m>.
+                </p>
+                <!-- Original: Fig. 20 (no caption printed); cited in Ex. 5 and Ex. 7 -->
+                <figure xml:id="ch2-figure-20">
+                    <caption/>
+                    <image source="ch2-figure-20" width="45%">
+                        <description><p>Perspective drawing of axes OX, OY, OZ, with the plane z equals a through O prime on OZ, in which lines O prime X prime and O prime Y prime are parallel to OX and OY. A curve in the plane XOY, running from near X to near Y, and an identical curve in the plane z equals a above it, joined by vertical lines: part of a cylinder standing on the curve.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    If we give <m>z</m> a particular value <m>a</m>, we have an equation <m>a=f(x, y)</m>, which we may regard as determining a plane curve on the paper.
+                    We trace this curve and mark it <m>(a)</m>.
+                    Actually the curve <m>(a)</m> is the projection on the plane <m>XOY</m> of the section of the surface by the plane <m>z=a</m> (<xref ref="ch2-figure-20" text="custom">Fig. 20</xref>).
+                    We do this for all values of <m>a</m> (practically, of course, for a selection of values of <m>a</m>).
+                    We obtain some such figure as is shown in <xref ref="ch2-figure-21" text="custom">Fig. 21</xref>.
+                    It will at once suggest a contoured Ordnance Survey map: and in fact this is the principle on which such maps are constructed.
+                    The contour line 1000 is the projection on the plane of the sea level of the section of the surface of the land by the plane parallel to the plane of the sea level and 1000 ft. above it<!-- Original: footnote * on page 57 --><fn xml:id="ch2-fn-3">We may assume here that the effects of the earth's curvature may be neglected.</fn>.
+                </p>
+                <!-- Original: Fig. 21 (no caption printed) -->
+                <figure xml:id="ch2-figure-21">
+                    <caption/>
+                    <image source="ch2-figure-21" width="55%">
+                        <description><p>A contour map. Two open curves at the bottom are marked 1000 and 2000. Above them a closed curve marked 3000 encloses a figure-of-eight curve marked 4000, each loop of which encloses a small closed curve marked 5000.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-8">
+                <p>
+                    <!-- page 58 (PDF 78) -->
+                    Draw a series of contour lines to illustrate the form of the surface <m>2z=3xy</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-9">
+                <title>Right circular cones</title>
+                <p>
+                    Take the origin of coordinates at the vertex of the cone and the axis of <m>z</m> along the axis of the cone (<xref ref="ch2-figure-22" text="custom">Figs. 22</xref>, <xref ref="ch2-figure-23" text="custom">23</xref>).
+                    Let <m>\alpha</m> be the semi-vertical angle of the cone, <m>P</m> any point on it, <m>C</m> and <m>P'</m> its projections on the axis <m>OZ</m> and the plane <m>XOY</m>.
+                    Then if <m>x</m>, <m>y</m>, <m>z</m> are the coordinates of <m>P</m>, we have <m>x^2+y^2=OP'^2=CP^2=OC^2\tan^2\alpha=z^2\tan^2\alpha</m>.
+                    The equation of the cone (which must be regarded as extending both ways from its vertex) is therefore <m>x^2+y^2-z^2\tan^2\alpha=0</m>.
+                </p>
+                <!-- Original: Figs. 22 and 23 (no captions printed), side by side, printed inside the paragraph above, after "its projections" -->
+                <figure xml:id="ch2-figure-22">
+                    <caption/>
+                    <image source="ch2-figure-22" width="40%">
+                        <description><p>Perspective drawing of a double right circular cone with vertex at the origin O and axis along OZ, with the axes OX and OY. A point P on the upper nappe, with C its projection on OZ, so that CP is a radius of the upper circle, and P prime its projection on the plane XOY.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="ch2-figure-23">
+                    <caption/>
+                    <image source="ch2-figure-23" width="35%">
+                        <description><p>Axes OX, OY, OZ in perspective and a line OL through O making the angle alpha with OZ. A point P on OL, with C its projection on OZ at height z, and P prime its projection on the plane XOY; the coordinates x and y of P prime are marked along lines parallel to OX and OY.</p></description>
+                    </image>
+                </figure>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-10">
+                <title>Surfaces of revolution in general</title>
+                <p>
+                    We notice that the cone of <xref ref="ch2-ex-XXI-9" text="custom">Ex. 9</xref> cuts <m>ZOX</m> in the lines <m>x=\pm z\tan\alpha</m>, which may be combined in the equation <m>x^2=z^2\tan^2\alpha</m>.
+                    That is to say, the equation of the surface generated by the revolution of the curve <m>y=0</m>, <m>x^2=z^2\tan^2\alpha</m> round the axis of <m>z</m> is derived from the second of these equations by changing <m>x^2</m> into <m>x^2+y^2</m>.
+                </p>
+                <p>
+                    Show generally that the equation of the surface generated by the revolution of the curve <m>y=0</m>, <m>x=f(z)</m>, round the axis of <m>z</m>, is <m>\surd(x^2+y^2)=f(z)</m>, or
+                    <md>
+                        x^2+y^2=\{f(z)\}^2.
+                    </md>
+                </p>
+                <p>
+                    Verify in the case of (1) the line <m>y=0</m>, <m>x=1</m>; (2) the circle <m>y=0</m>, <m>x^2+z^2=1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-11">
+                <title>Cones in general</title>
+                <p>
+                    A surface formed by straight lines passing through a fixed point is called a <em>cone</em>: the point is called the <em>vertex</em>.
+                    A particular case is given by the right circular cone of <xref ref="ch2-ex-XXI-9" text="custom">Ex. 9</xref>.
+                    <!-- "whose vertex is 0": the page prints an upright 0 (zero), where the origin O is meant (zoom p78-vertex). -->
+                    Show that the equation of a cone whose vertex is 0 is of the form
+                    <md>
+                        f\left(\frac{z}{x},\ \frac{z}{y}\right)=0,
+                    </md>
+                    and that any equation of this form represents a cone.
+                </p>
+                <p>
+                    [If <m>(x, y, z)</m> lies on the cone, so must <m>(\lambda x, \lambda y, \lambda z)</m>, for any value of <m>\lambda</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch2-ex-XXI-12">
+                <title>Ruled surfaces</title>
+                <p>
+                    <!-- page 59 (PDF 79) -->
+                    Cylinders and cones are special cases of <em>surfaces composed of straight lines</em>.
+                    Such surfaces are called <em>ruled surfaces</em>.
+                </p>
+                <p>
+                    The two equations
+                    <md>
+                        <mrow xml:id="ch2-ex-XXI-12-eq-1">\left.\begin{aligned} x \amp =az+b \\ y \amp =cz+d \end{aligned}\right\} \tag{1}</mrow>
+                    </md>
+                    represent the intersection of two planes, i.e. a straight line.
+                    Now suppose that <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> instead of being fixed, are <em>functions of an auxiliary variable <m>t</m></em>.
+                    For any particular value of <m>t</m> the equations <xref ref="ch2-ex-XXI-12-eq-1" text="custom">(1)</xref> give a line.
+                    As <m>t</m> varies this line moves, and generates a surface, whose equation may be found by eliminating <m>t</m> between the two equations <xref ref="ch2-ex-XXI-12-eq-1" text="custom">(1)</xref>.
+                    For instance, in <xref ref="ch2-figure-23" text="custom">Fig. 23</xref> the line <m>OL</m> is inclined at a fixed angle <m>\alpha</m> to <m>OZ</m>.
+                    <m>PP'</m> is perpendicular to the plane <m>XOY</m> and <m>XOP'=t</m>.
+                    The equations of the line are
+                    <md>
+                        \left.\begin{aligned} x \amp =z\tan\alpha\cos t \\ y \amp =z\tan\alpha\sin t \end{aligned}\right\}.
+                    </md>
+                    As <m>t</m> varies the line turns round <m>OZ</m> and generates the cone <m>x^2+y^2=z^2\tan^2\alpha</m>.
+                </p>
+                <p>
+                    Another simple example of a ruled surface may be constructed as follows.
+                    Take two sections of a right circular cylinder perpendicular to the axis and at a distance <m>l</m> apart (<xref ref="ch2-figure-24a" text="custom">Fig. 24 <em>a</em></xref>).
+                    We can imagine the surface of the cylinder to be made up of a number of thin parallel rigid rods of length <m>l</m>, such as <m>PQ</m>, the ends of the rods being fastened to two circular rods of radius <m>a</m>.
+                </p>
+                <p>
+                    Now let us take a third circular rod of the same radius and place it round the surface of the cylinder at a distance <m>h</m> from one of the first two rods (<xref ref="ch2-figure-24a" text="custom">Fig. 24 <em>a</em></xref>).
+                    Unfasten the end <m>Q</m> of the rod <m>PQ</m> and turn <m>PQ</m> about <m>P</m> until <m>Q</m> can be fastened to the third circular rod in the position <m>Q'</m>.
+                    The angle <m>qOQ'=\alpha</m> in the figure is evidently given by
+                    <md>
+                        l^2-h^2=qQ'^2=(2a\sin\tfrac{1}{2}\alpha)^2.
+                    </md>
+                    Let all the other rods of which the cylinder was composed be treated in the same way.
+                    We obtain a ruled surface whose form is indicated in <xref ref="ch2-figure-24b" text="custom">Fig. 24 <em>b</em></xref>.
+                    It is entirely built up of straight lines; but the surface is curved everywhere, and is in general shape not unlike certain forms of table-napkin rings (<xref ref="ch2-figure-24c" text="custom">Fig. 24 <em>c</em></xref>).
+                </p>
+                <!-- Original: Fig. 24 a, b, c (no captions beyond "Fig. 24 a." and so on), three drawings side by side -->
+                <figure xml:id="ch2-figure-24">
+                    <caption/>
+                    <sidebyside widths="30% 30% 30%">
+                        <figure xml:id="ch2-figure-24a">
+                            <caption/>
+                            <image source="ch2-figure-24a">
+                                <description><p>A right circular cylinder with a vertical rod PQ on its surface, from P on the top circle to Q on the bottom circle. A third circle, partly dotted, goes round the cylinder between them, with centre O on the axis; q is the point where PQ crosses it, and Q prime is a point on it. The rod has been turned about P so that its end lies at Q prime, and O is joined to q and to Q prime.</p></description>
+                            </image>
+                        </figure>
+                        <figure xml:id="ch2-figure-24b">
+                            <caption/>
+                            <image source="ch2-figure-24b">
+                                <description><p>A short cylinder-like band whose surface is drawn as a number of parallel slanting straight lines joining its top and bottom circles, those behind dotted.</p></description>
+                            </image>
+                        </figure>
+                        <figure xml:id="ch2-figure-24c">
+                            <caption/>
+                            <image source="ch2-figure-24c">
+                                <description><p>A napkin ring: a short band, narrower at its middle than at its rims, shaded with fine vertical lines.</p></description>
+                            </image>
+                        </figure>
+                    </sidebyside>
+                </figure>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 60 (PDF 80) -->
+    <!-- Original: Miscellaneous Examples on Chapter II. (small type) -->
+    <exercises xml:id="ch2-misc-examples">
+        <title>Miscellaneous Examples on Chapter II</title>
+        <exercise xml:id="ch2-misc-1">
+            <p>
+                If <m>y=f(x)=(ax+b)/(cx-a)</m>, show that <m>x=f(y)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-2">
+            <p>
+                If <m>f(x)=f(-x)</m> for all values of <m>x</m>, <m>f(x)</m> is called an <em>even</em> function.
+                If <m>f(x)=-f(-x)</m> it is called an <em>odd</em> function.
+                Show that any function of <m>x</m>, defined for all values of <m>x</m>, is the sum of an even and an odd function of <m>x</m>.
+                [Use the identity <m>f(x)=\frac{1}{2}\{f(x)+f(-x)\}+\frac{1}{2}\{f(x)-f(-x)\}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-3">
+            <p>
+                Find all the values of <m>x</m> for which <m>y=\dfrac{x-\sqrt{2}}{\sqrt{3}-x}</m> has a rational value.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-4">
+            <p>
+                Draw the graphs of the functions
+                <md>
+                    3\sin x+4\cos x,\quad \sin\left(\frac{\pi}{\sqrt{2}}\sin x\right).
+                </md>
+                (<em>Math. Trip.</em> 1896.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-5">
+            <p>
+                Draw the graphs of the functions
+                <md>
+                    \sin x\,(a\cos^2 x+b\sin^2 x),\quad \frac{\sin x}{x}(a\cos^2 x+b\sin^2 x),\quad \left(\frac{\sin x}{x}\right)^2.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-6">
+            <p>
+                Draw graphs of the functions
+                <md>
+                    <mrow>\text{(i)}\quad \amp \arc\cos(2x^2-1)-2\arc\cos x,</mrow>
+                    <mrow>\text{(ii)}\quad \amp \arc\tan\frac{a+x}{1-ax}-\arc\tan a-\arc\tan x,</mrow>
+                </md>
+                <!-- In "arc cos a, arc tan a ... any value of a ... is a" the letter is printed in a heavier, rounder form without the hook of the a in (ii), like the book's alpha (zoom p80-m6c at 600 dpi); the words do not call for alpha, so it is written a, as the conventions ask. -->
+                where the symbols <m>\arc\cos a</m>, <m>\arc\tan a</m> denote, for any value of <m>a</m>, the least positive (or zero) angle, whose cosine or tangent is <m>a</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-7">
+            <p>
+                Verify the following method of constructing the graph of <m>f\{\phi(x)\}</m> by means of the line <m>y=x</m> and the graphs of <m>f(x)</m> and <m>\phi(x)</m>: take <m>OA=x</m> along <m>OX</m>, draw <m>AB</m> parallel to <m>OY</m> to meet <m>y=\phi(x)</m> in <m>B</m>, <m>BC</m> parallel to <m>OX</m> to meet <m>y=x</m> in <m>C</m>, <m>CD</m> parallel to <m>OY</m> to meet <m>y=f(x)</m> in <m>D</m>, and <m>DP</m> parallel to <m>OX</m> to meet <m>AB</m> in <m>P</m>: then <m>P</m> is a point on the graph required.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-8">
+            <p>
+                Show that the roots of <m>x^3+px+q=0</m> are the abscissae of the points of intersection (other than the origin) of the parabola <m>y=x^2</m> and the circle
+                <md>
+                    x^2+y^2+(p-1)y+qx=0.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-9">
+            <p>
+                The roots of <m>x^4+nx^3+px^2+qx+r=0</m> are the abscissae of the points of intersection of the parabola <m>x^2=y-\frac{1}{2}nx</m>, and the circle
+                <md>
+                    x^2+y^2+(\tfrac{1}{8}n^2-\tfrac{1}{2}pn+\tfrac{1}{2}n+q)x+(p-1-\tfrac{1}{4}n^2)y+r=0.
+                </md>
+                <!-- As printed: "1/8 n^2" (zoom p80-m9b at 600 dpi); the elimination gives 1/8 n^3. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-10">
+            <p>
+                Discuss the graphical solution of the equation
+                <md>
+                    x^m+ax^2+bx+c=0
+                </md>
+                by means of the curves <m>y=x^m</m>, <m>y=-ax^2-bx-c</m>.
+                Draw up a table of the various possible numbers of real roots.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-11">
+            <p>
+                <!-- page 61 (PDF 81) -->
+                Show that the equation
+                <md>
+                    2x=(2n+1)\pi(1-\cos x)
+                </md>
+                where <m>n</m> is a positive integer, has <m>2n+3</m> real roots and no more, roughly indicating their localities.
+                (<em>Math. Trip.</em> 1896.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-12">
+            <p>
+                Discuss the number and value of the real roots of the equations
+                <md>
+                    <mrow>(1)\quad \cot x+x-\tfrac{3}{2}\pi=0,\qquad (2)\quad x^2+\sin^2 x=1,\qquad (3)\quad \tan x=2x/(1+x^2),</mrow>
+                    <mrow>(4)\quad \sin x-x+\tfrac{1}{6}x^3=0,\qquad (5)\quad (1-\cos x)\tan\alpha-x+\sin x=0.</mrow>
+                </md>
+                <!-- The alpha in (5) has the book's alpha form, without the hook of a (zoom p81-m12); it is a constant angle. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-13">
+            <p>
+                Determine a polynomial of the 5th degree which has, for <m>x=-1</m>, <m>-\frac{1}{2}</m>, 0, <m>\frac{1}{2}</m>, 1 the values 3, 7, 2, 0, 4.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-14">
+            <p>
+                The polynomial of the second degree which assumes, when <m>x=a</m>, <m>b</m>, <m>c</m>, the values <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, is
+                <md>
+                    \alpha\frac{(x-b)(x-c)}{(a-b)(a-c)}+\beta\frac{(x-c)(x-a)}{(b-c)(b-a)}+\gamma\frac{(x-a)(x-b)}{(c-a)(c-b)}.
+                </md>
+                Give a similar formula for the polynomial of the <m>(n-1)</m>-th degree which assumes, when <m>x=a_1</m>, <m>a_2</m>, ... <m>a_n</m>, the values <m>\alpha_1</m>, <m>\alpha_2</m>, ... <m>\alpha_n</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-15">
+            <p>
+                If <m>x</m> is a rational function of <m>y</m>, and <m>y</m> is a rational function of <m>x</m>, show that <m>Axy+Bx+Cy+D=0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-16">
+            <p>
+                If <m>y</m> is a rational function of <m>x</m>, with rational coefficients, then <m>y</m> has a rational value for all rational values of <m>x</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-17">
+            <p>
+                If <m>y</m> is an algebraical function of <m>x</m>, <m>x</m> is an algebraical function of <m>y</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-18">
+            <p>
+                Verify that for values of <m>x</m> between 0 and 1 the equation
+                <md>
+                    \cos\tfrac{1}{2}\pi x=1-\frac{x^2}{x+(x-1)\surd\left(\dfrac{2-x}{3}\right)}
+                </md>
+                is approximately true.
+                <!-- The page prints two dots after "tables" ("tables.."), the second a stray mark. -->
+                [Take <m>x=0</m>, <m>\frac{1}{6}</m>, <m>\frac{1}{3}</m>, <m>\frac{1}{2}</m>, <m>\frac{2}{3}</m>, <m>\frac{5}{6}</m>, 1, and use tables.
+                For which of these values is the formula exact?]
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-19">
+            <p>
+                The equation
+                <md>
+                    a_0x^n+na_1x^{n-1}y+\frac{n(n-1)}{1\,.\,2}a_2x^{n-2}y^2+\dots+a_ny^n=0
+                </md>
+                represents <m>n</m> straight lines through the origin.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-20">
+            <p>
+                Show that the line <m>Ax+By+C=0</m> and the two lines represented by
+                <md>
+                    (Ax+By)^2-3(Ay-Bx)^2=0
+                </md>
+                form the sides of an equilateral triangle.
+                (<em>Math. Trip.</em> 1906.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-21">
+            <p>
+                The equation of the circle described on the line joining <m>(x, y)</m> and <m>(x', y')</m> as diameter is <m>(x-x')(x-x'')+(y-y')(y-y'')=0</m>.
+                <!-- As printed: "(x, y) and (x', y')" (zoom p81-m21b); the equation needs the end-points (x', y') and (x'', y''). -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-22">
+            <p>
+                The general equation of a circle through <m>(x', y')</m> and <m>(x'', y'')</m> may be expressed in either of the forms
+                <md>
+                    <mrow>(1)\quad (x-x')(y-y'')-(x-x'')(y-y')</mrow>
+                    <mrow>\qquad\qquad =\{(x-x')(x-x'')+(y-y')(y-y'')\}\tan\alpha,</mrow>
+                    <!-- page 62 (PDF 82) begins with form (2) -->
+                    <mrow>(2)\quad (x-x')\left(x-x''+\frac{\lambda}{x''-x'}\right)+(y-y')\left(y-y''-\frac{\lambda}{y''-y'}\right)=0.
+                    </mrow>
+                </md>
+                Here <m>\alpha</m> is the angle contained in one of the segments of the circle.
+                Express <m>\lambda</m> in terms of <m>\alpha</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-23">
+            <p>
+                The general equation of a circle cutting <m>x^2+y^2+2\lambda x+c=0</m> orthogonally, for all values of <m>\lambda</m>, is <m>x^2+y^2+2\mu y-c=0</m>.
+                Sketch the two sets of circles.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-24">
+            <p>
+                The general equation of all circles cutting at right angles the two circles <m>x^2+y^2-2a_1x-2b_1y+c_1=0</m>, <m>x^2+y^2-2a_2x-2b_2y+c_2=0</m> is
+                <md>
+                    \begin{vmatrix} x^2+y^2 \amp x \amp y \\ c_1 \amp a_1 \amp b_1 \\ c_2 \amp a_2 \amp b_2 \end{vmatrix}+\lambda\begin{vmatrix} x \amp y \amp 1 \\ a_1 \amp b_1 \amp 1 \\ a_2 \amp b_2 \amp 1 \end{vmatrix}=0.
+                </md>
+                (<em>Math. Trip.</em> 1906.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-25">
+            <p>
+                Show that the intersection of the two circular cylinders <m>x^2+y^2=1</m>, <m>x^2+z^2=1</m>, consists of two plane curves.
+                Give a sketch of the cylinders and their line of intersection.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-26">
+            <title>Sections of a right circular cone by a plane</title>
+            <p>
+                Show that the cone <m>x^2+y^2=z^2\tan^2\alpha</m> and the plane <m>z=x\tan\theta+c</m> intersect in a curve whose projection on the plane <m>XOY</m> is <m>x^2+y^2=(x\tan\theta+c)^2\tan^2\alpha</m>.
+            </p>
+            <p>
+                Taking axes <m>O'\xi</m>, <m>O'\eta</m> in the plane of section, <m>O'</m> being on <m>OZ</m> and <m>O'\eta</m> parallel to <m>OY</m>, show that the equation of the curve of section is
+                <md>
+                    <mrow xml:id="ch2-misc-26-eq-1">\xi^2\cos^2\theta+\eta^2=(\xi\sin\theta+c)^2\tan^2\alpha \tag{1}</mrow>
+                </md>
+                <!-- The page prints a full stop after the label: "(1)." -->
+                Show that this curve consists of a single closed branch, a single infinite branch, or two infinite branches, according as <m>\theta \lesseqgtr \frac{1}{2}\pi-\alpha</m>, and that in any case it is symmetrical about <m>O'\xi</m>.
+                <!-- The sign is printed as <, = and > stacked; written \lesseqgtr. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-27">
+            <p>
+                Show that the equation <xref ref="ch2-misc-26-eq-1" text="custom">(1)</xref> of the last example may be expressed in the form
+                <md>
+                    (\xi-\gamma)^2+\eta^2=e^2(\xi-\kappa)^2,
+                </md>
+                where
+                <md>
+                    e=\sin\theta\sec\alpha,\quad \gamma=-\frac{c\sin\alpha\sin\theta}{\sin\alpha\pm\cos\theta},
+                </md>
+                and
+                <md>
+                    \kappa=-\frac{c\sin\alpha}{\sin\theta}\,\frac{1\pm\sin\alpha\cos\theta}{\sin\alpha\pm\cos\theta};
+                </md>
+                unless <m>\theta=\frac{1}{2}\pi-\alpha</m>, in which case
+                <md>
+                    e=1,\quad \gamma=-\tfrac{1}{2}c\cos\alpha,\quad \kappa=-\tfrac{1}{2}c\sec\alpha(1+\sin^2\alpha).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-28">
+            <p>
+                Deduce that the section is a curve such that the distance of any point on the curve from a fixed point <m>(\gamma, 0)</m> is <m>e</m> times its distance from a fixed line <m>\xi-\kappa=0</m>, i.e. that the curve is a conic, having the focus and directrix property which is usually adopted as the definition of a conic in books on Conic Sections.
+                The conic is an ellipse, parabola, or hyperbola, according as <m>e \lesseqgtr 1</m>; and, except in the special cases when <m>e=1</m> or <m>e=0</m>, has two foci <m>(\gamma, 0)</m> and two corresponding directrices.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-29">
+            <p>
+                <!-- page 63 (PDF 83) -->
+                Let <m>A</m>, <m>A'</m> be the vertices of the conic, i.e. the points where the conic cuts the axis of symmetry <m>O'\xi</m>, <m>S</m>, <m>S'</m> the foci, and <m>K</m>, <m>K'</m> the points where the directrices cut <m>O'\xi</m>.
+                Show that <m>A</m>, <m>A'</m> are given by <m>\xi=\mp c\sin\alpha/\cos(\alpha\mp\theta)</m>, that <m>A</m> lies between <m>S</m> and <m>K</m> and <m>A'</m> between <m>S'</m> and <m>K'</m>, and that the length of the <sq>major axis</sq> <m>AA'</m> is <m>2c\sin\alpha\cos\alpha\cos\theta/(\cos^2\theta-\sin^2\alpha)</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-30">
+            <p>
+                Show further that if we take axes parallel to <m>O'\xi</m>, <m>O'\eta</m> through <m>C</m>, the middle point of <m>AA'</m>, the equation of the curve becomes of the form
+                <md>
+                    (x^2/a^2)+(y^2/b^2)=1,
+                </md>
+                where <m>a=\frac{1}{2}AA'</m> and <m>b=a\surd(1-e^2)</m>, or
+                <md>
+                    (x^2/a^2)-(y^2/b^2)=1,
+                </md>
+                where <m>a=\frac{1}{2}AA'</m> and <m>b=a\surd(e^2-1)</m>, according as <m>e \lessgtr 1</m>.
+                Sketch the forms of the curves.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-31">
+            <p>
+                In the case when <m>e=1</m>, show that the one point <m>A</m> where the curve cuts <m>O'\xi</m> is given by <m>\xi=-\frac{1}{2}c\sec\alpha</m>, and that by taking axes through this point we can reduce the equation of the curve to the form <m>y^2=4ax</m>, where <m>a=\frac{1}{2}c\sin\alpha\tan\alpha</m>.
+            </p>
+            <p>
+                [For an account of the simplest properties of the conic sections, deducible from the equations <m>(x^2/a^2)\pm(y^2/b^2)=1</m> or <m>y^2=4ax</m>, we must refer to treatises dealing specially with this subject.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-32">
+            <p>
+                Show that the most general equation of the second degree, viz.
+                <md>
+                    ax^2+2hxy+by^2+2gx+2fy+c=0
+                </md>
+                represents a conic.
+                [It is this property which accounts for the importance of the conic sections.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-33">
+            <p>
+                Show that the equation represents an ellipse, parabola, or hyperbola, according as <m>h^2 \lesseqgtr ab</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-34">
+            <p>
+                The equation
+                <md>
+                    ax^2+2hxy+by^2+2(gx+fy)(lx+my)+c(lx+my)^2=0
+                </md>
+                represents the two lines joining the origin to the points in which the line <m>lx+my=1</m> cuts the conic <m>ax^2+2hxy+by^2+2gx+2fy+c=0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-35">
+            <p>
+                Show directly that if the cylinder <m>x^2+y^2=1</m> is cut by a plane neither parallel nor perpendicular to its axis, the intersection is a curve possessing the focus and directrix property of a conic.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-36">
+            <p>
+                The curve
+                <md>
+                    \lambda f(x, y)\phi(x, y)+\mu F(x, y)\Phi(x, y)=0
+                </md>
+                passes through all points of intersection of <m>f=0</m> and <m>F=0</m>, of <m>f=0</m> and <m>\Phi=0</m>, of <m>\phi=0</m> and <m>F=0</m>, and of <m>\phi=0</m> and <m>\Phi=0</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-37">
+            <p>
+                <!-- As printed: "λ_r = a_r x + b_r y + c_r" (zoom p83-m37), where L_r is meant. -->
+                If <m>\lambda_r=a_rx+b_ry+c_r</m>, the equation <m>\lambda L_1L_3+\mu L_2L_4=0</m> is the general equation of a conic circumscribing the quadrangle formed by the four lines <m>L_1=0</m>, <m>L_2=0</m>, <m>L_3=0</m>, <m>L_4=0</m> taken in order.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-38">
+            <p>
+                <!-- page 64 (PDF 84) -->
+                Determine the equation of the surface generated when the circle
+                <md>
+                    y=0,\quad (x-a)^2+z^2=1
+                </md>
+                rotates round the axis of <m>z</m>.
+                Sketch the form of the surface for different values of <m>a</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-39">
+            <p>
+                What is the form of the graph of the functions
+                <md>
+                    z=[x]+[y],\quad z=x+y-[x]-[y]?
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-40">
+            <p>
+                What is the form of the graph of the functions <m>z=\sin x+\sin y</m>, <m>z=\sin x\sin y</m>, <m>z=\sin xy</m>, <m>z=\sin(x^2+y^2)</m>?
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-41">
+            <title>Geometrical Constructions for irrational numbers</title>
+            <p>
+                In <xref ref="ch1" text="custom">Chapter I.</xref> we indicated one or two simple geometrical constructions for a length equal to <m>\sqrt{2}</m>, starting from a given unit length.
+                We also showed how to construct the roots of any quadratic equation <m>ax^2+2bx+c=0</m>, it being supposed that we can construct lines whose lengths are equal to any of the ratios of the quantities <m>a</m>, <m>b</m>, <m>c</m>.
+                All these constructions were what may be called Euclidean constructions; they depended on the ruler and compass only.
+            </p>
+            <p>
+                It is fairly obvious that any irrational expression, however complicated, can be constructed by means of these methods, <em>provided it only contains square roots</em>.
+                Thus
+                <md>
+                    {}^4\!\surd\left\{\surd\left(\frac{17+3\sqrt{11}}{17-3\sqrt{11}}\right)-\surd\left(\frac{17-3\sqrt{11}}{17+3\sqrt{11}}\right)\right\}
+                </md>
+                is a case in point.
+                This contains a fourth root, but this is of course the square root of a square root.
+                We should begin by constructing <m>\sqrt{11}</m>, e.g. as the mean between 1 and 11: then <m>17+3\sqrt{11}</m>, and so on.
+                Or these two mixed surds might be constructed directly as the roots of <m>x^2-34x+190=0</m>.
+            </p>
+            <p>
+                Conversely, <em>only</em> irrationals of this kind <em>can</em> be constructed by Euclidean methods.
+                Starting from a unit length we can construct any <em>rational</em> length.
+                And hence we can construct the line <m>ax+by+c=0</m>, or the circle
+                <md>
+                    (x-\alpha)^2+(y-\beta)^2=r^2,\quad (\text{or } x^2+y^2+2gx+2fy+d=0)
+                </md>
+                <em>provided the constants which occur in these equations are rational</em>.
+            </p>
+            <p>
+                Now in any Euclidean construction, each new point introduced into the figure is determined as the intersection of two lines or circles, or a line and a circle.
+                But if the coefficients are rational, such a pair of equations as
+                <md>
+                    ax+by+c=0,\quad x^2+y^2+2gx+2fy+d=0
+                </md>
+                give, on solution, values of <m>x</m> and <m>y</m> of the form <m>m+n\sqrt{p}</m>, where <m>m</m>, <m>n</m>, <m>p</m> are rational: for if we substitute for <m>x</m> in terms of <m>y</m> in the second equation we obtain a quadratic in <m>y</m> with rational coefficients.
+                Hence the coordinates of all points obtained by means of lines and circles with rational coefficients are expressible by rational numbers and quadratic surds.
+                And so the same is true of the distance <m>\surd\{(x_1-x_2)^2+(y_1-y_2)^2\}</m> between any two points so obtained.
+            </p>
+            <p>
+                With the irrational distances thus constructed we may proceed to construct
+                <!-- page 65 (PDF 85) -->
+                a number of lines and circles whose coefficients may now themselves involve quadratic surds.
+                It is evident, however, that by the use of such lines and circles we can still only construct lengths expressible by square roots only, though our surd expressions may now be of a more complicated form.
+                And it is clear that this remains true however far we may go.
+                Hence <em>Euclidean methods will construct any surd expression involving square roots, and no others</em>.
+                In particular they will not construct <m>\sqrt[3]{2}</m>, i.e. they will not solve the problem of <em>the duplication of the cube</em>, which was one of the famous problems of antiquity.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-42">
+            <title>Approximate quadrature of the circle</title>
+            <p>
+                Let <m>O</m> be the centre of a circle of radius <m>R</m>.
+                On the tangent at <m>A</m> take <m>AP=\frac{11}{5}R</m> and <m>AQ=\frac{13}{5}R</m>, in the same direction.
+                On <m>AO</m> take <m>AN=OP</m> and draw <m>NM</m> parallel to <m>OQ</m> and cutting <m>AP</m> in <m>M</m>.
+                Show that
+                <md>
+                    AM=\tfrac{13}{25}\sqrt{146}\,.\,R,
+                </md>
+                and that to take <m>AM</m> as being equal to the circumference of the circle would lead to a value of <m>\pi</m> correct to five places of decimals.
+            </p>
+            <p>
+                If <m>R</m> is the earth's radius, the error in supposing <m>AM</m> to be its circumference is less than 11 yards.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-43">
+            <p>
+                Show that the only lengths which can be constructed <em>with the ruler only</em>, starting from a given unit length, are <em>rational</em> lengths.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-44">
+            <title>Constructions for <m>\sqrt[3]{2}</m></title>
+            <p>
+                <m>O</m> is the vertex and <m>S</m> the focus of the parabola <m>y^2=4x</m>, and <m>P</m> is one of its points of intersection with the parabola <m>x^2=2y</m>.
+                Show that <m>OP</m> meets the latus rectum of the first parabola in a point <m>Q</m> such that <m>SQ=\sqrt[3]{2}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch2-misc-45">
+            <p>
+                Take a circle of unit diameter, a diameter <m>OA</m> and the tangent at <m>A</m>.
+                Draw a chord <m>OBC</m> cutting the circle at <m>B</m> and the tangent at <m>C</m>.
+                On this line take <m>OM=BC</m>.
+                Taking <m>O</m> as origin and <m>OA</m> as axis of <m>x</m>, show that the locus of <m>M</m> is the curve
+                <md>
+                    (x^2+y^2)x-y^2=0
+                </md>
+                (the <em>Cissoid of Diocles</em>).
+                Sketch the curve.
+                Take along the axis of <m>y</m> a length <m>OD=2</m>.
+                Let <m>AD</m> cut the curve in <m>P</m> and <m>OP</m> cut the tangent at <m>A</m> in <m>Q</m>.
+                Show that <m>AQ=\sqrt[3]{2}</m>.
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

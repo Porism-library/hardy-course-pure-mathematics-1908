@@ -1,0 +1,10 @@
+entry: ch2
+decisions:
+  - pdf_page: 81
+    where: "Miscellaneous Examples on Chapter II, Ex. 21 (ch2-misc-21)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the end-points as (x, y) and (x', y') (zoom p81-m21b), but the transcription had silently corrected them to (x', y') and (x'', y''). Restored as printed, with an XML comment saying the equation needs (x', y') and (x'', y''). This follows how the entry keeps its other misprints (Misc. Exs. 9 and 37). The intended reading is plain from the equation, so no reader note is needed."
+summary: "The single finding was right: Misc. Ex. 21 on p. 81 had a silently corrected misprint. It is now restored as printed, with a comment. There were no other findings."

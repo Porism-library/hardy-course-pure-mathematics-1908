@@ -92,7 +92,7 @@
         </p>
 
         <p>
-            The functions <m>\phi</m>, <m>\psi</m> are of course essentially real.
+            The functions <m>\phi</m>, <m>\psi</m> are of course<!-- the scan shows a tiny tailless speck at the baseline after "course", not a clear comma; omitted --> essentially real.
             But we may suppose <m>g</m> and <m>h</m> complex, if we please, the integral of a complex function of a real variable <m>t</m> being naturally defined by the equation
             <md>
                 \int_{t_0}^{t_1} \{G(t) + iH(t)\}\, dt = \int_{t_0}^{t_1} G(t)\, dt + i\int_{t_0}^{t_1} H(t)\, dt.

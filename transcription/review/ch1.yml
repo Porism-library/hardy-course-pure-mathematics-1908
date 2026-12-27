@@ -1,0 +1,11 @@
+entry: ch1
+decisions:
+  - pdf_page: 29
+    pdf_pages: [29, 39, 42, 43, 44]
+    where: "§ 4, display after 'For suppose, if possible,'; Misc. Exs. 2, 12, 24, 25, 26, 32"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule. Every α reading matches the page. At 300 dpi the glyph is bolder and rounder than the italic a nearby ('ax + by + cz' against 'αx + βy + γz' on PDF 39; α in Ex. 25 beside 'a − b³' on PDF 43; α₀ in Ex. 32 against a₀ in Ex. 31 on PDF 44), and each one is paired with β or defined as a root or an algebraic number. The a/α rule in conventions.md was open ('flag each occurrence'). It is now settled: read α when glyph and context agree, otherwise a; flag only real conflicts. Nothing in ch1.ptx changed."
+summary: "The only finding (a flag on the α readings, asked for by the open a/α rule) was checked on PDFs 29, 39, 43 and 44 and rejected, because the transcription already matches the page. As this is the pilot entry, the a/α rule in conventions.md is now settled (new rule). The transcription is unchanged."

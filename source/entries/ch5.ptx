@@ -712,7 +712,7 @@
                 <p>
                     Draw a graph of the function
                     <md>
-                        y = \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\} \middle/ \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\}.
+                        y = \left. \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\} \middle/ \left\{\frac{1}{x - 1} + \frac{1}{x - \frac{1}{2}} + \frac{1}{x - \frac{1}{3}} + \frac{1}{x - \frac{1}{4}}\right\} \right..
                     </md>
                     Has it a limit as <m>x \to 0</m>?
                 </p>
@@ -815,7 +815,7 @@
                 <p>
                     Does the function
                     <md>
-                        y = \left(\sin\frac{1}{x}\right) \middle/ \left(\sin\frac{1}{x}\right)
+                        y = \left. \left(\sin\frac{1}{x}\right) \middle/ \left(\sin\frac{1}{x}\right) \right.
                     </md>
                     tend to a limit as <m>x</m> tends to 0?
                 </p>

@@ -1,0 +1,26 @@
+entry: ch4
+decisions:
+  - pdf_page: 138
+    where: "§ 51, quotation 'if, given any positive number ... lim φ(n) = l.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation opens in prose and closes inside the display after its full stop, as the reviewer says the page shows. An sq element is inline and cannot hold an md display, so the opening <lsq/> and the closing \\text{'} in the display are the only way to keep the printed marks. The file says so in a comment."
+  - pdf_page: 146
+    pdf_pages: [146, 147]
+    where: "§ 55, Examples XXVIII"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A section holds only one exercises division, so the second set of the article has to be an exercisegroup, and PreTeXt cannot restart exercise numbers inside one. The heading 'Examples XXVIII' is kept as the group's title, and the cross-reference 'Ex. XXVIII. 7' (PDF 158) keeps its printed text through text=\"custom\". The source documents this choice in a comment."
+  - pdf_page: 168
+    pdf_pages: [168, 169]
+    where: "§ 71, Examples XXXII"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "Same case as Examples XXVIII: a second exercise set in one section has to be an exercisegroup, whose numbers continue from the first set. The title and the custom-text cross-references keep the printed numbers. The choice is documented in the source."
+summary: "Three minor markup findings, all rejected because PreTeXt cannot express them: a quotation that closes inside a display (§ 51), and second example sets in §§ 55 and 71 that are numbered on from the first set. Neither reviewer found an error in the text or the mathematics, and the transcription is unchanged."

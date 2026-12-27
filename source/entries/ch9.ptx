@@ -1,8 +1,2618 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IX. The logarithmic and exponential functions of a real variable -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 341 (PDF 361) -->
+    <!-- The heading prints "CHAPTER IX." and "THE LOGARITHMIC AND EXPONENTIAL FUNCTIONS OF A REAL VARIABLE." in capitals. -->
     <title>The logarithmic and exponential functions of a real variable</title>
-    <p>
-        Not yet transcribed (printed pages 341-375).
-    </p>
+
+    <!-- Original: § 178 (no title printed) -->
+    <section xml:id="ch9-art-178">
+        <title/>
+
+        <p>
+            The number of essentially different types of functions with which we have been concerned in the foregoing chapters is not very large.
+            Among those which have occurred the most important for ordinary purposes are polynomials, rational functions, algebraical functions, explicit or implicit, and trigonometrical functions, direct or inverse.
+        </p>
+
+        <p>
+            We are however far from having exhausted the list of functions which are important in mathematics.
+            As the range of mathematical knowledge has widened so have new classes of functions, one after another, been introduced and defined, and their properties investigated.
+            These new functions have generally been introduced because it appeared that some problem which was occupying the attention of mathematicians was incapable of solution by means of the functions already known.
+            The process may fairly be compared with that by which the irrational and complex numbers were first introduced, when it was found that certain algebraical equations could not be solved by means of the numbers already recognised.
+            One of the most fruitful sources of new functions has been the problem of <em>integration</em>.
+            Attempts have been made to integrate some function <m>f(x)</m> in terms of functions already known.
+            These attempts have failed; and after a certain number of failures it has begun to appear probable that the problem is insoluble.
+            Sometimes it has been <em>proved</em> that this is so; but as a rule such a strict proof has not been forthcoming until later on.
+            Generally it has happened that mathematicians have taken the impossibility for granted as soon as they have become reasonably convinced of it, and have introduced a new function <m>F(x)</m> <em>defined</em> by its
+            <!-- page 342 (PDF 362) -->
+            possessing the required property, viz. that <m>F'(x) = f(x)</m>.
+            The properties of <m>F(x)</m> have been investigated by starting from this definition, and it has then appeared that <m>F(x)</m> has properties which no finite combination of the functions previously known could possibly have; and thus the correctness of the assumption that the original problem could not possibly be solved has been established.
+            One such case has occurred in the preceding pages, when in <xref ref="ch6" text="custom">Ch. VI</xref> we defined the function <m>\log x</m> by means of the equation
+            <md>
+                \log x = \int \frac{dx}{x}.
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            Let us consider what grounds we have for supposing <m>\log x</m> to be a really new function.
+            We have already seen (Ex. XLIV. 5<!-- XREF: ch6, Ex. XLIV. 5 (probably) -->) that it cannot be a rational function, since the derivative of a rational function is itself a rational function, whose denominator contains only repeated factors.
+            The question whether it can be an algebraical or trigonometrical function is more difficult.
+            But it is very easy to become convinced by a few experiments that differentiation will never get rid of <em>algebraical irrationalities</em>.
+            For example if we differentiate <m>\surd(1+x)</m> any number of times the derivative is always the product of <m>\surd(1+x)</m> by a rational function.
+            And so generally<mdash/>the reader should test the correctness of the statement by experimenting with a number of examples, such as <m>\surd(x+\sqrt{x})</m>, <m>(1-\sqrt[3]{x})/(1+\sqrt[3]{x})</m>.
+            Similarly with the trigonometrical functions: if we differentiate a function which involves <m>\sin x</m>, or <m>\cos x</m>, one or other of these functions persists in the result; while differentiation of a function which involves <m>\arc\sin x</m> or <m>\arc\tan x</m> always leads to a function involving <m>\surd(1-x^2)</m> or <m>1+x^2</m> in a form impossible to eliminate.
+        </p>
+
+        <p>
+            We have therefore, not indeed a strict proof that <m>\log x</m> is a new function<mdash/>that we do not profess to give<!-- Original: footnote * on page 342 --><fn xml:id="ch9-fn-1">For such a proof see p. 35 of the author's tract quoted on p. 225<!-- XREF: ch6, page 225 (PDF 245), the passage or footnote quoting the author's tract -->.</fn><mdash/>but a reasonable presumption that it is.
+            <!-- The first dash is printed as a dash followed by a short hyphen ("function—-"); read as one dash. -->
+            We shall therefore treat it as such, and we shall find on examination that its properties are quite unlike those of any function which we have come across hitherto.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 179 -->
+    <section xml:id="ch9-art-179">
+        <title>Definition of <m>\log x</m></title>
+
+        <p>
+            We define <m>\log x</m>, the logarithm of <m>x</m>, by the equation
+            <md>
+                \log x = \int_1^x \frac{dt}{t}.
+            </md>
+            Here <m>x</m> is <em>positive</em>: if <m>x</m> is negative the integral has no meaning (Ex. LXXVIII. 2<!-- XREF: ch8, Ex. LXXVIII. 2 (probably) -->).
+            We might have chosen a lower limit other than 1; but 1 proves to be the most convenient.
+            With this definition <m>\log 1 = 0</m>.
+        </p>
+
+        <p>
+            We shall now consider how <m>\log x</m> behaves as <m>x</m> varies from 0
+            <!-- page 343 (PDF 363) -->
+            towards <m>\infty</m>.
+            It follows at once from the definition that <m>\log x</m> is a continuous function of <m>x</m> which increases steadily with <m>x</m> and has a derivative
+            <md>
+                D_x \log x = 1/x.
+            </md>
+            Moreover (§ 158<!-- XREF: ch8, § 158 -->) <m>\log x</m> tends to <m>+\infty</m> with <m>x</m>.
+        </p>
+
+        <p>
+            If <m>x</m> is positive but less than 1, <m>\log x</m> is negative.
+            For
+            <md>
+                \log x = \int_1^x \frac{dt}{t} = -\int_x^1 \frac{dt}{t} \lt 0.
+            </md>
+        </p>
+
+        <p>
+            Moreover, if we make the substitution <m>t = 1/u</m> in the integral, we obtain
+            <md>
+                \log x = \int_1^x \frac{dt}{t} = -\int_1^{1/x} \frac{du}{u} = -\log(1/x).
+            </md>
+            Thus as <m>x</m> varies from 1 downwards towards 0, <m>\log x</m> tends steadily to <m>-\infty</m>.
+        </p>
+
+        <p>
+            The general form of the graph of the logarithmic function is shown in <xref ref="ch9-figure-67" text="custom">Fig. 67</xref>.
+            Since the derivative of <m>\log x</m> is <m>1/x</m>, the slope of the curve is very gentle when <m>x</m> is very large, and very steep when <m>x</m> is very small.
+        </p>
+
+        <!-- Original: Fig. 67, printed in the middle of the paragraph above, after "the slope of" -->
+        <figure xml:id="ch9-figure-67">
+            <caption/>
+            <image source="ch9-figure-67" width="40%">
+                <description><p>Graph of log x. Axes OX and OY cross at O; the point 1 is marked on OX. The curve rises steeply from far down near the negative y-axis, just to the right of it, crosses the x-axis at 1, and then flattens out, rising ever more slowly to the right.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: Examples LXXXIV. (set in small type, as are all the Examples) -->
+        <exercises xml:id="ch9-examples-LXXXIV">
+            <title>Examples LXXXIV</title>
+            <exercise xml:id="ch9-ex-LXXXIV-1">
+                <p>
+                    Prove from the definition that if <m>u \gt 0</m> then
+                    <md>
+                        u/(1+u) \lt \log(1+u) \lt u.
+                    </md>
+                </p>
+                <p>
+                    [For <m>\log(1+u) = \displaystyle\int_0^u \frac{dt}{1+t}</m>, and the subject of integration lies between 1 and <m>1/(1+u)</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIV-2">
+                <p>
+                    Prove that, if <m>u \gt 0</m>, <m>\log(1+u)</m> lies between <m>u-\frac{1}{2}u^2</m> and <m>u-\{\frac{1}{2}u^2/(1+u)\}</m>.
+                    [Use the fact that <m>\log(1+u) = u - \displaystyle\int_0^u \frac{t\, dt}{1+t}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIV-3">
+                <p>
+                    If <m>0 \lt u \lt 1</m> then <m>u \lt -\log(1-u) \lt u/(1-u)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIV-4">
+                <p>
+                    <!-- page 344 (PDF 364) -->
+                    Prove that
+                    <md>
+                        \lim_{x\to 1} \frac{\log x}{x-1} = \lim_{t\to 0} \frac{\log(1+t)}{t} = 1.
+                    </md>
+                </p>
+                <p>
+                    [Use <xref ref="ch9-ex-LXXXIV-1" text="custom">Ex. 1</xref>.]
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 180 -->
+    <section xml:id="ch9-art-180">
+        <title>The functional equation satisfied by <m>\log x</m></title>
+
+        <!-- Original: the italic statement that follows the heading of § 180 (no heading of its own; the text calls it "the theorem"), page 344 -->
+        <theorem xml:id="ch9-art-180-theorem">
+            <statement>
+                <p>
+                    The function <m>\log x</m> is a solution of the functional equation
+                    <md>
+                        <mrow xml:id="ch9-art-180-eq-1">f(xy) = f(x) + f(y) \quad\dots\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+                    </md>
+                    <!-- The page prints a full stop after the label: "(1)." -->
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, making the substitution <m>t = yu</m>, we see that
+            <md>
+                <mrow>\log(xy) \amp = \int_1^{xy} \frac{dt}{t} = \int_{1/y}^x \frac{du}{u} = \int_1^x \frac{du}{u} - \int_1^{1/y} \frac{du}{u}</mrow>
+                <mrow>\amp = \log x - \log\left(\frac{1}{y}\right) = \log x + \log y,</mrow>
+            </md>
+            which proves the theorem.
+        </p>
+
+        <!-- Original: Examples LXXXV. -->
+        <exercises xml:id="ch9-examples-LXXXV">
+            <title>Examples LXXXV</title>
+            <exercise xml:id="ch9-ex-LXXXV-1">
+                <p>
+                    It can be shown that there is no solution of the equation <xref ref="ch9-art-180-eq-1" text="custom">(1)</xref> fundamentally distinct from <m>\log x</m>.
+                    For, if we suppose <m>f(x)</m> to be a function which has a differential coefficient (and other functions may be neglected as of no practical importance) we obtain by differentiating the functional equation, first with respect to <m>x</m>, and then with respect to <m>y</m>, the two equations
+                    <md>
+                        yf'(xy) = f'(x),\quad xf'(xy) = f'(y);
+                    </md>
+                    and so, eliminating <m>f'(xy)</m>, <m>xf'(x) = yf'(y)</m>.
+                    But if this if true for every pair of values of <m>x</m> and <m>y</m>, we must have <m>xf'(x) = C</m>, or <m>f'(x) = C/x</m>, where <m>C</m> is a constant.
+                    <!-- "if this if true": so printed (300 dpi zoom). -->
+                    Hence
+                    <md>
+                        f(x) = \int \frac{C}{x}\, dx + C' = C\log x + C'.
+                    </md>
+                </p>
+                <p>
+                    Thus there is no solution fundamentally distinct from <m>\log x</m><mdash/>except the trivial solution <m>f(x) = 0</m>, given by taking <m>C = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXV-2">
+                <p>
+                    Show in the same way that there is no solution of the equation
+                    <md>
+                        f(x) + f(y) = f\{(x+y)/(1-xy)\}
+                    </md>
+                    fundamentally distinct from <m>\arc\tan x</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 181 -->
+    <section xml:id="ch9-art-181">
+        <title>The manner in which <m>\log x</m> tends to <m>+\infty</m> with <m>x</m></title>
+
+        <p>
+            It will be remembered that in <xref ref="ch5" text="custom">Ch. V</xref> we defined functions of <m>x</m> which tend to <m>+\infty</m> with <m>x</m> in certain different ways, distinguishing between those which, when <m>x</m> is large, are of the first, second, third, <m>\dots</m> orders of greatness.
+            A function <m>f(x)</m> was said to be of the <m>k</m>th order of greatness when <m>f(x)/x^k</m> tends to a limit different from zero as <m>x</m> tends to <m>+\infty</m>.
+        </p>
+
+        <p>
+            It is easy to define a whole series of functions which tend to <m>+\infty</m> with <m>x</m>, but whose order of greatness is smaller than the first.
+            <!-- page 345 (PDF 365) -->
+            Thus <m>\sqrt{x}</m>, <m>\sqrt[3]{x}</m>, <m>\sqrt[4]{x}</m>, <m>\dots</m> are such functions.
+            We may say generally that <m>x^\alpha</m>, where <m>\alpha</m> is any positive rational number, is of the <m>\alpha</m>th order of greatness when <m>x</m> is large.
+            We may suppose <m>\alpha</m> as small as we please, e.g. less than ·0000001.
+            And it might be thought that by giving <m>\alpha</m> all possible values we should exhaust the possible <sq>orders of infinity</sq> of <m>f(x)</m>.
+            At any rate it might be supposed that if <m>f(x)</m> tends to <m>+\infty</m> with <m>x</m>, however slowly, we could always find a value of <m>\alpha</m> so small that <m>x^\alpha</m> would tend to <m>+\infty</m> more slowly still: and conversely that if <m>f(x)</m> tends to <m>+\infty</m> with <m>x</m>, however rapidly, we could always find a value of <m>\alpha</m> so great that <m>x^\alpha</m> would tend to <m>+\infty</m> more rapidly still.
+        </p>
+
+        <p>
+            Perhaps the most interesting feature of the function <m>\log x</m> is its behaviour as <m>x</m> tends to <m>+\infty</m>.
+            It shows that the presupposition stated above, which seems so natural, is unfounded.
+            <em>The logarithm of <m>x</m> tends to <m>+\infty</m> with <m>x</m>, but more slowly than <alert>any</alert> positive power of <m>x</m>, integral or fractional.</em>
+            <!-- "any" is printed in bold inside the italic sentence. -->
+            In other words <m>\log x\to +\infty</m> but <m>(\log x)/x^\alpha \to 0</m> for <em>all</em> positive values of <m>\alpha</m>.
+        </p>
+
+        <p>
+            This fact is sometimes loosely expressed by saying that <sq>the order of infinity of <m>\log x</m> is infinitely small</sq><mdash/>but to say that anything is <sq>infinitely small</sq> is, strictly speaking, just as meaningless as to say that anything is <sq>infinitely great,</sq> or that <m>x = \infty</m>, and we therefore advise the reader to avoid such modes of expression.
+        </p>
+    </section>
+
+    <!-- Original: § 182 -->
+    <section xml:id="ch9-art-182">
+        <title>Proof that <m>(\log x)/x^\alpha \to 0</m> as <m>x\to +\infty</m></title>
+
+        <p>
+            Let <m>\beta</m> be any positive number.
+            Then if <m>t \gt 1</m>, <m>1/t \lt 1/t^{1-\beta}</m>, and so
+            <md>
+                \log x = \int_1^x \frac{dt}{t} \lt \int_1^x \frac{dt}{t^{1-\beta}},
+            </md>
+            or
+            <md>
+                \log x \lt (x^\beta - 1)/\beta \lt x^\beta/\beta.
+            </md>
+            Now if <m>\alpha</m> is any positive number (e.g. ·01) we can choose a smaller positive value of <m>\beta</m> (e.g. ·001).
+            And then
+            <md>
+                0 \lt (\log x)/x^\alpha \lt x^{\beta-\alpha}/\beta \quad (x \gt 1).
+            </md>
+        </p>
+
+        <p>
+            But since <m>\alpha \gt \beta</m>, <m>x^{\beta-\alpha}/\beta \to 0</m> as <m>x\to +\infty</m>, and therefore
+            <md>
+                (\log x)/x^\alpha \to 0.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 183 (no title printed) -->
+    <section xml:id="ch9-art-183">
+        <title/>
+
+        <p>
+            Since <m>(\log x)/x^\alpha = -y^\alpha\log y</m> if <m>x = 1/y</m>, it follows from the theorem proved above that
+            <md>
+                \lim_{y\to +0} y^\alpha\log y = -\lim_{x\to +\infty} (\log x)/x^\alpha = 0.
+            </md>
+            <!-- page 346 (PDF 366) -->
+            Thus <m>\log x</m> tends to <m>-\infty</m> and <m>\log(1/x) = -\log x</m> to <m>+\infty</m> as <m>x</m> tends to zero by positive values, but <m>\log(1/x)</m> tends to <m>+\infty</m> more slowly than any positive power of <m>1/x</m>, integral or fractional.
+        </p>
+    </section>
+
+    <!-- Original: § 184 (the whole article is in small type) -->
+    <section xml:id="ch9-art-184">
+        <title>Scales of infinity. The logarithmic scale</title>
+        <!-- small type begins -->
+
+        <p>
+            Let us consider once more the series of functions
+            <md>
+                x,\quad \sqrt{x},\quad \sqrt[3]{x},\ \dots,\quad \sqrt[n]{x},\ \dots,
+            </md>
+            which possesses the property that, if <m>f(x)</m> and <m>\phi(x)</m> are any two of the functions contained in it, <m>f(x)</m> and <m>\phi(x)</m> both tend to <m>+\infty</m> with <m>x</m>, while <m>f(x)/\phi(x)</m> tends to 0 or to <m>+\infty</m> according as <m>f(x)</m> occurs to the right or the left of <m>\phi(x)</m> in the series.
+            We can now continue this series by the insertion of new terms to the right of all those already written down.
+            We can begin with <m>\log x</m>, which tends to infinity more slowly than any of the old terms.
+            Then <m>\surd(\log x)</m> tends to <m>+\infty</m> more slowly than <m>\log x</m>, <m>\sqrt[3]{(\log x)}</m> than <m>\surd(\log x)</m>, and so on.
+            Thus we obtain a series
+            <md>
+                x,\quad \sqrt{x},\quad \sqrt[3]{x},\ \dots,\quad \sqrt[n]{x},\ \dots \qquad \log x,\quad \surd(\log x),\quad \sqrt[3]{(\log x)},\ \dots\dots\quad \sqrt[n]{(\log x)},\ \dots
+            </md>
+            formed of two simply infinite series arranged one after the other.
+            But this is not all.
+            Consider the function <m>\log\log x</m>, the logarithm of <m>\log x</m>.
+            Since <m>(\log x)/x^\alpha \to 0</m>, for all positive values of <m>x</m>, it follows on putting <m>x = \log y</m> that
+            <!-- "for all positive values of x": so printed (zoomed); the sense wants alpha. -->
+            <md>
+                (\log\log y)/(\log y)^\alpha = (\log x)/x^\alpha \to 0.
+            </md>
+        </p>
+
+        <p>
+            Thus <m>\log\log y</m> tends to <m>+\infty</m> with <m>y</m>, but more slowly than any power of <m>\log y</m>.
+            Hence we may continue our series in the form
+            <md>
+                x,\ \sqrt{x},\ \sqrt[3]{x},\ \dots\ \log x,\ \surd(\log x),\ \sqrt[3]{(\log x)},\ \dots\ \log\log x,\ \surd(\log\log x),\ \dots\ \sqrt[n]{(\log\log x)},\ \dots;
+            </md>
+            and it will by now be obvious that by introducing the functions <m>\log\log\log x</m>, <m>\log\log\log\log x</m>, <m>\dots</m> we can prolong the series to any extent we like.
+            By putting <m>x = 1/y</m> we obtain a similar scale of infinity for functions of <m>y</m> which tend to <m>+\infty</m> as <m>y</m> tends to 0 by positive values.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXXVI. -->
+        <!-- In the small type of these examples the Greek alpha is printed with a glyph that looks like a heavy upright a; Misc. Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha wherever it has that form (the exponents in Exs. 2, 3, 4, 9). The letters on the line that name the same quantity ("where a is any rational number" in Exs. 2 and 3; "If a = beta", "a' = beta'", "a'' &lt; beta''" in Ex. 4; the numerators "a/{...}" in Ex. 9) are printed with the light italic a, not the heavy glyph; they are written alpha here to agree with the exponents, pending review (question in transcription/review/ch9/resolution.yml). -->
+        <exercises xml:id="ch9-examples-LXXXVI">
+            <title>Examples LXXXVI</title>
+            <exercise xml:id="ch9-ex-LXXXVI-1">
+                <p>
+                    Between any two terms <m>f(x)</m>, <m>F(x)</m> of the series we can insert a new term <m>\phi(x)</m> such that <m>\phi(x)</m> tends to <m>+\infty</m> more slowly than <m>f(x)</m> and more rapidly than <m>F(x)</m>.
+                    [Thus between <m>\sqrt{x}</m> and <m>\sqrt[3]{x}</m> we could insert <m>x^{5/12}</m>: between <m>\surd(\log x)</m> and <m>\sqrt[3]{(\log x)}</m> we could insert <m>(\log x)^{5/12}</m>.
+                    And, generally, <m>\phi(x) = \surd\{f(x)F(x)\}</m> satisfies the conditions stated.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-2">
+                <p>
+                    Find a function which tends to <m>+\infty</m> more slowly than <m>\sqrt{x}</m>, but more rapidly than <m>x^\alpha</m>, where <m>\alpha</m> is any rational number less than <m>1/2</m>.
+                    [<m>\sqrt{x}/(\log x)</m> is such a function; or <m>\sqrt{x}/(\log x)^\beta</m>, where <m>\beta</m> is any positive rational number.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-3">
+                <p>
+                    Find a function which tends to <m>+\infty</m> more slowly than <m>\sqrt{x}</m>, but more rapidly than <m>\sqrt{x}/(\log x)^\alpha</m>, where <m>\alpha</m> is any rational number.
+                    [Such a function is <m>\sqrt{x}/(\log\log x)</m>.
+                    It will be gathered from these examples that <em>incompleteness</em> is an inherent characteristic of the logarithmic scale of infinity.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-4">
+                <p>
+                    How does the function
+                    <md>
+                        f(x) = \{x^\alpha(\log x)^{\alpha'}(\log\log x)^{\alpha''}\}/\{x^\beta(\log x)^{\beta'}(\log\log x)^{\beta''}\}
+                    </md>
+                    <!-- page 347 (PDF 367) -->
+                    behave as <m>x</m> tends to <m>+\infty</m>?
+                    [If <m>\alpha \neq \beta</m> the behaviour of
+                    <!-- The not-equal sign is printed in the old form, an equals sign crossed by a vertical stroke. -->
+                    <md>
+                        f(x) = x^{\alpha-\beta}(\log x)^{\alpha'-\beta'}(\log\log x)^{\alpha''-\beta''}
+                    </md>
+                    is dominated by that of <m>x^{\alpha-\beta}</m>.
+                    If <m>\alpha = \beta</m> the power of <m>x</m> disappears and the behaviour of <m>f(x)</m> is dominated by that of <m>(\log x)^{\alpha'-\beta'}</m>, unless <m>\alpha' = \beta'</m>, when it is dominated by that of <m>(\log\log x)^{\alpha''-\beta''}</m>.
+                    Thus <m>f(x)\to +\infty</m> if <m>\alpha \gt \beta</m>, or <m>\alpha = \beta</m>, <m>\alpha' \gt \beta'</m>, or <m>\alpha = \beta</m>, <m>\alpha' = \beta'</m>, <m>\alpha'' \gt \beta''</m>, and <m>f(x)\to 0</m> if <m>\alpha \lt \beta</m>, or <m>\alpha = \beta</m>, <m>\alpha' \lt \beta'</m>, or <m>\alpha = \beta</m>, <m>\alpha' = \beta'</m>, <m>\alpha'' \lt \beta''</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-5">
+                <p>
+                    Arrange the functions <m>x/\surd(\log x)</m>, <m>x\surd(\log x)/\log\log x</m>, <m>x\log\log x/\surd(\log x)</m>, <m>(x\log\log\log x)/\surd(\log\log x)</m> according to the rapidity with which they tend to <m>+\infty</m> with <m>x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-6">
+                <p>
+                    Arrange
+                    <md>
+                        \log\log x/(x\log x),\quad (\log x)/x,\quad x\log\log x/\surd(x^2+1),\quad \{\surd(x+1)\}/x(\log x)^2
+                    </md>
+                    according to the rapidity with which they tend to zero as <m>x</m> tends to <m>+\infty</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-7">
+                <p>
+                    Arrange
+                    <md>
+                        x\log\log(1/x),\quad \surd[x/\{\log(1/x)\}^3],\quad \surd\{x\sin x\log(1/x)\},\quad (1-\cos x)\log(1/x)
+                    </md>
+                    according to the rapidity with which they tend to zero as <m>x\to +0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-8">
+                <p>
+                    Show that
+                    <md>
+                        D_x\log\log x = 1/(x\log x),\quad D_x\log\log\log x = 1/(x\log x\log\log x),
+                    </md>
+                    and so on.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVI-9">
+                <p>
+                    Show that
+                    <md>
+                        D_x(\log x)^\alpha = \alpha/\{x(\log x)^{1-\alpha}\},\quad D_x(\log\log x)^\alpha = \alpha/\{x\log x(\log\log x)^{1-\alpha}\},
+                    </md>
+                    and so on.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 185 -->
+    <section xml:id="ch9-art-185">
+        <title>The number <m>e</m></title>
+
+        <p>
+            We shall now introduce a number, usually denoted by <m>e</m>, which is of immense importance in higher mathematics.
+            It is, like <m>\pi</m>, one of the fundamental constants which perpetually occur in analysis.
+        </p>
+
+        <p>
+            We define <m>e</m> as <em>the number whose logarithm is</em> 1.
+            In other words <m>e</m> is defined by the equation
+            <md>
+                1 = \int_1^e \frac{dt}{t}.
+            </md>
+            Since <m>\log x</m> continually increases with <m>x</m>, it can only pass <em>once</em> through the value 1.
+            Hence our definition does in fact define one definite number.
+        </p>
+
+        <!-- Original: Example (unnumbered, headed "Example." in italics, small type), page 347 -->
+        <example xml:id="ch9-example-e-bounds">
+            <p>
+                Prove that <m>2 \lt e \lt 3</m>.
+                [In the first place it is evident that
+                <md>
+                    \int_1^2 \frac{dt}{t} \lt 1,
+                </md>
+                <!-- page 348 (PDF 368) -->
+                and so <m>2 \lt e</m>.
+                Also
+                <md>
+                    <mrow>\int_1^3 \frac{dt}{t} \amp = \left(\int_1^{5/4} + \int_{5/4}^{3/2} + \int_{3/2}^{7/4} + \int_{7/4}^2 + \dots + \int_{11/4}^3\right)\frac{dt}{t}</mrow>
+                    <mrow>\amp \gt \tfrac{1}{4}\{\tfrac{4}{5} + \tfrac{2}{3} + \tfrac{4}{7} + \tfrac{1}{2} + \tfrac{4}{9} + \tfrac{2}{5} + \tfrac{4}{11} + \tfrac{1}{3}\} \gt 1,</mrow>
+                </md>
+                so that <m>e \lt 3</m>.]
+            </p>
+        </example>
+
+        <p>
+            Now <m>\log(xy) = \log x + \log y</m> and in particular
+            <md>
+                \log x^2 = 2\log x,\quad \log x^3 = 3\log x,\quad \dots,\quad \log x^n = n\log x,
+            </md>
+            where <m>n</m> is any positive integer.
+            Hence
+            <md>
+                \log e^n = n\log e = n.
+            </md>
+            Again, if <m>p</m> and <m>q</m> are any positive integers, and <m>e^{p/q}</m> denotes the positive <m>q</m>th-root of <m>e^p</m>, we have
+            <md>
+                p = \log e^p = \log(e^{p/q})^q = q\log e^{p/q},
+            </md>
+            so that <m>\log(e^{p/q}) = p/q</m>.
+            Thus if <m>y</m> has any positive rational value and <m>e^y</m> denotes the positive <m>y</m>th-power of <m>e</m>, we have
+            <md>
+                <mrow xml:id="ch9-art-185-eq-1">\log e^y = y \quad\dots\dots\dots\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(1)," -->
+            and <m>\log e^{-y} = -\log e^y = -y</m>.
+            Hence the equation <xref ref="ch9-art-185-eq-1" text="custom">(1)</xref> is true for all rational values of <m>y</m>, positive or negative.
+            In other words the equations
+            <md>
+                <mrow xml:id="ch9-art-185-eq-2">y = \log x,\quad x = e^y \quad\dots\dots\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            are consequences of one another so long as <m>y</m> is rational and <m>e^y</m> has its positive value.
+            At present we have not given any definition of a power such as <m>e^y</m> in which the index is irrational, and the function <m>e^y</m> is defined for rational values of <m>y</m> only.
+        </p>
+    </section>
+
+    <!-- Original: § 186 -->
+    <section xml:id="ch9-art-186">
+        <title>The exponential function <m>e^y</m></title>
+
+        <p>
+            We now define the <em>exponential function</em> <m>e^y</m> for all real values of <m>y</m> as the inverse of the logarithmic function.
+            In other words, if <m>y = \log x</m>, we write
+            <md>
+                x = e^y.
+            </md>
+            We saw that, as <m>x</m> varies from 0 towards <m>+\infty</m>, <m>y</m> increases steadily (in the stricter sense) from <m>-\infty</m> towards <m>+\infty</m>.
+            To one value of <m>x</m> corresponds one value of <m>y</m> and conversely.
+            Also <m>y</m> is a continuous function of <m>x</m>, and it follows from § 88<!-- XREF: ch5, § 88 --> that <m>x</m> is likewise a continuous function of <m>y</m>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            A direct proof of the continuity of the exponential function is easily given.
+            For if <m>x = e^y</m> and <m>x+\xi = e^{y+\eta}</m>, it is clear that
+            <md>
+                \eta = \int_x^{x+\xi} \frac{dt}{t}.
+            </md>
+            <!-- page 349 (PDF 369) -->
+            Thus <m>|\eta|</m> is greater than <m>\xi/(x+\xi)</m> if <m>\xi \gt 0</m>, and than <m>|\xi|/x</m> if <m>\xi \lt 0</m>; and if <m>\eta</m> is very small <m>\xi</m> must also be very small.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            Thus <m>e^y</m> is a continuous function of <m>y</m> which increases steadily from 0 towards <m>+\infty</m> as <m>y</m> increases from <m>-\infty</m> towards <m>+\infty</m>.
+            Moreover, by the results of <xref ref="ch9-art-185" text="custom">§ 185</xref>, <m>e^y</m> is the positive <m>y</m>th-power of the number <m>e</m>, according to the elementary definitions, whenever <m>y</m> is a rational number.
+            In particular <m>e^y = 1</m> when <m>y = 0</m>.
+            The general form of the graph of <m>e^y</m> is therefore as shown in <xref ref="ch9-figure-68" text="custom">Fig. 68</xref>.
+            It is to be observed that <m>e^y</m> is positive for all values of <m>y</m>.
+        </p>
+
+        <!-- Original: Fig. 68, printed after the paragraph above -->
+        <figure xml:id="ch9-figure-68">
+            <caption/>
+            <image source="ch9-figure-68" width="45%">
+                <description><p>Graph of the exponential function. Axes OX and OY cross at O; the point 1 is marked on OY. The curve comes in from the far left just above the x-axis, rises slowly, crosses the y-axis at 1, and then climbs ever more steeply to the upper right.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 187 -->
+    <section xml:id="ch9-art-187">
+        <title>The principal properties of <m>e^y</m></title>
+
+        <p>
+            (1) If <m>x = e^y</m>, so that <m>y = \log x</m>, we have <m>dy/dx = 1/x</m> and
+            <md>
+                dx/dy = x = e^y.
+            </md>
+            Thus <em>the derivative of the exponential function is equal to the function itself.</em>
+            In other words the exponential function is a function whose rate of increase is always equal to its own value.
+            More generally, if <m>y = e^{ax}</m> then <m>dy/dx = ae^{ax}</m>.
+        </p>
+
+        <!-- Original: property (2) of § 187 (numbered "(2)", statement in italics, no heading), page 349 -->
+        <proposition xml:id="ch9-art-187-prop-2">
+            <statement>
+                <p>
+                    The exponential function satisfies the functional equation
+                    <md>
+                        f(x+y) = f(x)f(y).
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            This is evident if <m>x</m> and <m>y</m> are rational, by the ordinary rules of indices.
+            If <m>x</m> or <m>y</m>, or both, are irrational we can choose two series of rational numbers <m>x_1, x_2, \dots, x_n, \dots</m>; <m>y_1, y_2, \dots, y_n, \dots</m>, such that <m>\lim x_n = x</m>, <m>\lim y_n = y</m>.
+            Then, since the exponential function is continuous,
+            <md>
+                e^x \times e^y = \lim e^{x_n} \times \lim e^{y_n} = \lim e^{x_n+y_n} = e^{x+y}.
+            </md>
+            In particular <m>e^x \times e^{-x} = e^0 = 1</m>, or <m>e^{-x} = 1/e^x</m>.
+        </p>
+
+        <p>
+            Or we may deduce the functional equation satisfied by <m>e^y</m> from
+            <!-- page 350 (PDF 370) -->
+            that satisfied by <m>\log x</m>.
+            For if <m>y_1 = \log x_1</m>, <m>y_2 = \log x_2</m>, so that <m>x_1 = e^{y_1}</m>, <m>x_2 = e^{y_2}</m>, we have <m>y_1 + y_2 = \log x_1 + \log x_2 = \log(x_1x_2)</m> and
+            <md>
+                e^{y_1+y_2} = e^{\log(x_1x_2)} = x_1x_2 = e^{y_1} \times e^{y_2}.
+            </md>
+        </p>
+
+        <!-- Original: Examples LXXXVII. -->
+        <exercises xml:id="ch9-examples-LXXXVII">
+            <title>Examples LXXXVII</title>
+            <exercise xml:id="ch9-ex-LXXXVII-1">
+                <p>
+                    If <m>dx/dy = x</m> then <m>x = Ke^y</m>, where <m>K</m> is a constant.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVII-2">
+                <p>
+                    There is no solution of the equation <m>f(x+y) = f(x)f(y)</m> fundamentally distinct from <m>f(y) = e^y</m>.
+                    [For, differentiating the equation with respect to <m>x</m> and <m>y</m> in turn, we obtain
+                    <md>
+                        f'(x+y) = f'(x)f(y),\quad f'(x+y) = f(x)f'(y)
+                    </md>
+                    and so <m>f'(x)/f(x) = f'(y)/f(y)</m>, and therefore each is constant.
+                    Thus if <m>z = f(y)</m>, <m>dz/dy = z/A</m>, or
+                    <md>
+                        y = A\int \frac{dz}{z} = A\log z + B,
+                    </md>
+                    <m>A</m> and <m>B</m> being constants; so that <m>z = e^{(y-B)/A}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVII-3">
+                <p>
+                    Prove that <m>(e^{ax}-1)/x \to a</m> as <m>x\to 0</m>.
+                    [Applying the Mean Value Theorem, we obtain <m>e^{ax}-1 = ae^{a\xi}</m> where <m>0 \lt \xi \lt x</m>.]
+                    <!-- "e^{ax} - 1 = ae^{a xi}": so printed (zoomed); there is no factor x on the right. -->
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 188 (no title printed; the article begins "(3)", continuing the properties of § 187) -->
+    <section xml:id="ch9-art-188">
+        <title/>
+
+        <!-- Original: property (3) (numbered "(3)", statement in italics, no heading), page 350 -->
+        <proposition xml:id="ch9-art-188-prop-3">
+            <statement>
+                <p>
+                    The function <m>e^y</m> tends to <m>+\infty</m> with <m>y</m> more rapidly than any power of <m>y</m>, or
+                    <md>
+                        \lim y^\alpha/e^y = \lim e^{-y}y^\alpha = 0
+                    </md>
+                    as <m>y\to +\infty</m>, for all values of <m>\alpha</m>, however great.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            We saw that <m>(\log x)/x^\beta \to 0</m> as <m>x\to +\infty</m>, for any positive value of <m>\beta</m>, however small.
+            Hence, if <m>\alpha = 1/\beta</m>, <m>(\log x)^\alpha/x \to 0</m> for any value of <m>\alpha</m>, however large.
+            The result follows by putting <m>x = e^y</m>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            From this result it follows that we can construct a <sq>scale of infinity</sq> similar to that constructed in <xref ref="ch9-art-184" text="custom">§ 184</xref>, but extended in the opposite direction<mdash/>i.e. a scale of functions which tend to <m>+\infty</m> with <m>x</m> more and more rapidly.
+            This scale is
+            <md>
+                x,\ x^2,\ x^3,\ \dots\quad e^x,\ e^{2x},\ \dots\quad e^{x^2},\ \dots,\ e^{x^3},\ \dots,\ e^{e^x},\ \dots\quad e^{e^{e^x}},\ \dots,
+            </md>
+            where of course <m>e^{x^2}, \dots, e^{e^x}, \dots</m> denote <m>e^{(x^2)}, \dots, e^{(e^x)}, \dots</m>.
+        </p>
+
+        <p>
+            The reader should try to apply the remarks made in <xref ref="ch9-art-184" text="custom">§ 184</xref> and <xref ref="ch9-examples-LXXXVI" text="custom">Exs. LXXXVI</xref>, about the logarithmic scale, to this <sq>exponential scale</sq> also.
+            The two scales may of course (if the order of one is reversed) be combined into one scale
+            <md>
+                \dots\ \log\log x,\ \dots\quad \log x,\ \dots\quad x,\ \dots\quad e^x,\ \dots\quad e^{e^x},\ \dots
+            </md>
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 189 -->
+    <section xml:id="ch9-art-189">
+        <title>The general power <m>a^x</m></title>
+
+        <p>
+            The function <m>a^x</m> has been defined only for rational values of <m>x</m>, except in the particular case when <m>a = e</m>.
+            When <m>a</m> is rational and positive, the positive value of the power <m>a^x</m> is given by the equations
+            <!-- "When a is rational and positive": so printed (zoomed). -->
+            <md>
+                a^x = (e^{\log a})^x = e^{x\log a}.
+            </md>
+            We take this as our <em>definition</em> of <m>a^x</m> when <m>x</m> is irrational.
+            Thus <m>10^{\sqrt{2}} = e^{\sqrt{2}\,\cdot\,\log 10}</m>.
+            It is to be observed that <m>a^x</m>, when <m>x</m> is irrational,
+            <!-- page 351 (PDF 371) -->
+            is defined only for positive values of <m>a</m>, and is itself essentially positive.
+            The reader will find no difficulty in verifying the following statements.
+        </p>
+
+        <p>
+            (1) Whatever value <m>a</m> may have, <m>a^x \times a^y = a^{x+y}</m> and <m>(a^x)^y = a^{xy}</m>.
+            In other words the laws of indices hold for irrational no less than for rational indices.
+        </p>
+
+        <p>
+            (2) If <m>a \gt 1</m>, <m>a^x = e^{x\log a} = e^{\alpha x}</m>, where <m>\alpha</m> is positive.
+            The graph of <m>a^x</m> is in this case similar to that of <m>e^x</m>, and <m>a^x \to +\infty</m> with <m>x</m>, more rapidly than any power of <m>x</m>.
+            For if <m>\alpha \gt 0</m> and <m>\alpha x = y</m>, then <m>x^me^{-\alpha x} = (y/\alpha)^me^{-y} \to 0</m> as <m>x</m> and <m>y</m> tend to <m>+\infty</m>.
+        </p>
+
+        <p>
+            If <m>a \lt 1</m>, <m>a^x = e^{x\log a} = e^{-\alpha x}</m> where <m>\alpha</m> is positive.
+            The graph of <m>a^x</m> is then similar in shape to that of <m>e^x</m>, but reversed as regards right and left, and <m>a^x \to 0</m> as <m>x\to +\infty</m>, more rapidly than any power of <m>1/x</m>.
+        </p>
+
+        <p>
+            (3) <m>a^x</m> is a continuous function of <m>x</m>, and <m>D_xa^x = a^x\log a</m>.
+        </p>
+
+        <p>
+            (4) <m>a^x</m> is also a continuous function of <m>a</m>, and <m>D_aa^x = xa^{x-1}</m>.
+        </p>
+
+        <p>
+            (5) <m>(a^x-1)/x \to \log a</m> as <m>x\to 0</m>.
+            This of course is a mere corollary from the fact that <m>D_xa^x = a^x\log a</m>, but the particular form of the result is often useful; it is of course equivalent to the result (<xref ref="ch9-ex-LXXXVII-3" text="custom">Ex. LXXXVII. 3</xref>) that <m>(e^{\alpha x}-1)/x \to \alpha</m> as <m>x\to 0</m>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            In the course of the preceding chapters a great many results involving the function <m>a^x</m> have been stated with the limitation that <m>x</m> is rational.
+            The definition which we have now given, and the theorems proved above, enable us to remove this restriction.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 190 -->
+    <section xml:id="ch9-art-190">
+        <title>The representation of <m>e^y</m> as a limit</title>
+
+        <p>
+            In <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-art-67" text="custom">§ 67</xref>, we proved that <m>\{1+(1/n)\}^n</m> tends, as <m>n\to\infty</m>, to a limit which we provisionally denoted by <m>e</m>.
+            We shall now identify this limit with the number <m>e</m> of the preceding sections.
+            We can however establish a more general result, viz. that expressed by the equations
+            <md>
+                <mrow xml:id="ch9-art-190-eq-1">\lim_{n\to\infty}\left(1+\frac{y}{n}\right)^n = \lim_{n\to\infty}\left(1-\frac{y}{n}\right)^{-n} = e^y \quad\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+            As the result is of very great importance, we shall indicate alternative lines of proof.
+        </p>
+
+        <p>
+            (1) Since <m>D_x\log(1+yx) = y/(1+yx)</m>, it follows that
+            <md>
+                \lim\{\log(1+yh)\}/h = y,
+            </md>
+            as <m>h\to 0</m>; or, putting <m>h = 1/\xi</m>,
+            <md>
+                \lim[\xi\log\{1+(y/\xi)\}] = y
+            </md>
+            <!-- page 352 (PDF 372) -->
+            as <m>\xi\to +\infty</m> or <m>\xi\to -\infty</m>.
+            Since the exponential function is continuous it follows that
+            <md>
+                \{1+(y/\xi)\}^\xi = e^{\xi\log\{1+(y/\xi)\}} \to e^y
+            </md>
+            as <m>\xi\to +\infty</m> or <m>\xi\to -\infty</m>: i.e. that
+            <md>
+                \lim_{\xi\to +\infty}\{1+(y/\xi)\}^\xi = \lim_{\xi\to -\infty}\{1+(y/\xi)\}^\xi = e^y.
+            </md>
+        </p>
+
+        <p>
+            If we suppose that <m>\xi\to +\infty</m> or <m>-\infty</m> through integral values only, we obtain the result expressed by the equations <xref ref="ch9-art-190-eq-1" text="custom">(1)</xref>.
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            (2) If <m>n</m> is any positive integer, however large, and <m>x \gt 1</m>, we have
+            <md>
+                \int_1^x \frac{dt}{t^{1+(1/n)}} \lt \int_1^x \frac{dt}{t} \lt \int_1^x \frac{dt}{t^{1-(1/n)}},
+            </md>
+            or
+            <md>
+                <mrow xml:id="ch9-art-190-eq-2">n(1-x^{-1/n}) \lt \log x \lt n(x^{1/n}-1) \quad\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a comma after the label: "(2)," -->
+            from which we deduce
+            <md>
+                <mrow xml:id="ch9-art-190-eq-3">\left(1+\frac{y}{n}\right)^n \lt x \lt \left(1-\frac{y}{n}\right)^{-n} \quad\dots\dots\dots\dots\dots\dots \tag{3}</mrow>
+            </md>
+            if <m>y = \log x \gt 0</m>.
+            It is easy to prove, as in <xref ref="ch4-art-67" text="custom">§ 67</xref>, that the first of these two functions of <m>y</m> is an increasing and the second a decreasing function of <m>n</m>, and therefore that each tends to a limit as <m>n\to\infty</m>; and the two limits must be equal.
+            For if <m>1+(y/n) = \eta_1</m> and <m>1/\{1-(y/n)\} = \eta_2</m>, we have (Ex. XXXVI. 8<!-- XREF: ch5, Ex. XXXVI. 8 (probably) -->), at any rate for sufficiently large values of <m>n</m>,
+            <md>
+                {\eta_2}^n - {\eta_1}^n \lt n{\eta_2}^{n-1}(\eta_2-\eta_1) = y^2{\eta_2}^n/n
+            </md>
+            which evidently tends to 0 as <m>n\to\infty</m>.
+        </p>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: § 191 (the whole article is in small type) -->
+    <section xml:id="ch9-art-191">
+        <title>The representation of <m>\log x</m> as a limit</title>
+        <!-- small type begins -->
+
+        <p>
+            We can also prove (cf. <xref ref="ch4-art-68" text="custom">§ 68</xref>) that
+            <md>
+                \lim n(1-x^{-1/n}) = \lim n(x^{1/n}-1) = \log x.
+            </md>
+            For
+            <md>
+                n(x^{1/n}-1) - n(1-x^{-1/n}) = n(x^{1/n}-1)(1-x^{-1/n})
+            </md>
+            which tends to zero as <m>n\to\infty</m>, since <m>n(x^{1/n}-1)</m> tends to a limit (<xref ref="ch4-art-68" text="custom">§ 68</xref>) and <m>x^{-1/n}</m> to 1 (<xref ref="ch4-ex-XXX-10" text="custom">Ex. XXX. 10</xref>).
+            The result follows from the inequalities <xref ref="ch9-art-190-eq-2" text="custom">(2)</xref> of <xref ref="ch9-art-190" text="custom">§ 190</xref> (2).
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples LXXXVIII. -->
+        <exercises xml:id="ch9-examples-LXXXVIII">
+            <title>Examples LXXXVIII</title>
+            <exercise xml:id="ch9-ex-LXXXVIII-1">
+                <p>
+                    Prove, by taking <m>n = 6</m> in the inequalities <xref ref="ch9-art-190-eq-3" text="custom">(3)</xref> of <xref ref="ch9-art-190" text="custom">§ 190</xref>, that <m>2.5 \lt e \lt 2.9</m>.
+                    <!-- The decimal points here are printed on the line ("2.5", "2.9"), not raised as elsewhere in the book. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVIII-2">
+                <p>
+                    Prove that, if <m>t \gt 1</m>, <m>(t^{1/n}-t^{-1/n})/(t-t^{-1}) \lt 1/n</m>, and so that, if <m>x \gt 1</m>,
+                    <md>
+                        \int_1^x \frac{dt}{t^{1-(1/n)}} - \int_1^x \frac{dt}{t^{1+(1/n)}} \lt \frac{1}{n}\int_1^x \left(t-\frac{1}{t}\right)\frac{dt}{t} = \frac{1}{n}\left(x+\frac{1}{x}-2\right).
+                    </md>
+                    Hence deduce the results of <xref ref="ch9-art-190" text="custom">§ 190</xref>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVIII-3">
+                <p>
+                    If <m>\xi_n</m> is a function of <m>n</m> such that <m>n\xi_n \to l</m> as <m>n\to\infty</m>, then <m>(1+\xi_n)^n \to e^l</m>.
+                    [Writing <m>n\log(1+\xi_n)</m> in the form
+                    <md>
+                        l\left(\frac{n\xi_n}{l}\right)\frac{\log(1+\xi_n)}{\xi_n},
+                    </md>
+                    and using <xref ref="ch9-ex-LXXXIV-4" text="custom">Ex. LXXXIV. 4</xref>, we see that <m>n\log(1+\xi_n) \to l</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXVIII-4">
+                <p>
+                    If <m>n\xi_n \to +\infty</m> then <m>(1+\xi_n)^n \to +\infty</m>, and if <m>n\xi_n \to -\infty</m> then <m>(1+\xi_n)^n \to 0</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 353 (PDF 373) -->
+    <!-- Original: § 192 -->
+    <section xml:id="ch9-art-192">
+        <title>Common logarithms</title>
+
+        <p>
+            The reader is probably familiar with the idea of a logarithm and its use in numerical calculation.
+            He will remember that in elementary algebra <m>\log_a x</m> (the logarithm of <m>x</m> to the base <m>a</m>) is defined by the equations
+            <md>
+                x = a^y,\quad y = \log_a x.
+            </md>
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            This definition of course, at the stage of knowledge when it is usually given, can be regarded as applying only to rational values of <m>y</m>, though this point is often passed over in silence.
+        </p>
+        <!-- small type ends -->
+
+        <p>
+            Our logarithms are therefore logarithms to the base <m>e</m>.
+            For numerical work logarithms to the base 10 are used.
+            If
+            <md>
+                y = \log x = \log_e x,\quad z = \log_{10} x,
+            </md>
+            then <m>x = e^y</m> and also <m>x = 10^z = e^{z\log_e 10}</m>, so that
+            <md>
+                \log_{10} x = (\log_e x)/(\log_e 10).
+            </md>
+            Thus it is easy to pass from one system to the other when once <m>\log_e 10</m> has been calculated.
+        </p>
+
+        <p>
+            It is no part of our purpose in this book to go into details concerning the practical uses of logarithms.
+            If the reader is not familiar with them he should consult some text-book on Elementary Algebra or Trigonometry<!-- Original: footnote * on page 353 --><fn xml:id="ch9-fn-2">See for example Chrystal's <pubtitle>Algebra</pubtitle>, vol. I., ch. XXI. The value of <m>\log_e 10</m> is 2·302<ellipsis/> and that of its reciprocal ·434<ellipsis/>.</fn>.
+        </p>
+
+        <!-- Original: Examples LXXXIX. -->
+        <exercises xml:id="ch9-examples-LXXXIX">
+            <title>Examples LXXXIX</title>
+            <exercise xml:id="ch9-ex-LXXXIX-1">
+                <p>
+                    Show that
+                    <md>
+                        D_xe^{\phi(x)} = e^{\phi(x)}\phi'(x),\quad D_x\phi(e^x) = e^x\phi'(e^x).
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-2">
+                <p>
+                    Show that
+                    <md>
+                        D_xe^{ax}\cos bx = re^{ax}\cos(bx+\theta),\quad D_xe^{ax}\sin bx = re^{ax}\sin(bx+\theta)
+                    </md>
+                    where <m>r = \surd(a^2+b^2)</m>, <m>\cos\theta = a/r</m>, <m>\sin\theta = b/r</m>.
+                    Hence determine the <m>n</m>th derivatives of the functions <m>e^{ax}\cos bx</m>, <m>e^{ax}\sin bx</m>, and show in particular that <m>{D_x}^ne^{ax} = a^ne^{ax}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-3">
+                <p>
+                    If <m>y = e^{ax}u</m>, <m>D_xy = e^{ax}(D_xu+au)</m>, and
+                    <md>
+                        {D_x}^ny = e^{ax}\left\{{D_x}^nu + \binom{n}{1}a{D_x}^{n-1}u + \binom{n}{2}a^2{D_x}^{n-2}u + \dots + a^nu\right\}.
+                    </md>
+                </p>
+                <p>
+                    [Proceed by induction.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-4">
+                <title>Integrals containing the exponential function</title>
+                <p>
+                    Prove that
+                    <md>
+                        \int e^{ax}\cos bx\, dx = \frac{a\cos bx + b\sin bx}{a^2+b^2}e^{ax},\quad \int e^{ax}\sin bx\, dx = \frac{a\sin bx - b\cos bx}{a^2+b^2}e^{ax}.
+                    </md>
+                </p>
+                <p>
+                    <!-- page 354 (PDF 374) -->
+                    [Denoting the two integrals by <m>I</m>, <m>J</m>, and integrating by parts, we obtain
+                    <md>
+                        aI = e^{ax}\cos bx + bJ,\quad aJ = e^{ax}\sin bx - bI.
+                    </md>
+                    Solve these equations for <m>I</m> and <m>J</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-5">
+                <p>
+                    Prove that, if <m>a \gt 0</m>, then
+                    <md>
+                        \int_0^\infty e^{-ax}\cos bx\, dx = \frac{a}{a^2+b^2},\quad \int_0^\infty e^{-ax}\sin bx\, dx = \frac{b}{a^2+b^2}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-6">
+                <p>
+                    If <m>I_n = \displaystyle\int e^{ax}x^n\, dx</m> then <m>aI_n = e^{ax}x^n - nI_{n-1}</m>.
+                    [Integrate by parts.
+                    It follows that <m>I_n</m> can be calculated for all positive integral values of <m>n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-7">
+                <p>
+                    Prove that, if <m>n</m> is a positive integer, then
+                    <md>
+                        \int_0^\xi e^{-x}x^n\, dx = n!\,e^{-\xi}\left(e^\xi - 1 - \xi - \frac{\xi^2}{2!} - \dots - \frac{\xi^n}{n!}\right)
+                    </md>
+                    and
+                    <md>
+                        \int_0^\infty e^{-x}x^n\, dx = n!.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-8">
+                <p>
+                    Show how to find the integral of any rational function of <m>e^x</m>.
+                    [Put <m>x = \log u</m>, <m>e^x = u</m>, <m>dx/du = 1/u</m>, and the integral is transformed into that of a rational function of <m>u</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-9">
+                <p>
+                    Prove that we can integrate any function of the form <m>P(x, e^{ax}, e^{bx}, \dots)</m>, where <m>P</m> denotes a polynomial.
+                    [This follows from the fact that <m>P</m> can be expressed as the sum of a number of terms of the type <m>Ax^me^{kx}</m>, where <m>m</m> is a positive integer.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-10">
+                <p>
+                    Integrate <m>e^x\{\phi(x)+\phi'(x)\}</m>, <m>x^{n-1}e^x(x+n)</m>, and <m>e^x(1+\sin x)/(1+\cos x)</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-11">
+                <p>
+                    Prove that <m>\displaystyle\int_a^\infty e^{-\lambda x}R(x)\, dx</m>, where <m>\lambda \gt 0</m> and <m>a</m> is greater than the greatest root of the denominator of <m>R(x)</m>, is convergent.
+                    [This follows from the fact that <m>e^{\lambda x}\to +\infty</m> more rapidly than any power of <m>x</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-12">
+                <p>
+                    Prove that <m>\displaystyle\int_{-\infty}^\infty e^{-\lambda x^2+\mu x}\, dx</m> is convergent, if <m>\lambda \gt 0</m>, for all values of <m>\mu</m>, and that the same is true of <m>\displaystyle\int_{-\infty}^\infty e^{-\lambda x^2+\mu x}x^n\, dx</m>, where <m>n</m> is any positive integer.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-13">
+                <p>
+                    Draw the graphs of <m>e^{x^2}</m>, <m>e^{-x^2}</m>, <m>xe^x</m>, <m>xe^{-x}</m>, <m>xe^{x^2}</m>, <m>xe^{-x^2}</m>, and <m>x\log x</m>, determining any maxima and minima of the functions and any points of inflexion on their graphs.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-14">
+                <p>
+                    Show that the equation <m>e^{ax} = bx</m>, where <m>a</m> and <m>b</m> are positive, has two real roots, one, or none, according as <m>b \gt ae</m>, <m>b = ae</m>, or <m>b \lt ae</m>.
+                    [The tangent to the curve <m>y = e^{ax}</m> at the point <m>(\xi, e^{a\xi})</m> is
+                    <md>
+                        y - e^{a\xi} = ae^{a\xi}(x-\xi),
+                    </md>
+                    which passes through the origin if <m>a\xi = 1</m>, so that the line <m>y = aex</m> touches the curve at the point <m>(1/a, e)</m>.
+                    The result now becomes obvious on drawing the line <m>y = bx</m>.
+                    The reader should discuss the cases in which <m>a</m> or <m>b</m> or both are negative.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-15">
+                <p>
+                    Discuss in a similar manner the equation <m>bxe^{ax} = 1</m>.
+                    [Put <m>x = -z</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-16">
+                <p>
+                    <!-- page 355 (PDF 375) -->
+                    Show that the equation <m>e^x = 1+x</m> has no real root except <m>x = 0</m>, and that <m>e^x = 1+x+\frac{1}{2}x^2</m> has three real roots.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-17">
+                <p>
+                    Draw the graphs of the functions
+                    <md>
+                        <mrow>\log\{x+\surd(x^2+1)\},\quad \log\left(\frac{1+x}{1-x}\right),\quad e^{-ax}\cos(bx+c),</mrow>
+                        <mrow>e^{1/x},\quad e^{-1/x^2},\quad e^{[x]},\quad e^{-x^2}\cos^2x + x^2\sin^2x.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-18">
+                <p>
+                    Determine roughly the positions of the real roots of the equations
+                    <md>
+                        \log\{x+\surd(x^2+1)\} = \frac{x}{100},\quad e^x - \frac{2+x}{2-x} = \frac{1}{10000},\quad e^x\sin x = 7,\quad e^{x^2}\sin x = 10000.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-19">
+                <title>The hyperbolic functions</title>
+                <p>
+                    The hyperbolic functions <m>\cosh x</m><!-- Original: footnote * on page 355 --><fn xml:id="ch9-fn-3"><sq>Hyperbolic cosine</sq>: for an explanation of this phrase see Hobson's <pubtitle>Trigonometry</pubtitle>, ch. XVI.</fn>, <m>\sinh x</m>, etc. are defined by the equations
+                    <md>
+                        <mrow>\cosh x = \tfrac{1}{2}(e^x+e^{-x}),\quad \sinh x = \tfrac{1}{2}(e^x-e^{-x}),</mrow>
+                        <mrow>\tanh x = (\sinh x)/(\cosh x),\quad \coth x = (\cosh x)/(\sinh x),</mrow>
+                        <mrow>\operatorname{sech} x = 1/(\cosh x),\quad \operatorname{cosech} x = 1/(\sinh x).</mrow>
+                    </md>
+                    Draw the graphs of these functions.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-20">
+                <p>
+                    Establish the formulae
+                    <md>
+                        <mrow>\cosh(-x) = \cosh x,\quad \sinh(-x) = -\sinh x,\quad \tanh(-x) = -\tanh x,</mrow>
+                        <mrow>\cosh^2x - \sinh^2x = 1,\quad \operatorname{sech}^2x + \tanh^2x = 1,\quad \coth^2x - \operatorname{cosech}^2x = 1,</mrow>
+                        <mrow>\cosh 2x = \cosh^2x + \sinh^2x,\quad \sinh 2x = 2\sinh x\cosh x,</mrow>
+                        <mrow>\cosh(x+y) = \cosh x\cosh y + \sinh x\sinh y,</mrow>
+                        <mrow>\sinh(x+y) = \sinh x\cosh y + \cosh x\sinh y.</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-21">
+                <p>
+                    Verify that these formulae may be deduced from the corresponding formulae in <m>\cos x</m> and <m>\sin x</m>, by writing <m>\cosh x</m> for <m>\cos x</m> and <m>i\sinh x</m> for <m>\sin x</m>.
+                </p>
+                <p>
+                    [It follows that the same is true of all the formulae involving <m>\cos nx</m> and <m>\sin nx</m> which are deduced from the corresponding elementary properties of <m>\cos x</m> and <m>\sin x</m>.
+                    The reason of this analogy will appear in <xref ref="ch10" text="custom">Ch. X</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-22">
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>D_x\cosh x = \sinh x,\quad D_x\sinh x = \cosh x,\quad D_x\tanh x = \operatorname{sech}^2x,\quad D_x\coth x = -\operatorname{cosech}^2x,</mrow>
+                        <mrow>D_x\operatorname{sech} x = -\operatorname{sech} x\tanh x,\quad D_x\operatorname{cosech} x = -\operatorname{cosech} x\coth x,</mrow>
+                        <mrow>D_x\log\cosh x = \tanh x,\quad D_x\log\sinh x = \coth x,</mrow>
+                        <mrow>D_x(2\arc\tan e^x) = \operatorname{sech} x,\quad D_x\log\tanh\tfrac{1}{2}x = \operatorname{cosech} x.</mrow>
+                    </md>
+                    [All these formulae may of course be transformed into formulae in integration.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-23">
+                <p>
+                    Prove that <m>\cosh x \gt 1</m> and <m>-1 \lt \tanh x \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-24">
+                <p>
+                    If <m>y = \cosh x</m>, <m>x = \log\{y \pm \surd(y^2-1)\}</m>.
+                    If <m>y = \sinh x</m>, <m>x = \log\{y + \surd(y^2-1)\}</m>.
+                    <!-- "y^2 - 1" in the second formula: so printed (600 dpi zoom); the sense wants y^2 + 1. -->
+                    If <m>y = \tanh x</m>, <m>x = \frac{1}{2}\log\{(1+y)/(1-y)\}</m>.
+                    Account for the ambiguity of sign in the first case.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-25">
+                <p>
+                    <!-- page 356 (PDF 376) -->
+                    We shall denote the functions inverse to <m>\cosh x</m>, <m>\sinh x</m>, <m>\tanh x</m> by <m>\arg\cosh x</m><!-- Original: footnote * on page 356 --><fn xml:id="ch9-fn-4"><sq>The argument whose hyperbolic cosine is <m>x</m>.</sq></fn>, <m>\arg\sinh x</m>, <m>\arg\tanh x</m>.
+                    Show that <m>\arg\cosh x</m> is defined only for <m>x \geqq 1</m>, and is two-valued, while <m>\arg\sinh x</m> is defined for all real values of <m>x</m>, and <m>\arg\tanh x</m> for <m>-1 \lt x \lt 1</m>, and both of the two latter functions are one-valued.
+                    Sketch the graphs of the functions.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-26">
+                <p>
+                    Show that if <m>-\frac{1}{2}\pi \lt x \lt \frac{1}{2}\pi</m> and <m>y</m> is positive, and <m>\cos x\cosh y = 1</m>, then
+                    <md>
+                        y = \log(\sec x + \tan x),\quad D_xy = \sec x,\quad D_yx = \operatorname{sech} y.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-27">
+                <p>
+                    Prove that, if <m>a \gt 0</m>, then <m>\displaystyle\int \frac{dx}{\surd(x^2+a^2)} = \arg\sinh(x/a)</m>, and
+                    <md>
+                        \int \frac{dx}{\surd(x^2-a^2)} = \arg\cosh(x/a),\quad -\arg\cosh(-x/a),
+                    </md>
+                    according as <m>x \gt 0</m> or <m>x \lt 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-28">
+                <p>
+                    Prove that, if <m>a \gt 0</m>, then
+                    <md>
+                        \int \frac{dx}{x^2-a^2} = -(1/a)\arg\tanh(x/a),\quad (1/a)\arg\coth(x/a),
+                    </md>
+                    according as <m>x</m> is numerically less or greater than <m>a</m>.
+                    [The results of <xref ref="ch9-ex-LXXXIX-27" text="custom">Exs. 27</xref> and <xref ref="ch9-ex-LXXXIX-28" text="custom">28</xref> furnish us with an alternative method of writing a good many of the formulae of <xref ref="ch6" text="custom">Ch. VI</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-29">
+                <p>
+                    Solve the equation <m>a\cosh x + b\sinh x = c</m>, where <m>c \gt 0</m>, showing that it has no real roots if <m>b^2+c^2-a^2 \lt 0</m>, while if <m>b^2+c^2-a^2 \gt 0</m> it has two, one, or no real roots according as <m>a+b</m> and <m>a-b</m> are both positive, of opposite signs, or both negative.
+                    Discuss the case in which <m>b^2+c^2-a^2 = 0</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-30">
+                <p>
+                    Solve the simultaneous equations <m>\cosh x\cosh y = a</m>, <m>\sinh x\sinh y = b</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-31">
+                <p>
+                    As <m>x\to +\infty</m>, <m>x^{1/x}\to 1</m>.
+                    [For <m>x^{1/x} = e^{(\log x)/x}</m>, and <m>(\log x)/x \to 0</m>.
+                    Cf. <xref ref="ch4-ex-XXX-11" text="custom">Ex. XXX. 11</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-32">
+                <p>
+                    As <m>x\to +0</m>, <m>x^x\to 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-33">
+                <p>
+                    If <m>\{f(n+1)\}/\{f(n)\}\to l</m>, where <m>l \gt 0</m>, as <m>n\to\infty</m>, then <m>\sqrt[n]{\{f(n)\}}\to l</m>.
+                    [For <m>\log f(n+1) - \log f(n)\to\log l</m>, and so <m>(1/n)\log f(n)\to\log l</m> (<xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-29" text="custom">Misc. Ex. 29</xref>).]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-34">
+                <p>
+                    <m>\sqrt[n]{(n!)}/n\to 1/e</m> as <m>n\to\infty</m>.
+                </p>
+                <p>
+                    [If <m>f(n) = n^{-n}n!</m> then <m>\{f(n+1)\}/\{f(n)\} = \{1+(1/n)\}^{-n}</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-35">
+                <p>
+                    <m>\sqrt[n]{\{(2n)!/(n!)^2\}}\to 4</m> as <m>n\to\infty</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-36">
+                <p>
+                    Discuss the approximate solution of the equation <m>e^x = x^{1000000}</m>.
+                </p>
+                <p>
+                    [It is easy to see by general graphical considerations that the equation has two positive roots, one a little greater than 1 and one very large, and one negative root a little greater (algebraically) than <m>-1</m>.
+                    To determine roughly the size of the large positive root we may proceed as follows.
+                    If <m>e^x = x^{1000000}</m> then
+                    <md>
+                        x = 10^6\log x,\quad \log x = 13\cdot 82 + \log\log x,\quad \log\log x = 2\cdot 63 + \log\left(1+\frac{\log\log x}{13\cdot 82}\right),
+                    </md>
+                    roughly, since approximate values of <m>\log 10^6</m> and <m>\log\log 10^6</m> are 13·82 and 2·63 respectively.
+                    It is easy to see from these equations that the ratios <m>\log x : 13\cdot 82</m> and <m>\log\log x : 2\cdot 63</m> are not very far from ratios of equality, and that
+                    <md>
+                        x = 10^6(13\cdot 82 + \log\log x) = 10^6(13\cdot 82 + 2\cdot 63) = 16450000
+                    </md>
+                    <!-- page 357 (PDF 377) -->
+                    gives a tolerable approximation to the root, the error involved being roughly measured by <m>10^6(\log\log x - 2\cdot 63)</m>, which is not very far from being in a ratio of equality with <m>(10^6\log\log x)/13\cdot 8</m> or <m>(10^6\times 2\cdot 63)/13\cdot 8</m>, which is less than 200,000.
+                    The approximations are of course very rough, but suffice to give us a good idea of the scale of magnitude of the root.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-LXXXIX-37">
+                <p>
+                    Discuss similarly the equations <m>e^x = 1000000\,x^{1000000}</m>, <m>e^{x^2} = x^{1000000000}</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 193 -->
+    <section xml:id="ch9-art-193">
+        <title>Logarithmic tests of convergence for series and integrals</title>
+
+        <p>
+            We showed in <xref ref="ch8" text="custom">Ch. VIII</xref> (§§ 158<!-- XREF: ch8, § 158 --> <em>et seq.</em>) that
+            <md>
+                \sum_1^\infty \frac{1}{n^s},\quad \int_a^\infty \frac{dx}{x^s} \qquad (a \gt 0)
+            </md>
+            are convergent if <m>s \gt 1</m> and divergent if <m>s \leqq 1</m>.
+            Thus <m>\Sigma(1/n)</m> is divergent, but <m>\Sigma(1/n^{1+\alpha})</m> is convergent, if <m>\alpha</m> is any positive number, however small.
+        </p>
+
+        <p>
+            We saw however in <xref ref="ch9-art-184" text="custom">§ 184</xref> that with the aid of logarithms we can construct functions which tend to zero, as <m>n\to\infty</m>, more rapidly than <m>1/n</m>, yet less rapidly than <m>1/n^{1+\alpha}</m>, however small <m>\alpha</m> may be (provided of course it is positive).
+            For example <m>1/(n\log n)</m> is such a function, and the question as to whether the series <m>\Sigma(1/n\log n)</m> is convergent or divergent cannot be settled by comparison with any series of the type <m>\Sigma(1/n^s)</m>.
+        </p>
+
+        <p>
+            The same is true of such series as
+            <md>
+                \Sigma\{1/n(\log n)^2\},\quad \Sigma\{(\log\log n)/n\surd(\log n)\}.
+            </md>
+            It is a question of some interest to find tests which shall enable us to decide whether series such as these are convergent or divergent: and such tests are easily deduced from the Integral Test of § 157<!-- XREF: ch8, § 157 -->.
+        </p>
+
+        <p>
+            For since
+            <md>
+                D_x(\log x)^{1-s} = (1-s)/x(\log x)^s,\quad D_x\log\log x = 1/x\log x,
+            </md>
+            we have
+            <md>
+                \int_a^\xi \frac{dx}{x(\log x)^s} = \frac{(\log\xi)^{1-s} - (\log a)^{1-s}}{1-s},\quad \int_a^\xi \frac{dx}{x\log x} = \log\log\xi - \log\log a,
+            </md>
+            if <m>a \gt 1</m>.
+            The first integral tends to the limit <m>-(\log a)^{1-s}/(1-s)</m> as <m>\xi\to +\infty</m>, if <m>s \gt 1</m>, and to <m>+\infty</m> if <m>s \lt 1</m>.
+            The second integral tends to <m>+\infty</m>.
+            <!-- The theorem that follows is printed in italics inside the sentence that begins "Hence"; it is kept as emphasis in the paragraph, not as a theorem block. -->
+            Hence <em>the series and integral</em>
+            <md>
+                \sum_{n_0}^\infty \frac{1}{n(\log n)^s},\quad \int_a^\infty \frac{dx}{x(\log x)^s}
+            </md>
+            <!-- page 358 (PDF 378) -->
+            <em>where <m>n_0</m> and <m>a</m> are greater than unity, are convergent if <m>s \gt 1</m>, divergent if <m>s \leqq 1</m>.</em>
+        </p>
+
+        <p>
+            It follows, of course, that <m>\Sigma\phi(n)</m> is convergent if <m>\phi(n)</m> is positive and less than <m>K/\{n(\log n)^s\}</m>, where <m>s \gt 1</m>, for all values of <m>n</m> greater than some definite value, and divergent if <m>\phi(n)</m> is positive and greater than <m>K/(n\log n)</m> for all values of <m>n</m> greater than some definite value.
+            And there is a corresponding theorem for integrals which we may leave it to the reader to formulate.
+        </p>
+
+        <!-- Original: Examples XC. -->
+        <exercises xml:id="ch9-examples-XC">
+            <title>Examples XC</title>
+            <exercise xml:id="ch9-ex-XC-1">
+                <p>
+                    The series
+                    <md>
+                        \Sigma\frac{1}{n(\log n)^2},\quad \Sigma\frac{(\log n)^{100}}{n^{101/100}},\quad \Sigma\frac{n^2-1}{n^2+1}\,\frac{1}{n(\log n)^{7/6}}
+                    </md>
+                    are convergent.
+                    [The convergence of the first series is a direct consequence of the theorem of the preceding section.
+                    That of the second follows from the fact that <m>(\log n)^{100}</m> is less than <m>n^\beta</m> for sufficiently large values of <m>n</m>, however small <m>\beta</m> may be (provided it is positive).
+                    And so, taking <m>\beta = 1/200</m>, <m>(\log n)^{100}n^{-101/100}</m> is less than <m>n^{-201/200}</m> for sufficiently large values of <m>n</m>.
+                    The convergence of the third series follows from the comparison test at the end of the last section.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-2">
+                <p>
+                    The series
+                    <md>
+                        \Sigma\frac{1}{n(\log n)^{6/7}},\quad \Sigma\frac{1}{n^{100/101}(\log n)^{100}},\quad \Sigma\frac{n\log n}{(n\log n)^2+1}
+                    </md>
+                    are divergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-3">
+                <p>
+                    The series
+                    <md>
+                        \Sigma\frac{(\log n)^p}{n^{1+s}},\quad \Sigma\frac{(\log n)^p(\log\log n)^q}{n^{1+s}},\quad \Sigma\frac{(\log\log n)^p}{n(\log n)^{1+s}},
+                    </md>
+                    where <m>s \gt 0</m>, are convergent for all values of <m>p</m> and <m>q</m>; similarly the series
+                    <md>
+                        \Sigma\frac{1}{n^{1-s}(\log n)^p},\quad \Sigma\frac{1}{n^{1-s}(\log n)^p(\log\log n)^q},\quad \Sigma\frac{1}{n(\log n)^{1-s}(\log\log n)^p}
+                    </md>
+                    are divergent.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-4">
+                <p>
+                    The question of the convergence or divergence of such series as
+                    <md>
+                        \Sigma\frac{1}{n\log n\log\log n},\quad \Sigma\frac{\log\log\log n}{n\log n\surd(\log\log n)}
+                    </md>
+                    cannot be settled by the theorem of <xref ref="ch9-art-193" text="custom">§ 193</xref>, since in each case the function under the sign of summation tends to zero more rapidly than <m>1/(n\log n)</m> yet less rapidly than <m>1/\{n(\log n)^{1+\alpha}\}</m>, where <m>\alpha</m> is any positive number, however small.
+                    For such series we need a still more delicate test.
+                    The reader should be able, starting from the equations
+                    <md>
+                        <mrow>\amp D_x(\log_kx)^{1-s} = (1-s)/\{x\log x\log_2x\dots\log_{k-1}x\,(\log_kx)^s\},</mrow>
+                        <mrow>\amp \quad D_x\log_{k+1}x = 1/(x\log x\log_2x\dots\log_{k-1}x\log_kx),</mrow>
+                    </md>
+                    <!-- page 359 (PDF 379) -->
+                    where <m>\log_2x = \log\log x</m>, <m>\log_3x = \log\log\log x</m>, <m>\dots</m>, to prove the following theorem: <em>the series and integral</em>
+                    <md>
+                        \sum_{n_0}^\infty \frac{1}{n\log n\log_2n\dots\log_{k-1}n\,(\log_kn)^s},\quad \int_a^\infty \frac{dx}{x\log x\log_2x\dots\log_{k-1}x\,(\log_kx)^s}
+                    </md>
+                    <em>are convergent if <m>s \gt 1</m>, divergent if <m>s \leqq 1</m>,</em> <m>n_0</m> and <m>a</m> being any numbers sufficiently great to ensure that <m>\log_kn</m> and <m>\log_kx</m> are positive for <m>n \geqq n_0</m> or <m>x \geqq a</m>.
+                    [These values of <m>n_0</m> and <m>a</m> increase very rapidly as <m>k</m> increases: thus <m>\log x \gt 0</m> requires <m>x \gt 1</m>, <m>\log_2x \gt 0</m> requires <m>x \gt e</m>, <m>\log\log x \gt 0</m> requires <m>x \gt e^e</m>, and so on; and it is easy to see that <m>e^e \gt 10</m>, <m>e^{e^e} \gt e^{10} \gt 20{,}000</m>, <m>e^{e^{e^e}} \gt e^{20{,}000} \gt 10^{8000}</m>.
+                    <!-- "log log x > 0 requires x > e^e": so printed; the sequence wants log_3 x. -->
+                    The reader should observe the extreme rapidity with which the higher exponential functions, such as <m>e^{e^x}</m> and <m>e^{e^{e^x}}</m>, increase with <m>x</m>.
+                    The same remark of course applies to such functions as <m>a^{a^x}</m> and <m>a^{a^{a^x}}</m>, where <m>a</m> has any value greater than unity.
+                    It has been computed that <m>9^{9^9}</m> has 369,693,100 figures, while <m>10^{10^{10}}</m> has of course 10,000,000,000.
+                </p>
+                <p>
+                    Conversely, the rate of increase of the higher logarithmic functions is extremely slow.
+                    Thus to make <m>\log\log\log\log x \gt 1</m> we have to suppose <m>x</m> a number with over 8000 figures.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-5">
+                <p>
+                    Prove that the integral <m>\displaystyle\int_0^a \frac{1}{x}\left\{\log\left(\frac{1}{x}\right)\right\}^s dx</m>, where <m>0 \lt a \lt 1</m>, is convergent if <m>s \lt -1</m>, divergent if <m>s \geqq -1</m>.
+                    [Consider the behaviour of
+                    <md>
+                        \int_\epsilon^a \frac{1}{x}\left\{\log\left(\frac{1}{x}\right)\right\}^s dx
+                    </md>
+                    as <m>\epsilon\to +0</m>.
+                    This result also may be refined upon by the introduction of higher logarithmic factors.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-6">
+                <p>
+                    Prove that <m>\displaystyle\int_0^1 \frac{1}{x}\left\{\log\left(\frac{1}{x}\right)\right\}^s dx</m> has no meaning for any value of <m>s</m>.
+                    [The last example shows that <m>s \lt -1</m> is a necessary condition for convergence at the lower limit: but, if <m>s \lt 0</m>, <m>\{\log(1/x)\}^s</m> tends to <m>+\infty</m> as <m>x\to 1-0</m>, like <m>(1-x)^s</m>, and so the integral diverges at the upper limit if <m>s \lt -1</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XC-7">
+                <p>
+                    The necessary and sufficient conditions for the convergence of <m>\displaystyle\int_0^1 x^{a-1}\left\{\log\left(\frac{1}{x}\right)\right\}^s dx</m> are <m>a \gt 0</m>, <m>s \gt -1</m>.
+                </p>
+            </exercise>
+
+            <!-- Original: Examples XCI. (a second set of examples at the end of § 193; PreTeXt allows one exercises division per section, so, as in ch4, it is an exercisegroup inside the division of Examples XC, and its exercises are numbered on from 8 instead of 1 to 6) -->
+            <exercisegroup xml:id="ch9-examples-XCI">
+                <title>Examples XCI</title>
+                <!-- The page prints no introduction (Ex. 1 follows the heading on the same line); PreTeXt requires one in an exercisegroup, so it is left empty. -->
+                <introduction>
+                    <p/>
+                </introduction>
+                <exercise xml:id="ch9-ex-XCI-1">
+                    <title>Euler's limit</title>
+                    <p>
+                        Show that
+                        <md>
+                            \phi(n) = 1 + \frac{1}{2} + \frac{1}{3} + \dots + \frac{1}{n-1} - \log n
+                        </md>
+                        tends to a limit as <m>n\to\infty</m>.
+                        [For
+                        <md>
+                            \phi(n+1) - \phi(n) = \frac{1}{n} - \log\left(\frac{n+1}{n}\right) = \frac{1}{n} - \int_n^{n+1}\frac{dt}{t} \gt 0.
+                        </md>
+                        Hence <m>\phi(n)</m> is an increasing function.
+                        But
+                        <md>
+                            \frac{1}{2} + \frac{1}{3} + \dots + \frac{1}{n} \lt \int_1^n \frac{dt}{t} = \log n \lt 1 + \frac{1}{2} + \dots + \frac{1}{n-1}
+                        </md>
+                        or <m>0 \lt \phi(n) \lt 1-(1/n) \lt 1</m>.
+                        Hence <m>\phi(n)\to l</m> where <m>0 \lt l \leqq 1</m>.
+                        The value of <m>l</m> is in fact ·577<ellipsis/>, and <m>l</m> is usually called <term>Euler's constant</term>.]
+                    </p>
+                </exercise>
+                <exercise xml:id="ch9-ex-XCI-2">
+                    <p>
+                        <!-- page 360 (PDF 380) -->
+                        Show similarly that if <m>a</m> and <m>b</m> are positive then
+                        <md>
+                            \frac{1}{a} + \frac{1}{a+b} + \frac{1}{a+2b} + \dots + \frac{1}{a+(n-1)b} - \frac{1}{b}\log(a+nb)
+                        </md>
+                        tends to a limit as <m>n\to\infty</m>.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch9-ex-XCI-3">
+                    <p>
+                        Show similarly that if <m>0 \lt s \lt 1</m> then
+                        <md>
+                            \phi(n) = 1 + 2^{-s} + 3^{-s} + \dots + (n-1)^{-s} - \{n^{1-s}/(1-s)\}
+                        </md>
+                        tends to a limit as <m>n\to\infty</m>.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch9-ex-XCI-4">
+                    <p>
+                        Show that the series
+                        <md>
+                            \frac{1}{1} + \frac{1}{2(1+\frac{1}{2})} + \frac{1}{3(1+\frac{1}{2}+\frac{1}{3})} + \dots
+                        </md>
+                        is divergent.
+                        [Compare with <m>\Sigma(1/n\log n)</m>.]
+                        Show also that the series derived from <m>\Sigma(1/n^s)</m>, in the same way that the above series is derived from <m>\Sigma(1/n)</m>, is convergent if <m>s \gt 1</m> and otherwise divergent.
+                    </p>
+                </exercise>
+                <exercise xml:id="ch9-ex-XCI-5">
+                    <p>
+                        Prove generally that if <m>\Sigma u_n</m> is a series of positive terms, and
+                        <md>
+                            s_n = u_1 + u_2 + \dots + u_n,
+                        </md>
+                        then <m>\Sigma(u_n/s_n)</m> is convergent or divergent according as <m>\Sigma u_n</m> is convergent or divergent.
+                        [If <m>\Sigma u_n</m> is convergent, <m>s_n</m> tends to a positive limit <m>l</m>, and so <m>\Sigma(u_n/s_n)</m> is convergent.
+                        If <m>\Sigma u_n</m> is divergent, <m>s_n\to +\infty</m>, and
+                        <md>
+                            u_n/s_n \gt \log\{1+(u_n/s_n)\} = \log(s_{n+1}/s_n)
+                        </md>
+                        (<xref ref="ch9-ex-LXXXIV-1" text="custom">Ex. LXXXIV. 1</xref>); and it is evident that
+                        <md>
+                            \log(s_2/s_1) + \log(s_3/s_2) + \dots + \log(s_{n+1}/s_n) = \log(s_{n+1}/s_1)
+                        </md>
+                        tends to <m>+\infty</m> as <m>n\to\infty</m>.]
+                    </p>
+                </exercise>
+                <exercise xml:id="ch9-ex-XCI-6">
+                    <p>
+                        Sum the series <m>1 - \frac{1}{2} + \frac{1}{3} - \dots</m>.
+                        [We have
+                        <md>
+                            1 + \frac{1}{2} + \dots + \frac{1}{2n} = \log(2n+1) + \gamma + \epsilon_n,\quad 2\left(\frac{1}{2} + \frac{1}{4} + \dots + \frac{1}{2n}\right) = \log(n+1) + \gamma + \epsilon_n',
+                        </md>
+                        by <xref ref="ch9-ex-XCI-1" text="custom">Ex. 1</xref>, <m>\gamma</m> denoting Euler's constant, and <m>\epsilon_n</m>, <m>\epsilon_n'</m> being numbers which tend to zero as <m>n\to\infty</m>.
+                        Subtracting and making <m>n\to\infty</m> we see that the sum of the given series is <m>\log 2</m>.
+                        See also <xref ref="ch9-art-195" text="custom">§ 195</xref>.]
+                    </p>
+                </exercise>
+            </exercisegroup>
+        </exercises>
+    </section>
+
+    <!-- Original: § 194 (the heading runs on: "194. Series connected with the exponential and logarithm. Expansion of e^x by Taylor's Theorem.") -->
+    <section xml:id="ch9-art-194">
+        <title>Series connected with the exponential and logarithm. Expansion of <m>e^x</m> by Taylor's Theorem</title>
+
+        <p>
+            Since all the derivatives of the exponential function are equal to the function itself, we have
+            <md>
+                e^x = 1 + x + \frac{x^2}{2!} + \dots + \frac{x^{n-1}}{(n-1)!} + \frac{x^n}{n!}e^{\theta x}
+            </md>
+            where <m>0 \lt \theta \lt 1</m>.
+            But <m>x^n/n!\to 0</m> as <m>n\to\infty</m>, whatever be the value of <m>x</m> (<xref ref="ch4-ex-XXX-12" text="custom">Ex. XXX. 12</xref>); and <m>e^{\theta x} \lt e^x</m>.
+            Hence, making <m>n</m> tend to <m>\infty</m>, we have
+            <md>
+                <mrow xml:id="ch9-art-194-eq-1">e^x = 1 + x + \frac{x^2}{2!} + \dots + \frac{x^n}{n!} + \dots \quad\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            <!-- page 361 (PDF 381) -->
+            The series on the right-hand side of this equation is known as the <term>exponential series</term>.
+            In particular we have
+            <md>
+                <mrow xml:id="ch9-art-194-eq-2">e = 1 + 1 + \frac{1}{2!} + \dots + \frac{1}{n!} + \dots \quad\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a semicolon after the label: "(2);" -->
+            and so
+            <md>
+                <mrow xml:id="ch9-art-194-eq-3">\left(1 + 1 + \frac{1}{2!} + \dots + \frac{1}{n!} + \dots\right)^x = 1 + x + \frac{x^2}{2!} + \dots + \frac{x^n}{n!} + \dots \tag{3}</mrow>
+            </md>
+            <!-- The page prints no dot leaders before "(3)". -->
+            a result known as the <term>exponential theorem</term>.
+            Also, if <m>a \gt 0</m>,
+            <md>
+                <mrow xml:id="ch9-art-194-eq-4">a^x = e^{x\log a} = 1 + (x\log a) + \frac{(x\log a)^2}{2!} + \dots \quad\dots\dots \tag{4}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(4)." -->
+        </p>
+
+        <!-- small type begins -->
+        <p>
+            The reader will observe that the exponential series has the property of reproducing itself when every term is differentiated, and that no other series of powers of <m>x</m> would possess this property (for some further remarks in this connection see <xref ref="appendix-2" text="custom">Appendix II</xref>).
+        </p>
+
+        <p>
+            The power series for <m>e^x</m> is so important that it is worth while to establish it by an alternative method which does not depend upon Taylor's Theorem.
+            Let
+            <md>
+                E_n(x) = 1 + x + \frac{x^2}{2!} + \dots + \frac{x^n}{n!},
+            </md>
+            and suppose that <m>x \gt 0</m>.
+            Then
+            <md>
+                \left(1+\frac{x}{n}\right)^n = 1 + n\left(\frac{x}{n}\right) + \frac{n(n-1)}{1\,.\,2}\left(\frac{x}{n}\right)^2 + \dots + \frac{n(n-1)\dots 1}{1\,.\,2\dots n}\left(\frac{x}{n}\right)^n
+            </md>
+            which is less than <m>E_n(x)</m>.
+            And, provided <m>n \gt x</m>, we have also, by the binomial theorem for a negative integral exponent,
+            <md>
+                \left(1-\frac{x}{n}\right)^{-n} = 1 + n\left(\frac{x}{n}\right) + \frac{n(n+1)}{1\,.\,2}\left(\frac{x}{n}\right)^2 + \dots \gt E_n(x).
+            </md>
+            Thus
+            <md>
+                \left(1+\frac{x}{n}\right)^n \lt E_n(x) \lt \left(1-\frac{x}{n}\right)^{-n}.
+            </md>
+            But (<xref ref="ch9-art-190" text="custom">§ 190</xref>) the first and last functions tend to the limit <m>e^x</m> as <m>n\to\infty</m>, and therefore <m>E_n(x)</m> must do the same.
+            From this the equation <xref ref="ch9-art-194-eq-1" text="custom">(1)</xref> follows when <m>x</m> is positive; its truth when <m>x</m> is negative follows from the fact that the exponential series, as was shown in Ex. LXXXIII. 7<!-- XREF: ch8, Ex. LXXXIII. 7 (probably) -->, satisfies the functional equation <m>f(x)f(y) = f(x+y)</m>, so that <m>f(x)f(-x) = f(0) = 1</m>.
+        </p>
+        <!-- small type ends -->
+
+        <!-- Original: Examples XCII. -->
+        <exercises xml:id="ch9-examples-XCII">
+            <title>Examples XCII</title>
+            <exercise xml:id="ch9-ex-XCII-1">
+                <p>
+                    Calculate <m>e</m>, <m>e^2</m>, <m>1/e</m>, <m>1/e^2</m> to six places of decimals by means of the exponential series.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-2">
+                <p>
+                    Show that <m>\cosh x = 1 + \dfrac{x^2}{2!} + \dfrac{x^4}{4!} + \dots</m>, <m>\sinh x = x + \dfrac{x^3}{3!} + \dfrac{x^5}{5!} + \dots</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-3">
+                <p>
+                    If <m>x</m> is positive, the greatest term in the exponential series is the <m>([x]+1)</m>-th, unless <m>x</m> is an integer, when the preceding term is equal to it.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-4">
+                <p>
+                    Show that <m>n! \gt (n/e)^n</m>.
+                    [For <m>n^n/n!</m> is one term in the series for <m>e^n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-5">
+                <p>
+                    <!-- page 362 (PDF 382) -->
+                    Show that <m>e</m> is not a rational number.
+                    [If <m>e = p/q</m>, where <m>p</m> and <m>q</m> are integers, we must have
+                    <md>
+                        \frac{p}{q} = 1 + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{q!} + \dots
+                    </md>
+                    <!-- So printed (zoomed): the series begins "1 + 1/2!", with one term 1 where the next display has two. -->
+                    or, multiplying up by <m>q!</m>,
+                    <md>
+                        q!\left(\frac{p}{q} - 1 - 1 - \frac{1}{2!} - \dots - \frac{1}{q!}\right) = \frac{1}{q+1} + \frac{1}{(q+1)(q+2)} + \dots
+                    </md>
+                    and this is absurd, since the left-hand side is integral, and the right-hand side less than <m>\{1/(q+1)\} + \{1/(q+1)\}^2 + \dots = 1/q</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-6">
+                <p>
+                    Sum the series <m>\displaystyle\sum_0^\infty P_r(n)\frac{x^n}{n!}</m>, where <m>P_r(n)</m> is a polynomial of degree <m>r</m> in <m>n</m>.
+                    [We can express <m>P_r(n)</m> in the form
+                    <md>
+                        A_0 + A_1n + A_2n(n-1) + \dots + A_rn(n-1)\dots(n-r+1),
+                    </md>
+                    and
+                    <md>
+                        <mrow>\sum_0^\infty P_r(n)\frac{x^n}{n!} \amp = A_0\sum_0^\infty \frac{x^n}{n!} + A_1\sum_1^\infty \frac{x^n}{(n-1)!} + \dots + A_r\sum_r^\infty \frac{x^n}{(n-r)!}</mrow>
+                        <mrow>\amp = (A_0 + A_1x + A_2x^2 + \dots + A_rx^r)e^x.]</mrow>
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-7">
+                <p>
+                    Show that
+                    <md>
+                        \sum_1^\infty \frac{n^3}{n!}x^n = (x+3x^2+x^3)e^x,\quad \sum_1^\infty \frac{n^4}{n!}x^n = (x+7x^2+6x^3+x^4)e^x;
+                    </md>
+                    and that if <m>S_n = 1^3 + 2^3 + \dots + n^3</m> then
+                    <md>
+                        \sum_1^\infty S_n\frac{x^n}{n!} = \tfrac{1}{4}(4x+14x^2+8x^3+x^4)e^x.
+                    </md>
+                    In particular the last series is equal to zero when <m>x = -2</m>.
+                    (<em>Math. Trip.</em> 1904.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-8">
+                <p>
+                    Prove that <m>\Sigma(n/n!) = e</m>, <m>\Sigma(n^2/n!) = 2e</m>, <m>\Sigma(n^3/n!) = 5e</m>, and that <m>\Sigma(n^k/n!)</m>, where <m>k</m> any positive integer, is a positive integral multiple of <m>e</m>.
+                    <!-- "where k any positive integer": so printed. -->
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-9">
+                <p>
+                    Prove that <m>\displaystyle\sum_1^\infty \frac{(n-1)x^n}{(n+2)n!} = \{(x^2-3x+3)e^x + \tfrac{1}{2}x^2 - 3\}/x^2</m>.
+                </p>
+                <p>
+                    [Multiply numerator and denominator by <m>n+1</m>, and proceed as in <xref ref="ch9-ex-XCII-6" text="custom">Ex. 6</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-10">
+                <p>
+                    Determine <m>a</m>, <m>b</m>, <m>c</m> so that <m>\{(x+a)e^x + (bx+c)\}/x^3</m> tends to a limit as <m>x\to 0</m>, evaluate the limit, and draw the graph of the function <m>e^x + \dfrac{bx+c}{x+a}</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-11">
+                <p>
+                    Draw the graphs of <m>1+x</m>, <m>1+x+\frac{1}{2}x^2</m>, <m>1+x+\frac{1}{2}x^2+\frac{1}{6}x^3</m>, and compare them with that of <m>e^x</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-12">
+                <p>
+                    Prove that <m>e^{-x} - 1 + x - \dfrac{x^2}{2!} + \dots - (-1)^n\dfrac{x^n}{n!}</m> is positive or negative according as <m>n</m> is odd or even.
+                    Deduce the exponential theorem.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCII-13">
+                <p>
+                    If
+                    <md>
+                        Z_0 = e^x,\quad Z_1 = e^x - 1,\quad Z_2 = e^x - 1 - x,\quad Z_3 = e^x - 1 - x - (x^2/2!),\ \dots
+                    </md>
+                    then <m>dZ_\nu/dx = Z_{\nu-1}</m>.
+                    Hence prove that if <m>t \gt 0</m> then
+                    <md>
+                        Z_1(t) = \int_0^t Z_0\, dx \lt te^t,\quad Z_2(t) = \int_0^t Z_1\, dx \lt \int_0^t xe^x\, dx \lt e^t\int_0^t x\, dx = \frac{t^2}{2!}e^t,
+                    </md>
+                    and generally <m>Z_\nu(t) \lt t^\nu e^t/\nu!</m>.
+                    Deduce the exponential theorem.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 363 (PDF 383) -->
+    <!-- Original: § 195 -->
+    <section xml:id="ch9-art-195">
+        <title>The logarithmic series</title>
+
+        <p>
+            Another very important expansion in powers of <m>x</m> is that of <m>\log(1+x)</m>.
+            Since
+            <md>
+                \log(1+x) = \int_0^x \frac{dt}{1+t},
+            </md>
+            and <m>1/(1+t) = 1 - t + t^2 - \dots</m> if <m>t</m> is numerically less than unity, it is natural to expect<!-- Original: footnote * on page 363 --><fn xml:id="ch9-fn-5">See <xref ref="appendix-2" text="custom">Appendix II</xref> for some further remarks on this subject.</fn> that <m>\log(1+x)</m>, when <m>-1 \lt x \lt 1</m>, will be equal to the series obtained by integrating each term of the series between 0 and <m>x</m>, i.e. to the series <m>x - \frac{1}{2}x^2 + \frac{1}{3}x^3 - \dots</m>.
+            And this is in fact the case.
+            For
+            <md>
+                1/(1+t) = 1 - t + t^2 - \dots + (-1)^{m-1}t^{m-1} + \{(-1)^mt^m/(1+t)\}
+            </md>
+            and so, if <m>x \gt -1</m>,
+            <md>
+                \log(1+x) = \int_0^x \frac{dt}{1+t} = x - \tfrac{1}{2}x^2 + \dots + \frac{(-1)^{m-1}}{m}x^m + (-1)^mR_m,
+            </md>
+            where
+            <md>
+                R_m = \int_0^x \frac{t^m\, dt}{1+t}.
+            </md>
+            We require to show that the limit of <m>R_m</m>, when <m>m</m> tends to <m>\infty</m>, is zero.
+            This is almost obvious when <m>x</m> is positive and less than or equal to unity; for then <m>R_m</m> is positive and less than
+            <md>
+                \int_0^x t^m\, dt = \frac{x^{m+1}}{(m+1)},
+            </md>
+            and therefore less than <m>1/(m+1)</m>.
+        </p>
+
+        <p>
+            If <m>-1 \lt x \lt 0</m> we put <m>t = -u</m> and <m>x = -\xi</m>, so that
+            <md>
+                R_m = (-1)^m\int_0^\xi \frac{u^m\, du}{1-u},
+            </md>
+            which shows that <m>R_m</m> has the sign of <m>(-1)^m</m>.
+            Also, since the greatest value of <m>1/(1-u)</m> in the range of integration is <m>1/(1-\xi)</m>, we have
+            <md>
+                0 \lt |R_m| \lt \frac{1}{1-\xi}\int_0^\xi u^m\, du = \frac{\xi^m}{(m+1)(1-\xi)} \lt \frac{1}{(m+1)(1-\xi)}:
+            </md>
+            <!-- The numerator is printed xi^m (zoomed), not xi^{m+1}. -->
+            and so <m>\lim R_m = 0</m>.
+            Hence
+            <md>
+                \log(1+x) = x - \tfrac{1}{2}x^2 + \tfrac{1}{3}x^3 - \dots,
+            </md>
+            provided <m>-1 \lt x \leqq 1</m>.
+            If <m>x</m> lies outside these limits the series is not convergent.
+            If <m>x = 1</m> we obtain
+            <md>
+                \log 2 = 1 - \tfrac{1}{2} + \tfrac{1}{3} - \dots,
+            </md>
+            a result already proved otherwise (<xref ref="ch9-ex-XCI-6" text="custom">Ex. XCI. 6</xref>).
+        </p>
+    </section>
+
+    <!-- page 364 (PDF 384) -->
+    <!-- Original: § 196 -->
+    <section xml:id="ch9-art-196">
+        <title>The series for the inverse tangent</title>
+
+        <p>
+            It is easy to prove in a precisely similar manner that
+            <md>
+                <mrow>\arc\tan x \amp = \int_0^x \frac{dt}{1+t^2} = \int_0^x (1 - t^2 + t^4 - \dots)\, dt</mrow>
+                <mrow>\amp = x - \tfrac{1}{3}x^3 + \tfrac{1}{5}x^5 - \dots,</mrow>
+            </md>
+            provided <m>-1 \leqq x \leqq 1</m>.
+            The only difference is that the proof is a little simpler: for since <m>\arc\tan x</m> is an odd function of <m>x</m> we need only consider positive values of <m>x</m>.
+            And the series is convergent for <m>x = -1</m> as well as for <m>x = +1</m>.
+            We leave the discussion to the reader.
+            The value of <m>\arc\tan x</m> which is represented by the series is of course that which, when <m>-1 \leqq x \leqq 1</m>, lies between <m>-\frac{1}{4}\pi</m> and <m>+\frac{1}{4}\pi</m>, and which we saw in <xref ref="ch7" text="custom">Ch. VII</xref> (Ex. LXV. 3<!-- XREF: ch7, Ex. LXV. 3 -->) to be the value represented by the integral.
+        </p>
+
+        <p>
+            If <m>x = 1</m> we obtain the formula
+            <md>
+                \tfrac{1}{4}\pi = 1 - \tfrac{1}{3} + \tfrac{1}{5} - \dots.
+            </md>
+        </p>
+
+        <!-- Original: Examples XCIII. -->
+        <exercises xml:id="ch9-examples-XCIII">
+            <title>Examples XCIII</title>
+            <exercise xml:id="ch9-ex-XCIII-1">
+                <p>
+                    <m>\log\{1/(1-x)\} = x + \frac{1}{2}x^2 + \frac{1}{3}x^3 + \dots</m> if <m>-1 \leqq x \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-2">
+                <p>
+                    <m>\arg\tanh x = \frac{1}{2}\log\{(1+x)/(1-x)\} = x + \frac{1}{3}x^3 + \frac{1}{5}x^5 + \dots</m> if <m>-1 \lt x \lt 1</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-3">
+                <p>
+                    Obtain the series for <m>\log(1+x)</m> and <m>\arc\tan x</m> by means of Taylor's theorem.
+                </p>
+                <p>
+                    [Since <m>{D_x}^n\log(1+x) = {D_x}^{n-1}\{1/(1+x)\}</m>, the coefficients in the first series are easily calculated.
+                    A difficulty presents itself in the discussion of the remainder when <m>x</m> is negative, if Lagrange's form <m>R_n = (-1)^{n-1}x^n/\{n(1+\theta x)^n\}</m> is used; Cauchy's form, viz.
+                    <md>
+                        R_n = (-1)^{n-1}(1-\theta)^{n-1}x^n/(1+\theta x)^n,
+                    </md>
+                    should be used (cf. the corresponding discussion for the Binomial Series, Ex. LVIII. 2<!-- XREF: ch7, Ex. LVIII. 2 (probably; possibly ch6) --> and § 147<!-- XREF: ch7, § 147 -->).
+                </p>
+                <p>
+                    In the case of the second series we have
+                    <md>
+                        <mrow>{D_x}^n\arc\tan x \amp = {D_x}^{n-1}\{1/(1+x^2)\}</mrow>
+                        <mrow>\amp = (-1)^{n-1}(n-1)!\,(x^2+1)^{-n/2}\sin\{n\arc\tan(1/x)\},</mrow>
+                    </md>
+                    (Ex. XLVII. 14<!-- XREF: ch6, Ex. XLVII. 14 (probably) -->) which reduces to <m>(-1)^{n-1}(n-1)!\sin\frac{1}{2}n\pi</m> for <m>x = 0</m>.
+                    In this case there is no difficulty about the remainder, which is obviously not greater in absolute value than <m>1/n</m>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-4">
+                <p>
+                    If <m>y \gt 0</m> then
+                    <md>
+                        \log y = 2\left\{\frac{y-1}{y+1} + \frac{1}{3}\left(\frac{y-1}{y+1}\right)^3 + \frac{1}{5}\left(\frac{y-1}{y+1}\right)^5 + \dots\right\}.
+                    </md>
+                </p>
+                <p>
+                    [Use the identity <m>y = \left(1+\dfrac{y-1}{y+1}\right)\Big/\left(1-\dfrac{y-1}{y+1}\right)</m>.
+                    This series may be used to calculate <m>\log 2</m>, a purpose for which the series <m>1 - \frac{1}{2} + \frac{1}{3} - \dots</m>, owing to the slowness of its convergence, is practically useless.
+                    Put <m>y = 2</m> and find <m>\log 2</m> to 3 places of decimals.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-5">
+                <p>
+                    <!-- page 365 (PDF 385) -->
+                    Find <m>\log 10</m> to 3 places of decimals from the formula
+                    <md>
+                        \log 10 = 3\log 2 + \log(1+\tfrac{1}{4}).
+                    </md>
+                    Deduce the values of <m>\log_{10}e</m>, <m>\log_{10}2</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-6">
+                <p>
+                    Show that
+                    <md>
+                        \tfrac{1}{2}\log 2 = 7a+5b+3c,\quad \tfrac{1}{2}\log 3 = 11a+8b+5c,\quad \tfrac{1}{2}\log 5 = 16a+12b+7c,
+                    </md>
+                    where <m>a = \arg\tanh(1/31)</m>, <m>b = \arg\tanh(1/49)</m>, <m>c = \arg\tanh(1/161)</m>.
+                </p>
+                <p>
+                    [These formulae enable us to find <m>\log 2</m>, <m>\log 3</m>, and <m>\log 5</m> rapidly and with any degree of accuracy.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-7">
+                <p>
+                    Show that
+                    <md>
+                        \tfrac{1}{4}\pi = \arc\tan(1/2) + \arc\tan(1/3) = 4\arc\tan(1/5) - \arc\tan(1/239),
+                    </md>
+                    and calculate <m>\pi</m> to 6 places of decimals.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-8">
+                <p>
+                    Show that <m>\dfrac{1}{1-x}\log\left(\dfrac{1}{1-x}\right) = x + (1+\frac{1}{2})x^2 + (1+\frac{1}{2}+\frac{1}{3})x^3 + \dots</m>, if <m>-1 \lt x \lt 1</m>.
+                    [Use Ex. LXXXIII. 2<!-- XREF: ch8, Ex. LXXXIII. 2 (probably) -->.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-9">
+                <p>
+                    Show that <m>\displaystyle\int_0^x \frac{dt}{1+t^4} = x - \frac{1}{5}x^5 + \frac{1}{9}x^9 - \dots</m> if <m>-1 \leqq x \leqq 1</m>.
+                </p>
+                <p>
+                    Deduce that
+                    <md>
+                        1 - \tfrac{1}{5} + \tfrac{1}{9} - \dots = \frac{1}{4\sqrt{2}}\{\pi + 2\log(\sqrt{2}+1)\}.
+                    </md>
+                    (<em>Math. Trip.</em> 1896.)
+                </p>
+                <p>
+                    [Proceed as in <xref ref="ch9-art-195" text="custom">§ 195</xref> and use the result of Ex. LI. 7<!-- XREF: ch6, Ex. LI. 7 (probably) -->.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-10">
+                <p>
+                    Prove similarly that
+                    <md>
+                        \tfrac{1}{3} - \tfrac{1}{7} + \tfrac{1}{11} - \dots = \int_0^1 \frac{t^2\, dt}{1+t^4} = \frac{1}{4\sqrt{2}}\{\pi - 2\log(\sqrt{2}+1)\}.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-11">
+                <p>
+                    Prove generally that if <m>a</m> and <m>b</m> are positive integers then
+                    <md>
+                        \frac{1}{a} - \frac{1}{a+b} + \frac{1}{a+2b} - \dots = \int_0^1 \frac{t^{a-1}\, dt}{1+t^b},
+                    </md>
+                    and so that the sum of the series can be found.
+                    Calculate in this way the sums of <m>1 - \frac{1}{4} + \frac{1}{7} - \dots</m> and <m>\frac{1}{2} - \frac{1}{5} + \frac{1}{8} - \dots</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIII-12">
+                <p>
+                    Verify the inequalities of <xref ref="ch9-ex-LXXXIV-2" text="custom">Ex. LXXXIV. 2</xref>, viz.
+                    <md>
+                        u - \tfrac{1}{2}u^2 \lt \log(1+u) \lt u - \{\tfrac{1}{2}u^2/(1+u)\},
+                    </md>
+                    with the help of the logarithmic series, assuming <m>0 \lt u \lt 1</m>.
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 197 -->
+    <section xml:id="ch9-art-197">
+        <title>The Binomial Series</title>
+
+        <p>
+            We have already investigated the Binomial Theorem
+            <md>
+                (1+x)^m = 1 + \binom{m}{1}x + \binom{m}{2}x^2 + \dots,
+            </md>
+            assuming <m>-1 \lt x \lt 1</m> and <m>m</m> rational.
+            When <m>m</m> is irrational
+            <md>
+                <mrow>(1+x)^m \amp = e^{m\log(1+x)},</mrow>
+                <mrow>D_x(1+x)^m \amp = \{m/(1+x)\}e^{m\log(1+x)} = m(1+x)^{m-1},</mrow>
+            </md>
+            so that the rule for the differentiation of <m>(1+x)^m</m> remains the
+            <!-- page 366 (PDF 386) -->
+            same, and the proof of the theorem given in § 147<!-- XREF: ch7, § 147 --> retains its validity.
+            We shall not discuss the question of the convergence of the series when <m>x = 1</m> or <m>-1</m><!-- Original: footnote * on page 366 --><fn xml:id="ch9-fn-6">See Bromwich, <pubtitle>Infinite Series</pubtitle>, pp. 150 <em>et seq.</em></fn>.
+        </p>
+
+        <!-- Original: Examples XCIV. -->
+        <exercises xml:id="ch9-examples-XCIV">
+            <title>Examples XCIV</title>
+            <exercise xml:id="ch9-ex-XCIV-1">
+                <p>
+                    Prove that if <m>-1 \lt x \lt 1</m> then
+                    <md>
+                        \frac{1}{\surd(1+x^2)} = 1 - \frac{1}{2}x^2 + \frac{1\,.\,3}{2\,.\,4}x^4 - \dots,\qquad \frac{1}{\surd(1-x^2)} = 1 + \frac{1}{2}x^2 + \frac{1\,.\,3}{2\,.\,4}x^4 + \dots.
+                    </md>
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-2">
+                <title>Approximation to quadratic and other surds</title>
+                <p>
+                    Let <m>\sqrt{N}</m> be a quadratic surd whose numerical value is required.
+                    Choose the nearest square to <m>N</m> (above or below <m>N</m>), say <m>M^2</m>: and let <m>N = M^2+d</m> or <m>M^2-d</m>, <m>d</m> being positive.
+                    Since <m>d</m> cannot be greater than <m>M</m>, <m>d/M^2</m> is comparatively small, and the surd <m>\sqrt{N} = M\surd\{1\pm(d/M^2)\}</m> can be expressed in a series
+                    <md>
+                        = M\left\{1 \pm \frac{1}{2}\left(\frac{d}{M^2}\right) - \frac{1\,.\,1}{2\,.\,4}\left(\frac{d}{M^2}\right)^2 + \dots\right\},
+                    </md>
+                    which is at any rate fairly rapidly convergent, and may be very rapidly so.
+                </p>
+                <p>
+                    Thus, e.g.,
+                    <md>
+                        \sqrt{67} = \surd(64+3) = 8\left\{1 + \frac{1}{2}\left(\frac{3}{64}\right) - \frac{1\,.\,1}{2\,.\,4}\left(\frac{3}{64}\right)^2 + \dots\right\}.
+                    </md>
+                </p>
+                <p>
+                    Let us consider the error committed in taking <m>8\tfrac{3}{16}</m> (the value given by the first two terms) as an approximate value.
+                    After the second term the terms alternate in sign and decrease.
+                    Hence the error is one of excess, and is numerically less than <m>3^2/(8\,.\,64^2) \lt \cdot 0003</m>.
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-3">
+                <p>
+                    If <m>x</m> be small compared with <m>N^2</m> then
+                    <md>
+                        \surd(N^2+x) = N + (x/4N) + \{Nx/2(2N^2+x)\},
+                    </md>
+                    <!-- "(x/4N)": so printed (zoomed). -->
+                    the error being of the order <m>x^4/N^7</m>.
+                    Apply the process to <m>\sqrt{997}</m>, <m>\sqrt[3]{1031}</m>.
+                    [Expanding by the binomial theorem
+                    <md>
+                        \surd(N^2+x) = N + \frac{x}{2N} - \frac{x^2}{8N^3} + \frac{x^3}{16N^5},
+                    </md>
+                    the error being less than the numerical value of the next term, viz. <m>5x^4/128N^7</m>.
+                    Also
+                    <md>
+                        \frac{Nx}{2(2N^2+x)} = \frac{x}{4N}\left(1+\frac{x}{2N^2}\right)^{-1} = \frac{x}{4N} - \frac{x^2}{8N^3} + \frac{x^3}{16N^5},
+                    </md>
+                    the error being less than <m>x^4/32N^7</m>.
+                    The result follows.
+                    No difference in method is needed for surds other than quadratic.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-4">
+                <p>
+                    If <m>p</m> differs from <m>N^3</m> by less than 1 per cent. of either then <m>\sqrt[3]{p}</m> differs from <m>\frac{2}{3}N + (\frac{1}{3}p/N^2)</m> by less than <m>N/90000</m>.
+                    (<em>Math. Trip.</em> 1882.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-5">
+                <p>
+                    If <m>p = N^4+x</m>, and <m>x</m> is small compared with <m>N</m>, a good approximation for <m>\sqrt[4]{p}</m> is
+                    <md>
+                        \sqrt[4]{p} = \frac{51}{56}N + \frac{5}{56}\frac{p}{N^3} + \frac{27Nx}{14(7p+5N^4)}.
+                    </md>
+                </p>
+                <p>
+                    Show that when <m>N = 10</m>, <m>x = 1</m> this approximation is accurate to 16 places of decimals.
+                    (<em>Math. Trip.</em> 1886.)
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-6">
+                <p>
+                    <!-- page 367 (PDF 387) -->
+                    Show how to sum the series
+                    <md>
+                        \sum_0^\infty \phi_r(n)\binom{m}{n}x^n,
+                    </md>
+                    where <m>\phi_r(n)</m> is a polynomial of degree <m>r</m> in <m>n</m>.
+                </p>
+                <p>
+                    [Express <m>\phi_r(n)</m> in the form <m>A_0 + A_1n + A_2n(n-1) + \dots</m> as in <xref ref="ch9-ex-XCII-6" text="custom">Ex. XCII. 6</xref>.]
+                </p>
+            </exercise>
+            <exercise xml:id="ch9-ex-XCIV-7">
+                <p>
+                    Sum the series <m>\displaystyle\sum_0^\infty n\binom{m}{n}x^n</m>, <m>\displaystyle\sum_0^\infty n^2\binom{m}{n}x^n</m> and prove that
+                    <md>
+                        \sum_0^\infty n^3\binom{m}{n}x^n = \{m^3x^3 + m(3m-1)x^2 + mx\}(1+x)^{m-3}.
+                    </md>
+                </p>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 198 (the whole article is in small type) -->
+    <section xml:id="ch9-art-198">
+        <title>An alternative method of development of the theory of the exponential and logarithmic functions</title>
+        <!-- small type begins -->
+
+        <p>
+            We shall now give an outline of a method of investigation of the properties of <m>e^x</m> and <m>\log x</m> entirely different in logical order from that followed in the preceding pages.
+            This method starts from the exponential series <m>1 + x + \dfrac{x^2}{2!} + \dots</m>, which we know to be convergent for all values of <m>x</m>.
+            We may therefore define the function <m>\exp x</m> by the equation
+            <md>
+                <mrow xml:id="ch9-art-198-eq-1">\exp x = 1 + x + \frac{x^2}{2!} + \dots \quad\dots\dots\dots\dots\dots\dots \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+        </p>
+
+        <p>
+            We then prove as in Ex. LXXXIII. 7<!-- XREF: ch8, Ex. LXXXIII. 7 (probably) -->, that
+            <md>
+                <mrow xml:id="ch9-art-198-eq-2">\exp x\,.\,\exp y = \exp(x+y) \quad\dots\dots\dots\dots\dots\dots \tag{2}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(2)." -->
+        </p>
+
+        <p>
+            Again
+            <md>
+                (\exp h - 1)/h = 1 + \frac{h}{2!} + \frac{h^2}{3!} + \dots = 1 + \rho_h,
+            </md>
+            where <m>\rho_h</m> is numerically less than
+            <md>
+                |\tfrac{1}{2}h| + |\tfrac{1}{2}h|^2 + |\tfrac{1}{2}h|^3 + \dots = |\tfrac{1}{2}h|/(1 - |\tfrac{1}{2}h|),
+            </md>
+            so that <m>\rho_h\to 0</m> with <m>h</m>.
+            And so
+            <md>
+                \{\exp(x+h) - \exp x\}/h = \exp x\{(\exp h - 1)/h\} \to \exp x
+            </md>
+            as <m>h\to 0</m>, or
+            <md>
+                <mrow xml:id="ch9-art-198-eq-3">D_x\exp x = \exp x \quad\dots\dots\dots\dots\dots\dots \tag{3}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(3)." -->
+            Incidentally we have, of course, proved that <m>\exp x</m> is a continuous function.
+        </p>
+
+        <p>
+            We have now a choice of procedure.
+            Writing <m>y = \exp x</m> and observing that <m>\exp 0 = 1</m>, we have
+            <md>
+                \frac{dy}{dx} = y,\qquad x = \int_1^y \frac{dt}{t},
+            </md>
+            and if we define the logarithmic function as the function inverse to the exponential function we are brought back to the point of view adopted in this chapter.
+        </p>
+
+        <p>
+            But we may proceed differently.
+            From <xref ref="ch9-art-198-eq-2" text="custom">(2)</xref> it follows that if <m>n</m> is a positive integer then
+            <md>
+                (\exp x)^n = \exp nx,\quad (\exp 1)^n = \exp n.
+            </md>
+            If <m>x</m> is a positive rational fraction <m>m/n</m>
+            <md>
+                \{\exp(m/n)\}^n = \exp m = (\exp 1)^m,
+            </md>
+            <!-- page 368 (PDF 388) -->
+            and so <m>\exp(m/n)</m> is equal to the positive value of <m>(\exp 1)^{m/n}</m>.
+            By means of the equation <m>\exp x\,.\,\exp(-x) = 1</m> this result is extended to negative rational values of <m>x</m>, and so we have
+            <md>
+                \exp x = (\exp 1)^x = e^x,
+            </md>
+            say, where
+            <md>
+                e = \exp 1 = 1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \dots,
+            </md>
+            for all rational values of <m>x</m>.
+            Finally we define <m>e^x</m>, when <m>x</m> is irrational, as being equal to <m>\exp x</m>.
+            The logarithm is then defined as the function inverse to <m>\exp x</m> or <m>e^x</m>.
+        </p>
+
+        <!-- Original: Example (unnumbered, headed "Example." in italics, small type), page 368 -->
+        <example xml:id="ch9-example-binomial">
+            <p>
+                Develop the theory of the Binomial Series
+                <md>
+                    f(m, x) = 1 + \binom{m}{1}x + \binom{m}{2}x^2 + \dots,
+                </md>
+                where <m>-1 \lt x \lt 1</m>, in a similar manner, starting from the equation
+                <md>
+                    f(m, x)f(m', x) = f(m+m', x)
+                </md>
+                (Ex. LXXXIII. 6<!-- XREF: ch8, Ex. LXXXIII. 6 (probably) -->).
+            </p>
+        </example>
+        <!-- small type ends -->
+    </section>
+
+    <!-- Original: Miscellaneous Examples on Chapter IX. (from page 368; set in small type). The heading carries a footnote mark ("CHAPTER IX*."); PreTeXt allows no footnote in a title, so the footnote hangs on the first word of Ex. 1. -->
+    <!-- As in the Examples above, the small type prints Greek alpha with a heavy upright a-like glyph; Ex. 37 (PDF 392) prints it beside an italic a. It is read as alpha in Exs. 11, 23, 24, 26, 28, 36, 37, 38, 40, 48, 52. Exceptions: in Ex. 28 the second letter of "L cosh(ax - alpha)" and, in Ex. 48, every alpha inside the formulae (beta^2 &gt; alpha gamma, the denominator, the surds) are printed with the light italic a; they are written alpha to agree with the exponents and the prose, pending review. In Ex. 44 the exponent of e has the heavy glyph but is written a (see the comment there). -->
+    <exercises xml:id="ch9-misc-examples">
+        <title>Miscellaneous Examples on Chapter IX</title>
+        <exercise xml:id="ch9-misc-1">
+            <p>
+                Given<!-- Original: footnote * on page 368, attached to the heading --><fn xml:id="ch9-fn-7">A considerable number of these examples are taken from Bromwich's <pubtitle>Infinite Series</pubtitle>.</fn> that <m>\log_{10}e = \cdot 4343</m> and that <m>2^{10}</m>, <m>3^{21}</m> are nearly equal to powers of 10, calculate <m>\log_{10}2</m>, <m>\log_{10}3</m> to four places of decimals.
+                (<em>Math. Trip.</em> 1905.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-2">
+            <p>
+                Determine which of <m>(\frac{1}{2}e)^{\sqrt{3}}</m>, <m>(\sqrt{2})^{\frac{1}{2}\pi}</m> is the greater.
+                [Take logarithms and observe that <m>\sqrt{3}/(\sqrt{3}+\frac{1}{4}\pi) \lt \frac{2}{5}\sqrt{3} \lt \cdot 6929 \lt \log 2</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-3">
+            <p>
+                Show that <m>\log_{10}n</m> cannot be a rational number, if <m>n</m> is any positive integer not a power of 10.
+                [If <m>n</m> is not divisible by 10, and <m>\log_{10}n = p/q</m>, we have <m>10^p = n^q</m>, which is impossible, since <m>10^p</m> ends with 0 and <m>n^q</m> does not.
+                If <m>n = 10^aN</m>, where <m>N</m> is not divisible by 10, <m>\log_{10}N</m> and therefore
+                <md>
+                    \log_{10}n = a + \log_{10}N
+                </md>
+                cannot be rational.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-4">
+            <p>
+                For what values of <m>x</m> are the functions <m>\log x</m>, <m>\log\log x</m>, <m>\log\log\log x</m>, <m>\dots</m> (<m>a</m>) equal to 0, (<m>b</m>) equal to 1, (<m>c</m>) not defined?
+                Consider also the same question for the functions <m>lx</m>, <m>llx</m>, <m>lllx</m>, <m>\dots</m>, where <m>lx = \log|x|</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-5">
+            <p>
+                Show that
+                <md>
+                    \log x - \binom{n}{1}\log(x+1) + \binom{n}{2}\log(x+2) - \dots + (-1)^n\log(x+n)
+                </md>
+                is negative and increases steadily towards 0 as <m>x</m> increases from 0 towards <m>+\infty</m>.
+                [The derivative of the function is
+                <md>
+                    \sum_0^n (-1)^r\binom{n}{r}\frac{1}{x+r} = \frac{n!}{x(x+1)\dots(x+n)},
+                </md>
+                as is easily seen by splitting up the right-hand side into partial fractions.
+                This expression is positive, and the function itself tends to zero as <m>x\to +\infty</m>, since
+                <md>
+                    \log(x+r) = \log x + \epsilon_x,
+                </md>
+                where <m>\epsilon_x\to 0</m>, and <m>1 - \dbinom{n}{1} + \dbinom{n}{2} - \dots = 0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-6">
+            <p>
+                <!-- page 369 (PDF 389) -->
+                If <m>x \gt -1</m> then <m>x^2 \gt (1+x)\{\log(1+x)\}^2</m>.
+                (<em>Math. Trip.</em> 1906.)
+            </p>
+            <p>
+                [Put <m>1+x = e^\xi</m>, and use the fact that <m>\sinh\xi \gt \xi</m> if <m>\xi \gt 0</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-7">
+            <p>
+                Show that <m>\{\log(1+x)\}/x</m> and <m>x/\{(1+x)\log(1+x)\}</m> both decrease steadily as <m>x</m> increases from 0 towards <m>+\infty</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-8">
+            <p>
+                Show that <m>\dfrac{1}{\log(1+x)} - \dfrac{1}{x}\to\dfrac{1}{2}</m> as <m>x\to 0</m>.
+                [Use <xref ref="ch9-examples-LXXXIV" text="custom">Exs. LXXXIV.</xref>, or the logarithmic series.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-9">
+            <p>
+                Show that <m>\dfrac{1}{\log(1+x)} - \dfrac{1}{x}</m> decreases steadily from 1 to 0 as <m>x</m> increases from <m>-1</m> towards <m>+\infty</m>.
+                [The function is undefined for <m>x = 0</m>, but if we attribute to it the value <m>\frac{1}{2}</m> for <m>x = 0</m> it becomes continuous there.
+                Use <xref ref="ch9-misc-6" text="custom">Ex. 6</xref> to show that the derivative is negative.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-10">
+            <p>
+                Show that <m>e^x \gt Mx^N</m>, where <m>M</m> and <m>N</m> are large positive numbers, if <m>x</m> is greater than the greater of <m>2\log M</m> and <m>16N^2</m>.
+            </p>
+            <p>
+                [Since <m>\log x \lt 2\sqrt{x}</m>, the inequality given is certainly satisfied if
+                <md>
+                    x \gt \log M + 2N\sqrt{x},
+                </md>
+                and therefore certainly satisfied if <m>\frac{1}{2}x \gt \log M</m>, <m>\frac{1}{2}x \gt 2N\sqrt{x}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-11">
+            <p>
+                If <m>f(x)</m> and <m>\phi(x)</m> increase steadily as <m>x\to +\infty</m>, and <m>f'(x)/\phi'(x)\to +\infty</m>, then <m>f(x)/\phi(x)\to +\infty</m>.
+                [Use the result of <xref ref="ch6" text="custom">Ch. VI</xref>, Misc. Ex. 29<!-- XREF: ch6, Miscellaneous Examples on Chapter VI, 29 -->.]
+                By taking <m>f(x) = x^\alpha</m>, <m>\phi(x) = \log x</m>, prove that <m>(\log x)/x^\alpha\to 0</m> for all positive values of <m>\alpha</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-12">
+            <p>
+                If <m>p</m> and <m>q</m> are positive integers then
+                <md>
+                    \frac{1}{pn+1} + \frac{1}{pn+2} + \dots + \frac{1}{qn} \to \log\left(\frac{q}{p}\right)
+                </md>
+                as <m>n\to\infty</m>.
+                [Cf. Exs. LXVI. 5, 6<!-- XREF: ch7, Exs. LXVI. 5, 6 (probably) -->.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-13">
+            <p>
+                Prove that if <m>x</m> is positive then <m>n\log\{\frac{1}{2}(1+x^{1/n})\}\to -\frac{1}{2}\log x</m> as <m>n\to\infty</m>.
+                <!-- The minus sign before 1/2 log x is so printed (zoomed). -->
+                [We have
+                <md>
+                    n\log\{\tfrac{1}{2}(1+x^{1/n})\} = n\log\{1 - \tfrac{1}{2}(1-x^{1/n})\} = \tfrac{1}{2}n(1-x^{1/n})\frac{\log(1-u)}{u}
+                </md>
+                where <m>u = \frac{1}{2}(1-x^{1/n})</m>.
+                Now use <xref ref="ch9-art-191" text="custom">§ 191</xref> and <xref ref="ch9-ex-LXXXIV-4" text="custom">Ex. LXXXIV. 4</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-14">
+            <p>
+                Prove that, if <m>a</m> and <m>b</m> are positive, then
+                <md>
+                    \{\tfrac{1}{2}(a^{1/n}+b^{1/n})\}^n \to \surd(ab).
+                </md>
+            </p>
+            <p>
+                [Take logarithms and use <xref ref="ch9-misc-13" text="custom">Ex. 13</xref>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-15">
+            <p>
+                Show that
+                <md>
+                    1 + \frac{1}{3} + \frac{1}{5} + \dots + \frac{1}{2n-1} = \tfrac{1}{2}\log n + \log 2 + \tfrac{1}{2}\gamma + \epsilon_n,
+                </md>
+                where <m>\gamma</m> is Euler's constant (<xref ref="ch9-ex-XCI-1" text="custom">Ex. XCI. 1</xref>) and <m>\epsilon_n\to 0</m> as <m>n\to\infty</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-16">
+            <p>
+                Show that
+                <md>
+                    1 + \tfrac{1}{3} - \tfrac{1}{2} + \tfrac{1}{5} + \tfrac{1}{7} - \tfrac{1}{4} + \tfrac{1}{9} + \dots = \tfrac{3}{2}\log 2,
+                </md>
+                the series being formed from the series <m>1 - \frac{1}{2} + \frac{1}{3} - \dots</m> by continually taking two positive terms and then one negative.
+                [The sum of the first <m>3n</m> terms is
+                <md>
+                    <mrow>1 + \frac{1}{3} + \frac{1}{5} + \dots + \frac{1}{4n-1} - \frac{1}{2}\left(1 + \frac{1}{2} + \dots + \frac{1}{n}\right) \amp</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\log(2n) + \log 2 + \tfrac{1}{2}\gamma + \epsilon_n - \tfrac{1}{2}(\log n + \gamma + \epsilon_n'),</mrow>
+                </md>
+                where <m>\epsilon_n</m> and <m>\epsilon_n'</m> tend to 0 as <m>n\to\infty</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-17">
+            <p>
+                <!-- page 370 (PDF 390) -->
+                Show that <m>1 - \frac{1}{2} - \frac{1}{4} + \frac{1}{3} - \frac{1}{6} - \frac{1}{8} + \frac{1}{5} - \frac{1}{10} - \dots = \frac{1}{2}\log 2</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-18">
+            <p>
+                Prove that
+                <md>
+                    \sum_1^n \frac{1}{\nu(36\nu^2-1)} = -3 + 3\Sigma_{3n+1} - \Sigma_n - S_n
+                </md>
+                where <m>S_n = 1 + \dfrac{1}{2} + \dots + \dfrac{1}{n}</m>, <m>\Sigma_n = 1 + \dfrac{1}{3} + \dots + \dfrac{1}{2n-1}</m>.
+                Hence prove that the sum of the series when continued to infinity is
+                <md>
+                    -3 + \tfrac{3}{2}\log 3 + 2\log 2.
+                </md>
+                (<em>Math. Trip.</em> 1905.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-19">
+            <p>
+                Show that
+                <md>
+                    \sum_1^\infty \frac{1}{n(4n^2-1)} = 2\log 2 - 1,\quad \sum_1^\infty \frac{1}{n(9n^2-1)} = \tfrac{3}{2}(\log 3 - 1).
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-20">
+            <p>
+                Prove that the sums of the four series
+                <md>
+                    \sum_1^\infty \frac{1}{4n^2-1},\quad \sum_1^\infty \frac{(-1)^{n+1}}{4n^2-1},\quad \sum_1^\infty \frac{1}{(2n+1)^2-1},\quad \sum_1^\infty \frac{(-1)^{n+1}}{(2n+1)^2-1}
+                </md>
+                are <m>\frac{1}{2}</m>, <m>\frac{1}{4}\pi - \frac{1}{2}</m>, <m>\frac{1}{4}</m>, <m>\frac{1}{2}\log 2 - \frac{1}{4}</m> respectively.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-21">
+            <p>
+                Prove that <m>n!(a/n)^n\to 0</m> or <m>+\infty</m> according as <m>a \lt e</m> or <m>a \gt e</m>.
+                [For <m>u_{n+1}/u_n = a\{1+(1/n)\}^{-n}\to a/e</m>.
+                It can be shown that the function tends to <m>+\infty</m> when <m>a = e</m>: for a proof, which is rather beyond the scope of the theorems of this chapter, see Bromwich's <pubtitle>Infinite Series</pubtitle>, pp. 461 <em>et seq.</em>]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-22">
+            <p>
+                Find the limit as <m>x\to +\infty</m> of
+                <md>
+                    \left(\frac{a_0 + a_1x + \dots + a_rx^r}{b_0 + b_1x + \dots + b_rx^r}\right)^{\lambda_0+\lambda_1x},
+                </md>
+                distinguishing the different cases which may arise.
+                (<em>Math. Trip.</em> 1886.)
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-23">
+            <p>
+                Determine <m>\alpha</m> and <m>\beta</m> so that the series <m>\Sigma\left(e^{1/n} - \alpha - \dfrac{\beta}{n}\right)</m> is convergent.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-24">
+            <p>
+                If <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> are different numbers, no equation of the type
+                <md>
+                    Ae^{\alpha x} + Be^{\beta x} + \dots = 0,
+                </md>
+                where <m>A</m>, <m>B</m>, <m>\dots</m> are polynomials, can hold for all values of <m>x</m>.
+                [If <m>\alpha</m> is the algebraically greatest of <m>\alpha</m>, <m>\beta</m>, <m>\dots</m>, the term <m>Ae^{\alpha x}</m> outweighs all the rest as <m>x\to +\infty</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-25">
+            <p>
+                Show that the sequence
+                <md>
+                    a_1 = e,\quad a_2 = e^{e^2},\quad a_3 = e^{e^{e^3}},\ \dots
+                </md>
+                tends to infinity more rapidly than any member of the exponential scale.
+                [Let <m>e_1(x) = e^x</m>, <m>e_2(x) = e^{e_1(x)}</m>, and so on.
+                Then, if <m>e_k(x)</m> is any member of the exponential scale, <m>a_n \gt e_k(n)</m> if <m>n \gt k</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-26">
+            <p>
+                Prove that
+                <md>
+                    \frac{d}{dx}\{\phi(x)\}^{\psi(x)} = \frac{d}{dx}\{\phi(x)\}^\alpha + \frac{d}{dx}\{\beta^{\psi(x)}\}
+                </md>
+                where <m>\alpha</m> is to be put equal to <m>\psi(x)</m> and <m>\beta</m> to <m>\phi(x)</m> after differentiation.
+                Establish a similar rule for the differentiation of <m>\phi(x)^{[\{\psi(x)\}^{\chi(x)}]}</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-27">
+            <p>
+                <!-- page 371 (PDF 391) -->
+                Prove that if <m>{D_x}^ne^{-x^2} = e^{-x^2}\phi_n(x)</m> then (i) <m>\phi_n(x)</m> is a polynomial of degree <m>n</m>, (ii) <m>\phi_{n+1} = -2x\phi_n + \phi_n'</m>, and (iii) all the roots of <m>\phi_n = 0</m> are real and distinct, and separated by those of <m>\phi_{n-1} = 0</m>.
+                [To prove (iii) assume the truth of the result for <m>n = 1, 2, \dots \kappa</m>, and consider the signs of <m>\phi_{\kappa+1}</m> for the <m>n</m> values of <m>x</m> for which <m>\phi_\kappa = 0</m> and for large (positive or negative) values of <m>x</m>.]
+                <!-- "the n values of x": so printed. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-28">
+            <p>
+                Show that the most general function <m>\phi(x)</m>, such that <m>\phi'' - a^2\phi = 0</m> for all values of <m>x</m>, is <m>Ae^{ax} + Be^{-ax}</m>, where <m>A</m> and <m>B</m> are constants (cf. <xref ref="ch6" text="custom">Ch. VI</xref>, Misc. Ex. 43<!-- XREF: ch6, Miscellaneous Examples on Chapter VI, 43 -->).
+                [Let <m>\phi = \psi e^{-ax}</m>; then <m>\psi'' - 2a\psi' = 0</m> or <m>\psi''/\psi' = 2a</m>.
+                If <m>\psi' \gt 0</m> it follows that <m>\log\psi' = 2ax + C</m>, where <m>C</m> is a constant, or <m>\psi' = De^{2ax}</m>, where <m>D</m> is a positive constant.
+                If <m>\psi' \lt 0</m> we obtain <m>(-\psi'')/(-\psi') = 2a</m>, or
+                <md>
+                    \log(-\psi') = 2ax + C,
+                </md>
+                or <m>\psi' = -De^{2ax}</m>.
+                Hence we may write generally <m>\psi' = Ae^{2ax}</m>, where <m>A</m> is any constant, positive or negative.
+                Thus
+                <md>
+                    \psi = Ae^{2ax} + B,\quad \phi = Ae^{ax} + Be^{-ax}.
+                </md>
+                An equivalent form of solution is <m>G\cosh ax + H\sinh ax</m>, where <m>G</m> and <m>H</m> are constants.
+                On the other hand the form <m>L\cosh(ax-\alpha)</m> is not sufficiently general, for it is equivalent to <m>Ae^{ax} + Be^{-ax}</m>, where <m>A = \frac{1}{2}Le^{-\alpha}</m>, <m>B = \frac{1}{2}Le^\alpha</m>, so that <m>A</m> and <m>B</m> have the same sign, instead of being perfectly arbitrary.
+                The reader should also attempt to solve the equation <m>\phi'' - a^2\phi = 0</m> as in <xref ref="ch6" text="custom">Ch. VI</xref>, Misc. Ex. 43<!-- XREF: ch6, Miscellaneous Examples on Chapter VI, 43 -->, viz. by multiplication by <m>2\phi'</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-29">
+            <p>
+                If <m>\phi'' - a^2\phi = 0</m> for all values of <m>x</m>, and <m>\phi(0) = \lambda</m>, <m>\phi'(0) = \mu</m>, then
+                <md>
+                    \phi = \lambda\cosh ax + (\mu/a)\sinh ax.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-30">
+            <p>
+                The general solution of <m>f(xy) = f(x)f(y)</m>, where <m>f</m> is a differentiable function, is <m>x^a</m>, where <m>a</m> is a constant: and that of
+                <md>
+                    f(x+y) + f(x-y) = 2f(x)f(y)
+                </md>
+                is <m>\cosh ax</m> or <m>\cos ax</m>, according as <m>f''(0)</m> is positive or negative.
+                [In proving the second result assume that <m>f</m> has derivatives of the first three orders.
+                Then
+                <md>
+                    2f(x) + y^2\{f''(x) + \epsilon_y\} = 2f(x)[f(0) + yf'(0) + \tfrac{1}{2}y^2\{f''(0) + \epsilon_y'\}],
+                </md>
+                where <m>\epsilon_y</m> and <m>\epsilon_y'</m> tend to zero with <m>y</m>.
+                It follows that <m>f(0) = 1</m>, <m>f'(0) = 0</m>, <m>f''(x) = f''(0)f(x)</m>, so that <m>a = \surd\{f''(0)\}</m> or <m>\surd\{-f''(0)\}</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-31">
+            <p>
+                How do the functions <m>x^{\sin(1/x)}</m>, <m>x^{\sin^2(1/x)}</m>, <m>x^{\operatorname{cosec}(1/x)}</m> behave as <m>x\to +0</m>?
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-32">
+            <p>
+                Trace the curves <m>y = \tan x\, e^{\tan x}</m>, <m>y = \sin x\log\tan\frac{1}{2}x</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-33">
+            <p>
+                Sketch the forms of the graphs of the functions
+                <md>
+                    e^{xe^{-x}},\quad e^{-xe^x},\quad xe^{-e^x/x},\quad (1/x)e^{-(e^{-x}/x)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-34">
+            <p>
+                The equation <m>e^x = ax + b</m> has one real root if <m>a \lt 0</m> or <m>a = 0</m>, <m>b \gt 0</m>.
+                If <m>a \gt 0</m> it has two real roots or none according as <m>a\log a \gtrless b - a</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-35">
+            <p>
+                Show by graphical considerations that the equation <m>e^x = ax^2 + 2bx + c</m> has one, two, or three real roots if <m>a \gt 0</m>, none, one, or two if <m>a \lt 0</m>; and show how to distinguish between the different cases.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-36">
+            <p>
+                <!-- page 372 (PDF 392) -->
+                Trace the curve <m>y = \dfrac{1}{x}\log\left(\dfrac{e^x-1}{x}\right)</m>, showing that the point <m>(0, \frac{1}{2})</m> is a centre of symmetry, and that as <m>x</m> increases from <m>-\infty</m> to <m>+\infty</m>, <m>y</m> steadily increases from 0 to 1.
+                Deduce that the equation
+                <md>
+                    \frac{1}{x}\log\left(\frac{e^x-1}{x}\right) = \alpha
+                </md>
+                has no real root unless <m>0 \lt \alpha \lt 1</m>, and then one, whose sign is the same as that of <m>\alpha - \frac{1}{2}</m>.
+                [In the first place
+                <md>
+                    y - \tfrac{1}{2} = \frac{1}{x}\left\{\log\left(\frac{e^x-1}{x}\right) - \log(e^{\frac{1}{2}x})\right\} = \frac{1}{x}\log\left(\frac{\sinh\frac{1}{2}x}{\frac{1}{2}x}\right)
+                </md>
+                is clearly an odd function of <m>x</m>.
+                Also
+                <md>
+                    \frac{dy}{dx} = \frac{1}{x^2}\left\{\tfrac{1}{2}x\coth\tfrac{1}{2}x - 1 - \log\left(\frac{\sinh\frac{1}{2}x}{\frac{1}{2}x}\right)\right\}.
+                </md>
+                The function inside the large bracket tends to zero as <m>x\to 0</m>; and its derivative is
+                <md>
+                    \frac{1}{x}\left\{1 - \left(\frac{\frac{1}{2}x}{\sinh\frac{1}{2}x}\right)^2\right\},
+                </md>
+                which has the sign of <m>x</m>.
+                Hence <m>\dfrac{dy}{dx} \gt 0</m> for all values of <m>x</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-37">
+            <p>
+                Trace the curve <m>y = e^{1/x}\surd(x^2+2x)</m>, and show that the equation
+                <md>
+                    e^{1/x}\surd(x^2+2x) = \alpha
+                </md>
+                has no real roots if <m>\alpha</m> is negative, one negative root if <m>0 \lt \alpha \lt a = e^{1/\sqrt{2}}\surd(2+2\sqrt{2})</m>, and two positive roots and one negative if <m>\alpha \gt a</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-38">
+            <p>
+                Show that the equation <m>f_n(x) = 1 + x + \dfrac{x^2}{2!} + \dots + \dfrac{x^n}{n!} = 0</m> has one real root if <m>n</m> is odd and none if <m>n</m> is even.
+            </p>
+            <p>
+                [Assume this proved for <m>n = 1, 2, \dots 2k</m>.
+                Then <m>f_{2k+1}(x) = 0</m> has at least one real root, since its degree is odd, and it cannot have more since, if it had, <m>f'_{2k+1}(x) = f_{2k}(x)</m> would have to vanish once at least.
+                Hence <m>f_{2k+1}(x) = 0</m> has just one root, and so <m>f_{2k+2}(x) = 0</m> cannot have more than two.
+                If it has two, say <m>\alpha</m> and <m>\beta</m>, <m>f'_{2k+2}(x) = f_{2k+1}(x)</m> must vanish once at least between <m>\alpha</m> and <m>\beta</m>, say at <m>\gamma</m>.
+                And
+                <md>
+                    f_{2k+2}(\gamma) = f_{2k+1}(\gamma) + \frac{\gamma^{2k+2}}{(2k+2)!} \gt 0.
+                </md>
+                But <m>f_{2k+2}(x)</m> is also positive when <m>x</m> is large (positively or negatively), and a glance at a figure will show that these results are contradictory.
+                Hence <m>f_{2k+2}(x) = 0</m> has no roots.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-39">
+            <p>
+                If <m>a</m> and <m>b</m> are positive and nearly equal, prove that
+                <md>
+                    \log\frac{a}{b} = \frac{1}{2}(a-b)\left(\frac{1}{a} + \frac{1}{b}\right),
+                </md>
+                approximately, the error being about <m>\frac{1}{6}\{(a-b)/a\}^3</m>.
+                [Use the logarithmic series.
+                This formula is interesting historically as having been employed by Napier for the numerical calculation of logarithms.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-40">
+            <p>
+                <!-- page 373 (PDF 393) -->
+                Show by means of the exponential series that <m>x^ke^{-x}\to 0</m> as <m>x\to +\infty</m>, for all values of <m>k</m>, and that <m>(\log x)/x^\alpha\to 0</m> for all positive values of <m>\alpha</m>.
+                [Use the fact that <m>e^x \gt x^n/n!</m> for all positive values of <m>x</m> and all positive integral values of <m>n</m>: then put <m>x = \log y</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-41">
+            <p>
+                Prove by multiplication of series that if <m>-1 \lt x \lt 1</m> then
+                <md>
+                    <mrow>\tfrac{1}{2}\{\log(1+x)\}^2 = \tfrac{1}{2}x^2 - \tfrac{1}{3}(1+\tfrac{1}{2})x^3 + \tfrac{1}{4}(1+\tfrac{1}{2}+\tfrac{1}{3})x^4 - \dots,</mrow>
+                    <mrow>-\tfrac{1}{2}\log(1+x)\log(1-x) = \tfrac{1}{2}x^2 + \tfrac{1}{4}(1-\tfrac{1}{2}+\tfrac{1}{3})x^4 + \tfrac{1}{6}(1-\tfrac{1}{2}+\tfrac{1}{3}-\tfrac{1}{4}+\tfrac{1}{5})x^6 + \dots,</mrow>
+                    <mrow>\tfrac{1}{2}(\arc\tan x)^2 = \tfrac{1}{2}x^2 - \tfrac{1}{4}(1+\tfrac{1}{3})x^4 + \tfrac{1}{6}(1+\tfrac{1}{3}+\tfrac{1}{5})x^6 - \dots,</mrow>
+                    <mrow>\tfrac{1}{4}\arc\tan x\log\left(\frac{1+x}{1-x}\right) = \tfrac{1}{2}x^2 + \tfrac{1}{6}(1-\tfrac{1}{3}+\tfrac{1}{5})x^6 + \tfrac{1}{10}(1-\tfrac{1}{3}+\tfrac{1}{5}-\tfrac{1}{7}+\tfrac{1}{9})x^{10} + \dots,</mrow>
+                    <mrow>\tfrac{1}{2}\arc\tan x\log(1+x^2) = \tfrac{1}{3}(1+\tfrac{1}{2})x^3 - \tfrac{1}{5}(1+\tfrac{1}{2}+\tfrac{1}{3}+\tfrac{1}{4})x^5 + \dots.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-42">
+            <p>
+                Prove that <m>\log(1+x) = x(1-x) + \frac{1}{2}x^2(1-x^2) + \frac{1}{3}x^3(1-x^3) + \dots</m>, if <m>-1 \lt x \lt 1</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-43">
+            <p>
+                Prove that if <m>-\frac{1}{4}\pi \lt \theta \lt \frac{1}{4}\pi</m> then
+                <md>
+                    \tan^2\theta - \tfrac{1}{2}\tan^4\theta + \tfrac{1}{3}\tan^6\theta - \dots = \sin^2\theta + \tfrac{1}{2}\sin^4\theta + \tfrac{1}{3}\sin^6\theta + \dots.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-44">
+            <p>
+                Prove that
+                <md>
+                    (1+ax)^{1/x} = e^a\{1 - \tfrac{1}{2}a^2x + \tfrac{1}{24}(8+3a)a^3x^2(1+\epsilon_x)\},
+                </md>
+                <!-- The a in the exponent and the powers looks heavier than the a in "1 + ax" (small type), but the formula needs one letter throughout; read as a. -->
+                where <m>\epsilon_x\to 0</m> with <m>x</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-45">
+            <p>
+                The first <m>n+2</m> terms in the expansion of <m>\log\left(1 + x + \dfrac{x^2}{2!} + \dots + \dfrac{x^n}{n!}\right)</m> in powers of <m>x</m> are
+                <md>
+                    x - \frac{x^{n+1}}{n!}\left\{\frac{1}{n+1} - \frac{x}{1!\,(n+2)} + \frac{x^2}{2!\,(n+3)} - \dots + (-1)^n\frac{x^n}{n!\,(2n+1)}\right\}.
+                </md>
+                (<em>Math. Trip.</em> 1899.)
+            </p>
+            <p>
+                [Let <m>1 + x + \dfrac{x^2}{2!} + \dots + \dfrac{x^n}{n!} = s_n(x)</m>, <m>e^x = s_n(x) + r_n(x)</m>, and <m>f(x) = \log s_n(x)</m>.
+                Then
+                <md>
+                    <mrow>f'(x) = \frac{d}{dx}\log\{e^x - r_n(x)\} = 1 + \frac{d}{dx}\log\{1 - e^{-x}r_n(x)\} \amp = 1 - \frac{x^n}{n!}\,\frac{e^{-x}}{1 - e^{-x}r_n(x)}</mrow>
+                    <mrow>\amp = 1 - \frac{x^n}{n!}\left\{1 - x + \frac{x^2}{2!} - \dots + (-1)^n\frac{x^n}{n!}\right\} + \rho(x),</mrow>
+                </md>
+                where <m>\rho(x)</m> is of the <m>(n+1)</m>th order of smallness when <m>x</m> is small.
+                This equation gives the first <m>n+2</m> terms of the Taylor's Series for <m>f'(x)</m>, and we can at once deduce those of the expansion of <m>f(x)</m>.
+                For we must have
+                <md>
+                    <mrow>f'(0) = 1,\quad f''(0) = f'''(0) = \dots = f^{(n)}(0) = 0,</mrow>
+                    <mrow>f^{(n+1)}(0) = -1,\quad f^{(n+2)}(0) = n+1,\quad f^{(n+3)}(0) = -\tfrac{1}{2}(n+1)(n+2),\ \dots</mrow>
+                    <mrow>f^{(2n+1)}(0) = (-1)^{n+1}\frac{2n!}{(n!)^2};</mrow>
+                </md>
+                and clearly <m>f(0) = 0</m>.
+                The same argument enables us to prove generally that if the Taylor's Series for <m>f(x)</m> is <m>a_0 + a_1x + a_2x^2 + \dots</m> then the Taylor's Series for <m>f'(x)</m> is <m>a_1 + 2a_2x + 3a_3x^2 + \dots</m>, the series obtained by differentiating separately each of the terms of the former series; and conversely.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-46">
+            <p>
+                <!-- page 374 (PDF 394) -->
+                Show that, if <m>-1 \lt x \lt 1</m>, then
+                <md>
+                    <mrow>\frac{1}{3}x + \frac{1\,.\,4}{3\,.\,6}2^2x^2 + \frac{1\,.\,4\,.\,7}{3\,.\,6\,.\,9}3^2x^3 + \dots = \frac{x(x+3)}{9(1-x)^{7/3}},</mrow>
+                    <mrow>\frac{1}{3}x + \frac{1\,.\,4}{3\,.\,6}2^3x^2 + \frac{1\,.\,4\,.\,7}{3\,.\,6\,.\,9}3^3x^3 + \dots = \frac{x(x^2+18x+9)}{27(1-x)^{10/3}}.</mrow>
+                </md>
+                [Use the method of <xref ref="ch9-ex-XCIV-6" text="custom">Ex. XCIV. 6</xref>: or start from the equation
+                <md>
+                    1 + \frac{1}{3}x + \frac{1\,.\,4}{3\,.\,6}x^2 + \frac{1\,.\,4\,.\,7}{3\,.\,6\,.\,9}x^3 + \dots = \frac{1}{(1-x)^{1/3}},
+                </md>
+                and differentiate each side as explained above; then multiply the resulting equation by <m>x</m> and differentiate again; and so on.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-47">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\int_0^\infty \frac{dx}{(x+a)(x+b)} \amp = \frac{1}{a-b}\log\left(\frac{a}{b}\right),</mrow>
+                    <mrow>\int_0^\infty \frac{dx}{(x+a)(x+b)^2} \amp = \frac{1}{(a-b)^2b}\left\{a - b - b\log\left(\frac{a}{b}\right)\right\},</mrow>
+                    <mrow>\int_0^\infty \frac{x\, dx}{(x+a)(x+b)^2} \amp = \frac{1}{(a-b)^2}\left\{a\log\left(\frac{a}{b}\right) - (a-b)\right\},</mrow>
+                    <mrow>\int_0^\infty \frac{dx}{(x+a)(x^2+b^2)} \amp = \frac{1}{(a^2+b^2)b}\left\{\tfrac{1}{2}\pi a - b\log\left(\frac{a}{b}\right)\right\},</mrow>
+                    <mrow>\int_0^\infty \frac{x\, dx}{(x+a)(x^2+b^2)} \amp = \frac{1}{a^2+b^2}\left\{\tfrac{1}{2}\pi b + a\log\left(\frac{a}{b}\right)\right\},</mrow>
+                </md>
+                <!-- The first of these formulae is printed on the line of "Prove that", the rest below it. -->
+                provided <m>a</m> and <m>b</m> are positive.
+                Deduce, and verify independently, that each of the functions
+                <md>
+                    a - 1 - \log a,\quad a\log a - a + 1,\quad \tfrac{1}{2}\pi a - \log a,\quad \tfrac{1}{2}\pi + a\log a
+                </md>
+                is positive for all positive values of <m>a</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-48">
+            <p>
+                Prove that if <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are all positive and <m>\beta^2 \gt \alpha\gamma</m>, then
+                <md>
+                    \int_0^\infty \frac{dx}{\alpha x^2 + 2\beta x + \gamma} = \frac{1}{\surd(\beta^2-\alpha\gamma)}\log\left\{\frac{\beta + \surd(\beta^2-\alpha\gamma)}{\sqrt{\alpha\gamma}}\right\};
+                </md>
+                <!-- "√αγ" in the denominator is printed short (no parentheses and no bar); covering only alpha would be wrong (the formula needs the root of alpha gamma), so it is written over both letters. -->
+                while if <m>\alpha</m> is positive and <m>\alpha\gamma \gt \beta^2</m> the value of the integral is
+                <md>
+                    \frac{1}{\surd(\alpha\gamma-\beta^2)}\arc\tan\left\{\frac{\surd(\alpha\gamma-\beta^2)}{\beta}\right\},
+                </md>
+                that value of the inverse tangent being chosen which lies between 0 and <m>\pi</m>.
+                Are there any other really different cases in which the integral is convergent?
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-49">
+            <p>
+                Prove that, if <m>a \gt -1</m>, then
+                <md>
+                    \int_1^\infty \frac{dx}{(x+a)\surd(x^2-1)} = \int_0^\infty \frac{dt}{\cosh t + a} = 2\int_1^\infty \frac{du}{u^2+2au+1}
+                </md>
+                and deduce that the value of the integral is
+                <md>
+                    \frac{2}{\surd(1-a^2)}\arc\tan\sqrt{\left(\frac{1-a}{1+a}\right)}
+                </md>
+                if <m>-1 \lt a \lt 1</m>, and
+                <md>
+                    \frac{1}{\surd(a^2-1)}\log\frac{\surd(a+1) + \surd(a-1)}{\surd(a+1) - \surd(a-1)} = \frac{2}{\surd(a^2-1)}\arg\tanh\sqrt{\left(\frac{a-1}{a+1}\right)}
+                </md>
+                <!-- The large radicals before the bracketed fractions have no bar over them on the page. -->
+                if <m>a \gt 1</m>.
+                Discuss the case in which <m>a = 1</m>.
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-50">
+            <p>
+                <!-- page 375 (PDF 395) -->
+                Transform the integral <m>\displaystyle\int_0^\infty \frac{dx}{(x+a)\surd(x^2+1)}</m>, where <m>a \gt 0</m>, in the same ways, showing that its value is
+                <md>
+                    \frac{1}{\surd(a^2+1)}\log\frac{a + 1 + \surd(a^2+1)}{a + 1 - \surd(a^2+1)} = \frac{2}{\surd(a^2+1)}\arg\tanh\left\{\frac{\surd(a^2+1)}{a+1}\right\}.
+                </md>
+                <!-- The plus sign in the second surd of the denominator is blotted on the page (it looks like a dagger); read as + to match the numerator. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-51">
+            <p>
+                Prove that
+                <md>
+                    \int_0^1 \arc\tan x\, dx = \tfrac{1}{4}\pi - \tfrac{1}{2}\log 2.
+                </md>
+                <!-- The formula is set apart on the line of "Prove that", well to the right of it, as in Ex. 47; taken as a display. -->
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-52">
+            <p>
+                If <m>0 \lt \alpha \lt 1</m>, <m>0 \lt \beta \lt 1</m>, then
+                <md>
+                    \int_{-1}^1 \frac{dx}{\surd\{(1-2\alpha x+\alpha^2)(1-2\beta x+\beta^2)\}} = \frac{1}{\surd(\alpha\beta)}\log\frac{1+\surd(\alpha\beta)}{1-\surd(\alpha\beta)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-53">
+            <p>
+                Prove that, if <m>a \gt b \gt 0</m>, then
+                <md>
+                    \int_{-\infty}^\infty \frac{d\theta}{a\cosh\theta + b\sinh\theta} = \frac{\pi}{\surd(a^2-b^2)}.
+                </md>
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-54">
+            <p>
+                Prove that
+                <md>
+                    \int_0^1 \frac{\log x}{1+x^2}\, dx = -\int_1^\infty \frac{\log x}{1+x^2}\, dx,\quad \int_0^\infty \frac{\log x}{1+x^2}\, dx = 0;
+                </md>
+                and deduce that, if <m>a \gt 0</m>, then
+                <md>
+                    \int_0^\infty \frac{\log x}{a^2+x^2}\, dx = \frac{\pi}{2a}\log a.
+                </md>
+            </p>
+            <p>
+                [Use the substitutions <m>x = 1/t</m> and <m>x = au</m>.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-55">
+            <p>
+                Prove that <m>\displaystyle\int_0^\infty \log\left(1+\frac{a^2}{x^2}\right) dx = \pi a</m> if <m>a \gt 0</m>.
+                [Integrate by parts.]
+            </p>
+        </exercise>
+        <exercise xml:id="ch9-misc-56">
+            <p>
+                Prove that the successive areas bounded by the curve <m>y = e^{-ax}\sin bx</m>, where <m>a</m> and <m>b</m> are positive, and the positive half of the axis of <m>x</m>, form a geometrical progression, and that their sum is
+                <md>
+                    \frac{b}{a^2+b^2}\,\frac{1+e^{-a\pi/b}}{1-e^{-a\pi/b}}.
+                </md>
+            </p>
+        </exercise>
+    </exercises>
 </chapter>

@@ -10,7 +10,7 @@
         <title>Higher Mean Value Theorems</title>
 
         <p>
-            In the preceding chapter we proved (§ 106<!-- XREF: ch6, § 106 -->) that if <m>f(x)</m> has a derivative <m>f'(x)</m> throughout the interval <m>(a, b)</m>, then
+            In the preceding chapter we proved (<xref ref="ch6-art-106" text="custom">§ 106</xref>) that if <m>f(x)</m> has a derivative <m>f'(x)</m> throughout the interval <m>(a, b)</m>, then
             <md>
                 f(b)-f(a)=(b-a)f'\{a+\theta(b-a)\}
             </md>
@@ -37,7 +37,7 @@
             <md>
                 \frac{2(b-x)}{(b-a)^2}\{f(b)-f(a)-(b-a)f'(a)-\tfrac{1}{2}(b-a)^2f''(x)\},
             </md>
-            and this must vanish (§ 102<!-- XREF: ch6, § 102 -->) for some value of <m>x</m> between <m>a</m> and <m>b</m> (exclusive of <m>a</m> and <m>b</m>).
+            and this must vanish (<xref ref="ch6-art-102" text="custom">§ 102</xref>) for some value of <m>x</m> between <m>a</m> and <m>b</m> (exclusive of <m>a</m> and <m>b</m>).
             Hence there is a value <m>\xi</m> of <m>x</m>, between <m>a</m> and <m>b</m>, and therefore capable of representation in the form <m>a+\theta(b-a)</m>, where <m>0 \lt \theta \lt 1</m>, which is such that
             <md>
                 f(b)=f(a)+(b-a)f'(a)+\tfrac{1}{2}(b-a)^2f''(\xi).
@@ -976,7 +976,7 @@
         </p>
 
         <p>
-            Let us suppose, in the first instance, that <m>f(x, y)</m> is a function of the two variables <m>x</m> and <m>y</m>, and that <m>f_x'</m>, <m>f_y'</m> are continuous functions of both variables (§ 90<!-- XREF: ch5, § 90 -->) for all of their values which come in question.
+            Let us suppose, in the first instance, that <m>f(x, y)</m> is a function of the two variables <m>x</m> and <m>y</m>, and that <m>f_x'</m>, <m>f_y'</m> are continuous functions of both variables (<xref ref="ch5-art-90" text="custom">§ 90</xref>) for all of their values which come in question.
         </p>
 
         <p>
@@ -1409,8 +1409,8 @@
         <title>Definite Integrals and Areas</title>
 
         <p>
-            It will be remembered that, in <xref ref="ch6" text="custom">Ch. VI</xref>, § 127<!-- XREF: ch6, § 127 -->, we assumed that if <m>f(x)</m> is a continuous function of <m>x</m> the region <m>PpqQ</m> shown in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref> has associated with it a definite number which we call its <em>area</em>.
-            If we fix <m>Op=a</m>, but let <m>Oq=x</m> vary, it is clear that this area is a function of <m>x</m>, which, as in § 127<!-- XREF: ch6, § 127 -->, we denote by <m>S(x)</m>.
+            It will be remembered that, in <xref ref="ch6" text="custom">Ch. VI</xref>, <xref ref="ch6-art-127" text="custom">§ 127</xref>, we assumed that if <m>f(x)</m> is a continuous function of <m>x</m> the region <m>PpqQ</m> shown in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref> has associated with it a definite number which we call its <em>area</em>.
+            If we fix <m>Op=a</m>, but let <m>Oq=x</m> vary, it is clear that this area is a function of <m>x</m>, which, as in <xref ref="ch6-art-127" text="custom">§ 127</xref>, we denote by <m>S(x)</m>.
         </p>
 
         <!-- Original: Fig. 57 (no caption printed), page 271, set at the right of the text -->
@@ -1422,7 +1422,7 @@
         </figure>
 
         <p>
-            Making this assumption, we proved in § 127<!-- XREF: ch6, § 127 --> that <m>S'(x)=f(x)</m>, and we showed how this result might be used in the calculation of the areas of particular curves.
+            Making this assumption, we proved in <xref ref="ch6-art-127" text="custom">§ 127</xref> that <m>S'(x)=f(x)</m>, and we showed how this result might be used in the calculation of the areas of particular curves.
             But we have still to justify the fundamental assumption that there is such a number as the area <m>S(x)</m>.
         </p>
 
@@ -1733,7 +1733,7 @@
 
         <p>
             Let us now suppose that <m>f(x)</m> is a function which satisfies the conditions of the preceding sections, so that the region bounded by the curve <m>y=f(x)</m>, the ordinates <m>x=a</m> and <m>x=b</m>, and the axis of <m>x</m> has a definite area.
-            Then we proved in <xref ref="ch6" text="custom">Ch. VI</xref> (§ 127<!-- XREF: ch6, § 127 -->) that if we could find an <sq>integral function</sq> of <m>f(x)</m>, i.e. a function <m>F(x)</m> such that
+            Then we proved in <xref ref="ch6" text="custom">Ch. VI</xref> (<xref ref="ch6-art-127" text="custom">§ 127</xref>) that if we could find an <sq>integral function</sq> of <m>f(x)</m>, i.e. a function <m>F(x)</m> such that
             <md>
                 F'(x)=f(x),\quad F(x)=\int f(x)\,dx,
             </md>
@@ -1752,7 +1752,7 @@
         <p>
             The expression on the right-hand side of this equation may then be regarded as being defined in either of two ways.
             We may regard it as simply an abbreviation for <m>F(b)-F(a)</m>, where <m>F(x)</m> is some integral function of <m>f(x)</m>, whether an actual formula expressing it is known or not; or we may regard it as the value of the area <m>PpqQ</m>, as directly defined in <xref ref="ch7-art-139" text="custom">§ 139</xref>.
-            It follows from § 127<!-- XREF: ch6, § 127 --> that these two definitions are equivalent in all cases to which we have shown that the direct definition is applicable.
+            It follows from <xref ref="ch6-art-127" text="custom">§ 127</xref> that these two definitions are equivalent in all cases to which we have shown that the direct definition is applicable.
         </p>
 
         <!-- small type begins -->
@@ -1820,7 +1820,7 @@
         </p>
 
         <p>
-            Since <m>1/x</m> is a continuous and steadily decreasing function of <m>x</m> for all positive values of <m>x</m>, the investigations of the preceding paragraphs supply us with a proof of the actual existence of the function <m>\log x</m>, which we agreed to assume provisionally in § 112<!-- XREF: ch6, § 112 -->.
+            Since <m>1/x</m> is a continuous and steadily decreasing function of <m>x</m> for all positive values of <m>x</m>, the investigations of the preceding paragraphs supply us with a proof of the actual existence of the function <m>\log x</m>, which we agreed to assume provisionally in <xref ref="ch6-art-112" text="custom">§ 112</xref>.
         </p>
         <!-- small type ends -->
 
@@ -2057,7 +2057,7 @@
 
         <!-- small type begins -->
         <p>
-            (i) If we start from the definition by means of <m>F(x)</m> this is merely another way of stating the result of § 102<!-- XREF: ch6, § 102 -->, <xref ref="ch6" text="custom">Ch. VI</xref>.
+            (i) If we start from the definition by means of <m>F(x)</m> this is merely another way of stating the result of <xref ref="ch6-art-102" text="custom">§ 102</xref>, <xref ref="ch6" text="custom">Ch. VI</xref>.
         </p>
 
         <p>
@@ -2103,7 +2103,7 @@
             This follows from <xref ref="ch7-art-144-7" text="custom">(7)</xref>.
             For we can take <m>L</m> to be the least and <m>G</m> the greatest value of <m>f(x)</m> in <m>(a, b)</m>.
             Then the integral is equal to <m>H(b-a)</m>, where <m>H</m> lies between <m>L</m> and <m>G</m>.
-            But since <m>f(x)</m> is continuous there must be a value of <m>\xi</m> for which <m>f(\xi)=H</m> (§ 86<!-- XREF: ch5, § 86 -->).
+            But since <m>f(x)</m> is continuous there must be a value of <m>\xi</m> for which <m>f(\xi)=H</m> (<xref ref="ch5-art-86" text="custom">§ 86</xref>).
         </p>
 
         <p>
@@ -2111,7 +2111,7 @@
             <md>
                 F(b)-F(a)=(b-a)F'(\xi),
             </md>
-            so that <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> appears now to be only another way of stating the Mean Value Theorem of <xref ref="ch6" text="custom">Ch. VI</xref>, § 106<!-- XREF: ch6, § 106 -->.
+            so that <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> appears now to be only another way of stating the Mean Value Theorem of <xref ref="ch6" text="custom">Ch. VI</xref>, <xref ref="ch6-art-106" text="custom">§ 106</xref>.
             We may call <xref ref="ch7-art-144-eq-8" text="custom">(8)</xref> the <term>First Mean Value Theorem for Integrals</term>.
         </p>
         <!-- small type ends -->
@@ -2271,7 +2271,7 @@
         <title>Integration by parts and by substitution</title>
 
         <p>
-            It follows from Theorem (3) of § 94<!-- XREF: ch6, § 94, Theorem (3) --> that
+            It follows from Theorem (3) of <xref ref="ch6-art-94" text="custom">§ 94</xref> that
             <md>
                 \int_a^b f(x)\phi'(x)\,dx=f(b)\phi(b)-f(a)\phi(a)-\int_a^b f'(x)\phi(x)\,dx.
             </md>
@@ -2279,7 +2279,7 @@
 
         <p>
             This formula is known as the formula for <term>integration by parts</term>, as applied to definite integrals.
-            Again we know (§ 108<!-- XREF: ch6, § 108 -->) that if <m>F(t)</m> is the integral function of <m>f(t)</m>, then
+            Again we know (<xref ref="ch6-art-108" text="custom">§ 108</xref>) that if <m>F(t)</m> is the integral function of <m>f(t)</m>, then
             <md>
                 \int f\{\phi(x)\}\phi'(x)\,dx=F\{\phi(x)\}.
             </md>
@@ -2687,7 +2687,7 @@
                     \phi(x)=\begin{vmatrix} f(a) \amp f(b) \amp f(x) \\ g(a) \amp g(b) \amp g(x) \\ h(a) \amp h(b) \amp h(x) \end{vmatrix}-\frac{(x-a)(x-b)}{(c-a)(c-b)}\begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}
                 </md>
                 which vanishes for <m>x=a, b, c</m>.
-                Its first derivative, by Th. B of § 102<!-- XREF: ch6, § 102, Theorem B -->, must vanish for two distinct values of <m>x</m> lying between the least and greatest of <m>a</m>, <m>b</m>, <m>c</m>; and its second derivative must therefore vanish for a value <m>\gamma</m> of <m>x</m> satisfying the same condition.
+                Its first derivative, by Th. B of <xref ref="ch6-art-102" text="custom">§ 102</xref>, must vanish for two distinct values of <m>x</m> lying between the least and greatest of <m>a</m>, <m>b</m>, <m>c</m>; and its second derivative must therefore vanish for a value <m>\gamma</m> of <m>x</m> satisfying the same condition.
                 We thus obtain the formula
                 <md>
                     \begin{vmatrix} f(a) \amp f(b) \amp f(c) \\ g(a) \amp g(b) \amp g(c) \\ h(a) \amp h(b) \amp h(c) \end{vmatrix}=\tfrac{1}{2}(c-a)(c-b)\begin{vmatrix} f(a) \amp f(b) \amp f''(\gamma) \\ g(a) \amp g(b) \amp g''(\gamma) \\ h(a) \amp h(b) \amp h''(\gamma) \end{vmatrix}.

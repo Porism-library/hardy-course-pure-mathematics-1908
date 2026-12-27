@@ -992,7 +992,7 @@
         <definition xml:id="ch8-def-infinite-integral">
             <statement>
                 <p>
-                    If <m>\phi(t)</m> is a function of <m>t</m> which satisfies the conditions of §§ 137<!-- XREF: ch7, § 137 --> <em>et seq.</em> throughout the interval <m>(a, x)</m>, where <m>x</m> is any number greater than or equal to <m>a</m>, and if
+                    If <m>\phi(t)</m> is a function of <m>t</m> which satisfies the conditions of <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em> throughout the interval <m>(a, x)</m>, where <m>x</m> is any number greater than or equal to <m>a</m>, and if
                     <md>
                         \lim_{x\to+\infty}\int_a^x\phi(t)\,dt=l,
                     </md>
@@ -1026,7 +1026,7 @@
             <md>
                 \int_a^x\phi(t)\,dt=\Phi(x),
             </md>
-            the definitions of convergence, divergence, and oscillation of the integral are precisely the same as those already formulated (<xref ref="ch5" text="custom">Ch. V</xref>, § 77<!-- XREF: ch5, § 77 -->) for the behaviour of <m>\Phi(x)</m> as <m>x\to+\infty</m>.
+            the definitions of convergence, divergence, and oscillation of the integral are precisely the same as those already formulated (<xref ref="ch5" text="custom">Ch. V</xref>, <xref ref="ch5-art-77" text="custom">§ 77</xref>) for the behaviour of <m>\Phi(x)</m> as <m>x\to+\infty</m>.
         </p>
 
         <p xml:id="ch8-art-160-ii">
@@ -1036,7 +1036,7 @@
 
         <p>
             (iii) The integral <xref ref="ch8-art-160-eq-1" text="custom">(1)</xref> of course depends on <m>a</m>, but is quite independent of <m>t</m>, and is in no way altered by the substitution of any other letter for <m>t</m>.
-            In this respect the infinite integral only resembles the finite integral (cf. <xref ref="ch7" text="custom">Ch. VII</xref>, § 142<!-- XREF: ch7, § 142 -->).
+            In this respect the infinite integral only resembles the finite integral (cf. <xref ref="ch7" text="custom">Ch. VII</xref>, <xref ref="ch7-art-142" text="custom">§ 142</xref>).
         </p>
 
         <p>
@@ -1047,7 +1047,7 @@
         </p>
 
         <p xml:id="ch8-art-160-v">
-            (v) The integral <m>\displaystyle\int_a^x\phi(t)\,dt</m> was defined in <xref ref="ch7" text="custom">Ch. VII</xref>, § 139<!-- XREF: ch7, § 139 -->, as a <em>simple limit</em>, the limit of a finite sum <m>\Sigma f(x_\nu)(x_{\nu+1}-x_\nu)</m>.
+            (v) The integral <m>\displaystyle\int_a^x\phi(t)\,dt</m> was defined in <xref ref="ch7" text="custom">Ch. VII</xref>, <xref ref="ch7-art-139" text="custom">§ 139</xref>, as a <em>simple limit</em>, the limit of a finite sum <m>\Sigma f(x_\nu)(x_{\nu+1}-x_\nu)</m>.
             The infinite integral is therefore <em>the limit of a limit</em>, or what is known as a <em>repeated limit</em>.
             The notion of the infinite integral is in fact an essentially more complex notion than that of the finite integral, of which it is a development.
         </p>
@@ -1247,7 +1247,7 @@
 
         <introduction>
             <p>
-                The rules for the transformation of a definite integral which were discussed in § 145<!-- XREF: ch7, § 145 --> may be extended so as to apply to infinite integrals.
+                The rules for the transformation of a definite integral which were discussed in <xref ref="ch7-art-145" text="custom">§ 145</xref> may be extended so as to apply to infinite integrals.
             </p>
         </introduction>
 
@@ -1261,7 +1261,7 @@
                     <mrow xml:id="ch8-art-162-eq-1">\int_a^\infty\phi(x)\,dx \tag{1}</mrow>
                 </md>
                 is convergent.
-                Further suppose that, for any value of <m>\xi</m> greater than <m>a</m>, we have, as in § 145<!-- XREF: ch7, § 145 -->,
+                Further suppose that, for any value of <m>\xi</m> greater than <m>a</m>, we have, as in <xref ref="ch7-art-145" text="custom">§ 145</xref>,
                 <!-- The page prints a comma after the label: "(2)," -->
                 <md>
                     <mrow xml:id="ch8-art-162-eq-2">\int_a^\xi\phi(x)\,dx=\int_b^\tau\phi\{f(t)\}f'(t)\,dt \tag{2}</mrow>
@@ -1383,7 +1383,7 @@
             <title>Integration by parts</title>
 
             <p>
-                The formula for integration by parts (§ 145<!-- XREF: ch7, § 145 -->) is
+                The formula for integration by parts (<xref ref="ch7-art-145" text="custom">§ 145</xref>) is
                 <md>
                     \int_a^\xi f(x)\phi'(x)\,dx=f(\xi)\phi(\xi)-f(a)\phi(a)-\int_a^\xi f'(x)\phi(x)\,dx.
                 </md>
@@ -2147,9 +2147,9 @@
                     <md>
                         \lim\left(\frac{1}{2n+2}+\frac{1}{2n+4}+\dots+\frac{1}{4n}\right)=\frac{1}{2}\lim\frac{1}{n}\sum_{r=1}^n\frac{1}{1+(r/n)}=\frac{1}{2}\int_1^2\frac{dx}{x},
                     </md>
-                    by § 138<!-- XREF: ch7, § 138 -->.
+                    by <xref ref="ch7-art-138" text="custom">§ 138</xref>.
                     Hence <m>\lim t_{3n}=s+\frac{1}{2}\displaystyle\int_1^2\frac{dx}{x}</m>, and it follows that the sum of the series <xref ref="ch8-ex-LXXX-6-eq-1" text="custom">(1)</xref> is not <m>s</m>, but the right-hand side of the last equation.
-                    Later on (§ 195<!-- XREF: ch9, § 195 -->) we shall give the actual values of the sums of the two series.
+                    Later on (<xref ref="ch9-art-195" text="custom">§ 195</xref>) we shall give the actual values of the sums of the two series.
                 </p>
                 <p>
                     It can indeed be proved that a conditionally convergent series can always be so rearranged as to converge to <em>any sum whatever</em>, or to diverge to <m>+\infty</m> or to <m>-\infty</m>.

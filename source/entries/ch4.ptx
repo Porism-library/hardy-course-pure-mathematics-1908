@@ -3250,7 +3250,7 @@
             </exercise>
             <exercise xml:id="ch4-ex-XXXIV-5">
                 <p>
-                    Let (in the notation of <xref ref="ch3" text="custom">Chap. III</xref>, §§ 25<!-- XREF: ch3, § 25 --> <em>et seq.</em>) <m>\overline{P_0P_1}=1</m>, <m>\overline{P_1P_2}=x</m>, <m>\overline{P_2P_3}=x^2\dots</m> where <m>x=r\operatorname{Cis}\theta</m>.
+                    Let (in the notation of <xref ref="ch3" text="custom">Chap. III</xref>, <xref ref="ch3-art-25" text="custom">§§ 25</xref> <em>et seq.</em>) <m>\overline{P_0P_1}=1</m>, <m>\overline{P_1P_2}=x</m>, <m>\overline{P_2P_3}=x^2\dots</m> where <m>x=r\operatorname{Cis}\theta</m>.
                     Plot the points <m>P_0</m>, <m>P_1</m>, <m>P_2</m>, <m>\dots</m>, and show how the figure obtained indicates the result of <xref ref="ch4-art-76" text="custom">§ 76</xref>.
                     Prove that, if <m>r \lt 1</m>, the point <m>P_n</m>, where <m>n</m> is large, is very near to the point
                     <md>
@@ -3489,7 +3489,7 @@
                 If <m>|x|</m> is equal to <m>|\alpha|</m> or <m>|\beta|</m> no such expansion is possible.
             </p>
             <p>
-                (2) If <m>b^2 \lt ac</m> the roots are conjugate complex numbers (<xref ref="ch3" text="custom">Chap. III</xref>, § 34<!-- XREF: ch3, § 34 -->) and we can write
+                (2) If <m>b^2 \lt ac</m> the roots are conjugate complex numbers (<xref ref="ch3" text="custom">Chap. III</xref>, <xref ref="ch3-art-34" text="custom">§ 34</xref>) and we can write
                 <md>
                     \alpha=\rho\operatorname{Cis}\phi,\qquad \beta=\rho\operatorname{Cis}(-\phi),
                 </md>

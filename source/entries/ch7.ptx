@@ -472,8 +472,7 @@
 
         <p>
             <!-- page 258 (PDF 278) -->
-            <!-- The page prints "as x → 0" here, where x → ξ is meant (checked at 300 dpi). -->
-            (4) if <m>f'(\xi)=0</m>, <m>\phi'(\xi)=0</m>, we can as yet say nothing about the behaviour of <m>f(x)/\phi(x)</m> as <m>x\to 0</m>.
+            (4) if <m>f'(\xi)=0</m>, <m>\phi'(\xi)=0</m>, we can as yet say nothing about the behaviour of <m>f(x)/\phi(x)</m> as <m>x\to \xi</m><fn xml:id="ch7-corrected-1">The original prints <m>x\to 0</m>, an apparent misprint. The derivatives vanish at <m>\xi</m>.</fn>.
         </p>
 
         <p>
@@ -1127,14 +1126,13 @@
         <title>The Mean Value Theorem for functions of two variables</title>
 
         <p>
-            Many of the results of the last chapter depended upon the Mean Value Theorem, expressed by the equation
-            <!-- The page prints f′ on the right, with φ on the left, here and in the next display (checked at 600 dpi). -->
+            Many of the results of the last chapter depended upon the Mean Value Theorem, expressed by the equation<fn xml:id="ch7-corrected-2">The original prints <m>f'</m>, an apparent misprint. The function is <m>\phi</m>.</fn>
             <md>
-                \phi(x+h)-\phi(x)=hf'(x+\theta h),
+                \phi(x+h)-\phi(x)=h\phi'(x+\theta h),
             </md>
-            or as it may be written, if <m>y=\phi(x)</m>,
+            or as it may be written, if <m>y=\phi(x)</m>,<fn xml:id="ch7-corrected-3">The original prints <m>f'</m>, an apparent misprint. The function is <m>\phi</m>.</fn>
             <md>
-                \delta y=f'(x+\theta\delta x)\,\delta x.
+                \delta y=\phi'(x+\theta\delta x)\,\delta x.
             </md>
         </p>
 
@@ -1704,7 +1702,7 @@
         </p>
 
         <p>
-            Proceeding in this way we define two sequence of numbers <m>s_0, s_1, s_2, \dots</m>, <m>S_0, S_1, S_2, \dots</m> such that <m>s_n</m> is the perimeter of part of a polygon inscribed in the circle and <m>S_n</m> that of part of a polygon circumscribed to the circle, while
+            Proceeding in this way we define two sequences of<fn xml:id="ch7-corrected-4">The original prints <q>two sequence of</q>, an apparent typo.</fn> numbers <m>s_0, s_1, s_2, \dots</m>, <m>S_0, S_1, S_2, \dots</m> such that <m>s_n</m> is the perimeter of part of a polygon inscribed in the circle and <m>S_n</m> that of part of a polygon circumscribed to the circle, while
             <md>
                 s_0 \lt s_1 \lt s_2 \lt \dots \lt s_n \lt \dots,\quad S_0 \gt S_1 \gt S_2 \gt \dots \gt S_n \gt \dots.
             </md>
@@ -2038,7 +2036,7 @@
 
         <!-- small type begins -->
         <p>
-            The reader will find it an instructive exercise to write out formal proofs of these properties, in each case giving a proof starting from (<m>a</m>)<!-- sic: the page prints an italic a here, paired with (β); probably a misprint for α --> the definition by means of the integral function (<m>\beta</m>) the direct definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
+            The reader will find it an instructive exercise to write out formal proofs of these properties, in each case giving a proof starting from (<m>\alpha</m>) the definition by means of the integral function (<m>\beta</m>) the direct definition of <xref ref="ch7-art-139" text="custom">§ 139</xref>.
         </p>
         <!-- small type ends -->
 
@@ -2071,8 +2069,7 @@
         <theorem xml:id="ch7-art-144-7">
             <statement>
                 <p>
-                    <!-- The page prints F(x), a capital, here (checked at 300 dpi). -->
-                    (7) If, throughout the interval <m>(a, b)</m>, <m>L \leqq F(x) \leqq G</m>, then
+                    (7) If, throughout the interval <m>(a, b)</m>, <m>L \leqq f(x) \leqq G</m><fn xml:id="ch7-corrected-5">The original prints <m>F(x)</m>, an apparent misprint. The integral is that of <m>f(x)</m>.</fn>, then
                     <md>
                         L(b-a) \leqq \int_a^b f(x)\,dx \leqq G(b-a).
                     </md>

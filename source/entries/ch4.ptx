@@ -493,8 +493,7 @@
 
         <p>
             It should be observed that <m>n_0</m> is a function of <m>\delta</m>.
-            <!-- The page prints "φ (x)=1/n" here (checked at 300 dpi); kept as printed. -->
-            Thus if <m>\phi(x)=1/n</m>, <m>l=0</m>, and the condition reduces to <m>1/n \lt \delta</m> (<m>n \geqq n_0</m>), which is satisfied if <m>n_0=1+[1/\delta]</m> (the integer larger by one than the greatest integer contained in <m>1/\delta</m>).
+            Thus if <m>\phi(n)=1/n</m><fn xml:id="ch4-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint. It is a function of <m>n</m>.</fn>, <m>l=0</m>, and the condition reduces to <m>1/n \lt \delta</m> (<m>n \geqq n_0</m>), which is satisfied if <m>n_0=1+[1/\delta]</m> (the integer larger by one than the greatest integer contained in <m>1/\delta</m>).
             There is one and only one case in which <em>the same</em> <m>n_0</m> will do for <em>all</em> values of <m>\delta</m>.
             If, from a certain value <m>N</m> of <m>n</m> onwards <m>\phi(n)</m> is constant, say equal to <m>C</m>, it is evident that <m>\phi(n)-C=0</m> for <m>n \geqq N</m>, so that the inequality <m>|\phi(n)-C| \lt \delta</m> is satisfied for <m>n \geqq N</m> and <em>all</em> positive values of <m>\delta</m>.
             And if <m>|\phi(n)-l| \lt \delta</m> for <m>n \geqq N</m> and <em>all</em> positive values of <m>\delta</m> it is evident that <m>\phi(n)=l</m> for <m>n \geqq N</m>, so that <m>\phi(n)</m> is constant for all such values of <m>n</m>.
@@ -657,8 +656,7 @@
             <title>Examples XXVI</title>
             <introduction>
                 <p>
-                    <!-- The page prints "functions of x as n tends to ∞" (checked at 300 dpi). -->
-                    Consider the behaviour of the following functions of <m>x</m> as <m>n</m> tends to <m>\infty</m>:
+                    Consider the behaviour of the following functions of <m>n</m><fn xml:id="ch4-corrected-2">The original prints <m>x</m>, an apparent misprint. They are functions of <m>n</m>.</fn> as <m>n</m> tends to <m>\infty</m>:
                 </p>
             </introduction>
             <exercise xml:id="ch4-ex-XXVI-1">
@@ -883,8 +881,7 @@
             </exercise>
             <exercise xml:id="ch4-ex-XXVII-6">
                 <p>
-                    <!-- The first function is printed "n³+(−1) n²", with no index on (−1) (checked at 300 dpi). -->
-                    <m>n^3+(-1)n^2</m>, <m>n^2\{1+(-1)^n\}</m>, <m>(-1)^n n^2+n</m>.
+                    <m>n^3+(-1)^nn^2</m><fn xml:id="ch4-corrected-3">The original prints <m>(-1)</m> without an index, an apparent misprint. The other functions of the example have it.</fn>, <m>n^2\{1+(-1)^n\}</m>, <m>(-1)^n n^2+n</m>.
                 </p>
             </exercise>
             <exercise xml:id="ch4-ex-XXVII-7">
@@ -955,10 +952,9 @@
             <exercise xml:id="ch4-ex-XXVII-12">
                 <p>
                     <!-- page 126 (PDF 146) -->
-                    <!-- The page prints "If n is integral" and "If n is rational" (checked at 300 dpi); kept as printed. -->
                     <m>n\sin n\theta\pi</m>.
-                    If <m>n</m> is integral, <m>\phi(n)=0</m>, <m>\phi(n)\to 0</m>.
-                    If <m>n</m> is rational but not integral, or irrational, <m>\phi(n)</m> oscillates infinitely.
+                    If <m>\theta</m> is integral, <m>\phi(n)=0</m>, <m>\phi(n)\to 0</m><fn xml:id="ch4-corrected-4">The original prints <m>n</m>, an apparent misprint. The cases are those of <m>\theta</m>, as <m>n</m> is always integral.</fn>.
+                    If <m>\theta</m> is rational<fn xml:id="ch4-corrected-5">The original prints <m>n</m>, an apparent misprint. The cases are those of <m>\theta</m>.</fn> but not integral, or irrational, <m>\phi(n)</m> oscillates infinitely.
                 </p>
             </exercise>
             <exercise xml:id="ch4-ex-XXVII-13">
@@ -1174,10 +1170,9 @@
             <md>
                 |\phi(n)-a| \lt \tfrac{1}{2}\delta\ \ (n \geqq n_1),\quad |\psi(n)-b| \lt \tfrac{1}{2}\delta\ \ (n \geqq n_2),
             </md>
-            and then, if <m>n</m> is greater than either <m>n_1</m> or <m>n_2</m>,
-            <!-- The page prints "|φ(n)−b|" as the last modulus here (checked at 300 dpi); kept as printed. -->
+            and then, if <m>n</m> is greater than either <m>n_1</m> or <m>n_2</m>,<fn xml:id="ch4-corrected-6">The original prints <m>|\phi(n)-b|</m>, an apparent misprint. It is <m>\psi(n)</m> that tends to <m>b</m>.</fn>
             <md>
-                |\phi(n)+\psi(n)-a-b| \leqq |\phi(n)-a|+|\phi(n)-b| \lt \delta,
+                |\phi(n)+\psi(n)-a-b| \leqq |\phi(n)-a|+|\psi(n)-b| \lt \delta,
             </md>
             and therefore
             <md>
@@ -1925,8 +1920,7 @@
 
         <p>
             <!-- page 138 (PDF 158) -->
-            <!-- The page prints "φ (n) < 3 − (1/n)" here (checked at 300 dpi); kept as printed. -->
-            It should be noticed that the limit may be equal to <m>G</m>: if e.g. <m>\phi(n) \lt 3-(1/n)</m>, every value of <m>\phi(n)</m> is less than 3, but the limit is equal to 3.
+            It should be noticed that the limit may be equal to <m>G</m>: if e.g. <m>\phi(n) = 3-(1/n)</m><fn xml:id="ch4-corrected-7">The original prints <m>&lt;</m>, an apparent misprint. Only so is the limit equal to 3.</fn>, every value of <m>\phi(n)</m> is less than 3, but the limit is equal to 3.
         </p>
 
         <p>
@@ -2196,8 +2190,7 @@
             </md>
             and this inequality is evidently true, since <m>\alpha \gt 1</m>.
             Thus the inequality <xref ref="ch4-art-67-eq-1" text="custom">(1)</xref> is established.
-            <!-- The page prints "§ 65"; the theorem on steadily increasing functions is in § 64. Kept as printed. -->
-            Hence, by the theorem of <xref ref="ch4-art-65" text="custom">§ 65</xref>, <m>\{1+(1/n)\}^n</m> tends to a limit, or to <m>+\infty</m>, as <m>n\to\infty</m>.
+            Hence, by the theorem of <xref ref="ch4-art-64" text="custom">§ 64</xref>, <m>\{1+(1/n)\}^n</m><fn xml:id="ch4-corrected-8">The original prints <q>§ 65</q>, an apparent typo. The theorem on increasing functions is there.</fn> tends to a limit, or to <m>+\infty</m>, as <m>n\to\infty</m>.
         </p>
 
         <p>
@@ -2567,10 +2560,10 @@
             </exercise>
             <exercise xml:id="ch4-ex-XXXI-2">
                 <p>
-                    Show that in general
-                    <!-- At 600 dpi two letters are distinguished: the non-recurring digits are the light, round italic a; the recurring (dotted) digits are the bolder, hooked α. The last group of the numerator is printed "a₁a₂…a_n" (light a, subscript n); kept as printed. -->
+                    Show that in general<fn xml:id="ch4-corrected-9">The original prints <m>a_n</m>, an apparent misprint. There are <m>m</m> figures that do not recur.</fn>
+                    <!-- At 600 dpi two letters are distinguished: the non-recurring digits are the light, round italic a; the recurring (dotted) digits are the bolder, hooked α. -->
                     <md>
-                        \cdot a_1a_2\dots a_m\dot{\alpha}_1\alpha_2\dots\dot{\alpha}_n=\frac{a_1a_2\dots a_m\alpha_1\dots\alpha_n-a_1a_2\dots a_n}{99\dots 900\dots 0},
+                        \cdot a_1a_2\dots a_m\dot{\alpha}_1\alpha_2\dots\dot{\alpha}_n=\frac{a_1a_2\dots a_m\alpha_1\dots\alpha_n-a_1a_2\dots a_m}{99\dots 900\dots 0},
                     </md>
                     the denominator containing <m>n</m> 9's and <m>m</m> 0's.
                 </p>
@@ -2718,10 +2711,9 @@
             <exercise xml:id="ch4-ex-XXXII-7">
                 <p>
                     If we assume that <m>1+r+r^2+\dots</m> is convergent we can prove that its sum is <m>1/(1-r)</m> by means of <xref ref="ch4-art-70" text="custom">§ 70</xref>, <xref ref="ch4-art-70-1" text="custom">(1)</xref> and <xref ref="ch4-art-70-4" text="custom">(4)</xref>.
-                    For if <m>1+r+r^2+\dots=s</m>,
-                    <!-- The bracket is printed "(1 + r² + …)" (checked at 300 dpi); kept as printed. -->
+                    For if <m>1+r+r^2+\dots=s</m>,<fn xml:id="ch4-corrected-10">The original prints <m>1+r^2+\dots</m>, an apparent misprint. The bracket is the series itself.</fn>
                     <md>
-                        s=1+r(1+r^2+\dots)=1+rs.
+                        s=1+r(1+r+r^2+\dots)=1+rs.
                     </md>
                 </p>
             </exercise>
@@ -2836,8 +2828,7 @@
             </md>
             in which the function of <m>n</m> whose limit we are seeking involves, besides <m>n</m>, another variable <m>x</m>.
             In such cases the limit is of course a function of <m>x</m>.
-            <!-- The page prints "§ 69"; the function f(x) was found in § 68. Kept as printed. -->
-            Thus in <xref ref="ch4-art-69" text="custom">§ 69</xref> we came across the function
+            Thus in <xref ref="ch4-art-68" text="custom">§ 68</xref> we came across<fn xml:id="ch4-corrected-11">The original prints <q>§ 69</q>, an apparent typo. The function was found there.</fn> the function
             <md>
                 f(x)=\lim_{n\to\infty} n(\sqrt[n]{x}-1):
             </md>
@@ -3190,8 +3181,7 @@
             <md>
                 s_n=1+x+x^2+\dots+x^{n-1}=(1-x^n)/(1-x),
             </md>
-            unless <m>n=1</m>, when the value of <m>s_n</m> is <m>n</m>, it follows that <em>the series <m>1+x+x^2+\dots</m> is convergent if and only if <m>r=|x| \lt 1</m>. And its sum when convergent is <m>1/(1-x)</m>.</em>
-            <!-- The page prints "unless n = 1"; kept as printed. -->
+            unless <m>x=1</m><fn xml:id="ch4-corrected-12">The original prints <m>n=1</m>, an apparent misprint. The value of <m>s_n</m> is <m>n</m> only then.</fn>, when the value of <m>s_n</m> is <m>n</m>, it follows that <em>the series <m>1+x+x^2+\dots</m> is convergent if and only if <m>r=|x| \lt 1</m>. And its sum when convergent is <m>1/(1-x)</m>.</em>
         </p>
 
         <p>
@@ -3376,8 +3366,7 @@
         </exercise>
         <exercise xml:id="ch4-misc-13">
             <p>
-                <!-- The limit is printed "⅓(a₁ + 2a₂)" (checked at 300 dpi), though the sequence is x₁, x₂, ...; kept as printed. -->
-                If <m>x_1</m>, <m>x_2</m> are positive and <m>x_{n+1}=\frac{1}{2}(x_n+x_{n-1})</m>, the sequences <m>x_1, x_3, x_5, \dots</m> and <m>x_2, x_4, x_6, \dots</m> are one a decreasing and one an increasing sequence, and their common limit is <m>\frac{1}{3}(a_1+2a_2)</m>.
+                If <m>x_1</m>, <m>x_2</m> are positive and <m>x_{n+1}=\frac{1}{2}(x_n+x_{n-1})</m>, the sequences <m>x_1, x_3, x_5, \dots</m> and <m>x_2, x_4, x_6, \dots</m> are one a decreasing and one an increasing sequence, and their common limit is <m>\frac{1}{3}(x_1+2x_2)</m><fn xml:id="ch4-corrected-13">The original prints <m>\frac{1}{3}(a_1+2a_2)</m>, an apparent misprint. The sequence begins with <m>x_1</m>, <m>x_2</m>.</fn>.
             </p>
         </exercise>
         <exercise xml:id="ch4-misc-14">
@@ -3558,8 +3547,7 @@
         <exercise xml:id="ch4-misc-28">
             <p>
                 <!-- page 158 (PDF 178) -->
-                <!-- The first limit is printed with "x → ∞" under it (checked at 300 dpi); kept as printed. -->
-                If <m>\lim\limits_{x\to\infty} s_n=l</m>, then
+                If <m>\lim\limits_{n\to\infty} s_n=l</m><fn xml:id="ch4-corrected-14">The original prints <m>x\to\infty</m>, an apparent misprint. It is a limit in <m>n</m>.</fn>, then
                 <md>
                     \lim_{n\to\infty}(s_1+s_2+\dots+s_n)/n=l.
                 </md>

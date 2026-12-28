@@ -1,3 +1,130 @@
 entry: ch6
-decisions: []
+decisions:
+  - pdf_page: 218
+    where: 'p. 198, Ex. XLIII. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi(x)=(x-\alpha)^m(y-\beta)^n\theta(x)'
+    corrected: '\phi(x)=(x-\alpha)^m(x-\beta)^n\theta(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 218
+    where: 'p. 198, Ex. XLIII. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(y-\beta)^n\theta''(x)+\{m(x-\alpha)^{m-1}(y-\beta)^n+n(x-\alpha)^m(y-\beta)^{n-1}\}\theta(x)</mrow> <mrow>\amp =(x-\alpha)^{m-1}(y-\beta)^{n-1}[(x-\alpha)(y-\beta)\theta''(x)+\{m(y-\beta)+n(x-\alpha)\}\theta(x)]</mrow> <mrow>\amp =(x-\alpha)^{m-1}(y-\beta)^{n-1}F(x'
+    corrected: '(x-\beta)^n\theta''(x)+\{m(x-\alpha)^{m-1}(x-\beta)^n+n(x-\alpha)^m(x-\beta)^{n-1}\}\theta(x)</mrow> <mrow>\amp =(x-\alpha)^{m-1}(x-\beta)^{n-1}[(x-\alpha)(x-\beta)\theta''(x)+\{m(x-\beta)+n(x-\alpha)\}\theta(x)]</mrow> <mrow>\amp =(x-\alpha)^{m-1}(x-\beta)^{n-1}F(x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 227
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'less than but near to <m>x</m>'
+    corrected: 'less than but near to <m>\xi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 227
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'greater than but near to <m>x</m>'
+    corrected: 'greater than but near to <m>\xi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 209, Ex. XLVIII. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C_m \gtrless 0'
+    corrected: 'C_{2m} \gtrless 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 210, Ex. XLVIII. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '/(Ax^2+2Bx+c),'
+    corrected: '/(Ax^2+2Bx+C),'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 210, Ex. XLVIII. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(ax+b)(Bx+c)'
+    corrected: '(ax+b)(Bx+C)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 236
+    where: 'p. 216'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{F\{f(x+h)-f(x)\}}{h}'
+    corrected: '\frac{F\{f(x+h)\}-F\{f(x)\}}{h}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 237
+    where: 'p. 217, Ex. L. 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'F''(y)=\frac{1}{2}\sqrt{y}'
+    corrected: 'F''(y)=\frac{1}{2}/\sqrt{y}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 240
+    where: 'p. 220'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'forming <m>\psi(x)</m> from <m>\phi(x)</m>'
+    corrected: 'forming <m>\phi(x)</m> from <m>\psi(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 229, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\frac{dt}{\surd(x^2+a^2)}'
+    corrected: '\int\frac{dx}{\surd(x^2+a^2)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 265
+    where: 'p. 245, Misc. Ex. 26'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lim_{x\to a}f(a)'
+    corrected: '\lim_{x\to a}f(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 268
+    where: 'p. 248, Misc. Ex. 40 (i)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x^2+px+q)^{n+1}}</m>, and so'
+    corrected: '(x^2+px+q)^{n-1}}</m>, and so'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 268
+    where: 'p. 248, Misc. Ex. 40 (vii)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\tan^{n-1}\theta)/(n-1)'
+    corrected: '(\tan^{n-1}x)/(n-1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked every page (PDF 205-270) and reported no findings. I had nothing to add, so source/entries/ch6.ptx is unchanged."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

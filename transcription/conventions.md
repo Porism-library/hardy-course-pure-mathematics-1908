@@ -16,3 +16,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **∼ (difference sign)**: A tilde between two quantities, 'av ∼ bu', means the positive difference of the two quantities. Write \sim. Write: `\sim`. (see PDF 233)
 - **raised decimal point**: Decimals have a centred point: ·01, ·0001. Write \cdot in mathematics or the middle dot in prose. Write: `\cdot 01`. (see PDF 33)
 - **l / 1**: Italic l is the book's usual letter for a limit ('tend to the limit l', 'lim φ(x) = l', '|φ(n) − l|'). On the image it is a slanted stroke with a turned foot; the digit 1 is upright with a flag and a serif base. The OCR often reads l as '1' or '/' (PDF 179, 178). Write l for the limit, never 1, and keep the digit only where 1 is printed (e.g. 'Definition 1'). Write: `l, 1`. (see PDF 138, 179)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

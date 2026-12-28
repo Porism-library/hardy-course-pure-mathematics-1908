@@ -215,7 +215,7 @@
             A function <m>f(x)</m> was said to be of the <m>k</m>th order of greatness when <m>f(x)/x^k</m> tends to a limit different from zero as <m>x</m> tends to <m>+\infty</m>.
         </p>
 
-        <p>
+        <p xml:id="ch9-page-345">
             It is easy to define a whole series of functions which tend to <m>+\infty</m> with <m>x</m>, but whose order of greatness is smaller than the first.
             <!-- page 345 (PDF 365) -->
             Thus <m>\sqrt{x}</m>, <m>\sqrt[3]{x}</m>, <m>\sqrt[4]{x}</m>, <m>\dots</m> are such functions.
@@ -1146,7 +1146,7 @@
                 <p>
                     Discuss the approximate solution of the equation <m>e^x = x^{1000000}</m>.
                 </p>
-                <p>
+                <p xml:id="ch9-page-357">
                     [It is easy to see by general graphical considerations that the equation has two positive roots, one a little greater than 1 and one very large, and one negative root a little greater (algebraically) than <m>-1</m>.
                     To determine roughly the size of the large positive root we may proceed as follows.
                     If <m>e^x = x^{1000000}</m> then

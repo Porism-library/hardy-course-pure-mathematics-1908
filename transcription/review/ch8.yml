@@ -37,4 +37,86 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 1 − ⅓(1+⅕) + ⅕(1+⅓+⅕) − ...; with u_n = 1/n the first bracket should be (1+⅓). The transcription had silently corrected it. It is now kept as printed, with a comment marking the misprint."
+  - pdf_page: 322
+    where: 'p. 302'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(u_0+u_1)(u_0+u_2)'
+    corrected: '(u_0+u_1)(v_0+v_1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 324
+    where: 'p. 304'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n_3-n_1 \gt \frac{1}{2}n_3'
+    corrected: 'n_3-n_2 \gt \frac{1}{2}n_3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 308'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'with <m>x</m>, and so'
+    corrected: 'with <m>\xi</m>, and so'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 319, Ex. LXXVIII. 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{a-\epsilon}^A\phi(x)\,dx=\int_{a-\epsilon}^{A''}'
+    corrected: '\int_{a+\epsilon}^A\phi(x)\,dx=\int_{a+\epsilon}^{A''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 319, Ex. LXXVIII. 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{a-\epsilon}^A\phi(x)\,dx\to+\infty'
+    corrected: '\int_{a+\epsilon}^A\phi(x)\,dx\to+\infty'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 352
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nearer to <m>O</m> than <m>P</m>:'
+    corrected: 'nearer to <m>O</m> than <m>P''</m>:'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 333, Ex. LXXXII. 3'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '=\lambda x'
+    corrected: '=\lambda|x|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 354
+    where: 'p. 334, Ex. LXXXIII. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{1\,.\,2}n^2'
+    corrected: '{1\,.\,2}x^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 356
+    where: 'p. 336'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\tfrac{1}{3}(1+\tfrac{1}{5})'
+    corrected: '\tfrac{1}{3}(1+\tfrac{1}{3})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were checked on the page. The misprint (1+⅕) in Misc. Ex. 6 is now kept as printed, with a comment. Where the coefficient beside β is the plain hooked a and no words name it (Ex. LXXV. 4–5, Misc. Ex. 5), it is now set as a with comments. α is kept where the text names it with the bold α (Ex. LXIX. 4, 7; Ex. LXXV. 2)."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

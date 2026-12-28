@@ -450,11 +450,10 @@
 
         <p>
             (2) We begin with the single term <m>u_0v_0</m> for which both suffixes are zero; then we take the terms <m>u_1v_0</m>, <m>u_1v_1</m>, <m>u_0v_1</m> which involve a suffix 1 but no higher suffix; then the terms <m>u_2v_0</m>, <m>u_2v_1</m>, <m>u_2v_2</m>, <m>u_1v_2</m>, <m>u_0v_2</m> which involve a suffix 2, but no higher suffix; and so on.
-            The sums of these groups of terms are respectively equal to
-            <!-- The page prints "(u_0+u_1)(u_0+u_2)" as the last product (checked at 300 dpi); kept as printed. -->
+            The sums of these groups of terms are respectively equal to<fn xml:id="ch8-corrected-1">The original prints <m>(u_0+u_1)(u_0+u_2)</m>, an apparent misprint. It is the sum of the groups before.</fn>
             <md>
                 <mrow>\amp u_0v_0,\quad (u_0+u_1)(v_0+v_1)-u_0v_0,</mrow>
-                <mrow>\amp \qquad\qquad (u_0+u_1+u_2)(v_0+v_1+v_2)-(u_0+u_1)(u_0+u_2),\ \dots</mrow>
+                <mrow>\amp \qquad\qquad (u_0+u_1+u_2)(v_0+v_1+v_2)-(u_0+u_1)(v_0+v_1),\ \dots</mrow>
             </md>
             and the sum of the first <m>n+1</m> groups is
             <md>
@@ -581,8 +580,7 @@
             To say that <m>nu_n\to 0</m> is the same thing as to say that, given any positive number <m>\delta</m>, however small, we can find <m>n_0</m> so that <m>nu_n \lt \delta</m> for <m>n \geqq n_0</m>.
             If this is not the case there must be <em>some</em> such positive number <m>\delta</m> for which <em>no</em> choice of <m>n_0</m> will ensure the satisfaction of this inequality; i.e. such that there is an infinite sequence of values of <m>n</m> for which <m>nu_n \geqq \delta</m>.
             Let <m>n_1</m> be the first such value of <m>n</m>; <m>n_2</m> the next such value of <m>n</m> which is more than twice as large as <m>n_1</m>; <m>n_3</m> the next such value of <m>n</m> which is more than twice as large as <m>n_2</m>; and so on.
-            Then we have a sequence of numbers <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, <m>\dots</m> such that <m>n_2 \gt 2n_1</m>, <m>n_3 \gt 2n_2</m>, <m>\dots</m> and so <m>n_2-n_1 \gt \frac{1}{2}n_2</m>, <m>n_3-n_1 \gt \frac{1}{2}n_3</m>, <m>\dots</m>; and also
-            <!-- The page prints "n_3 − n_1 > ½n_3" (checked at 300 dpi); kept as printed. -->
+            Then we have a sequence of numbers <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, <m>\dots</m> such that <m>n_2 \gt 2n_1</m>, <m>n_3 \gt 2n_2</m>, <m>\dots</m> and so <m>n_2-n_1 \gt \frac{1}{2}n_2</m>, <m>n_3-n_2 \gt \frac{1}{2}n_3</m><fn xml:id="ch8-corrected-2">The original prints <m>n_3-n_1</m>, an apparent misprint. It follows from <m>n_3 &gt; 2n_2</m>, as the first from <m>n_2 &gt; 2n_1</m>.</fn>, <m>\dots</m>; and also
             <md>
                 n_1u_{n_1} \geqq \delta,\quad n_2u_{n_2} \geqq \delta,\quad \dots.
             </md>
@@ -819,9 +817,8 @@
                 \Phi(\xi)=\int_1^\xi\frac{dx}{x^s}=\frac{\xi^{1-s}-1}{1-s}.
             </md>
             <!-- page 308 (PDF 328) -->
-            <!-- The page prints "with x" in the next sentence, not "with ξ" (checked at 300 dpi); kept as printed. -->
             If <m>s \gt 1</m>, <m>\xi^{1-s}\to 0</m> as <m>\xi\to+\infty</m>, and <m>\Phi(\xi)\to 1/(s-1)=l</m>, say.
-            But if <m>s \lt 1</m>, <m>\xi^{1-s}\to+\infty</m> with <m>x</m>, and so <m>\Phi(\xi)\to+\infty</m>.
+            But if <m>s \lt 1</m>, <m>\xi^{1-s}\to+\infty</m> with <m>\xi</m>, and so<fn xml:id="ch8-corrected-3">The original prints <m>x</m>, an apparent misprint. It is <m>\xi</m> that tends to infinity.</fn> <m>\Phi(\xi)\to+\infty</m>.
             Hence we derive the result
         </p>
 
@@ -1308,23 +1305,22 @@
                 </exercise>
                 <exercise xml:id="ch8-ex-LXXVI-2">
                     <p>
-                        <!-- The letter in the arguments "φ(at+β)" is printed as an italic a (with a hook), unlike the bold round α outside them (checked at 500 dpi); transcribed as printed. Likewise in Ex. 3. -->
                         If <m>\displaystyle\int_a^\infty\phi(x)\,dx</m> is convergent, it is equal to one or other of the integrals
                         <md>
-                            \alpha\int_{(a-\beta)/\alpha}^\infty\phi(at+\beta)\,dt,\quad -\alpha\int_{-\infty}^{(a-\beta)/\alpha}\phi(at+\beta)\,dt,
+                            \alpha\int_{(a-\beta)/\alpha}^\infty\phi(\alpha t+\beta)\,dt,\quad -\alpha\int_{-\infty}^{(a-\beta)/\alpha}\phi(\alpha t+\beta)\,dt,
                         </md>
                         according as <m>\alpha</m> is positive or negative.
                     </p>
                 </exercise>
                 <exercise xml:id="ch8-ex-LXXVI-3">
                     <p>
-                        If <m>\phi(x)</m> is positive for all positive values of <m>x</m>, and <m>\alpha</m> and <m>\beta</m> are any positive numbers, the convergence of the series <m>\Sigma\phi(n)</m> involves and is involved by that of the series <m>\Sigma\phi(an+\beta)</m>.
+                        If <m>\phi(x)</m> is positive for all positive values of <m>x</m>, and <m>\alpha</m> and <m>\beta</m> are any positive numbers, the convergence of the series <m>\Sigma\phi(n)</m> involves and is involved by that of the series <m>\Sigma\phi(\alpha n+\beta)</m>.
                     </p>
                     <p>
                         <!-- The lower limit of the second integral is printed "(a−β)/α", as in Ex. 2, although the first integral is taken from 0 (checked at 300 dpi); kept as printed. -->
-                        [It follows at once, on making the substitution <m>x=at+\beta</m>, that the integrals
+                        [It follows at once, on making the substitution <m>x=\alpha t+\beta</m>, that the integrals
                         <md>
-                            \int_0^\infty\phi(x)\,dx,\quad \int_{(a-\beta)/\alpha}^\infty\phi(at+\beta)\,dt
+                            \int_0^\infty\phi(x)\,dx,\quad \int_{(a-\beta)/\alpha}^\infty\phi(\alpha t+\beta)\,dt
                         </md>
                         converge or diverge together.
                         Now use the Integral Test.]
@@ -1546,17 +1542,16 @@
                     <!-- page 319 (PDF 339) -->
                     It is clear that we can choose a number <m>A'</m> between <m>a</m> and <m>A</m>, such that <m>\phi(x)</m> is positive in <m>(a, A')</m>.
                     If <m>\phi(x)</m> is positive in the whole interval <m>(a, A)</m> we can of course identify <m>A'</m> and <m>A</m>.
-                    Then
-                    <!-- The page prints "a − ε" as the lower limits in this display and in the next paragraph, not "a + ε" (checked at 300 dpi); kept as printed. -->
+                    Then<fn xml:id="ch8-corrected-4">The original prints <m>a-\epsilon</m> in both integrals, an apparent misprint. The interval lies to the right of <m>a</m>.</fn>
                     <md>
-                        \int_{a-\epsilon}^A\phi(x)\,dx=\int_{a-\epsilon}^{A'}\phi(x)\,dx+\int_{A'}^A\phi(x)\,dx.
+                        \int_{a+\epsilon}^A\phi(x)\,dx=\int_{a+\epsilon}^{A'}\phi(x)\,dx+\int_{A'}^A\phi(x)\,dx.
                     </md>
                 </p>
                 <p>
                     The first integral on the right-hand side of the above equation increases as <m>\epsilon</m> decreases, and therefore tends to a limit or to <m>+\infty</m>; and the truth of the result stated becomes evident.
                 </p>
                 <p>
-                    If the condition is not satisfied, <m>\displaystyle\int_{a-\epsilon}^A\phi(x)\,dx\to+\infty</m>.
+                    If the condition is not satisfied, <m>\displaystyle\int_{a+\epsilon}^A\phi(x)\,dx\to+\infty</m><fn xml:id="ch8-corrected-5">The original prints <m>a-\epsilon</m>, an apparent misprint. The interval lies to the right of <m>a</m>.</fn>.
                     We shall then say that the integral <m>\displaystyle\int_a^A\phi(x)\,dx</m> <term>diverges</term> to <m>+\infty</m>.
                     It is clear that, if <m>\phi(x)\to+\infty</m> as <m>x\to a+0</m>, convergence and divergence to <m>+\infty</m> are the only alternatives for the integral.
                     Similarly we may discuss the case in which <m>\phi(x)\to-\infty</m>.
@@ -2505,9 +2500,8 @@
         </figure>
 
         <p>
-            <!-- The page prints "nearer to O than P:" with no prime on P (checked at 320 dpi); kept as printed. -->
             On the other hand the series cannot converge at any point <m>P'</m> <em>outside</em> the circle.
-            For if it converged at <m>P'</m> it would converge absolutely at all points nearer to <m>O</m> than <m>P</m>: and this is absurd, as it does not converge at any point between <m>A</m> and <m>Q'</m> (<xref ref="ch8-figure-66" text="custom">Fig. 66</xref>).
+            For if it converged at <m>P'</m> it would converge absolutely at all points nearer to <m>O</m> than <m>P'</m>:<fn xml:id="ch8-corrected-6">The original prints <m>P</m>, an apparent misprint. The convergence is supposed at <m>P'</m>.</fn> and this is absurd, as it does not converge at any point between <m>A</m> and <m>Q'</m> (<xref ref="ch8-figure-66" text="custom">Fig. 66</xref>).
         </p>
 
         <p>
@@ -2559,9 +2553,9 @@
                 <p>
                     <!-- The page prints "= λx" at the end of the display, not "λ|x|" (checked at 300 dpi); kept as printed. -->
                     Generally if <m>|a_{n+1}|/|a_n|\to\lambda</m> or <m>|a_n|^{1/n}\to\lambda</m> as <m>n\to\infty</m>, the series <m>a_0+a_1x+a_2x^2+\dots</m> has <m>1/\lambda</m> as its radius of convergence.
-                    For in the first case
+                    For in the first case<fn xml:id="ch8-corrected-7">The original prints <m>\lambda x</m>, an apparent misprint. It is a limit of moduli.</fn>
                     <md>
-                        \lim|a_{n+1}x^{n+1}|/|a_nx^n|=\lambda x
+                        \lim|a_{n+1}x^{n+1}|/|a_nx^n|=\lambda|x|
                     </md>
                     which is less or greater than unity according as <m>|x|</m> is less or greater than <m>1/\lambda</m>, so that we can use D'Alembert's Test (<xref ref="ch8-art-151-3" text="custom">§ 151. 3</xref>).
                     In the second case we can use Cauchy's Test (<xref ref="ch8-art-151-1" text="custom">§ 151. 1</xref>) similarly.
@@ -2639,10 +2633,9 @@
             <exercise xml:id="ch8-ex-LXXXIII-5">
                 <title>The Binomial Theorem for a negative integral exponent</title>
                 <p>
-                    If <m>|x| \lt 1</m> and <m>n</m> is a positive integer, then
-                    <!-- The page prints "n²" in the third term, not "x²" (checked at 320 dpi); kept as printed. -->
+                    If <m>|x| \lt 1</m> and <m>n</m> is a positive integer, then<fn xml:id="ch8-corrected-8">The original prints <m>n^2</m>, an apparent misprint. It is a power series in <m>x</m>.</fn>
                     <md>
-                        \frac{1}{(1-x)^n}=1+nx+\frac{n(n+1)}{1\,.\,2}n^2+\dots+\frac{n(n+1)\dots(n+r-1)}{1\,.\,2\dots r}x^r+\dots
+                        \frac{1}{(1-x)^n}=1+nx+\frac{n(n+1)}{1\,.\,2}x^2+\dots+\frac{n(n+1)\dots(n+r-1)}{1\,.\,2\dots r}x^r+\dots
                     </md>
                 </p>
                 <p>
@@ -2760,10 +2753,9 @@
                 are convergent.
                 [For if <m>(u_1+u_2+\dots+u_n)/n=v_n</m>, then <m>v_1, v_2, v_3, \dots</m> is also a decreasing sequence whose limit is zero (see <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-9" text="custom">Misc. Ex. 9</xref>).
                 This shows that the first series is convergent; the second we leave to the reader.
-                In particular the series
-                <!-- Misprint kept as printed: the first bracket of the second series reads (1+1/5) on the page; with u_n = 1/n it should be (1+1/3). -->
+                In particular the series<fn xml:id="ch8-corrected-9">The original prints <m>\tfrac{1}{5}</m>, an apparent misprint. The next bracket has the terms in order.</fn>
                 <md>
-                    1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{5})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
+                    1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{3})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
                 </md>
                 are convergent.]
             </p>

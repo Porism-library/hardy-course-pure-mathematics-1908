@@ -7,4 +7,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints the end-points as (x, y) and (x', y') (zoom p81-m21b), but the transcription had silently corrected them to (x', y') and (x'', y''). Restored as printed, with an XML comment saying the equation needs (x', y') and (x'', y''). This follows how the entry keeps its other misprints (Misc. Exs. 9 and 37). The intended reading is plain from the equation, so no reader note is needed."
+  - pdf_page: 49
+    where: 'p. 29, Ex. VIII. 3'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'the line which divides <m>PQ</m>'
+    corrected: 'the point which divides <m>PQ</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 55
+    where: 'p. 35'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\tfrac{1}{2},\ -2,\ 3'
+    corrected: '-\tfrac{1}{2},\ -2,\ -3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 80
+    where: 'p. 60, Misc. Ex. 9'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\tfrac{1}{8}n^2-'
+    corrected: '(\tfrac{1}{8}n^3-'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 81
+    where: 'p. 61, Misc. Ex. 21'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'line joining <m>(x, y)</m> and <m>(x'', y'')</m>'
+    corrected: 'line joining <m>(x'', y'')</m> and <m>(x'''', y'''')</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 83
+    where: 'p. 63, Misc. Ex. 37'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda_r=a_rx+b_ry+c_r'
+    corrected: 'L_r=a_rx+b_ry+c_r'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: Misc. Ex. 21 on p. 81 had a silently corrected misprint. It is now restored as printed, with a comment. There were no other findings."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

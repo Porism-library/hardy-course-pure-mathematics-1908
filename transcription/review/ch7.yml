@@ -16,4 +16,50 @@ decisions:
     verdict: fixed
     cause: reference
     note: "Display (ii) now has xml:id ch7-misc-8-eq-ii, and the xref '(ii)' points to it instead of to the whole exercise."
+  - pdf_page: 278
+    where: 'p. 258, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f(x)/\phi(x)</m> as <m>x\to 0</m>'
+    corrected: 'f(x)/\phi(x)</m> as <m>x\to \xi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi(x+h)-\phi(x)=hf''(x+\theta h)'
+    corrected: '\phi(x+h)-\phi(x)=h\phi''(x+\theta h)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta y=f''(x+'
+    corrected: '\delta y=\phi''(x+'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 296
+    where: 'p. 276'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'two sequence of'
+    corrected: 'two sequences of'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 282, (7)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'L \leqq F(x) \leqq G'
+    corrected: 'L \leqq f(x) \leqq G'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings, both fixed. The cross-reference in Misc. Ex. 8 now points to display (ii). The full-size photograph of PDF 301 shows the § 144 label as an italic (a), not (α). It is kept as printed, with a sic comment marking it as a probable misprint for α."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

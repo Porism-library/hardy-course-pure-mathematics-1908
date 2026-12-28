@@ -33,7 +33,7 @@
         <p>
             <!-- page 67 (PDF 87) -->
             We use the square bracket to distinguish the displacement <m>[x]</m> from the length or number <m>x</m><!-- Original: footnote * on page 67 --><fn xml:id="ch3-fn-1">Strictly speaking we ought, by some similar difference of notation, to distinguish the actual length <m>x</m> from the number <m>x</m> which measures it. The reader will perhaps be inclined to consider such distinctions futile and pedantic. But increasing experience of mathematics will reveal to him the great importance of distinguishing clearly between things which, however intimately connected, are <em>not the same</em>. If cricket were a mathematical science it would be very important to distinguish between the <em>motion</em> of the batsman between the wickets, the <em>run</em> which he scores, and the <em>mark</em> which is put down in the score-book.</fn>.
-            If the coordinate of <m>P</m> is <m>a</m>, that of <m>Q</m> will be <m>a + x</m>; the displacement <m>[x]</m> therefore transfers a particle from the point <m>x</m><!-- As printed: "the point x" (the sense requires a); confirmed at 300 dpi. --> to the point <m>a + x</m>.
+            If the coordinate of <m>P</m> is <m>a</m>, that of <m>Q</m> will be <m>a + x</m>; the displacement <m>[x]</m> therefore transfers a particle from the point <m>a</m><fn xml:id="ch3-corrected-1">The original prints <m>x</m>, an apparent misprint. The coordinate of <m>P</m> is <m>a</m>.</fn> to the point <m>a + x</m>.
         </p>
 
         <p>
@@ -1132,11 +1132,10 @@
                     Prove theorem <xref ref="ch3-art-36-6" text="custom">(6)</xref> of <xref ref="ch3-art-36" text="custom">§ 36</xref> directly from the definitions and without the aid of geometrical considerations.
                 </p>
                 <p>
-                    [First, to prove that <m>|z + z'| \leqq |z| + |z'|</m> is to prove that
+                    [First, to prove that <m>|z + z'| \leqq |z| + |z'|</m> is to prove that<fn xml:id="ch3-corrected-2">The original prints <m>(x + y)^2 + (x' + y')^2</m>, an apparent misprint. It is the square of the modulus of <m>z + z'</m>.</fn>
                     <md>
-                        (x + y)^2 + (x' + y')^2 \leqq \{\surd(x^2 + y^2) + \surd(x'^2 + y'^2)\}^2.
+                        (x + x')^2 + (y + y')^2 \leqq \{\surd(x^2 + y^2) + \surd(x'^2 + y'^2)\}^2.
                     </md>
-                    <!-- As printed: "(x + y)^2 + (x' + y')^2" (the sense requires (x + x')^2 + (y + y')^2). In this copy a reader has struck the two brackets through in ink; the printed letters can still be read under the strokes. -->
                     The theorem is then easily extended to the general case.]
                 </p>
             </exercise>
@@ -1797,11 +1796,10 @@
                     (v) The equation <m>z = (a + 2bt + ct^2)/(\alpha + 2\beta t + \gamma t^2)</m>, where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are real, represents a conic section.
                 </p>
                 <p>
-                    [Eliminate <m>t</m> from
+                    [Eliminate <m>t</m> from<fn xml:id="ch3-corrected-3">The original prints <m>z</m>, an apparent misprint. The two equations give <m>x</m> and <m>y</m>.</fn>
                     <md>
-                        x = (A + 2Bt + Ct^2)/(\alpha + 2\beta t + \gamma t^2),\quad z = (A' + 2B't + C't^2)/(\alpha + 2\beta t + \gamma t^2)
+                        x = (A + 2Bt + Ct^2)/(\alpha + 2\beta t + \gamma t^2),\quad y = (A' + 2B't + C't^2)/(\alpha + 2\beta t + \gamma t^2)
                     </md>
-                    <!-- As printed: the second equation begins "z =" where the sense requires y; confirmed at 300 dpi. -->
                     (where <m>a = A + iA'</m>, <m>b = B + iB'</m>, <m>c = C + iC'</m>).]
                 </p>
             </exercise>
@@ -1961,8 +1959,7 @@
             </exercise>
             <exercise xml:id="ch3-ex-XXIV-3">
                 <p>
-                    Prove that <m>\sec^2\dfrac{\pi}{9} + \sec^4\dfrac{2\pi}{9} + \sec^4\dfrac{3\pi}{9} + \sec^4\dfrac{4\pi}{9} = 1120</m>.
-                    <!-- As printed: the first term is sec^2, the other three sec^4; confirmed at 300 dpi. -->
+                    Prove that <m>\sec^4\dfrac{\pi}{9} + \sec^4\dfrac{2\pi}{9} + \sec^4\dfrac{3\pi}{9} + \sec^4\dfrac{4\pi}{9} = 1120</m><fn xml:id="ch3-corrected-4">The original prints <m>\sec^2</m>, an apparent misprint. The other terms are fourth powers, and the sum is 1120 only so.</fn>.
                 </p>
             </exercise>
             <exercise xml:id="ch3-ex-XXIV-4">
@@ -2064,7 +2061,7 @@
         <p>
             We have not, up to the present, attributed any meaning to symbols such as <m>\sqrt[n]{a}</m>, <m>a^{m/n}</m>, when <m>a</m> is a complex number, and <m>m</m> and <m>n</m> integers.
             It is, however, natural to adopt the definitions which are given in elementary algebra for real values of <m>a</m>.
-            Thus we define <m>\sqrt[n]{a}</m> or <m>a^{1/n}</m>, where <m>n</m> is a positive integer, as any number <m>a</m><!-- As printed: "any number a" (the sense requires z); the letter has the hooked top of the italic a, confirmed at 300 dpi. --> which satisfies the equation <m>z^n = a</m>; and <m>a^{m/n}</m>, where <m>m</m> is an integer, as <m>(a^{1/n})^m</m>.
+            Thus we define <m>\sqrt[n]{a}</m> or <m>a^{1/n}</m>, where <m>n</m> is a positive integer, as any number <m>z</m><fn xml:id="ch3-corrected-5">The original prints <m>a</m>, an apparent misprint. The equation is <m>z^n = a</m>.</fn> which satisfies the equation <m>z^n = a</m>; and <m>a^{m/n}</m>, where <m>m</m> is an integer, as <m>(a^{1/n})^m</m>.
             These definitions do not prejudge the question as to whether there are or are not more than one (or any) roots of the equation.
         </p>
     </section>
@@ -2118,11 +2115,10 @@
         </figure>
 
         <p>
-            The particular root
+            The particular root<fn xml:id="ch3-corrected-6">The original prints the sine without <m>i</m>, an apparent misprint. It is a root of a complex number.</fn>
             <md>
-                \sqrt[n]{\rho}\,\{\cos(\phi/n) + \sin(\phi/n)\}
+                \sqrt[n]{\rho}\,\{\cos(\phi/n) + i\sin(\phi/n)\}
             </md>
-            <!-- As printed: no i before the sine; confirmed at 400 dpi. -->
             is called the <em>principal value</em> of <m>\sqrt[n]{a}</m>.
         </p>
 
@@ -2793,11 +2789,10 @@
         </exercise>
         <exercise xml:id="ch3-misc-51">
             <p>
-                If <m>A_1A_2\dots A_n</m>, <m>B_1B_2\dots B_m</m> are concentric regular polygons, <m>m</m> and <m>n</m> being prime to one another, prove that
+                If <m>A_1A_2\dots A_n</m>, <m>B_1B_2\dots B_m</m> are concentric regular polygons, <m>m</m> and <m>n</m> being prime to one another, prove that<fn xml:id="ch3-corrected-7">The original prints <m>\cos^{mn}\theta</m>, an apparent misprint. It is the form of the preceding example.</fn>
                 <md>
-                    \sum_{r=1}^{n}\sum_{s=1}^{m}\frac{1}{(A_rB_s)^2} = \frac{mn}{b^2 - a^2}\,\frac{b^{2mn} - a^{2mn}}{b^{2mn} - 2b^{mn}a^{mn}\cos^{mn}\theta + a^{2mn}},
+                    \sum_{r=1}^{n}\sum_{s=1}^{m}\frac{1}{(A_rB_s)^2} = \frac{mn}{b^2 - a^2}\,\frac{b^{2mn} - a^{2mn}}{b^{2mn} - 2b^{mn}a^{mn}\cos mn\theta + a^{2mn}},
                 </md>
-                <!-- As printed: "cos^{mn} θ" (the pattern of Ex. 50 gives cos mnθ); confirmed at 300 dpi. -->
                 where <m>a</m> and <m>b</m> are the radii of the circumcircles of the polygons, and <m>\theta</m> the angle between any two radii drawn one to a vertex of each polygon.
                 (<em>Math. Trip.</em> 1903.)
             </p>

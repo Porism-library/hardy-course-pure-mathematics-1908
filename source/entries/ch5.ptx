@@ -84,8 +84,7 @@
         <p>
             The reader will remember that in the last chapter we considered very carefully various less formal ways of expressing the facts represented by the equations <m>\phi(n) \to l</m>, <m>\phi(n) \to +\infty</m>.
             Similar modes of expression may of course be used in the present case.
-            Thus we may say that <m>\phi(x)</m> is small or nearly equal to <m>l</m> or large when <m>n</m> is large, using the words <sq>small,</sq> <sq>nearly,</sq> <sq>large</sq> in a sense precisely similar to that in which they were used in <xref ref="ch4" text="custom">Ch. IV</xref>.
-            <!-- "when n is large": the page prints n here, not x (checked on a zoom). -->
+            Thus we may say that <m>\phi(x)</m> is small or nearly equal to <m>l</m> or large when <m>x</m> is large, using<fn xml:id="ch5-corrected-1">The original prints <m>n</m>, an apparent misprint. The function is <m>\phi(x)</m>.</fn> the words <sq>small,</sq> <sq>nearly,</sq> <sq>large</sq> in a sense precisely similar to that in which they were used in <xref ref="ch4" text="custom">Ch. IV</xref>.
         </p>
 
         <!-- Original: Examples XXXV. (set in small type, as are all the Examples) -->
@@ -108,8 +107,7 @@
                         \phi(x) = \sin x\pi,\quad \phi(n) = \sin n\pi = 0.
                     </md>
                     <!-- page 161 (PDF 181) -->
-                    In such cases as these, it is evident that <m>\phi(x) \to l</m> or <m>\phi(x) \to +\infty</m> or <m>-\infty</m> involves the corresponding property for <m>\phi(n)</m>, but that the converse is hy no means true.
-                    <!-- "hy no means": the page prints "hy" (a damaged or wrong letter for "by"), confirmed on a zoom; kept as printed. -->
+                    In such cases as these, it is evident that <m>\phi(x) \to l</m> or <m>\phi(x) \to +\infty</m> or <m>-\infty</m> involves the corresponding property for <m>\phi(n)</m>, but that the converse is by no means true.
                 </p>
             </exercise>
             <exercise xml:id="ch5-ex-XXXV-2">
@@ -738,10 +736,9 @@
                     <md>
                         0 \lt 1 - (\sin x)/x \lt 1 - \cos x = 2\sin^2 \tfrac{1}{2}x.
                     </md>
-                    But <m>2\sin^2 \frac{1}{2}x \lt 2(\frac{1}{2}x)^2 \lt \frac{1}{2}x^2</m>.
-                    It follows at once that <m>\lim_{x\to+0} \{1 - (\sin x)/x\} = 0</m>, and <m>\lim_{x\to+0} (\sin x)/x = 0</m>.
+                    But <m>2\sin^2 \frac{1}{2}x \lt 2(\frac{1}{2}x)^2 = \frac{1}{2}x^2</m><fn xml:id="ch5-corrected-2">The original prints <m>&lt;</m>, an apparent misprint. The two sides are equal.</fn>.
+                    It follows at once that <m>\lim_{x\to+0} \{1 - (\sin x)/x\} = 0</m>, and <m>\lim_{x\to+0} (\sin x)/x = 1</m><fn xml:id="ch5-corrected-3">The original prints <m>0</m>, an apparent misprint. It follows from the limit just before.</fn>.
                     As <m>(\sin x)/x</m> is an even function the result follows.
-                    <!-- As printed (confirmed at 600 dpi): "lim (sin x)/x = 0" (x → +0), where the argument gives 1; and "2(½x)² < ½x²", where the two sides are equal. -->
                 </p>
                 <p>
                     We note that <m>1 - (\sin x)/x</m> tends to 0 with <m>x</m> <em>at least</em> as rapidly as <m>\frac{1}{2}x^2</m>.]

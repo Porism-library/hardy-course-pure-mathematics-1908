@@ -44,4 +44,95 @@ decisions:
     severity: minor
     verdict: question
     note: "The 400-dpi photograph (p394-ex48-line1, p394-ex48-line2, p394-ex48-tight, p394-ex48-denom) shows that 'if α, β, γ are all positive' and 'while if α is positive' have the heavy α. In 'β² > aγ', 'aγ > β²' and the denominator 'ax² + 2βx + γ' the letter is the light italic a. On the same line as the heavy α, it has the shape of the true a in 'provided a and b are positive' (Ex. 47, p394-ex47-a). So the formulae print a. The transcription writes α throughout, and that choice rests on the mathematics alone: the formulae use the α the prose names. Decide with the Examples LXXXVI question."
+  - pdf_page: 364
+    where: 'p. 344'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'if this if true'
+    corrected: 'if this is true'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 366
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'for all positive values of <m>x</m>, it follows'
+    corrected: 'for all positive values of <m>\alpha</m>, it follows'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 370
+    where: 'p. 350, Ex. LXXXVII. 3'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{ax}-1 = ae^{a\xi}'
+    corrected: 'e^{ax}-1 = axe^{a\xi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 375
+    where: 'p. 355, Ex. LXXXIX. 24'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{y + \surd(y^2-1)\}'
+    corrected: '\{y + \surd(y^2+1)\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 359, Ex. XC. 4'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\log\log x \gt 0</m> requires <m>x \gt e^e'
+    corrected: '\log\log\log x \gt 0</m> requires <m>x \gt e^e'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 382
+    where: 'p. 362, Ex. XCII. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{p}{q} = 1 + \frac{1}{2!}'
+    corrected: '\frac{p}{q} = 1 + 1 + \frac{1}{2!}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 382
+    where: 'p. 362, Ex. XCII. 8'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'where <m>k</m> any positive integer'
+    corrected: 'where <m>k</m> is any positive integer'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 383
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\xi^m}{(m+1)(1-\xi)}'
+    corrected: '\frac{\xi^{m+1}}{(m+1)(1-\xi)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 369, Misc. Ex. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\to -\frac{1}{2}\log x'
+    corrected: '\to \frac{1}{2}\log x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 391
+    where: 'p. 371, Misc. Ex. 27'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the <m>n</m> values of <m>x</m> for which <m>\phi_\kappa'
+    corrected: 'the <m>\kappa</m> values of <m>x</m> for which <m>\phi_\kappa'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All seven findings concern the small type's heavy α glyph against the light italic a. The reviewer read the page correctly in every case except Ex. LXXXVII 3, which the conventions settle as a. Where the letter on the line disagrees with the α it stands for (Exs. LXXXVI 2–4, 9; Misc. 28, 48; and the reverse in Misc. 44), the conventions call for a question, so the transcription keeps the reading the sense needs and a person must decide. Two misleading source comments were corrected; the text itself is unchanged. The archive's 400-dpi photographs of PDF 366, 391, 393 and 394 confirm every printed shape. They show the page really mixes the two signs. They cannot show which sign is the wrong sort, so the four questions stay open, and the readings kept rest on the mathematics."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

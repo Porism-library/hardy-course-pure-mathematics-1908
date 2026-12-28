@@ -23,4 +23,131 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "Same case as Examples XXVIII: a second exercise set in one section has to be an exercisegroup, whose numbers continue from the first set. The title and the custom-text cross-references keep the printed numbers. The choice is documented in the source."
+  - pdf_page: 138
+    where: 'p. 118'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Thus if <m>\phi(x)=1/n</m>'
+    corrected: 'Thus if <m>\phi(n)=1/n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 142
+    where: 'p. 122, Exs. XXVI'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'following functions of <m>x</m>'
+    corrected: 'following functions of <m>n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 145
+    where: 'p. 125, Ex. XXVII. 6'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n^3+(-1)n^2'
+    corrected: 'n^3+(-1)^nn^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 126, Ex. XXVII. 12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>n</m> is integral, <m>\phi(n)=0</m>, <m>\phi(n)\to 0</m>'
+    corrected: 'If <m>\theta</m> is integral, <m>\phi(n)=0</m>, <m>\phi(n)\to 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 126, Ex. XXVII. 12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>n</m> is rational'
+    corrected: 'If <m>\theta</m> is rational'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|\phi(n)-a|+|\phi(n)-b| \lt \delta'
+    corrected: '|\phi(n)-a|+|\psi(n)-b| \lt \delta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 158
+    where: 'p. 138'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi(n) \lt 3-(1/n)'
+    corrected: '\phi(n) = 3-(1/n)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 161
+    where: 'p. 141'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '">§ 65</xref>, <m>\{1+(1/n)\}^n'
+    corrected: '">§ 64</xref>, <m>\{1+(1/n)\}^n'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 166
+    where: 'p. 146, Ex. XXXI. 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-a_1a_2\dots a_n}{99'
+    corrected: '-a_1a_2\dots a_m}{99'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 168
+    where: 'p. 148, Ex. XXXII. 7'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 's=1+r(1+r^2+\dots)'
+    corrected: 's=1+r(1+r+r^2+\dots)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 169
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '">§ 69</xref> we came across'
+    corrected: '">§ 68</xref> we came across'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 173
+    where: 'p. 153'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'unless <m>n=1</m>'
+    corrected: 'unless <m>x=1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 175
+    where: 'p. 155, Misc. Ex. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{3}(a_1+2a_2)'
+    corrected: '\frac{1}{3}(x_1+2x_2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 178
+    where: 'p. 158, Misc. Ex. 28'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lim\limits_{x\to\infty} s_n=l'
+    corrected: '\lim\limits_{n\to\infty} s_n=l'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three minor markup findings, all rejected because PreTeXt cannot express them: a quotation that closes inside a display (§ 51), and second example sets in §§ 55 and 71 that are numbered on from the first set. Neither reviewer found an error in the text or the mathematics, and the transcription is unchanged."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

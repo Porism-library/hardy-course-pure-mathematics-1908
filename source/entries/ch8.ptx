@@ -600,7 +600,7 @@
         </p>
 
         <!-- small type begins -->
-        <p>
+        <p xml:id="ch8-page-305">
             An alternative proof is as follows.
             Since <m>u_0+u_1+\dots+u_n</m> tends to a limit <m>s</m>, we can choose <m>n_0</m> so that
             <md>

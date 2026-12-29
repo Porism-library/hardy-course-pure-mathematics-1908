@@ -17,7 +17,7 @@
         <p>
             The ordinary curves which occur in elementary geometry, such as straight lines (which we have agreed, for convenience, to class as curves), circles and conic sections, have of course many other properties of a general character.
             The simplest and most noteworthy of these is perhaps that they have a definite <em>direction</em> at every point, or what is the same thing, that at every point of the curve we can draw a <em>tangent</em> to it.
-            The reader will probably remember that in elementary geometry the tangent to a curve at <m>P</m> is defined to be <sq>the limiting position of the chord <m>PQ</m>, when <m>Q</m> moves up towards coincidence with <m>P</m>.</sq>
+            The reader will probably remember that in elementary geometry the <term>tangent</term> to a curve at <m>P</m> is defined to be <sq>the limiting position of the chord <m>PQ</m>, when <m>Q</m> moves up towards coincidence with <m>P</m>.</sq>
             Let us consider what is implied in the assumption of the existence of such a limiting position.
         </p>
 
@@ -92,7 +92,7 @@
             Further let us suppose this tangent never perpendicular to the axis of <m>x</m>: in the case of a circle this would of course restrict us to considering an arc less than a semicircle.
             Then an equation such as <xref ref="ch6-art-91-eq-1" text="custom">(1)</xref> holds for all values of <m>x</m> which fall inside this range.
             To each such value of <m>x</m> corresponds a value of <m>\tan\psi</m>: <m>\tan\psi</m> is a function of <m>x</m>, which is defined for all values of <m>x</m> in the range of values under consideration, and which may be calculated or <em>derived from</em> the original function <m>\phi(x)</m>.
-            We shall call this function the <term>derivative</term> or <em>derived function</em> of <m>\phi(x)</m>, and we shall denote it by
+            We shall call this function the <term>derivative</term> or <term>derived function</term> of <m>\phi(x)</m>, and we shall denote it by
             <md>
                 \phi'(x).
             </md>
@@ -197,10 +197,10 @@
 
             <p>
                 Also <m>NN'/\tau=RP'/\tau=(RP'/PR)(PR/\tau)</m>, which has the limit <m>Vl</m> when <m>\tau\to 0</m>.
-                But the limit of <m>NN'/\tau</m> is precisely what is meant by the <em>velocity</em> of <m>N</m>.
+                But the limit of <m>NN'/\tau</m> is precisely what is meant by the <term>velocity</term> of <m>N</m>.
                 Thus the value of the derivative <m>\phi'(x)</m> represents <em>the velocity of <m>N</m> compared with the velocity of <m>M</m></em>.
                 If, as is simplest, we suppose that <m>M</m> is moving with unit velocity, then <m>\phi'(x)</m> is actually equal to the velocity of <m>N</m>.
-                Another way of expressing the same thing is to say that <m>\phi'(x)</m> represents <em>the rate of increase</em> of <m>\phi(x)</m>, taking the rate of increase of <m>x</m> as our standard; if <m>\phi(x)</m> is <em>decreasing</em>, this <sq>rate of increase</sq> is of course negative.
+                Another way of expressing the same thing is to say that <m>\phi'(x)</m> represents <term>the rate of increase</term> of <m>\phi(x)</m>, taking the rate of increase of <m>x</m> as our standard; if <m>\phi(x)</m> is <em>decreasing</em>, this <sq>rate of increase</sq> is of course negative.
             </p>
 
             <p>
@@ -579,7 +579,7 @@
         <title>The notation of the differential calculus</title>
 
         <p>
-            We have already explained that what we call a <em>derivative</em> is often called a <em>differential coefficient</em>.
+            We have already explained that what we call a <em>derivative</em> is often called a <term>differential coefficient</term>.
             Not only a different name but a different notation is often used; the derivative of the function <m>y=\phi(x)</m> is often denoted by one or other of the expressions
             <md>
                 D_x y,\quad \frac{dy}{dx}.
@@ -593,7 +593,7 @@
             The denominator
             <!-- page 195 (PDF 215) -->
             <m>h</m> of the fraction <m>\{\phi(x+h)-\phi(x)\}/h</m> is the difference of the values <m>x+h</m>, <m>x</m> of the independent variable <m>x</m>; similarly the numerator is the difference of the corresponding values <m>\phi(x+h)</m>, <m>\phi(x)</m> of the dependent variable <m>y</m>.
-            These differences may be called the <em>increments</em> of <m>x</m> and <m>y</m> respectively, and denoted by <m>\delta x</m> and <m>\delta y</m>.
+            These differences may be called the <term>increments</term> of <m>x</m> and <m>y</m> respectively, and denoted by <m>\delta x</m> and <m>\delta y</m>.
             Then the fraction is <m>\delta y/\delta x</m>, and it is for some purposes convenient to denote the limit of the fraction, which is the same thing as <m>\phi'(x)</m>, by <m>dy/dx</m>.
             But this notation is purely symbolical: the <m>dy</m> and <m>dx</m> which occur in it cannot be separated; standing by themselves they would mean nothing: in particular <m>dy</m> and <m>dx</m> do not mean <m>\lim\delta y</m> and <m>\lim\delta x</m>, these limits being simply zero.
             The reader will have to become familiar with this notation, but so long as it puzzles him he will be wise to avoid it by writing the differential coefficient in the form <m>D_x y</m>, or using the notation <m>\phi(x)</m>, <m>\phi'(x)</m>, as we have done in the preceding sections of this chapter.
@@ -698,7 +698,7 @@
                 <md>
                     \phi'(x)=na_0x^{n-1}+(n-1)a_1x^{n-2}+\dots+a_{n-1}.
                 </md>
-                It is sometimes more convenient to use for the standard form of a polynomial of degree <m>n</m> in <m>x</m> what is known as the <em>binomial form</em>, or the form with binomial coefficients, viz.
+                It is sometimes more convenient to use for the standard form of a polynomial of degree <m>n</m> in <m>x</m> what is known as the <term>binomial form</term>, or the form with binomial coefficients, viz.
                 <md>
                     a_0x^n+\binom{n}{1}a_1x^{n-1}+\binom{n}{2}a_2x^{n-2}+\dots+a_n
                 </md>
@@ -1146,7 +1146,7 @@
 
         <p>
             We may form a new function <m>\phi''(x)</m> from <m>\phi'(x)</m> just as we formed <m>\phi'(x)</m> from <m>\phi(x)</m>.
-            This function is called the <em>second derivative</em> or <em>second differential coefficient</em> of <m>\phi(x)</m>.
+            This function is called the <term>second derivative</term> or <term>second differential coefficient</term> of <m>\phi(x)</m>.
             If <m>y=\phi(x)</m>, we may also write <m>\phi''(x)</m> in any of the forms
             <md>
                 D_x^2 y,\quad \left(\frac{d}{dx}\right)^2 y,\quad \frac{d^2y}{dx^2}.
@@ -1154,7 +1154,7 @@
         </p>
 
         <p>
-            In exactly the same way we may define the <em><m>n</m>th derivative</em> or <em><m>n</m>th differential coefficient</em> of <m>y=\phi(x)</m>, which may be written in any of the forms
+            In exactly the same way we may define the <term><m>n</m>th derivative</term> or <term><m>n</m>th differential coefficient</term> of <m>y=\phi(x)</m>, which may be written in any of the forms
             <md>
                 \phi^{(n)}(x),\quad D_x^n y,\quad \left(\frac{d}{dx}\right)^n y,\quad \frac{d^ny}{dx^n}.
             </md>
@@ -1209,7 +1209,7 @@
             <exercise xml:id="ch6-ex-XLVII-6">
                 <title>Leibniz' Theorem</title>
                 <p>
-                    If <m>y</m> is a product <m>y_1y_2</m>, and we can form the first <m>n</m> derivatives of <m>y_1</m> and <m>y_2</m>, we can form the <m>n</m>th derivative of <m>y</m> by means of <em>Leibniz' Theorem</em>, which gives the rule
+                    If <m>y</m> is a product <m>y_1y_2</m>, and we can form the first <m>n</m> derivatives of <m>y_1</m> and <m>y_2</m>, we can form the <m>n</m>th derivative of <m>y</m> by means of <term>Leibniz' Theorem</term>, which gives the rule
                     <!-- The page prints two dots, ". .", before the last term of the first line. -->
                     <md>
                         <mrow>D_x^n(y_1y_2)\amp =D_x^ny_1\,.\,y_2+\binom{n}{1}D_x^{n-1}y_1\,.\,D_xy_2+\binom{n}{2}D_x^{n-2}y_1\,.\,D_x^2y_2+\,.\,.\,+y_1\,.\,D_x^ny_2</mrow>
@@ -1458,7 +1458,7 @@
         </p>
 
         <p>
-            An immediate deduction from <xref ref="ch6-thm-A" text="custom">Theorem A</xref> is the following important theorem, generally known as Rolle's Theorem:
+            An immediate deduction from <xref ref="ch6-thm-A" text="custom">Theorem A</xref> is the following important theorem, generally known as <term>Rolle's Theorem</term>:
         </p>
 
         <!-- Original: Theorem B. (headed "Theorem B." in small capitals), page 205 -->
@@ -1502,7 +1502,7 @@
         <title>Maxima and Minima</title>
 
         <p>
-            We shall say that the value <m>\phi(\xi)</m> assumed by <m>\phi(x)</m> for <m>x=\xi</m> is a <em>maximum</em> if <m>\phi(\xi)</m> is greater than any other value assumed by <m>\phi(x)</m> in the immediate neighbourhood of <m>x=\xi</m>, i.e. if we can find an interval <m>(\xi-\delta, \xi+\delta)</m> of values of <m>x</m> such that <m>\phi(\xi) \gt \phi(x)</m> for <m>\xi-\delta \lt x \lt \xi</m> and <m>\xi \lt x \lt \xi+\delta</m>: and similarly we define a <em>minimum</em>.
+            We shall say that the value <m>\phi(\xi)</m> assumed by <m>\phi(x)</m> for <m>x=\xi</m> is a <term>maximum</term> if <m>\phi(\xi)</m> is greater than any other value assumed by <m>\phi(x)</m> in the immediate neighbourhood of <m>x=\xi</m>, i.e. if we can find an interval <m>(\xi-\delta, \xi+\delta)</m> of values of <m>x</m> such that <m>\phi(\xi) \gt \phi(x)</m> for <m>\xi-\delta \lt x \lt \xi</m> and <m>\xi \lt x \lt \xi+\delta</m>: and similarly we define a <term>minimum</term>.
             Thus in the figure the points <m>A</m> correspond to maxima, the points <m>B</m> to minima of the function whose graph is there shown.
             It is to be observed that the fact that <m>A_3</m> corresponds to a maximum and <m>B_1</m> to a minimum is in no way inconsistent with the fact that the value of the function is greater at <m>B_1</m> than at <m>A_3</m>.
         </p>
@@ -2106,7 +2106,7 @@
         <title>The Mean Value Theorem</title>
 
         <p>
-            We can proceed now to the proof of another general and exceedingly important theorem, commonly known as <sq><em>The Mean Value Theorem</em></sq> or <sq><em>The Theorem of the Mean</em>.</sq>
+            We can proceed now to the proof of another general and exceedingly important theorem, commonly known as <sq><term>The Mean Value Theorem</term></sq> or <sq><term>The Theorem of the Mean</term>.</sq>
         </p>
 
         <!-- Original: Theorem (unnumbered, headed "Theorem." in small capitals), page 214 -->
@@ -2285,7 +2285,7 @@
         <p>
             <!-- page 217 (PDF 237) -->
             By means of the theorem proved in the last section we are able practically to complete the rules for differentiation given in <xref ref="ch6-art-94" text="custom">§ 94</xref> and to write down the derivative of any common function whatsoever.
-            For the only ordinary class of functions with which the rules there given did not enable us to deal is precisely that to which this theorem applies, viz. what may be called <em>composite</em> functions, or functions of functions.
+            For the only ordinary class of functions with which the rules there given did not enable us to deal is precisely that to which this theorem applies, viz. what may be called <term>composite</term> functions, or <term>functions of functions</term>.
             The manner of applying the theorem will be seen from the ensuing examples.
         </p>
 
@@ -2597,7 +2597,7 @@
         </p>
 
         <p>
-            The four formulae <xref ref="ch6-art-112-eq-1" text="custom">(1)</xref> and <xref ref="ch6-art-112-eq-2" text="custom">(2)</xref> are the four most fundamental <em>standard forms</em> of the Integral Calculus.
+            The four formulae <xref ref="ch6-art-112-eq-1" text="custom">(1)</xref> and <xref ref="ch6-art-112-eq-2" text="custom">(2)</xref> are the four most fundamental <term>standard forms</term> of the Integral Calculus.
             To them should perhaps be added two more, viz.
             <md>
                 <mrow xml:id="ch6-art-112-eq-3">\int\frac{dx}{1+x^2}=\arc\tan x,\quad \int\frac{dx}{\surd(1-x^2)}=\pm\arc\sin x \tag{3}</mrow>
@@ -3083,7 +3083,7 @@
         <title>Integration by parts</title>
 
         <p>
-            The theorem of <em>integration by parts</em> is merely another way of stating the rule for the differentiation of a product (<xref ref="ch6-art-94" text="custom">§ 94</xref>).
+            The theorem of <term>integration by parts</term> is merely another way of stating the rule for the differentiation of a product (<xref ref="ch6-art-94" text="custom">§ 94</xref>).
             It follows at once from Theorem <xref ref="ch6-art-94-3" text="custom">(3)</xref> of <xref ref="ch6-art-94" text="custom">§ 94</xref> that
             <md>
                 \int f'(x)F(x)\,dx=f(x)F(x)-\int f(x)F'(x)\,dx.
@@ -4277,7 +4277,7 @@
             </p>
             <p>
                 <!-- page 248 (PDF 268) -->
-                A formula such as this is called a <em>formula of reduction</em>; it enables us to calculate <m>\displaystyle\int\frac{dx}{(x^2+px+q)^n}</m> in terms of <m>\displaystyle\int\frac{dx}{(x^2+px+q)^{n-1}}</m>, and so<fn xml:id="ch6-corrected-13">The original prints <m>n+1</m>, an apparent misprint. The formula reduces the index.</fn> to evaluate the integral whenever <m>n</m> is a positive integer.]
+                A formula such as this is called a <term>formula of reduction</term>; it enables us to calculate <m>\displaystyle\int\frac{dx}{(x^2+px+q)^n}</m> in terms of <m>\displaystyle\int\frac{dx}{(x^2+px+q)^{n-1}}</m>, and so<fn xml:id="ch6-corrected-13">The original prints <m>n+1</m>, an apparent misprint. The formula reduces the index.</fn> to evaluate the integral whenever <m>n</m> is a positive integer.]
             </p>
             <p>
                 (ii) If <m>\displaystyle I_{p,q}=\int x^p(1+x)^q\,dx</m>, show that

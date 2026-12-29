@@ -478,7 +478,7 @@
         <title>The exponential function <m>e^y</m></title>
 
         <p>
-            We now define the <em>exponential function</em> <m>e^y</m> for all real values of <m>y</m> as the inverse of the logarithmic function.
+            We now define the <term>exponential function</term> <m>e^y</m> for all real values of <m>y</m> as the inverse of the logarithmic function.
             In other words, if <m>y = \log x</m>, we write
             <md>
                 x = e^y.
@@ -1006,7 +1006,7 @@
             <exercise xml:id="ch9-ex-LXXXIX-19">
                 <title>The hyperbolic functions</title>
                 <p>
-                    The hyperbolic functions <m>\cosh x</m><!-- Original: footnote * on page 355 --><fn xml:id="ch9-fn-3"><sq>Hyperbolic cosine</sq>: for an explanation of this phrase see Hobson's <pubtitle>Trigonometry</pubtitle>, ch. XVI.</fn>, <m>\sinh x</m>, etc. are defined by the equations
+                    The <term>hyperbolic functions</term> <m>\cosh x</m><!-- Original: footnote * on page 355 --><fn xml:id="ch9-fn-3"><sq>Hyperbolic cosine</sq>: for an explanation of this phrase see Hobson's <pubtitle>Trigonometry</pubtitle>, ch. XVI.</fn>, <m>\sinh x</m>, etc. are defined by the equations
                     <md>
                         <mrow>\cosh x = \tfrac{1}{2}(e^x+e^{-x}),\quad \sinh x = \tfrac{1}{2}(e^x-e^{-x}),</mrow>
                         <mrow>\tanh x = (\sinh x)/(\cosh x),\quad \coth x = (\cosh x)/(\sinh x),</mrow>

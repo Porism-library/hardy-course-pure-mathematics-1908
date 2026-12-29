@@ -49,7 +49,7 @@
         <p>
             We have already defined <em>polynomials</em> in <m>z</m> (<xref ref="ch3-art-34" text="custom">§ 34</xref>), <em>rational functions</em> of <m>z</m> (<xref ref="ch3-art-37" text="custom">§ 37</xref>), and <em>roots</em> of <m>z</m> (<xref ref="ch3-art-40" text="custom">§ 40</xref>).
             There is no difficulty in extending to the complex variable the definitions of <em>algebraical functions</em>, explicit and implicit, which we gave (<xref ref="ch2-art-16" text="custom">§§ 16</xref>, <xref ref="ch2-art-17" text="custom">17</xref>) in the case of the real variable <m>x</m>.
-            In all these cases we shall call the complex number <m>z</m>, the argument (<xref ref="ch3-art-35" text="custom">§ 35</xref>) of the point <m>z</m>, the <em>argument</em> of the function <m>f(z)</m> under consideration.
+            In all these cases we shall call the complex number <m>z</m>, the argument (<xref ref="ch3-art-35" text="custom">§ 35</xref>) of the point <m>z</m>, the <term>argument</term> of the function <m>f(z)</m> under consideration.
             The question which will occupy us in this chapter is that of defining, and determining the principal properties of, the logarithmic, exponential, and trigonometrical or circular functions of <m>z</m>.
             These functions are of course so far defined for real values only, the logarithm indeed for positive values only.
         </p>
@@ -77,7 +77,7 @@
         </p>
 
         <p>
-            Then we define the <em>curvilinear integral</em>
+            Then we define the <term>curvilinear integral</term>
             <md>
                 <mrow xml:id="ch10-art-201-eq-1">\int_C \{g(x, y)\, dx + h(x, y)\, dy\} \quad\dots\dots\dots\dots\dots \tag{1}</mrow>
             </md>
@@ -88,7 +88,7 @@
                 \int_{t_0}^{t_1} \{g(\phi, \psi)\, \phi' + h(\phi, \psi)\, \psi'\}\, dt.
             </md>
             In giving this definition we tacitly assume that all the functions involved satisfy the restrictions of <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em><mdash/>viz. that they are continuous and have only a finite number of maxima and minima.
-            We call <m>C</m> the <em>path of integration</em>.
+            We call <m>C</m> the <term>path of integration</term>.
         </p>
 
         <p>
@@ -400,7 +400,7 @@
             <em>where <m>m</m> is any positive or negative integer. The value of <m>m</m> is determined by the path of integration chosen. If this path is a</em>
             <!-- page 384 (PDF 404) -->
             <em>straight line <m>m = 0</m>, and</em> <m>\operatorname{Log} \zeta = \log\rho + i\phi</m>.
-            This particular value of <m>\operatorname{Log} \zeta</m>, which we denote by <m>\log \zeta</m>, is called the <em>principal value</em>; it is characterised by the fact that its imaginary part lies between <m>-\pi</m> and <m>+\pi</m>.
+            This particular value of <m>\operatorname{Log} \zeta</m>, which we denote by <m>\log \zeta</m>, is called the <term>principal value</term>; it is characterised by the fact that its imaginary part lies between <m>-\pi</m> and <m>+\pi</m>.
         </p>
 
         <p>
@@ -458,7 +458,7 @@
                     In fact <m>\log(z_1z_2) = -\tfrac{2}{3}\pi i</m>.
                 </p>
                 <p>
-                    An equation such as <xref ref="ch10-ex-XCV-3-eq-1" text="custom">(1)</xref>, in which every value of either side is a value of the other, we shall call a <em>complete</em> equation, or an equation which is <em>completely true.</em>
+                    An equation such as <xref ref="ch10-ex-XCV-3-eq-1" text="custom">(1)</xref>, in which every value of either side is a value of the other, we shall call a <term>complete</term> equation, or an equation which is <em>completely true.</em>
                 </p>
             </exercise>
             <exercise xml:id="ch10-ex-XCV-4">
@@ -842,7 +842,7 @@
 
         <!-- small type begins -->
         <p>
-            The <em>principal value</em> of <m>a^\zeta = \exp(\zeta\operatorname{Log} a)</m> is obtained by giving <m>\operatorname{Log} a</m> its principal value, i.e. by supposing <m>m = 0</m> in the general formula.
+            The <term>principal value</term> of <m>a^\zeta = \exp(\zeta\operatorname{Log} a)</m> is obtained by giving <m>\operatorname{Log} a</m> its principal value, i.e. by supposing <m>m = 0</m> in the general formula.
             Thus the principal value of <m>a^\zeta</m> is
             <md>
                 e^{\xi\log\rho - \eta A}\{\cos(\eta\log\rho + \xi A) + i\sin(\eta\log\rho + \xi A)\}.
@@ -2389,12 +2389,12 @@
                 and that <m>x + iy = 2\tan\tfrac{1}{2}\theta\operatorname{Cis}\phi</m>, where <m>\phi</m> is the longitude (measured from the plane <m>\eta = 0</m>) and <m>\theta</m> the north polar distance of the point on the sphere.
             </p>
             <p>
-                This projection gives a map of the sphere on the tangent plane, generally known as the <em>Stereographic Projection</em>.
+                This projection gives a map of the sphere on the tangent plane, generally known as the <term>Stereographic Projection</term>.
                 If now we introduce a new complex variable
                 <md>
                     Z = X + iY = -i\log\tfrac{1}{2}z = -i\log\tfrac{1}{2}(x + iy)
                 </md>
-                so that <m>X = \phi</m>, <m>Y = \log\cot\tfrac{1}{2}\theta</m>, we obtain another map in the plane of <m>Z</m>, usually called <em>Mercator's Projection</em>.
+                so that <m>X = \phi</m>, <m>Y = \log\cot\tfrac{1}{2}\theta</m>, we obtain another map in the plane of <m>Z</m>, usually called <term>Mercator's Projection</term>.
                 In this map parallels of latitude and longitude are represented by straight lines parallel to the axes of <m>X</m> and <m>Y</m> respectively.
             </p>
         </exercise>
@@ -2501,7 +2501,7 @@
         <exercise xml:id="ch10-misc-27">
             <title>Level Curves</title>
             <p>
-                If <m>f(z)</m> is any function of the complex variable <m>z</m>, we shall call the curves for which <m>|f(z)|</m> is constant the <em>level curves</em> of <m>f(z)</m>.
+                If <m>f(z)</m> is any function of the complex variable <m>z</m>, we shall call the curves for which <m>|f(z)|</m> is constant the <term>level curves</term> of <m>f(z)</m>.
                 Sketch the forms of the level curves of
                 <md>
                     <mrow>z - a\quad (\textit{concentric circles}),\qquad (z - a)(z - b)\quad (\textit{Cartesian ovals}),</mrow>

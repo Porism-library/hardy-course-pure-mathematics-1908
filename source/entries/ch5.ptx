@@ -14,7 +14,7 @@
             We shall denote the typical such function by <m>\phi(x)</m>.
             We suppose <m>x</m> to assume successively all values corresponding to points on our fundamental straight line <m>L</m>, starting from some definite point on the line and progressing always to the right.
             This variation of <m>x</m>, like the corresponding variation of <m>n</m> (<xref ref="ch4" text="custom">Chap. IV</xref>, <xref ref="ch4-art-48" text="custom">§ 48</xref>), is often conveniently thought of as taking place in time.
-            In these circumstances we say that <em><m>x</m> tends to <m>\infty</m></em>, and write <m>x \to \infty</m>.
+            In these circumstances we say that <term><m>x</m> tends to <m>\infty</m></term>, and write <m>x \to \infty</m>.
             The only difference between the <sq>tending of <m>n</m> to <m>\infty</m></sq> discussed in the last chapter, and this <sq>tending of <m>x</m> to <m>\infty</m>,</sq> is that <m>x</m> varies through all values as it tends to <m>\infty</m>, i.e. that the point <m>P</m> which corresponds to <m>x</m> coincides in turn with every point of <m>L</m> to the right of its initial position, whereas <m>n</m> tends to <m>\infty</m> by a series of jumps.
             We can express this distinction by saying that <m>x</m> tends <em>continuously</em> to <m>\infty</m>.
         </p>
@@ -31,7 +31,7 @@
         <definition xml:id="ch5-def-1">
             <statement>
                 <p>
-                    The function <m>\phi(x)</m> is said to tend to the limit <m>l</m> as <m>x</m> tends to <m>\infty</m> if, when any positive number <m>\epsilon</m>, however small, is
+                    The function <m>\phi(x)</m> is said to <term>tend to the limit</term> <m>l</m> as <m>x</m> tends to <m>\infty</m> if, when any positive number <m>\epsilon</m>, however small, is
                     <!-- page 160 (PDF 180) -->
                     assigned, a value <m>X</m> can be chosen such that, for all values of <m>x</m> equal to or greater than <m>X</m>, <m>\phi(x)</m> differs from <m>l</m> by less than <m>\epsilon</m>, i.e. if
                     <md>
@@ -54,7 +54,7 @@
         <definition xml:id="ch5-def-2">
             <statement>
                 <p>
-                    The function <m>\phi(x)</m> is said to tend to <m>+\infty</m> with <m>x</m> if when any number <m>G</m>, however large, is assigned, we can choose <m>X</m> so that
+                    The function <m>\phi(x)</m> is said to <term>tend to <m>+\infty</m></term> with <m>x</m> if when any number <m>G</m>, however large, is assigned, we can choose <m>X</m> so that
                     <md>
                         \phi(x) \gt G \qquad (x \geqq X).
                     </md>
@@ -75,8 +75,8 @@
         <definition xml:id="ch5-def-3">
             <statement>
                 <p>
-                    If the conditions of none of the two preceding definitions are satisfied <m>\phi(x)</m> is said to oscillate as <m>x</m> tends to <m>\infty</m>.
-                    If, for all values of <m>x</m>, <m>|\phi(x)|</m> is less than some constant <m>K</m>, <m>\phi(x)</m> is said to oscillate finitely; otherwise infinitely.
+                    If the conditions of none of the two preceding definitions are satisfied <m>\phi(x)</m> is said to <term>oscillate</term> as <m>x</m> tends to <m>\infty</m>.
+                    If, for all values of <m>x</m>, <m>|\phi(x)|</m> is less than some constant <m>K</m>, <m>\phi(x)</m> is said to <term>oscillate finitely</term>; otherwise <term>infinitely</term>.
                 </p>
             </statement>
         </definition>
@@ -198,7 +198,7 @@
         <title>Steadily increasing or decreasing functions</title>
 
         <p>
-            The definition which corresponds to that of <xref ref="ch4-art-64" text="custom">§ 64</xref> is as follows: <em>the function <m>\phi(x)</m> will be said to increase steadily with <m>x</m> if <m>\phi(x_1) \geqq \phi(x_0)</m> whenever <m>x_1 \gt x_0</m>.</em>
+            The definition which corresponds to that of <xref ref="ch4-art-64" text="custom">§ 64</xref> is as follows: <em>the function <m>\phi(x)</m> will be said to <term>increase steadily</term> with <m>x</m> if <m>\phi(x_1) \geqq \phi(x_0)</m> whenever <m>x_1 \gt x_0</m>.</em>
             In many cases, of course, this condition is only satisfied from a definite value <m>x = X</m> onwards, i.e. when <m>x_1 \gt x_0 \geqq X</m>.
         </p>
 
@@ -339,7 +339,7 @@
             <md>
                 \lim_{x\to a} \psi(x) = l,\quad \underset{x\to a}{\psi(x)} \to l
             </md>
-            or simply <m>\lim \psi(x) = l</m> or <m>\psi(x) \to l</m>, and to say that <m>\psi(x)</m> <em>tends to the limit <m>l</m> as <m>x</m> tends to <m>a</m></em>.
+            or simply <m>\lim \psi(x) = l</m> or <m>\psi(x) \to l</m>, and to say that <m>\psi(x)</m> <term>tends to the limit <m>l</m> as <m>x</m> tends to <m>a</m></term>.
             The meaning of this equation may be directly and formally defined as follows: <em>if, given <m>\epsilon</m>, we can always determine <m>\eta</m> so that</em>
             <md>
                 |\phi(x) - l| \lt \epsilon
@@ -650,7 +650,7 @@
                     It is convenient to have some <em>scale</em> by which to measure the rapidity with which a function, whose limit, as <m>x</m> tends to 0, is 0, diminishes with <m>x</m>, and it is natural to take the simple functions <m>x</m>, <m>x^2</m>, <m>x^3</m>, ... as the measures of our scale.
                 </p>
                 <p>
-                    We say, therefore, that <m>\phi(x)</m> <em>is of the first order of smallness</em> if <m>\phi(x)/x</m> tends to a limit other than zero as <m>x</m> tends to 0.
+                    We say, therefore, that <m>\phi(x)</m> <term>is of the first order of smallness</term> if <m>\phi(x)/x</m> tends to a limit other than zero as <m>x</m> tends to 0.
                     Thus <m>2x + 3x^2 + x^7</m> is of the first order of smallness, since <m>\lim (2x + 3x^2 + x^7)/x = 2</m>.
                 </p>
                 <p>
@@ -670,12 +670,12 @@
                 <p>
                     <alert>Orders of greatness.</alert>
                     Similar definitions are at once suggested to meet the case in which <m>\phi(x)</m> is large (positively or negatively) when <m>x</m> is small.
-                    We shall say that <m>\phi(x)</m> is of the <m>k</m>th order of greatness when <m>x</m> is small if <m>\phi(x)/x^{-k} = x^k\phi(x)</m> tends to a limit different from zero as <m>x</m> tends to 0.
+                    We shall say that <m>\phi(x)</m> is of the <m>k</m>th <term>order of greatness</term> when <m>x</m> is small if <m>\phi(x)/x^{-k} = x^k\phi(x)</m> tends to a limit different from zero as <m>x</m> tends to 0.
                 </p>
                 <p>
                     These definitions have reference to the case in which <m>x \to 0</m>.
                     There are of course corresponding definitions relating to the cases in which <m>x \to \infty</m> or <m>a</m>.
-                    Thus if <m>x^k\phi(x)</m> tends to a limit other than zero, as <m>x \to \infty</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th order of smallness when <m>x</m> is large: while if <m>(x - a)^k\phi(x)</m> tends to a limit other than zero as <m>x \to a</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th order of largeness when <m>x</m> is nearly equal to <m>a</m>.
+                    Thus if <m>x^k\phi(x)</m> tends to a limit other than zero, as <m>x \to \infty</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th <term>order of smallness</term> when <m>x</m> is large: while if <m>(x - a)^k\phi(x)</m> tends to a limit other than zero as <m>x \to a</m>, we say that <m>\phi(x)</m> is of the <m>k</m>th <term>order of largeness</term> when <m>x</m> is nearly equal to <m>a</m>.
                 </p>
             </exercise>
             <exercise xml:id="ch5-ex-XXXVII-8">
@@ -927,15 +927,15 @@
         <definition xml:id="ch5-def-continuous">
             <statement>
                 <p>
-                    The function <m>\phi(x)</m> is said to be continuous for <m>x = \xi</m> if it tends to a limit as <m>x</m> tends to <m>\xi</m> from either side, and each of these limits is equal to <m>\phi(\xi)</m>.
+                    The function <m>\phi(x)</m> is said to be <term>continuous</term> for <m>x = \xi</m> if it tends to a limit as <m>x</m> tends to <m>\xi</m> from either side, and each of these limits is equal to <m>\phi(\xi)</m>.
                 </p>
             </statement>
         </definition>
 
         <p>
-            We can now define <em>continuity throughout an interval</em>.
+            We can now define <term>continuity throughout an interval</term>.
             The function <m>\phi(x)</m> is said to be continuous throughout a certain interval of values of <m>x</m> if it is continuous for all values of <m>x</m> in that interval.
-            It is said to be <em>continuous everywhere</em> if it is continuous for every value of <m>x</m>.
+            It is said to be <term>continuous everywhere</term> if it is continuous for every value of <m>x</m>.
             Thus the function whose graph is <m>C'</m> is continuous for every value of <m>x</m> except <m>x = \xi'</m> and <m>x = \xi''</m>.
             It is continuous in the interval <m>(\xi_1, \xi_2)</m>.
         </p>
@@ -1324,7 +1324,7 @@
             The reader is already familiar with some examples of inverse functions: thus <m>\text{arc sin } x</m> and <m>\text{arc tan } x</m> are the functions inverse to <m>\sin x</m> and <m>\tan x</m>.
             Generally, if <m>y = \phi(x)</m>
             <!-- page 179 (PDF 199) -->
-            and <m>x</m> can be expressed in terms of <m>y</m> in the form <m>x = \psi(y)</m>, we call <m>\psi</m> the function inverse of <m>\phi</m>.
+            and <m>x</m> can be expressed in terms of <m>y</m> in the form <m>x = \psi(y)</m>, we call <m>\psi</m> the function <term>inverse</term> of <m>\phi</m>.
             Thus if <m>y = x^2</m>, <m>x = \pm\sqrt{y}</m>.
             It will be observed in this case that the inverse function differs fundamentally from the original function in two respects: it is not defined for all values of <m>y</m>, and, when it is defined, it has two values.
             Similarly if <m>y = \sin x</m>, <m>x = \text{arc sin } y</m>, <m>x</m> is only defined when <m>-1 \leqq y \leqq 1</m>, and then has an infinity of values.
@@ -1336,7 +1336,7 @@
             These suppositions, however, are not enough to ensure that <m>\phi(x)</m> assumes each such value <em>once and only once</em>.
             In order to ensure this we must exclude the possibility of <m>\phi(x)</m> <em>remaining stationary</em> for any part of the time during which <m>x</m> varies from <m>a</m> to <m>b</m>.
             We can do this by supposing that <m>a \leqq x' \lt x'' \leqq b</m> involves <m>\phi(x'') \gt \phi(x')</m>, and not merely <m>\phi(x'') \geqq \phi(x')</m>, as we supposed in defining an increasing function in <xref ref="ch5-art-80" text="custom">§ 80</xref>.
-            A function which satisfies this condition we may call an <em>increasing function in the stricter sense</em>, as opposed to the increasing functions in the wider sense with which we have hitherto been concerned.
+            A function which satisfies this condition we may call an <term>increasing function in the stricter sense</term>, as opposed to the increasing functions in the wider sense with which we have hitherto been concerned.
         </p>
 
         <p>
@@ -1396,7 +1396,7 @@
 
         <p>
             It may be possible to assign a number <m>G</m> such that <m>\phi(x) \leqq G</m> for all these values of <m>x</m>, i.e. such that the value of <m>\phi(x)</m> cannot be greater than <m>G</m>, or, as we may say, <em><m>\phi(x)</m> cannot surpass <m>G</m></em>.
-            In this case we shall say that <m>\phi(x)</m> is <em>limited above</em>.
+            In this case we shall say that <m>\phi(x)</m> is <term>limited above</term>.
         </p>
 
         <p>
@@ -1410,14 +1410,14 @@
         </p>
 
         <p>
-            Thus <m>M</m> is <em>the least number which <m>\phi(x)</m> cannot surpass</em>: we call <em><m>M</m> the <term>upper limit</term> of <m>\phi(x)</m> in the interval <m>(a, b)</m></em>.
+            Thus <m>M</m> is <em>the least number which <m>\phi(x)</m> cannot surpass</em>: we call <term><m>M</m> the <term>upper limit</term> of <m>\phi(x)</m> in the interval <m>(a, b)</m></term>.
         </p>
 
         <p>
             Similarly it may be possible to find a number which <m>-\phi(x)</m> cannot surpass; and if this is possible, it is possible to find a least
             <!-- page 181 (PDF 201) -->
             number <m>-m</m> which <m>-\phi(x)</m> cannot surpass: or, what is the same thing, a <em>greatest</em> number <m>m</m> below which the value of <m>\phi(x)</m> cannot sink.
-            In this case we say that <m>\phi(x)</m> is <em>limited below</em>, and call <m>m</m> the <term>lower limit</term> of <m>\phi(x)</m>.
+            In this case we say that <m>\phi(x)</m> is <term>limited below</term>, and call <m>m</m> the <term>lower limit</term> of <m>\phi(x)</m>.
         </p>
 
         <p>

@@ -1011,9 +1011,9 @@
             <md>
                 \int_a^x\phi(t)\,dt\to+\infty
             </md>
-            we shall say that the integral <em>diverges</em> to <m>+\infty</m>.
+            we shall say that the integral <term>diverges</term> to <m>+\infty</m>.
             Similarly we define divergence to <m>-\infty</m>.
-            Finally, when none of these alternatives occur, we shall say that as <m>x\to+\infty</m> the integral <em>oscillates</em> (finitely or infinitely).
+            Finally, when none of these alternatives occur, we shall say that as <m>x\to+\infty</m> the integral <term>oscillates</term> (finitely or infinitely).
             The following remarks suggest themselves.
         </p>
 
@@ -1045,7 +1045,7 @@
 
         <p xml:id="ch8-art-160-v">
             (v) The integral <m>\displaystyle\int_a^x\phi(t)\,dt</m> was defined in <xref ref="ch7" text="custom">Ch. VII</xref>, <xref ref="ch7-art-139" text="custom">§ 139</xref>, as a <em>simple limit</em>, the limit of a finite sum <m>\Sigma f(x_\nu)(x_{\nu+1}-x_\nu)</m>.
-            The infinite integral is therefore <em>the limit of a limit</em>, or what is known as a <em>repeated limit</em>.
+            The infinite integral is therefore <em>the limit of a limit</em>, or what is known as a <term>repeated limit</term>.
             The notion of the infinite integral is in fact an essentially more complex notion than that of the finite integral, of which it is a development.
         </p>
 
@@ -1524,7 +1524,7 @@
         </p>
 
         <p>
-            An integral in which the subject of integration tends to <m>+\infty</m> or <m>-\infty</m> as <m>x</m> tends to some value or values included in the range of integration will be called an <em>infinite integral of the second kind</em>: the <em>first kind</em> of infinite integrals being the class discussed in <xref ref="ch8-art-160" text="custom">§ 160</xref> <em>et seq.</em>
+            An integral in which the subject of integration tends to <m>+\infty</m> or <m>-\infty</m> as <m>x</m> tends to some value or values included in the range of integration will be called an <term>infinite integral of the second kind</term>: the <term>first kind</term> of infinite integrals being the class discussed in <xref ref="ch8-art-160" text="custom">§ 160</xref> <em>et seq.</em>
         </p>
 
         <!-- Original: Examples LXXVIII. (set in small type) -->
@@ -2035,7 +2035,7 @@
         <title>Alternating Series</title>
 
         <p>
-            The simplest and most common conditionally convergent series are what is known as <em>alternating series</em>, series whose terms are alternately positive and negative.
+            The simplest and most common conditionally convergent series are what is known as <term>alternating series</term>, series whose terms are alternately positive and negative.
             The convergence of the most important series of this type is established by the following theorem.
         </p>
 
@@ -2822,7 +2822,7 @@
             <!-- page 337 (PDF 357) -->
             <title>Recurring Series</title>
             <p>
-                A power series <m>\Sigma a_nx^n</m> is said to be a <em>recurring series</em> if its coefficients satisfy a relation of the type
+                A power series <m>\Sigma a_nx^n</m> is said to be a <term>recurring series</term> if its coefficients satisfy a relation of the type
                 <!-- The page prints a comma after the label: "(1)," -->
                 <md>
                     <mrow xml:id="ch8-misc-14-eq-1">a_n+p_1a_{n-1}+p_2a_{n-2}+\dots+p_ka_{n-k}=0 \tag{1}</mrow>
@@ -2843,7 +2843,7 @@
                     (1+p_1x+p_2x^2+\dots+p_kx^k)f(x)=P_0+P_1x+\dots+P_{k-1}x^{k-1},
                 </md>
                 where <m>P_0, P_1, \dots, P_{k-1}</m> are constants.
-                The polynomial <m>1+p_1x+p_2x^2+\dots+p_kx^k</m> is called the <em>scale of relation</em> of the series.
+                The polynomial <m>1+p_1x+p_2x^2+\dots+p_kx^k</m> is called the <term>scale of relation</term> of the series.
             </p>
             <p>
                 Conversely, it follows from the known results as to the expression of any rational function as the sum of a polynomial and certain partial fractions of the type <m>A/(x-a)^p</m>, and from the Binomial Theorem for a negative integral exponent, that any rational function whose denominator is not divisible by <m>x</m> can be expanded in a power series convergent for sufficiently small values of <m>x</m>, in fact for <m>|x| \lt \rho</m>, where <m>\rho</m> is the least of the moduli of the roots of the denominator (cf. <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-19" text="custom">Misc. Exs. 19</xref> <em>et seq.</em>).
@@ -2854,7 +2854,7 @@
         <exercise xml:id="ch8-misc-15">
             <title>Solution of Difference-Equations</title>
             <p>
-                A relation of the type of <xref ref="ch8-misc-14-eq-1" text="custom">(1)</xref> in <xref ref="ch8-misc-14" text="custom">Ex. 14</xref> is called a <em>linear difference-equation in <m>a_n</m> with constant coefficients.</em>
+                A relation of the type of <xref ref="ch8-misc-14-eq-1" text="custom">(1)</xref> in <xref ref="ch8-misc-14" text="custom">Ex. 14</xref> is called a <term>linear difference-equation in <m>a_n</m> with constant coefficients.</term>
                 Such equations may be solved by a method which will be sufficiently explained by an example.
                 Let the equation be
                 <md>

@@ -21,7 +21,7 @@
         <p>
             Let a small particle be placed at <m>P</m> on the line <m>L</m> and then displaced to <m>Q</m>.
             We shall call the displacement or change of position which is needed to transfer the particle from <m>P</m> to <m>Q</m> <em>the displacement <m>\overline{PQ}</m></em>.
-            To completely specify a displacement three things are needed, its <em>magnitude</em>, its <em>sense</em> (forwards or backwards along the line), and what may be called its <em>point of application</em>, i.e. the original position <m>P</m> of the particle.
+            To completely specify a displacement three things are needed, its <em>magnitude</em>, its <term>sense</term> (forwards or backwards along the line), and what may be called its <term>point of application</term>, i.e. the original position <m>P</m> of the particle.
             But, when we are thinking merely of the change of position produced by the displacement, it is natural to disregard the point of application and to consider all displacements as equivalent whose lengths and senses are the same.
             Then the displacement is completely specified by the length <m>PQ = x</m>, the sense of the displacement being fixed by the sign of <m>x</m>.
             We may therefore, without ambiguity, speak of <em>the displacement</em> <m>[x]</m>, and we may write
@@ -165,7 +165,7 @@
                 <mrow xml:id="ch3-art-27-eq-3">[x, y] + [x', y'] = [x + x', y + y'] \tag{3}</mrow>
             </md>
             <!-- The page prints a comma after the label: "(3)," -->
-            which may be regarded as the symbolic definition of <em>addition of displacements</em>.
+            which may be regarded as the symbolic definition of <term>addition of displacements</term>.
             We observe that
             <md>
                 <mrow>[x', y'] + [x, y] \amp = [x' + x,\ y' + y]</mrow>
@@ -198,7 +198,7 @@
         <p>
             Here <m>[x, 0]</m> denotes a displacement through a distance <m>x</m> in a direction parallel to <m>OX</m>.
             It is in fact what we previously denoted by <m>[x]</m>, when we were considering only displacements along a line.
-            We call <m>[y, 0]</m><!-- As printed, apparently: the letter is struck through in ink by a reader, who has written x beneath it; what can be seen of the printed glyph (its tail below the line) is an italic y. The sense requires x. See the notes. --> and <m>[0, y]</m> the <em>components</em> of <m>[x, y]</m>, and <m>[x, y]</m> their <em>resultant</em>.
+            We call <m>[y, 0]</m><!-- As printed, apparently: the letter is struck through in ink by a reader, who has written x beneath it; what can be seen of the printed glyph (its tail below the line) is an italic y. The sense requires x. See the notes. --> and <m>[0, y]</m> the <term>components</term> of <m>[x, y]</m>, and <m>[x, y]</m> their <term>resultant</term>.
         </p>
 
         <p>
@@ -211,7 +211,7 @@
         </p>
 
         <p>
-            We define <em>subtraction</em> of displacements by the equation
+            We define <term>subtraction</term> of displacements by the equation
             <md>
                 <mrow xml:id="ch3-art-27-eq-5">[x, y] - [x', y'] = [x, y] + (-[x', y']) \tag{5}</mrow>
             </md>
@@ -227,7 +227,7 @@
         </p>
 
         <p>
-            The displacement <m>[0, 0]</m> <em>leaves the particle where it was</em>; it is the <em>zero displacement</em>, and we agree to write <m>[0, 0] = 0</m>.
+            The displacement <m>[0, 0]</m> <em>leaves the particle where it was</em>; it is the <term>zero displacement</term>, and we agree to write <m>[0, 0] = 0</m>.
         </p>
 
         <!-- Original: Examples XXII. (set in small type, as are all the Examples) -->
@@ -539,7 +539,7 @@
         <p>
             The <em>reason</em> for the choice of this notation will appear later.
             For the present the reader must regard <m>x + yi</m> as <em>simply another way of writing</em> <m>[x, y]</m>.
-            The expression <m>x + yi</m> is called a <em>complex number</em>.
+            The expression <m>x + yi</m> is called a <term>complex number</term>.
         </p>
 
         <p>
@@ -633,7 +633,7 @@
                 </image>
             </figure>
             <p>
-                (2) The numbers <m>x + yi</m>, <m>x - yi</m> are said to be <em>conjugate</em>.
+                (2) The numbers <m>x + yi</m>, <m>x - yi</m> are said to be <term>conjugate</term>.
                 Verify that
                 <md>
                     (x + yi)(x - yi) = x^2 + y^2,
@@ -652,7 +652,7 @@
         <title/>
 
         <p>
-            One most important property of real numbers is that known as <em>the factor theorem</em>, which asserts that <em>the product of two numbers cannot be zero unless one of the two is itself zero</em>.
+            One most important property of real numbers is that known as <term>the factor theorem</term>, which asserts that <em>the product of two numbers cannot be zero unless one of the two is itself zero</em>.
             To prove that this is also true of complex numbers we put <m>x = 0</m>, <m>y = 0</m> in the equations <xref ref="ch3-art-30-eq-4" text="custom">(4)</xref> of the preceding section.
             Then
             <md>
@@ -742,7 +742,7 @@
         </p>
 
         <p>
-            Complex numbers are sometimes called <em>imaginary</em>, to distinguish them from <em>real</em> numbers.
+            Complex numbers are sometimes called <term>imaginary</term>, to distinguish them from <em>real</em> numbers.
             The expression is by no means a happily chosen one, but it is firmly established and
             <!-- page 79 (PDF 99) -->
             has to be accepted.
@@ -881,9 +881,9 @@
         <p>
             We shall denote the complex number <m>x + yi</m> by <m>z</m>, and we
             <!-- page 82 (PDF 102) -->
-            shall call <m>z</m> the <em>complex variable</em>.
-            We shall call <m>P</m> <em>the point <m>z</m></em>, or the point corresponding to <m>z</m>; and <m>z</m> the <em>argument of <m>P</m></em>.
-            We shall call <m>x</m> the <em>real part</em>, <m>y</m> the <em>imaginary part</em>, <m>r</m> the <em>modulus</em>, and <m>\theta</m> the <em>amplitude</em> of <m>z</m>, and we shall write
+            shall call <m>z</m> the <term>complex variable</term>.
+            We shall call <m>P</m> <em>the point <m>z</m></em>, or the point corresponding to <m>z</m>; and <m>z</m> the <term>argument of <m>P</m></term>.
+            We shall call <m>x</m> the <term>real part</term>, <m>y</m> the <term>imaginary part</term>, <m>r</m> the <term>modulus</term>, and <m>\theta</m> the <term>amplitude</term> of <m>z</m>, and we shall write
             <md>
                 <mrow>x = R(z),\qquad y = I(z),</mrow>
                 <mrow>r = |z|,\qquad \theta = \operatorname{am} z.</mrow>
@@ -900,8 +900,8 @@
         </figure>
 
         <p>
-            When <m>y = 0</m> we shall say that <em><m>z</m> is real</em>, when <m>x = 0</m> that <em><m>z</m> is purely imaginary</em>.
-            Two numbers <m>x + yi</m>, <m>x - yi</m> which differ only in the signs of their imaginary parts, we shall call <em>conjugate</em>.
+            When <m>y = 0</m> we shall say that <em><m>z</m> is real</em>, when <m>x = 0</m> that <term><m>z</m> is purely imaginary</term>.
+            Two numbers <m>x + yi</m>, <m>x - yi</m> which differ only in the signs of their imaginary parts, we shall call <term>conjugate</term>.
             It will be observed that the sum <m>(2x)</m> of two conjugate numbers and their product <m>(x^2 + y^2)</m> are both real, that their moduli <m>(\sqrt{x^2 + y^2})</m> are equal, and that their product is equal to the square of the modulus of either.
             The roots of a quadratic with real coefficients, for example, are conjugate, when not real.
         </p>
@@ -909,14 +909,14 @@
         <p>
             It must be observed that <m>\theta</m> or <m>\operatorname{am} z</m> is a many-valued function of <m>z</m>, having an infinity of values differing by multiples of <m>2\pi</m>.
             Any one of its values is an angle by turning through which about <m>O</m> a line originally lying along <m>OX</m> will come to lie along <m>OP</m>.
-            We shall denote that one of these values which lies between <m>-\pi</m> and <m>+\pi</m> as the <em>principal value</em> of the amplitude of <m>z</m>.
+            We shall denote that one of these values which lies between <m>-\pi</m> and <m>+\pi</m> as the <term>principal value</term> of the amplitude of <m>z</m>.
             This definition is unambiguous except when one of the values is <m>\pi</m>, in which case <m>-\pi</m> is also a value.
             In this case we must make some special provision as to which value is to be regarded as the principal value.
             In general, when we speak of the amplitude of <m>z</m> we shall, unless the contrary is stated, mean the principal value of the amplitude.
         </p>
 
         <p>
-            Complex numbers were first studied from a geometrical point of view by Wessel, Gauss and Argand, and the figure is usually known as the Argand diagram.
+            Complex numbers were first studied from a geometrical point of view by Wessel, Gauss and Argand, and the figure is usually known as the <term>Argand diagram</term>.
         </p>
     </section>
 
@@ -975,7 +975,7 @@
             <md>
                 (\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta,
             </md>
-            where <m>n</m> is any positive integer: a result known as <em>De Moivre's Theorem</em><!-- Original: footnote * on page 83 --><fn xml:id="ch3-fn-4">It will sometimes be convenient, for the sake of brevity, to denote <m>\cos\theta + i\sin\theta</m> by <m>\operatorname{Cis}\theta</m>: in this notation, suggested by Profs. Harkness and Morley, De Moivre's theorem is expressed by the equation <m>(\operatorname{Cis}\theta)^n = \operatorname{Cis} n\theta</m>.</fn>.
+            where <m>n</m> is any positive integer: a result known as <term>De Moivre's Theorem</term><!-- Original: footnote * on page 83 --><fn xml:id="ch3-fn-4">It will sometimes be convenient, for the sake of brevity, to denote <m>\cos\theta + i\sin\theta</m> by <m>\operatorname{Cis}\theta</m>: in this notation, suggested by Profs. Harkness and Morley, De Moivre's theorem is expressed by the equation <m>(\operatorname{Cis}\theta)^n = \operatorname{Cis} n\theta</m>.</fn>.
         </p>
 
         <p>
@@ -1048,7 +1048,7 @@
 
         <p>
             We add some theorems concerning rational functions of complex numbers.
-            A <em>rational function</em> of the complex variable <m>z</m> is defined exactly as is a rational function of a real variable <m>x</m>, viz. as the quotient of two polynomials in <m>z</m>.
+            A <term>rational function</term> of the complex variable <m>z</m> is defined exactly as is a rational function of a real variable <m>x</m>, viz. as the quotient of two polynomials in <m>z</m>.
         </p>
 
         <!-- page 85 (PDF 105) -->
@@ -1488,8 +1488,8 @@
                     For the equation <m>KP^2 = KA\,.\,KB</m> shows that <m>KP</m> is a tangent to the circle <m>APB</m>.
                 </p>
                 <p>
-                    The system of <xref ref="ch3-ex-XXIII-19" text="custom">Ex. 19</xref> is <em>a system of coaxal circles of the common point kind</em>.
-                    The system of <xref ref="ch3-ex-XXIII-20" text="custom">Ex. 20</xref> is called <em>a system of coaxal circles of the limiting point kind</em>; if <m>\lambda</m> is very small the circle is a very small circle containing <m>B</m> in its interior, if <m>\lambda</m> is very large a very small circle containing <m>A</m> in its interior: it is from this fact that the name is derived.
+                    The system of <xref ref="ch3-ex-XXIII-19" text="custom">Ex. 19</xref> is <term>a system of coaxal circles of the common point kind</term>.
+                    The system of <xref ref="ch3-ex-XXIII-20" text="custom">Ex. 20</xref> is called <term>a system of coaxal circles of the limiting point kind</term>; if <m>\lambda</m> is very small the circle is a very small circle containing <m>B</m> in its interior, if <m>\lambda</m> is very large a very small circle containing <m>A</m> in its interior: it is from this fact that the name is derived.
                 </p>
             </exercise>
             <exercise xml:id="ch3-ex-XXIII-21">
@@ -1511,10 +1511,10 @@
                     and to the point <m>(x, y)</m> corresponds the point <m>(X, Y)</m>.
                     If <m>(x, y)</m> describes a curve of any kind in its plane, <m>(X, Y)</m> describes a curve in its plane.
                     Thus to any figure in one plane corresponds a figure in the other.
-                    A passage of this kind from a figure in the plane <m>xoy</m> to a figure in the plane <m>XOY</m> by means of a relation such as <xref ref="ch3-ex-XXIII-21-eq-1" text="custom">(1)</xref> between <m>z</m> and <m>Z</m> is called a <em>transformation</em>.
+                    A passage of this kind from a figure in the plane <m>xoy</m> to a figure in the plane <m>XOY</m> by means of a relation such as <xref ref="ch3-ex-XXIII-21-eq-1" text="custom">(1)</xref> between <m>z</m> and <m>Z</m> is called a <term>transformation</term>.
                     In this particular case the relation between corresponding figures is very easily defined.
                     The <m>(X, Y)</m> figure is the same in size, shape, and orientation as the <m>(x, y)</m> figure, but is shifted a distance <m>\alpha</m> to the left, and a distance <m>\beta</m> downwards.
-                    Such a transformation is called a <em>translation</em>.
+                    Such a transformation is called a <term>translation</term>.
                 </p>
                 <p>
                     Now consider the equation
@@ -1525,7 +1525,7 @@
                     where <m>\rho</m> is real.
                     This gives <m>x = \rho X</m>, <m>y = \rho Y</m>.
                     The two figures are similar and similarly situated about their respective origins, but the scale of the <m>(X, Y)</m> figure is <m>(1/\rho)</m> times that of the <m>(x, y)</m> figure.
-                    Such a transformation is called a <em>magnification</em>.
+                    Such a transformation is called a <term>magnification</term>.
                 </p>
                 <p>
                     Finally consider the equation
@@ -1536,7 +1536,7 @@
                 </p>
                 <p>
                     It is clear that <m>|z| = |Z|</m>, <m>\operatorname{am} z = \operatorname{am} Z + \phi</m>, and that the two figures differ only in that the <m>(X, Y)</m> figure is the <m>(x, y)</m> figure turned about the origin through an angle <m>\phi</m> in the negative direction.
-                    Such a transformation is called a <em>rotation</em>.
+                    Such a transformation is called a <term>rotation</term>.
                 </p>
                 <p>
                     The general linear transformation
@@ -1583,7 +1583,7 @@
                     <md>
                         z = (aZ + b)/(cZ + d)
                     </md>
-                    is called the <em>general bilinear transformation</em>.
+                    is called the <term>general bilinear transformation</term>.
                     Solving for <m>Z</m> we obtain
                     <md>
                         Z = (dz - b)/(cz - a).
@@ -1629,7 +1629,7 @@
             <exercise xml:id="ch3-ex-XXIII-25">
                 <title>Cross ratios</title>
                 <p>
-                    The cross ratio <m>(z_1z_2, z_3z_4)</m> is defined to be
+                    The <term>cross ratio</term> <m>(z_1z_2, z_3z_4)</m> is defined to be
                     <md>
                         \frac{(z_1 - z_3)(z_2 - z_4)}{(z_1 - z_4)(z_2 - z_3)}.
                     </md>
@@ -1639,7 +1639,7 @@
                     There are 24 cross ratios which can be formed from <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>z_4</m> by permuting the suffixes.
                     These consist of six groups of four equal cross ratios.
                     If one ratio is <m>\lambda</m> the six distinct cross ratios are <m>\lambda</m>, <m>1 - \lambda</m>, <m>1/\lambda</m>, <m>1/(1 - \lambda)</m>, <m>1 - (1/\lambda)</m>, <m>\lambda/(\lambda - 1)</m>.
-                    The four points are said to be <em>harmonic</em> or <em>harmonically related</em> if any one of these is equal to <m>-1</m>.
+                    The four points are said to be <term>harmonic</term> or <term>harmonically related</term> if any one of these is equal to <m>-1</m>.
                     In this case the six ratios are <m>-1</m>, <m>-1</m>, <m>\frac{1}{2}</m>, <m>\frac{1}{2}</m>, <m>2</m>, <m>2</m>.
                 </p>
                 <p>
@@ -1746,7 +1746,7 @@
                     <md>
                         <mrow xml:id="ch3-ex-XXIII-30-eq-1">z = f(t) + i\phi(t) \tag{1}</mrow>
                     </md>
-                    a complex function of <m>t</m>.
+                    a <term>complex function</term> of <m>t</m>.
                     We can represent it graphically by drawing the curve
                     <md>
                         x = f(t),\quad y = \phi(t);
@@ -2119,7 +2119,7 @@
             <md>
                 \sqrt[n]{\rho}\,\{\cos(\phi/n) + i\sin(\phi/n)\}
             </md>
-            is called the <em>principal value</em> of <m>\sqrt[n]{a}</m>.
+            is called the <term>principal value</term> of <m>\sqrt[n]{a}</m>.
         </p>
 
         <p>
@@ -2128,7 +2128,7 @@
             <md>
                 \cos(2q\pi/n) + i\sin(2q\pi/n),\quad (q = 0, 1, \dots n - 1).
             </md>
-            These quantities are called the <m>n</m>th roots of unity; the principal value is unity itself.
+            These quantities are called the <term><m>n</m>th roots of unity</term>; the principal value is unity itself.
             If we write <m>\omega_n</m> for <m>\cos(2\pi/n) + i\sin(2\pi/n)</m> we see that the <m>n</m> roots of unity are
             <md>
                 1,\quad \omega_n,\quad \omega_n^2,\ \dots\ \omega_n^{n-1}.
@@ -2377,10 +2377,10 @@
             </p>
             <p>
                 If we give <m>x</m> any particular real or complex value, we can find the corresponding value of <m>y</m>.
-                The aggregate of pairs of real or complex values of <m>x</m> and <m>y</m> which satisfy the equation is called an <em>imaginary straight line</em>; the pairs of values are called <em>imaginary points</em>, and are said <em>to lie on the line</em>.
-                The values of <m>x</m> and <m>y</m> are called the <em>coordinates</em> of the point <m>(x, y)</m>.
-                When <m>x</m> and <m>y</m> are real, the point is called a <em>real point</em>: when <m>a</m>, <m>b</m>, <m>c</m> are all real (or can be made all real by division by a factor), the line is called a <em>real line</em>.
-                The points <m>x = \alpha + i\beta</m>, <m>y = \gamma + i\delta</m> and <m>x = \alpha - i\beta</m>, <m>y = \gamma - i\delta</m> are said to be <em>conjugate</em>; and so are the lines
+                The aggregate of pairs of real or complex values of <m>x</m> and <m>y</m> which satisfy the equation is called an <term>imaginary straight line</term>; the pairs of values are called <term>imaginary points</term>, and are said <em>to lie on the line</em>.
+                The values of <m>x</m> and <m>y</m> are called the <term>coordinates</term> of the point <m>(x, y)</m>.
+                When <m>x</m> and <m>y</m> are real, the point is called a <term>real point</term>: when <m>a</m>, <m>b</m>, <m>c</m> are all real (or can be made all real by division by a factor), the line is called a <term>real line</term>.
+                The points <m>x = \alpha + i\beta</m>, <m>y = \gamma + i\delta</m> and <m>x = \alpha - i\beta</m>, <m>y = \gamma - i\delta</m> are said to be <term>conjugate</term>; and so are the lines
                 <md>
                     (A + iA')x + (B + iB')y + C + iC' = 0,\quad (A - iA')x + (B - iB')y + C - iC' = 0.
                 </md>
@@ -2620,7 +2620,7 @@
             </p>
             <p>
                 Show that there are two values of <m>Z</m> for which the corresponding values of <m>z</m> are equal, and <em>vice versa</em>.
-                We call these the <em>branch points</em> in the <m>Z</m><!-- The page shows a speck over this Z. --> and <m>z</m>-planes respectively.
+                We call these the <term>branch points</term> in the <m>Z</m><!-- The page shows a speck over this Z. --> and <m>z</m>-planes respectively.
                 Show that, if <m>z</m> describes an ellipse whose foci are the branch points, so does <m>Z</m>.
             </p>
             <p>

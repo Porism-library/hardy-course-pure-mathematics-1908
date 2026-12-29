@@ -11,7 +11,7 @@
 
         <p>
             On a straight line <m>L</m>, produced indefinitely in both directions, we take a segment <m>A_0A_1</m> of any length.
-            We call <m>A_0</m> <em>the origin</em>, or <em>the point</em> 0, and <m>A_1</m> <em>the point</em> 1.
+            We call <m>A_0</m> <term>the origin</term>, or <em>the point</em> 0, and <m>A_1</m> <em>the point</em> 1.
         </p>
 
         <p>
@@ -216,7 +216,7 @@
             The straight line must be composed of points, and any segment of it by all the points which lie between its end points.
             With
             <!-- page 5 (PDF 25) -->
-            any such segment must be associated a certain entity called its <em>length</em>, which must be a <em>quantity</em> capable of <em>numerical measurement</em> in terms of any standard or unit length, and these lengths must be capable of combination with one another according to the ordinary rules of algebra by means of addition or multiplication.
+            any such segment must be associated a certain entity called its <term>length</term>, which must be a <em>quantity</em> capable of <em>numerical measurement</em> in terms of any standard or unit length, and these lengths must be capable of combination with one another according to the ordinary rules of algebra by means of addition or multiplication.
             Again, it must be possible to construct a line whose length is the sum or product of any two given lengths.
             If the length <m>PQ</m>, along a given line, is <m>a</m>, and the length <m>QR</m>, along the same straight line, is <m>b</m>, the length <m>PR</m> must be <m>a+b</m>.
             Moreover, if the lengths <m>OP</m>, <m>OQ</m>, along one straight line, are 1 and <m>a</m>, and the length <m>OR</m> along another straight line is <m>b</m>, and if we determine the length <m>OS</m> by Euclid's construction (Euc. VI. 12) for a fourth proportional to the lines <m>OP</m>, <m>OQ</m>, <m>OR</m>, this length must be <m>ab</m>, the algebraical fourth proportional to 1, <m>a</m>, <m>b</m>.
@@ -378,8 +378,8 @@
 
         <p>
             If <m>a</m> is any rational number, the two numbers <m>\pm\sqrt{a}</m> are either rational or irrational, and (as appears from what precedes) <em>generally</em> the latter.
-            Numbers of this kind, when irrational, are called <em>pure quadratic surds</em>.
-            A number <m>a \pm \sqrt{b}</m>, the sum of a rational number and a pure quadratic surd, is sometimes called a <em>mixed quadratic surd</em>.
+            Numbers of this kind, when irrational, are called <term>pure quadratic surds</term>.
+            A number <m>a \pm \sqrt{b}</m>, the sum of a rational number and a pure quadratic surd, is sometimes called a <term>mixed quadratic surd</term>.
         </p>
 
         <p>
@@ -464,7 +464,7 @@
 
         <p>
             <em>Similar and dissimilar surds.</em>
-            Two pure quadratic surds are said to be <em>similar</em> if they can be expressed as rational multiples of the same surd, and otherwise <em>dissimilar</em>.
+            Two pure quadratic surds are said to be <term>similar</term> if they can be expressed as rational multiples of the same surd, and otherwise <term>dissimilar</term>.
             Thus
             <md>
                 \sqrt{8} = 2\sqrt{2},\quad \sqrt{\tfrac{25}{2}} = \tfrac{5}{2}\sqrt{2},
@@ -664,7 +664,7 @@
             We have already seen that there is no rational number <m>x</m> which satisfies this equation.
             The square of any rational number is either less than or greater than 2.
             We can therefore divide the rational numbers into two classes, those whose squares are less than 2, and those whose squares are greater than 2.
-            We call these two classes <em>the class <m>T</m></em>, or <em>the lower class</em>, and <em>the class <m>U</m></em>, or <em>the upper class</em>.
+            We call these two classes <em>the class <m>T</m></em>, or <term>the lower class</term>, and <em>the class <m>U</m></em>, or <term>the upper class</term>.
             It is obvious that every member of <m>U</m> is greater than all the members of <m>T</m>.
             Moreover, we can find a member of the class <m>T</m> whose square, though less than 2, differs from 2 by as little as we please.
             In fact, if we carry out the ordinary arithmetical process for the extraction of the square root of 2 we obtain a series of rational numbers, viz.
@@ -1015,7 +1015,7 @@
             We may think of them <em>as an aggregate</em>, the <sq>arithmetical continuum</sq> defined in the preceding section, or <em>individually</em>.
             And when we think of them individually, we may think either of a particular <em>specified</em> number (such as 1, <m>-\tfrac{1}{2}</m>, <m>\sqrt{2}</m>, or <m>\pi</m>) or we may think of <em>any</em> number, <em>an unspecified</em> number, <em>the number <m>x</m></em>.
             This last is our point of view when we make such assertions as <sq><m>x</m> is a number,</sq> <sq><m>x</m> is the measure of a length,</sq> <sq><m>x</m> may be rational or irrational.</sq>
-            The <m>x</m> which occurs in propositions such as these is called <em>the continuous real variable</em>: and the individual numbers are called the <em>values</em> of the variable.
+            The <m>x</m> which occurs in propositions such as these is called <term>the continuous real variable</term>: and the individual numbers are called the <term>values</term> of the variable.
         </p>
 
         <p>
@@ -1024,7 +1024,7 @@
             Let us take the last case.
             Then in statements about <em>any</em> positive integer, or <em>an unspecified</em> positive
             <!-- page 19 (PDF 39) -->
-            integer, such as <sq><m>n</m> is either odd or even,</sq> <m>n</m> is called the variable, a <em>positive integral variable</em>, and the individual positive integers are its values.
+            integer, such as <sq><m>n</m> is either odd or even,</sq> <m>n</m> is called the variable, a <term>positive integral variable</term>, and the individual positive integers are its values.
         </p>
 
         <p>
@@ -1415,7 +1415,7 @@
                     a_0x^n + a_1x^{n-1} + \dots + a_n = 0,
                 </md>
                 where <m>a_0</m>, <m>a_1</m>, ..., <m>a_n</m> are integers.
-                Such irrational numbers are called <em>algebraical</em> numbers: all other irrational numbers, such as <m>\pi</m> (<xref ref="ch1-art-7" text="custom">§ 7</xref>), are called transcendental numbers.
+                Such irrational numbers are called <term>algebraical</term> numbers: all other irrational numbers, such as <m>\pi</m> (<xref ref="ch1-art-7" text="custom">§ 7</xref>), are called <term>transcendental</term> numbers.
                 Show that if <m>x</m> is an algebraical number so are <m>kx</m>, where <m>k</m> is any rational number, and <m>x^{m/n}</m>, where <m>m</m> and <m>n</m> are any integers.
             </p>
         </exercise>

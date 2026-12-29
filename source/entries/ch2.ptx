@@ -26,7 +26,7 @@
         </figure>
 
         <p>
-            In these circumstances <m>y</m> is said to be a <em>function</em> of <m>x</m>.
+            In these circumstances <m>y</m> is said to be a <term>function</term> of <m>x</m>.
             This notion of functional dependence of one variable upon another is perhaps the most important in the whole range of higher mathematics.
             In order to enable the reader to be certain that he understands it clearly we shall, in this chapter, illustrate it by means of a large number of examples.
         </p>
@@ -62,7 +62,7 @@
                     Then <m>y</m> is a function of <m>x</m>, for we can give <m>x</m> any value, and the corresponding value of <m>y</m> (viz. 0) is known.
                     In this case the functional relation makes the same value of <m>y</m> correspond to all values of <m>x</m>.
                     The same would be true were <m>y</m> equal to 1 or <m>-\frac{1}{2}</m> or <m>\sqrt{2}</m> instead of 0.
-                    Such a function of <m>x</m> is called <em>a constant</em>.
+                    Such a function of <m>x</m> is called <term>a constant</term>.
                 </p>
             </exercise>
             <exercise xml:id="ch2-ex-VII-3">
@@ -105,7 +105,7 @@
                 <p>
                     Boyle's law, however, only gives a reasonable approximation to the facts provided the gas is not compressed too much.
                     When <m>v</m> is decreased and <m>p</m> increased beyond a certain point the relation between them is no longer expressed with tolerable exactness by the equation <xref ref="ch2-ex-VII-4-eq-i" text="custom">(i)</xref>.
-                    It is known that a much better approximation to the true relation can then be found by means of what is known as <sq>van der Waals' law,</sq> expressed by the equation
+                    It is known that a much better approximation to the true relation can then be found by means of what is known as <sq><term>van der Waals' law</term>,</sq> expressed by the equation
                     <md>
                         <mrow xml:id="ch2-ex-VII-4-eq-ii">\left(p+\frac{\alpha}{v^2}\right)(v-\beta)=\gamma \tag{ii}</mrow>
                     </md>
@@ -183,7 +183,7 @@
             Suppose that the variable <m>y</m> is a function of the variable <m>x</m>.
             It will generally be open to us also to regard <m>x</m> as a function of <m>y</m>, in virtue of the functional relation between <m>x</m> and <m>y</m>.
             But for the present we shall look at this relation from the first point of view.
-            We shall then call <m>x</m> the <em>independent variable</em> and <m>y</m> the <em>dependent variable</em>; and, when the particular form of the functional relation is not specified, we shall express it by the general form of equation
+            We shall then call <m>x</m> the <term>independent variable</term> and <m>y</m> the <term>dependent variable</term>; and, when the particular form of the functional relation is not specified, we shall express it by the general form of equation
             <md>
                 y=f(x)
             </md>
@@ -216,7 +216,7 @@
         </figure>
 
         <p>
-            We shall call <m>P</m> the <em>point</em> <m>(a, b)</m>; <m>a</m> and <m>b</m> the <em>coordinates of <m>P</m> referred to the axes <m>OX</m>, <m>OY</m></em>; <m>a</m> the <em>abscissa</em>, <m>b</m> the <em>ordinate of <m>P</m></em>; <m>OX</m> and <m>OY</m> the <em>axis of <m>x</m></em> and the <em>axis of <m>y</m></em>, or together the <em>axes of coordinates</em>, and <m>O</m> the <em>origin of coordinates</em>, or simply the <em>origin</em>.
+            We shall call <m>P</m> the <em>point</em> <m>(a, b)</m>; <m>a</m> and <m>b</m> the <term>coordinates of <m>P</m> referred to the axes <m>OX</m>, <m>OY</m></term>; <m>a</m> the <term>abscissa</term>, <m>b</m> the <term>ordinate of <m>P</m></term>; <m>OX</m> and <m>OY</m> the <term>axis of <m>x</m></term> and the <term>axis of <m>y</m></term>, or together the <term>axes of coordinates</term>, and <m>O</m> the <term>origin of coordinates</term>, or simply the <term>origin</term>.
         </p>
 
         <!-- Original: Examples VIII. -->
@@ -337,7 +337,7 @@
 
         <p>
             We shall sometimes use another mode of expression.
-            We shall say that when <m>x</m> and <m>y</m> vary in such a way that equation <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> is always true, <em>the locus of the point <m>(x, y)</m> is a straight line</em>, and we shall call <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> <em>the equation of the locus</em>, and say that the equation <em>represents</em> the locus.
+            We shall say that when <m>x</m> and <m>y</m> vary in such a way that equation <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> is always true, <em>the locus of the point <m>(x, y)</m> is a straight line</em>, and we shall call <xref ref="ch2-art-11-eq-1" text="custom">(1)</xref> <term>the equation of the locus</term>, and say that the equation <term>represents</term> the locus.
             This use of the terms <sq>locus,</sq> <sq>equation of the locus</sq> is quite general, and may be applied whenever the graph of <m>y</m> is, in the ordinary sense of the word, a curve<!-- Original: footnote * on page 31 --><fn xml:id="ch2-fn-2"><sq>Curve</sq> of course includes straight line as a particular case. Some examples in which the <sq>graph</sq> is <em>not</em>, in the ordinary sense of the word, a curve, will be found in <xref ref="ch2-examples-XVI" text="custom">Exs. XVI</xref>.</fn>, and the relation between <m>x</m> and <m>y</m> is capable of being represented by an analytical formula.
         </p>
 
@@ -349,7 +349,7 @@
         </p>
 
         <p>
-            The equation <m>ax + by + c = 0</m> is <em>the general equation of the first degree</em>, for <m>ax + by + c</m> is the most general polynomial in <m>x</m> and <m>y</m> which does not involve any terms of degree higher than the first
+            The equation <m>ax + by + c = 0</m> is <term>the general equation of the first degree</term>, for <m>ax + by + c</m> is the most general polynomial in <m>x</m> and <m>y</m> which does not involve any terms of degree higher than the first
             <!-- page 32 (PDF 52) -->
             in <m>x</m> and <m>y</m>.
             Hence <em>the general equation of the first degree represents a straight line</em>.
@@ -568,7 +568,7 @@
                 <mrow>r = \surd(x^2 + y^2), \amp\qquad \cos\theta : \sin\theta : 1 :: x : y : r,</mrow>
             </md>
             and that the position of <m>P</m> is equally well determined by a knowledge of <m>r</m> and <m>\theta</m>.
-            We call <m>r</m> and <m>\theta</m> the <em>polar coordinates</em> of <m>P</m>.
+            We call <m>r</m> and <m>\theta</m> the <term>polar coordinates</term> of <m>P</m>.
             <!-- "polar co-ordinates" is hyphenated at the line end; the entry prints "coordinates" elsewhere. -->
             The former, it should be observed, is essentially positive.
         </p>
@@ -583,7 +583,7 @@
 
         <p>
             If <m>P</m> moves on a curve there will be some relation between <m>r</m> and <m>\theta</m>, say <m>r = f(\theta)</m> or <m>\theta = F(r)</m>.
-            This we call the <em>polar equation</em> of the locus.
+            This we call the <term>polar equation</term> of the locus.
             The polar equation may be deduced from the <m>(x, y)</m> equation (or <foreign>vice versa</foreign>) by the formulae above.
         </p>
 
@@ -817,7 +817,7 @@
 
         <p>
             The class of functions which ranks next to that of polynomials in simplicity and importance is that of rational functions.
-            In <xref ref="ch1" text="custom">Ch. I.</xref> we defined a rational function as the quotient of one polynomial by another: thus if <m>P(x)</m>, <m>Q(x)</m> are polynomials we may denote the general rational function by
+            In <xref ref="ch1" text="custom">Ch. I.</xref> we defined a <term>rational function</term> as the quotient of one polynomial by another: thus if <m>P(x)</m>, <m>Q(x)</m> are polynomials we may denote the general rational function by
             <md>
                 R(x)=\frac{P(x)}{Q(x)}.
             </md>
@@ -988,7 +988,7 @@
         <!-- The heading prints the letter C in roman type before the bold words. -->
 
         <p>
-            The next important class of functions is that of <em>explicit algebraical functions</em>.
+            The next important class of functions is that of <term>explicit algebraical functions</term>.
             These are functions which can be generated from <m>x</m> by a definite number of operations such as those used in generating rational functions, together with a definite number of operations of root extraction.
             Thus
             <md>
@@ -1196,7 +1196,7 @@
         <title>Transcendental Functions</title>
 
         <p>
-            All functions of <m>x</m> which are not rational or even algebraical are called <em>transcendental</em> functions.
+            All functions of <m>x</m> which are not rational or even algebraical are called <term>transcendental</term> functions.
             This class of functions, being defined in so purely negative a manner, naturally includes an infinite variety of whole kinds of functions of varying degrees of simplicity and importance.
             Among these we can at present distinguish two kinds which are particularly interesting.
         </p>
@@ -1700,7 +1700,7 @@
         <p>
             In <xref ref="ch2-art-9" text="custom">§ 9</xref> we considered two variables connected by a relation.
             We may similarly consider <em>three</em> variables (<m>x</m>, <m>y</m>, and <m>z</m>) connected by a relation such that when the values of <m>x</m> and <m>y</m> are both given, the value or values of <m>z</m> are known.
-            In this case we call <m>z</m> a <em>function of the two variables <m>x</m> and <m>y</m></em>; <m>x</m> and <m>y</m> the <em>independent</em> variables, <m>z</m> the <em>dependent</em> variable; and we express this dependence of <m>z</m> upon <m>x</m> and <m>y</m> by writing
+            In this case we call <m>z</m> a <term>function of the two variables <m>x</m> and <m>y</m></term>; <m>x</m> and <m>y</m> the <term>independent</term> variables, <m>z</m> the <term>dependent</term> variable; and we express this dependence of <m>z</m> upon <m>x</m> and <m>y</m> by writing
             <md>
                 z = f(x, y).
             </md>
@@ -1722,8 +1722,8 @@
                 z = f(x, y).
             </md>
             As <m>x</m> and <m>y</m> vary the point <m>(x, y, z)</m> will move in space.
-            The aggregate of all these points is called the <em>locus</em> of the point <m>(x, y, z)</m> or the <em>graph</em> of the function <m>z = f(x, y)</m>.
-            When the relation between <m>x</m>, <m>y</m>, and <m>z</m> which defines <m>z</m> can be expressed in an analytical formula this formula is called the <em>equation</em> of the locus.
+            The aggregate of all these points is called the <term>locus</term> of the point <m>(x, y, z)</m> or the <term>graph</term> of the function <m>z = f(x, y)</m>.
+            When the relation between <m>x</m>, <m>y</m>, and <m>z</m> which defines <m>z</m> can be expressed in an analytical formula this formula is called the <term>equation</term> of the locus.
         </p>
     </section>
 
@@ -1956,7 +1956,7 @@
             <md>
                 z = f(x, y)
             </md>
-            is called a <em>surface</em>.
+            is called a <term>surface</term>.
             It may or may not (in the obvious simple cases it will) satisfy our common-sense notion of what a surface should be.
         </p>
 
@@ -1972,7 +1972,7 @@
         </p>
 
         <p>
-            The locus represented by <em>two</em> equations of the form <m>z = f(x, y)</m> or <m>f(x, y, z) = 0</m> is called a <em>curve</em>.
+            The locus represented by <em>two</em> equations of the form <m>z = f(x, y)</m> or <m>f(x, y, z) = 0</m> is called a <term>curve</term>.
             Thus a <em>straight line</em> may be represented by two equations of the type <m>\alpha x + \beta y + \gamma z + \delta = 0</m>.
             A <em>circle</em> in space may be regarded as the intersection of a sphere and a plane; it may therefore be represented by two equations of the forms
             <md>
@@ -2026,7 +2026,7 @@
                     Obviously <m>x'=x</m>, <m>y'=y</m> and so <m>f(x', y')=0</m>.
                     The curves in which the two planes <m>z=0</m>, <m>z=a</m> cut the locus are therefore repetitions of the same plane curve: if one curve were moved a distance <m>a</m> parallel to the axis of <m>z</m> it would coincide with the other.
                     The locus is the surface formed by drawing lines parallel to <m>OZ</m> through all points of the plane curve <m>f(x, y)=0</m>, <m>z=0</m>.
-                    Such a surface is called a <em>cylinder</em>.]
+                    Such a surface is called a <term>cylinder</term>.]
                 </p>
             </exercise>
             <exercise xml:id="ch2-ex-XXI-6">
@@ -2055,7 +2055,7 @@
                     We do this for all values of <m>a</m> (practically, of course, for a selection of values of <m>a</m>).
                     We obtain some such figure as is shown in <xref ref="ch2-figure-21" text="custom">Fig. 21</xref>.
                     It will at once suggest a contoured Ordnance Survey map: and in fact this is the principle on which such maps are constructed.
-                    The contour line 1000 is the projection on the plane of the sea level of the section of the surface of the land by the plane parallel to the plane of the sea level and 1000 ft. above it<!-- Original: footnote * on page 57 --><fn xml:id="ch2-fn-3">We may assume here that the effects of the earth's curvature may be neglected.</fn>.
+                    The <term>contour line</term> 1000 is the projection on the plane of the sea level of the section of the surface of the land by the plane parallel to the plane of the sea level and 1000 ft. above it<!-- Original: footnote * on page 57 --><fn xml:id="ch2-fn-3">We may assume here that the effects of the earth's curvature may be neglected.</fn>.
                 </p>
                 <!-- Original: Fig. 21 (no caption printed) -->
                 <figure xml:id="ch2-figure-21">
@@ -2112,7 +2112,7 @@
             <exercise xml:id="ch2-ex-XXI-11">
                 <title>Cones in general</title>
                 <p>
-                    A surface formed by straight lines passing through a fixed point is called a <em>cone</em>: the point is called the <em>vertex</em>.
+                    A surface formed by straight lines passing through a fixed point is called a <term>cone</term>: the point is called the <term>vertex</term>.
                     A particular case is given by the right circular cone of <xref ref="ch2-ex-XXI-9" text="custom">Ex. 9</xref>.
                     <!-- "whose vertex is 0": the page prints an upright 0 (zero), where the origin O is meant (zoom p78-vertex). -->
                     Show that the equation of a cone whose vertex is 0 is of the form
@@ -2130,7 +2130,7 @@
                 <p>
                     <!-- page 59 (PDF 79) -->
                     Cylinders and cones are special cases of <em>surfaces composed of straight lines</em>.
-                    Such surfaces are called <em>ruled surfaces</em>.
+                    Such surfaces are called <term>ruled surfaces</term>.
                 </p>
                 <p>
                     The two equations
@@ -2204,8 +2204,8 @@
         </exercise>
         <exercise xml:id="ch2-misc-2">
             <p>
-                If <m>f(x)=f(-x)</m> for all values of <m>x</m>, <m>f(x)</m> is called an <em>even</em> function.
-                If <m>f(x)=-f(-x)</m> it is called an <em>odd</em> function.
+                If <m>f(x)=f(-x)</m> for all values of <m>x</m>, <m>f(x)</m> is called an <term>even</term> function.
+                If <m>f(x)=-f(-x)</m> it is called an <term>odd</term> function.
                 Show that any function of <m>x</m>, defined for all values of <m>x</m>, is the sum of an even and an odd function of <m>x</m>.
                 [Use the identity <m>f(x)=\frac{1}{2}\{f(x)+f(-x)\}+\frac{1}{2}\{f(x)-f(-x)\}</m>.]
             </p>
@@ -2537,7 +2537,7 @@
             <p>
                 In <xref ref="ch1" text="custom">Chapter I.</xref> we indicated one or two simple geometrical constructions for a length equal to <m>\sqrt{2}</m>, starting from a given unit length.
                 We also showed how to construct the roots of any quadratic equation <m>ax^2+2bx+c=0</m>, it being supposed that we can construct lines whose lengths are equal to any of the ratios of the quantities <m>a</m>, <m>b</m>, <m>c</m>.
-                All these constructions were what may be called Euclidean constructions; they depended on the ruler and compass only.
+                All these constructions were what may be called <term>Euclidean constructions</term>; they depended on the ruler and compass only.
             </p>
             <p>
                 It is fairly obvious that any irrational expression, however complicated, can be constructed by means of these methods, <em>provided it only contains square roots</em>.
@@ -2616,7 +2616,7 @@
                 <md>
                     (x^2+y^2)x-y^2=0
                 </md>
-                (the <em>Cissoid of Diocles</em>).
+                (the <term>Cissoid of Diocles</term>).
                 Sketch the curve.
                 Take along the axis of <m>y</m> a length <m>OD=2</m>.
                 Let <m>AD</m> cut the curve in <m>P</m> and <m>OP</m> cut the tangent at <m>A</m> in <m>Q</m>.

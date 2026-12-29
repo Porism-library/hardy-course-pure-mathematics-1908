@@ -639,7 +639,7 @@
             <title>Contact of the <m>n</m>th order</title>
             <statement>
                 <p>
-                    If <m>f(\xi)=\phi(\xi)</m>, <m>f'(\xi)=\phi'(\xi)</m>, <m>\dots</m> <m>f^{(n-1)}(\xi)=\phi^{(n-1)}(\xi)</m>, but <m>f^{(n)}(\xi) \neq \phi^{(n)}(\xi)</m>, the curves <m>y=f(x)</m>, <m>y=\phi(x)</m> will be said to have contact of the <m>n</m>th order for <m>x=\xi</m>.
+                    If <m>f(\xi)=\phi(\xi)</m>, <m>f'(\xi)=\phi'(\xi)</m>, <m>\dots</m> <m>f^{(n-1)}(\xi)=\phi^{(n-1)}(\xi)</m>, but <m>f^{(n)}(\xi) \neq \phi^{(n)}(\xi)</m>, the curves <m>y=f(x)</m>, <m>y=\phi(x)</m> will be said to have <term>contact of the <m>n</m>th order</term> for <m>x=\xi</m>.
                 </p>
             </statement>
         </definition>
@@ -665,7 +665,7 @@
             <exercise xml:id="ch7-ex-LXI-2">
                 <p>
                     The fact that the line is to have simple contact with the curve completely determines the line.
-                    In order that the tangent should have <em>contact of the second order</em> with the curve we must have <m>f''(\xi)=\phi''(\xi)</m>, i.e. <m>f''(\xi)=0</m>.
+                    In order that the tangent should have <term>contact of the second order</term> with the curve we must have <m>f''(\xi)=\phi''(\xi)</m>, i.e. <m>f''(\xi)=0</m>.
                     A point at which the tangent to a curve has contact of the second order is called a <term>point of inflexion</term>.
                 </p>
             </exercise>
@@ -753,7 +753,7 @@
                 </p>
                 <p>
                     The circle which has contact of the second order with the curve at the point <m>(\xi, \eta)</m> is called the <term>circle of curvature</term>, and its radius the <term>radius of curvature</term>.
-                    The <term>measure of curvature</term> (or simply the <em>curvature</em>) is the reciprocal of the radius: thus the measure of curvature is <m>f''(\xi)/\{1+[f'(\xi)]^2\}^{3/2}</m>, or
+                    The <term>measure of curvature</term> (or simply the <term>curvature</term>) is the reciprocal of the radius: thus the measure of curvature is <m>f''(\xi)/\{1+[f'(\xi)]^2\}^{3/2}</m>, or
                     <md>
                         \frac{d^2\eta}{d\xi^2}\bigg/\left\{1+\left(\frac{d\eta}{d\xi}\right)^2\right\}^{3/2}.
                     </md>
@@ -848,7 +848,7 @@
             or simply <m>f_x'</m>, <m>f_y'</m> or <m>f_x</m>, <m>f_y</m>.
             It is usual to call these differential
             <!-- page 263 (PDF 283) -->
-            coefficients <em>partial differential coefficients</em>, and the process of forming them <em>partial differentiation</em>.
+            coefficients <term>partial differential coefficients</term>, and the process of forming them <term>partial differentiation</term>.
             We shall not, however, adopt this method of expression, which is apt to be misleading, and to lead the reader to imagine that there is some mystery about the process of <sq>partial differentiation.</sq>
             In point of fact it is exactly the same process as <sq>ordinary differentiation.</sq>
             The only novelty which occurs is the presence of a second variable <m>y</m> in <m>f(x, y)</m>.
@@ -1333,11 +1333,11 @@
                 <title>Independent and non-independent functions</title>
                 <p>
                     Let <m>u</m> and <m>v</m> be functions of <m>x</m> and <m>y</m>: and suppose that <m>x</m> and <m>y</m> vary in such a way that <m>u</m> remains constant.
-                    In general, of course, <m>v</m> will not remain constant; in this case we shall say that <m>u</m> and <m>v</m> are <em>independent</em> functions.
+                    In general, of course, <m>v</m> will not remain constant; in this case we shall say that <m>u</m> and <m>v</m> are <term>independent</term> functions.
                     If on the other hand the constancy of <m>u</m> does involve the constancy of <m>v</m>, then to a given value of <m>u</m> corresponds one (or several) definite values of <m>v</m>, and <m>v</m> may be regarded as a function of <m>u</m>.
                 </p>
                 <p>
-                    In this case we shall say that <m>u</m> and <m>v</m> are <em>non-independent</em> functions of <m>x</m> and <m>y</m>, or functions of <m>x</m> and <m>y</m> connected by a functional relation.
+                    In this case we shall say that <m>u</m> and <m>v</m> are <term>non-independent</term> functions of <m>x</m> and <m>y</m>, or functions of <m>x</m> and <m>y</m> connected by a functional relation.
                     Show that the necessary and sufficient condition that <m>u</m> and <m>v</m> should be connected by a functional relation is that
                     <md>
                         J=u_xv_y-u_yv_x
@@ -1368,7 +1368,7 @@
                     The first alternative would show that <m>u</m> was a mere constant, the second that <m>u</m> and <m>v</m> are both functions of <m>y</m> only, and therefore <m>v</m> a function of <m>u</m>.
                 </p>
                 <p>
-                    It is usual to call <m>J</m> the <em>Jacobian</em> of <m>u</m> and <m>v</m> with respect to <m>x</m> and <m>y</m>.
+                    It is usual to call <m>J</m> the <term>Jacobian</term> of <m>u</m> and <m>v</m> with respect to <m>x</m> and <m>y</m>.
                     It can be shown by an extension of this argument that three functions <m>u</m>, <m>v</m>, <m>w</m> of three independent variables <m>x</m>, <m>y</m>, <m>z</m> are connected by a functional relation if and only if
                     <md>
                         J=\begin{vmatrix} u_x \amp v_x \amp w_x \\ u_y \amp v_y \amp w_y \\ u_z \amp v_z \amp w_z \end{vmatrix}
@@ -1407,7 +1407,7 @@
         <title>Definite Integrals and Areas</title>
 
         <p>
-            It will be remembered that, in <xref ref="ch6" text="custom">Ch. VI</xref>, <xref ref="ch6-art-127" text="custom">§ 127</xref>, we assumed that if <m>f(x)</m> is a continuous function of <m>x</m> the region <m>PpqQ</m> shown in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref> has associated with it a definite number which we call its <em>area</em>.
+            It will be remembered that, in <xref ref="ch6" text="custom">Ch. VI</xref>, <xref ref="ch6-art-127" text="custom">§ 127</xref>, we assumed that if <m>f(x)</m> is a continuous function of <m>x</m> the region <m>PpqQ</m> shown in <xref ref="ch7-figure-57" text="custom">Fig. 57</xref> has associated with it a definite number which we call its <term>area</term>.
             If we fix <m>Op=a</m>, but let <m>Oq=x</m> vary, it is clear that this area is a function of <m>x</m>, which, as in <xref ref="ch6-art-127" text="custom">§ 127</xref>, we denote by <m>S(x)</m>.
         </p>
 
@@ -1439,7 +1439,7 @@
             Let <m>P</m>, <m>Q</m> be the points whose abscissae <m>Op</m>, <m>Oq</m> are <m>a</m> and <m>b</m> respectively.
             Draw parallels to the axes of coordinates as shown in <xref ref="ch7-figure-58a" text="custom">Fig. 58<m>a</m></xref>;
             <!-- page 272 (PDF 292) -->
-            and denote the area of the rectangle <m>pQ</m> bounded by a thick line (which we call the <em>outer</em> rectangle) by <m>S_0</m>, and the area of the shaded rectangle <m>Pq</m> (which we call the <em>inner</em> rectangle) by <m>s_0</m>.
+            and denote the area of the rectangle <m>pQ</m> bounded by a thick line (which we call the <term>outer</term> rectangle) by <m>S_0</m>, and the area of the shaded rectangle <m>Pq</m> (which we call the <term>inner</term> rectangle) by <m>s_0</m>.
             The outer rectangle includes and the inner is included by the curvilinear region <m>PpqQ</m>: and
             <md>
                 S_0-s_0=\text{rect. }PQ=(b-a)\{f(b)-f(a)\}.
@@ -1524,7 +1524,7 @@
         <definition xml:id="ch7-def-area">
             <statement>
                 <p>
-                    Divide <m>pq</m> into <m>2^n</m> equal parts, and form the two sets of rectangles, of total areas <m>S_n</m>, <m>s_n</m>, as indicated in <xref ref="ch7-figure-58" text="custom">Fig. 58 <m>a\,b\,c</m></xref>; then <m>S_n</m> and <m>s_n</m> tend, as <m>n\to\infty</m>, to a common limit <m>S</m>, which we call the area of the region.
+                    Divide <m>pq</m> into <m>2^n</m> equal parts, and form the two sets of rectangles, of total areas <m>S_n</m>, <m>s_n</m>, as indicated in <xref ref="ch7-figure-58" text="custom">Fig. 58 <m>a\,b\,c</m></xref>; then <m>S_n</m> and <m>s_n</m> tend, as <m>n\to\infty</m>, to a common limit <m>S</m>, which we call the <term>area</term> of the region.
                 </p>
             </statement>
         </definition>
@@ -1591,7 +1591,7 @@
                     <md>
                         x_1-x_0,\quad x_2-x_1,\quad \dots,\quad x_\nu-x_{\nu-1}
                     </md>
-                    are less than <m>\delta</m>, the two sums <m>\Sigma_\nu</m>, <m>\sigma_\nu</m> tend to a common limit <m>s</m>, which we define to be the area of the region <m>PpqQ</m>.
+                    are less than <m>\delta</m>, the two sums <m>\Sigma_\nu</m>, <m>\sigma_\nu</m> tend to a common limit <m>s</m>, which we define to be the <term>area</term> of the region <m>PpqQ</m>.
                     <!-- The page prints a lower-case s here, where § 138 calls the limit S (checked at 300 dpi). -->
                 </p>
             </statement>
@@ -2788,7 +2788,7 @@
             <p>
                 <!-- The footnote mark is printed after the title "Homogeneous functions"; PreTeXt allows no footnote in a title, so the note hangs on the first word. -->
                 If<!-- Original: footnote * on page 291 --><fn xml:id="ch7-fn-11">In this and the following examples the reader is to assume the continuity of all the derivatives which occur.</fn> <m>u=x^nf(y/x, z/x, \dots)</m>, <m>u</m> is unaltered, save for a factor <m>\lambda^n</m>, if <m>x</m>, <m>y</m>, <m>z</m>, <m>\dots</m> are all increased in the ratio <m>\lambda:1</m>.
-                In these circumstances <m>u</m> is called a <em>homogeneous function of degree <m>n</m></em> in the variables <m>x</m>, <m>y</m>, <m>z</m>, <m>\dots</m>.
+                In these circumstances <m>u</m> is called a <term>homogeneous function of degree <m>n</m></term> in the variables <m>x</m>, <m>y</m>, <m>z</m>, <m>\dots</m>.
                 Prove that if <m>u</m> is homogeneous and of degree <m>n</m>, then
                 <md>
                     x\frac{du}{dx}+y\frac{du}{dy}+z\frac{du}{dz}+\dots=nu.

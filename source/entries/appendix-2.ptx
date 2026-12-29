@@ -154,7 +154,7 @@
         The really important case (as is suggested by the instances which we
         gave from Ch. <xref ref="ch9" text="custom">IX</xref>) is that in which each operation is one which involves
         a passage to the limit, such as a differentiation or the summation of an
-        infinite series: such operations are called <em>limit operations</em>. The general
+        infinite series: such operations are called <term>limit operations</term>. The general
         question as to the circumstances in which two given limit operations are
         commutative is one of the most important in all mathematics. But to
         attempt to deal with general questions of this character by means of general

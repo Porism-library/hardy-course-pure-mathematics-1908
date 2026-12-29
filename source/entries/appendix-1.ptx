@@ -153,7 +153,7 @@
     </p>
 
     <p>
-        We define, precisely on the lines of <xref ref="ch5-art-89" text="custom">§ 89</xref>, the <em>upper and lower limits</em> of a function <m>f(x, y)</m>, for all pairs of values of <m>x</m> and <m>y</m> corresponding to any point of any region in the plane of <m>(x, y)</m> bounded by an ordinary closed curve.
+        We define, precisely on the lines of <xref ref="ch5-art-89" text="custom">§ 89</xref>, the <term>upper and lower limits</term> of a function <m>f(x, y)</m>, for all pairs of values of <m>x</m> and <m>y</m> corresponding to any point of any region in the plane of <m>(x, y)</m> bounded by an ordinary closed curve.
         And we can prove, much as in <xref ref="ch5-art-89" text="custom">§ 89</xref>, that a continuous function <m>f(x, y)</m> attains its upper and lower limits in any such region.
     </p>
 

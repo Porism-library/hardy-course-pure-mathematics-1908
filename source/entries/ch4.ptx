@@ -21,7 +21,7 @@
         </p>
 
         <p>
-            Then the aggregates of values of <m>x</m> for which these functions are defined or, as we may say, the <em>fields of definition</em> of the functions, consist of (i) <em>all</em> values of <m>x</m>, (ii) <em>all positive</em> values of <m>x</m>, (iii) <em>all rational</em> values of <m>x</m>, (iv) <em>all positive rational</em> values of <m>x</m>, (v) <em>all integral</em> values of <m>x</m>, (vi), (vii) <em>all positive integral</em> values of <m>x</m>, (viii) a certain number of positive integral values of <m>x</m>, viz., <m>1, 2, \dots, N</m>, where <m>N</m> is the total number of convicts at Dartmoor at the present moment of time<!-- Original: footnote * on page 108 --><fn xml:id="ch4-fn-1">In the last case <m>N</m> depends on the time, and convict <m>x</m>, where <m>x</m> has a definite value, is a different individual at different moments of time. Thus if we take different moments of time into consideration we have a simple example of a function <m>y=F(x, t)</m> of <em>two</em> variables, defined for a certain range of values of <m>t</m>, viz. from the time of the establishment of Dartmoor prison to the time of its abandonment, and for a certain number of positive integral values of <m>x</m>, this number varying with <m>t</m>.</fn>.
+            Then the aggregates of values of <m>x</m> for which these functions are defined or, as we may say, the <term>fields of definition</term> of the functions, consist of (i) <em>all</em> values of <m>x</m>, (ii) <em>all positive</em> values of <m>x</m>, (iii) <em>all rational</em> values of <m>x</m>, (iv) <em>all positive rational</em> values of <m>x</m>, (v) <em>all integral</em> values of <m>x</m>, (vi), (vii) <em>all positive integral</em> values of <m>x</m>, (viii) a certain number of positive integral values of <m>x</m>, viz., <m>1, 2, \dots, N</m>, where <m>N</m> is the total number of convicts at Dartmoor at the present moment of time<!-- Original: footnote * on page 108 --><fn xml:id="ch4-fn-1">In the last case <m>N</m> depends on the time, and convict <m>x</m>, where <m>x</m> has a definite value, is a different individual at different moments of time. Thus if we take different moments of time into consideration we have a simple example of a function <m>y=F(x, t)</m> of <em>two</em> variables, defined for a certain range of values of <m>t</m>, viz. from the time of the establishment of Dartmoor prison to the time of its abandonment, and for a certain number of positive integral values of <m>x</m>, this number varying with <m>t</m>.</fn>.
         </p>
         <!-- small type ends -->
 
@@ -59,7 +59,7 @@
         <!-- small type begins -->
         <p>
             The problem of determining a function of <m>x</m> which shall assume, for all positive integral values of <m>x</m>, values agreeing with those of a given function of <m>n</m>, is of extreme importance in higher mathematics.
-            It is called the <em>problem of functional interpolation</em>.
+            It is called the <term>problem of functional interpolation</term>.
         </p>
 
         <p>
@@ -452,7 +452,7 @@
         <title>Definition of a limit</title>
 
         <p>
-            After the discussion which precedes the reader should be in a position to appreciate the general notion of a <em>limit</em>.
+            After the discussion which precedes the reader should be in a position to appreciate the general notion of a <term>limit</term>.
             Roughly we may say that <m>\phi(n)</m> <em>tends to a limit <m>l</m> as <m>n</m> tends to <m>\infty</m> if <m>\phi(n)</m> is nearly equal to <m>l</m> when <m>n</m> is large</em>.
             But although the meaning of this statement should be clear enough after the preceding explanations, it is not, as it stands, precise enough to serve as a strict mathematical definition.
             <!-- page 118 (PDF 138) -->
@@ -468,7 +468,7 @@
         <definition xml:id="ch4-def-I">
             <statement>
                 <p>
-                    The function <m>\phi(n)</m> is said to tend to the limit <m>l</m> as <m>n</m> tends to <m>\infty</m>, if, however small be the positive number <m>\delta</m>, <m>\phi(n)</m> differs from <m>l</m> by less than <m>\delta</m> for sufficiently large values of <m>n</m>; or if, however small be the positive number <m>\delta</m>, we can determine a value <m>n_0</m> corresponding to <m>\delta</m> and such that <m>\phi(n)</m> differs from <m>l</m> by less than <m>\delta</m> for all values of <m>n</m> greater than or equal to <m>n_0</m>.
+                    The function <m>\phi(n)</m> is said to <term>tend to the limit</term> <m>l</m> as <m>n</m> tends to <m>\infty</m>, if, however small be the positive number <m>\delta</m>, <m>\phi(n)</m> differs from <m>l</m> by less than <m>\delta</m> for sufficiently large values of <m>n</m>; or if, however small be the positive number <m>\delta</m>, we can determine a value <m>n_0</m> corresponding to <m>\delta</m> and such that <m>\phi(n)</m> differs from <m>l</m> by less than <m>\delta</m> for all values of <m>n</m> greater than or equal to <m>n_0</m>.
                 </p>
             </statement>
         </definition>
@@ -545,7 +545,7 @@
         <definition xml:id="ch4-def-II">
             <statement>
                 <p>
-                    The function <m>\phi(n)</m> is said to tend to <m>+\infty</m> (positive infinity) with <m>n</m>, if, when any number <m>G</m>, however large, is assigned, we can determine <m>n_0</m> so that <m>\phi(n) \gt G</m> for <m>n \geqq n_0</m>; or if, however large <m>G</m> may be, <m>\phi(n) \gt G</m> for sufficiently large values of <m>n</m>.
+                    The function <m>\phi(n)</m> is said to <term>tend to <m>+\infty</m></term> (positive infinity) with <m>n</m>, if, when any number <m>G</m>, however large, is assigned, we can determine <m>n_0</m> so that <m>\phi(n) \gt G</m> for <m>n \geqq n_0</m>; or if, however large <m>G</m> may be, <m>\phi(n) \gt G</m> for sufficiently large values of <m>n</m>.
                 </p>
             </statement>
         </definition>
@@ -1789,7 +1789,7 @@
         <definition xml:id="ch4-def-increase-steadily">
             <statement>
                 <p>
-                    The function <m>\phi(n)</m> will be said to increase steadily with <m>n</m> if <m>\phi(n+1) \geqq \phi(n)</m> for all values of <m>n</m>.
+                    The function <m>\phi(n)</m> will be said to <term>increase steadily</term> with <m>n</m> if <m>\phi(n+1) \geqq \phi(n)</m> for all values of <m>n</m>.
                 </p>
             </statement>
         </definition>
@@ -2342,12 +2342,12 @@
             <md>
                 u_1+u_2+\dots,
             </md>
-            a <term>convergent infinite series</term>, and we shall call <m>s</m> the <em>sum</em> of the series, or the sum of <em>all</em> the terms of the series.
+            a <term>convergent infinite series</term>, and we shall call <m>s</m> the <term>sum</term> of the series, or the sum of <em>all</em> the terms of the series.
         </p>
 
         <p>
             <!-- From here to the end of the article the page prints the series as u₀ + u₁ + … (checked at 300 dpi), though s_n is "the sum of the first n terms". Kept as printed. -->
-            Thus to say that the series <m>u_0+u_1+\dots</m> <em>converges and has the sum <m>s</m></em>, or <em>converges to the sum <m>s</m></em> or simply <em>converges to <m>s</m></em>, is merely another way of stating that the sum <m>s_n=u_0+u_1+\dots+u_n</m> of the first <m>n</m> terms tends to the limit <m>s</m> as <m>n\to\infty</m>, and the consideration of such infinite series introduces no new ideas beyond those with which the early part of this chapter should already have made the reader familiar.
+            Thus to say that the series <m>u_0+u_1+\dots</m> <em>converges and has the sum <m>s</m></em>, or <term>converges to the sum <m>s</m></term> or simply <em>converges to <m>s</m></em>, is merely another way of stating that the sum <m>s_n=u_0+u_1+\dots+u_n</m> of the first <m>n</m> terms tends to the limit <m>s</m> as <m>n\to\infty</m>, and the consideration of such infinite series introduces no new ideas beyond those with which the early part of this chapter should already have made the reader familiar.
             In fact the sum <m>s_n</m> is merely a function <m>\phi(n)</m>, such as we have been considering, expressed in a particular form.
             And any function <m>\phi(n)</m> may be expressed in this form, by writing
             <md>
@@ -2361,7 +2361,7 @@
         </p>
 
         <p>
-            If <m>s_n\to +\infty</m> or to <m>-\infty</m> we shall say that the series <m>u_0+u_1+\dots</m> is <term>divergent</term> or, <em>diverges to <m>+\infty</m>, or <m>-\infty</m></em>, as the case may be.
+            If <m>s_n\to +\infty</m> or to <m>-\infty</m> we shall say that the series <m>u_0+u_1+\dots</m> is <term>divergent</term> or, <term>diverges to <m>+\infty</m>, or <m>-\infty</m></term>, as the case may be.
             These phrases too may be applied to any function <m>\phi(n)</m><mdash/>e.g. if <m>\phi(n)\to +\infty</m> we may say that <m>\phi(n)</m> <em>diverges to <m>+\infty</m></em>.
             If <m>s_n</m> does not tend to a limit or to <m>+\infty</m> or to <m>-\infty</m> it oscillates finitely or infinitely: in this case we say that the series <m>u_0+u_1+\dots</m> oscillates finitely or infinitely.
         </p>
@@ -2517,7 +2517,7 @@
         <title>The infinite geometrical series</title>
 
         <p>
-            We shall now consider the <sq>geometrical</sq> series, whose general term is <m>u_n=r^{n-1}</m>.
+            We shall now consider the <sq><term>geometrical</term></sq> series, whose general term is <m>u_n=r^{n-1}</m>.
             In this case
             <md>
                 s_n=1+r+r^2+\dots+r^{n-1}=(1-r^n)/(1-r),

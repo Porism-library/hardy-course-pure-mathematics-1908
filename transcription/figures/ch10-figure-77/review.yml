@@ -1,0 +1,15 @@
+figure: ch10-figure-77
+findings:
+  - kind: style
+    severity: minor
+    where: "curves I, II, VI, VII against III, IV, V; e.g. VI beside V near (250, 420), II beside III near (90, 340)"
+    scan_shows: "All seven level curves are drawn with roughly the same stroke (about 7-8 px at 8 px/unit in zooms); VI is no heavier than V, and II is no heavier than III."
+    redraw_shows: "Curves I, II, VI and VII are at thickness 1.8 and III, IV, V at 1.3, so I, II, VI, VII look visibly heavier, as if picked out. In Hardy a thick curve means something (the text just before speaks of 'the thick one'), so the extra contrast could suggest an emphasis the scan doesn't have. Making all seven the same thickness would fix it."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "real axis at x ≈ 93 (about -2.7), between the -3 and -2 dots; also a speck at (127, 290)"
+    scan_shows: "A small dot sitting on the real axis at x ≈ 93, between the dots at -3 and -2, about the size of the marked dots, and a smaller speck just above the axis at x ≈ 127. Neither has a label and the text names no point there, so both are probably blemishes on the print."
+    redraw_shows: "No dot at either place; only the five labelled dots at -3, -2, -1, 0, 1."
+    confidence: low
+summary: "Faithful redraw: every curve, label, dot and line of the scan is there, in the right place. The order and spacing of III, IV, V and VI where they crowd together to the right of the origin, and the open ends of IV, match the scan, and the annotations are correct. The only differences are an added contrast in stroke weight between the curves, and an unlabelled dot on the axis near -2.7 that is probably a print blemish."

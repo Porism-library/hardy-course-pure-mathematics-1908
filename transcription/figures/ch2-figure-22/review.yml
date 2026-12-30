@@ -1,0 +1,9 @@
+figure: ch2-figure-22
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the label C, near (246, 537)"
+    scan_shows: "C is a point of its own in the text: P's projection on the axis OZ and the centre of the upper circle."
+    redraw_shows: "The label C has no node of its own. It hangs under the radius CP in the point-P group. C can still be found, and the circle and OZ annotations state its incidences, but a listener looking for the point C finds it only as part of the radius CP."
+    confidence: medium
+summary: "The redraw matches the scan line for line. The axes, both nappes and their ellipses, the diameter, OP, CP, PP' and OP' are all where the scan has them. P lies on the upper ellipse, the right generator crosses PP' as in the scan, and every label matches. The only finding is a minor grouping choice: the label C is filed under CP."

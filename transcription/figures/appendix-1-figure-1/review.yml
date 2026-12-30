@@ -1,0 +1,9 @@
+figure: appendix-1-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "both arrowheads on gamma, upper near (252, 351), lower near (321, 216)"
+    scan_shows: "open, barbed arrowheads: two long thin strokes (about 10-12 units) spreading back from the tip, with no fill"
+    redraw_shows: "small filled triangular arrowheads (arrow-width 6); place and direction match the scan"
+    confidence: high
+summary: "The redraw is faithful. Axes (including their ends), the leaf-shaped path gamma with its four axis crossings, the corner at z, both arrow directions (upper pointing left, lower pointing up-right) and the labels gamma and z all match the scan. The only difference is the arrowheads: open barbs in the scan, filled heads in the redraw. Side note, outside the redraw itself: the transcription's description_in_the_transcription gives the direction backwards ('from z downwards to the left ... back up to z along the upper side'). The scan's arrows, and the redraw's annotation, have the path leave z along the upper side and come back along the lower side, which is counter-clockwise."

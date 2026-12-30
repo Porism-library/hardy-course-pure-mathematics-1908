@@ -1,0 +1,15 @@
+figure: ch1-figure-3
+findings:
+  - kind: place
+    severity: minor
+    where: "point M, near (453, 233)"
+    scan_shows: "P'Q', PM and the circle meet in one point at about (454, 234)."
+    redraw_shows: "M is defined at (453.4, 232.5). It lies on PX and on the circle, but about 2 units below the line P'Q' (from Qp (40, 47.5) to Pp (626, 312.5), which is at y ≈ 234.4 there). So the three do not quite meet in one point. You can't see this at print size; fix it by putting M on P'Q' (e.g. y ≈ 234) and moving X slightly if needed."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "upper-left arc of the circle, near (238, 270)"
+    scan_shows: "The hand-drawn circle is a little flattened here; the arc passes at about x = 240 at y = 270."
+    redraw_shows: "A true circle (centre (333, 180.5), radius 131) passes at about x = 237. That's about 3 units inside the scan's arc, and the overlay shows a thin blue edge there. Probably just the engraver's uneven circle."
+    confidence: low
+summary: "The redraw matches the scan: all lines, points and labels (P, Q, P′, Q′, M, N, X, Y) are present and in place, with the same crossings, and the annotations agree with the text. The only differences are a sub-line-width offset of M from P′Q′ and a slight deviation where the scan's circle is hand-drawn."

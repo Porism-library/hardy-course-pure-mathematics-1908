@@ -1,0 +1,9 @@
+figure: ch1-figure-4
+findings:
+  - kind: missing
+    severity: minor
+    where: "left end of the line L, x = 22, y = 171"
+    scan_shows: "the line ends in a small round blob about two units across, a little thicker than the stroke; the right end at x = 1025 has only a slight swelling. It is probably a blot left by the pen or the printing, not a point the figure marks."
+    redraw_shows: "a plain square line end, with no dot"
+    confidence: low
+summary: "The redraw is faithful. The line, the vertical through P, and the ticks and labels for A0, the five T's and the four U's all match the scan in position, length, the side they're on and how they're spaced. The annotations are correct and complete. The only possible difference is a small blob at the left end of L, which is probably a printing blot."

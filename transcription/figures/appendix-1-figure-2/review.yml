@@ -1,0 +1,15 @@
+figure: appendix-1-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "all four direction arrows: path a near (300, 413) and (302, 295); path b near (267, 335) and (330, 180)"
+    scan_shows: "Large open chevron arrowheads: two thin barbs, each about 10 units long, drawn across the curve with no fill."
+    redraw_shows: "Small filled triangular arrowheads (arrow-width 5), about a third of the scan's size. They are in the same places and point the same way."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "path-b annotation"
+    scan_shows: "Path b crosses the vertical axis above the origin (y ≈ 278), the horizontal axis left of the origin (x ≈ 73), the vertical axis below it (y ≈ 92) and the horizontal axis right of it (x ≈ 300). It also crosses the solid path a just left of the vertical axis, near (128, 270)."
+    redraw_shows: "The drawing matches the scan. The annotation says 'crossing the vertical axis, going round below and to the left of the origin, crossing both axes again', which leaves the left crossing of the horizontal axis implicit and does not mention that path b crosses path a. The text does not rely on either, so this is only a matter of completeness."
+    confidence: medium
+summary: "The redraw is faithful. Both paths, the axes, the crossings, the place where the paths meet at Z, the dashing and the labels (a), (b), Γ and Z all match the scan within a line's width. The only differences are the smaller filled arrowheads and a slightly incomplete path-b annotation."

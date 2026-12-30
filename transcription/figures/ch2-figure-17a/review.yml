@@ -1,0 +1,9 @@
+figure: ch2-figure-17a
+findings:
+  - kind: style
+    severity: minor
+    where: "the three dotted risers, at x = 166, 358, 459"
+    scan_shows: "dashes a little heavier and longer (about 3 units thick, roughly 6-unit dashes), so the risers read as somewhat bolder than the axes"
+    redraw_shows: "thickness 2, dash \"5 3\": a little lighter and finer than the axes"
+    confidence: low
+summary: "Faithful: the axes, the five steps (with the step at height 0 lying along the x axis), the three dotted risers, the labels 0, 1, 2 and the single small mark at 2 all match the scan in place and topology. The annotations are correct and complete. The only difference is a slightly lighter dash weight on the risers."

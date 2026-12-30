@@ -1,0 +1,21 @@
+figure: ch2-figure-9
+findings:
+  - kind: style
+    severity: minor
+    where: "top end of the left branch, near (95, 650)"
+    scan_shows: "The left branch ends cleanly at about (95, 656) as one smooth stroke."
+    redraw_shows: "The spline's first two points (95,656) and (100,633) give a small visible hook or kink at the very end of the branch."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the parabola, near (220, 298), near the origin, and near (680, 127)"
+    scan_shows: "A smooth, evenly bending parabola."
+    redraw_shows: "The spline through the hand-placed points shows faint corners where the curvature changes, most visibly on the left branch just below (-1,1) and low on the right branch just below P0. It stays on the scan's line within about a line's width."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "tick at (1,1), y = 248, x 758 to 768"
+    scan_shows: "The short tick lies on the left of the right branch, in the gap between the chord and the curve, and stops at the curve (about x 758 to 765)."
+    redraw_shows: "The tick runs from x 758 to 768, so it crosses the curve and sticks out a little on the right. The (-1,1) tick crosses its branch in both."
+    confidence: medium
+summary: "Every line, tick and label of the scan is in the redraw, in the right place and with the right topology (chord above the arc, N at the corner, the vertical through P1 rising from the axis). The annotations are correct and complete. Only small differences in stroke shape remain: a hook at the top-left end, faint corners in the spline, and the (1,1) tick overshooting the curve."

@@ -1,0 +1,3 @@
+figure: ch2-figure-16
+findings: []
+summary: "The redraw matches the scan: four straight lines with the same ends and crossings, and the curve with the same axis crossing near x = 434. Its turning points touch y = -x at about x = 411 and 382 and y = x at about x = 392 and 367, and it stops on y = -x near x = 365, as in the scan. The annotations are correct and state the incidences the text uses. The only other difference is a tiny break in the printed curve where it crosses the axis near x = 401, which looks like a printing flaw, so I did not count it."

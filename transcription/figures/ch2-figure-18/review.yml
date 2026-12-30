@@ -1,0 +1,15 @@
+figure: ch2-figure-18
+findings:
+  - kind: place
+    severity: minor
+    where: "the arc L, between about (395, 288) and (425, 325), on either side of the origin"
+    scan_shows: "A smooth arc. The lower branch meets the origin at about 45 degrees and flattens steadily toward its lower-left end. The upper branch leaves the origin steeply and bends smoothly to about 45 degrees. There is no visible elbow."
+    redraw_shows: "The spline has a slight wobble: the lower branch bends sharply at about (400, 293), then climbs steeply into the origin, and the upper branch shows a small elbow near (420, 321). This gives a faint S-kink that the printed arc does not have. Its end points and its passage through the origin are correct."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the line P where it crosses the axis of x, x about 822, y about 300 to 312"
+    scan_shows: "The lower part of P starts about 3 to 4 units below the axis, so the line seems to have a hairline break just under the axis. The upper part reaches the axis. This is most likely an inking flaw: the text says y takes every value from -1 to +1 at x = 3, which includes 0."
+    redraw_shows: "P is one unbroken line through the axis. This is probably the right reading. The break is noted only in case it was meant."
+    confidence: low
+summary: "Faithful redraw. All the parts are present: the axes, arc L, lines M, N and P, the tick at A, the dots B, C and D, and every label with its coordinates. Each is in place, and the annotations correctly state the text's formulas and incidences. The only differences are a slight kink in the spline for L and a hairline break in the printed P that is probably an inking flaw."

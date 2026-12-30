@@ -1,0 +1,15 @@
+figure: appendix-1-figure-3
+findings:
+  - kind: style
+    severity: minor
+    where: "all six arrowheads: on gamma near (230,353) and (445,298), and round the square x = 311 to 365, y = 269 to 323"
+    scan_shows: "open arrowheads, two short strokes in a V (or a Y on the vertical sides), with no fill"
+    redraw_shows: "filled triangular arrowheads. They sit in the same places and point the same ways"
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "left end of the horizontal parallel y = 161, near x = 41 to 46"
+    scan_shows: "the line starts at the vertical x = 46 and leaves a gap of about 4 units before gamma (gamma is at x = 42 there)"
+    redraw_shows: "the line runs all the way to gamma at x = 41"
+    confidence: medium
+summary: "The redraw matches the scan: the outline of gamma, all 8 horizontal and 11 vertical parallels with their ends, the labels gamma and z, both arrows on gamma, and the four arrows round the middle square, all in place and pointing the right way. The annotations are correct. The only differences are the arrowhead style and a tiny gap at one line end."

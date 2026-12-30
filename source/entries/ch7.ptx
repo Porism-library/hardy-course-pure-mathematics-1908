@@ -187,8 +187,8 @@
             <exercise xml:id="ch7-ex-LVII-8">
                 <p>
                     Apply this process to the equation <m>x^2=2</m>, taking <m>\xi=3/2</m> as the first approximation.
-                    [We find <m>h=-1/12</m>, <m>\xi+h=17/12=1\cdot 417\dots</m>, which is quite a good approximation, in spite of the roughness of the first.
-                    If now we repeat the process, taking <m>\xi=17/12</m>, we obtain <m>\xi+h=577/408=1\cdot 414215\dots</m>, which is correct to 5 places of decimals.
+                    [We find <m>h=-1/12</m>, <m>\xi+h=17/12=1.417\dots</m>, which is quite a good approximation, in spite of the roughness of the first.
+                    If now we repeat the process, taking <m>\xi=17/12</m>, we obtain <m>\xi+h=577/408=1.414215\dots</m>, which is correct to 5 places of decimals.
                     The reader should also test the result of taking <m>\xi=7/5</m>.]
                 </p>
             </exercise>
@@ -2209,7 +2209,7 @@
             <exercise xml:id="ch7-ex-LXVII-8">
                 <p>
                     <!-- The footnote mark is printed after the number "8"; PreTeXt allows no footnote there, so the note hangs on the first word. -->
-                    If<!-- Original: footnote * on page 283 --><fn xml:id="ch7-fn-9">Exs. 8<ndash/>12 are taken from Prof. Gibson's <pubtitle>Elementary Treatise on the Calculus</pubtitle>.</fn> <m>n \gt 1</m>, <m>\displaystyle\cdot 5 \lt \int_0^{1/2}\frac{dx}{\surd(1-x^{2n})} \lt \cdot 524</m>.
+                    If<!-- Original: footnote * on page 283 --><fn xml:id="ch7-fn-9">Exs. 8<ndash/>12 are taken from Prof. Gibson's <pubtitle>Elementary Treatise on the Calculus</pubtitle>.</fn> <m>n \gt 1</m>, <m>\displaystyle .5 \lt \int_0^{1/2}\frac{dx}{\surd(1-x^{2n})} \lt .524</m>.
                     [The first inequality follows from the fact that <m>\surd(1-x^{2n}) \lt 1</m>, the second from the fact that <m>\surd(1-x^{2n}) \gt \surd(1-x^2)</m>.]
                 </p>
             </exercise>
@@ -2225,7 +2225,7 @@
             </exercise>
             <exercise xml:id="ch7-ex-LXVII-11">
                 <p>
-                    Prove that <m>\displaystyle\cdot 573 \lt \int_1^2\frac{dx}{\surd(4-3x+x^3)} \lt \cdot 595</m>.
+                    Prove that <m>\displaystyle .573 \lt \int_1^2\frac{dx}{\surd(4-3x+x^3)} \lt .595</m>.
                     [Put <m>x=1+u</m>: then replace <m>2+3u^2+u^3</m> by <m>2+4u^2</m> and by <m>2+3u^2</m>.]
                 </p>
             </exercise>
@@ -2236,7 +2236,7 @@
                     <md>
                         \phi \lt \int_0^\phi\frac{dx}{\surd(1-\sin^2\alpha\sin^2x)} \lt \frac{\phi}{\surd(1-\sin^2\alpha\sin^2\phi)}.
                     </md>
-                    If <m>\alpha=\phi=\frac{1}{6}\pi</m>, the integral lies between <m>\cdot 523</m> and <m>\cdot 541</m>.
+                    If <m>\alpha=\phi=\frac{1}{6}\pi</m>, the integral lies between <m>.523</m> and <m>.541</m>.
                 </p>
             </exercise>
             <!-- page 284 (PDF 304) -->
@@ -3089,14 +3089,14 @@
         <exercise xml:id="ch7-misc-44">
             <p>
                 Apply Simpson's Rule to the calculation of <m>\pi</m> from the formula <m>\displaystyle\tfrac{1}{4}\pi=\int_0^1\frac{dx}{1+x^2}</m>.
-                [The result is <m>\cdot 7833\dots</m>
-                If we divide the integral into two, from 0 to <m>\frac{1}{2}</m> and <m>\frac{1}{2}</m> to 1, and apply Simpson's Rule to the two integrals separately, we obtain <m>\cdot 7853916\dots</m>.
-                The correct value is <m>\cdot 7853981\dots</m>.]
+                [The result is <m>.7833\dots</m>
+                If we divide the integral into two, from 0 to <m>\frac{1}{2}</m> and <m>\frac{1}{2}</m> to 1, and apply Simpson's Rule to the two integrals separately, we obtain <m>.7853916\dots</m>.
+                The correct value is <m>.7853981\dots</m>.]
             </p>
         </exercise>
         <exercise xml:id="ch7-misc-45">
             <p>
-                Show that <m>\displaystyle 8\cdot 9 \lt \int_3^5\surd(4+x^2)\,dx \lt 9</m>.
+                Show that <m>\displaystyle 8.9 \lt \int_3^5\surd(4+x^2)\,dx \lt 9</m>.
                 (<em>Math. Trip.</em> 1903.)
             </p>
         </exercise>

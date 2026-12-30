@@ -289,12 +289,12 @@
             <exercise xml:id="ch8-ex-LXIX-9">
                 <p>
                     <!-- The digits of the sum were counted on a 300-dpi zoom: 24 decimal places, agreeing with the sum of the first five terms. -->
-                    Sum the series <m>1+2q+2q^4+\dots</m> to 24 places of decimals when <m>q=\cdot 1</m> and to 2 places when <m>q=\cdot 9</m>.
-                    [If <m>q=\cdot 1</m> the first 5 terms give the sum <m>1\cdot 200200002000000200000000</m> and the error is
+                    Sum the series <m>1+2q+2q^4+\dots</m> to 24 places of decimals when <m>q=.1</m> and to 2 places when <m>q=.9</m>.
+                    [If <m>q=.1</m> the first 5 terms give the sum <m>1.200200002000000200000000</m> and the error is
                     <md>
                         2q^{25}+2q^{36}+\dots \lt 2q^{25}+2q^{36}+2q^{47}+\dots=2q^{25}/(1-q^{11}) \lt 3/10^{25}.
                     </md>
-                    If <m>q=\cdot 9</m> the first 8 terms give the sum <m>5\cdot 458\dots</m>, and the error is less than <m>2q^{64}/(1-q^{17}) \lt \cdot 003</m>.]
+                    If <m>q=.9</m> the first 8 terms give the sum <m>5.458\dots</m>, and the error is less than <m>2q^{64}/(1-q^{17}) \lt .003</m>.]
                 </p>
             </exercise>
             <exercise xml:id="ch8-ex-LXIX-10">

@@ -220,10 +220,10 @@
                     <li><m>\phi(n)=1-(-1)^n(1/n)</m>, <m>P</m> being the property <m>\phi(n)\lt 1</m>,</li>
                     <li><m>\phi(n)=1-(-1)^n(1/n)</m>, <m>P</m> being the property <m>\phi(n)\lt 2</m>,</li>
                     <li><m>\phi(n)=1000\{1+(-1)^n\}/n</m>, <m>P</m> being the property <m>\phi(n)\lt 1</m>,</li>
-                    <li><m>\phi(n)=1/n</m>, <m>P</m> being the property <m>\phi(n)\lt \cdot 001</m>,</li>
-                    <li><m>\phi(n)=(-1)^n/n</m>, <m>P</m> being the property <m>|\phi(n)|\lt \cdot 001</m>,</li>
-                    <li><m>\phi(n)=10000/n</m>, or <m>(-1)^n 10000/n</m>, <m>P</m> being either of the properties <m>\phi(n)\lt \cdot 001</m> or <m>|\phi(n)|\lt \cdot 001</m>,</li>
-                    <li><m>\phi(n)=(n-1)/(n+1)</m>, <m>P</m> being the property <m>1-\phi(n)\lt \cdot 0001</m>.</li>
+                    <li><m>\phi(n)=1/n</m>, <m>P</m> being the property <m>\phi(n)\lt .001</m>,</li>
+                    <li><m>\phi(n)=(-1)^n/n</m>, <m>P</m> being the property <m>|\phi(n)|\lt .001</m>,</li>
+                    <li><m>\phi(n)=10000/n</m>, or <m>(-1)^n 10000/n</m>, <m>P</m> being either of the properties <m>\phi(n)\lt .001</m> or <m>|\phi(n)|\lt .001</m>,</li>
+                    <li><m>\phi(n)=(n-1)/(n+1)</m>, <m>P</m> being the property <m>1-\phi(n)\lt .0001</m>.</li>
                 </ol>
             </p>
         </example>
@@ -247,7 +247,7 @@
 
         <p>
             But whether this is so or not we know that <m>\phi(n)</m> has the property <m>P</m> if <m>n \gt n_N</m>.
-            Thus the <m>n</m>th prime is odd if <m>n \gt 2</m> (<m>n=2</m> being the only exception to the statement), and <m>1/n \lt \cdot 001</m> if <m>n \gt 1000</m> (the first 1000 values of <m>n</m> being the exceptions), and
+            Thus the <m>n</m>th prime is odd if <m>n \gt 2</m> (<m>n=2</m> being the only exception to the statement), and <m>1/n \lt .001</m> if <m>n \gt 1000</m> (the first 1000 values of <m>n</m> being the exceptions), and
             <md>
                 1000\{1+(-1)^n\}/n \lt 1,
             </md>
@@ -262,7 +262,7 @@
         </p>
 
         <p>
-            Thus we may say that <sq>all large primes are odd,</sq> or that <sq><m>1/n</m> is less than <m>\cdot 001</m> for large values of <m>n</m>.</sq>
+            Thus we may say that <sq>all large primes are odd,</sq> or that <sq><m>1/n</m> is less than <m>.001</m> for large values of <m>n</m>.</sq>
             And the reader must make himself familiar with the use of the word <em>large</em> in statements of this kind.
             <em>Large</em> is in fact a word which, standing by itself, has no more absolute meaning in mathematics than in the language of common sense.
             It is a truism that in common life a number which is large in one connection is small in another; 6 goals is a large score in a football match, but 6 runs is not a large score in a cricket match; and 300 runs is a large score, but £300 is not a large income<mdash/>and so of course in mathematics <em>large</em> generally means <em>large enough</em>, and what is large enough for one purpose may not be large enough for another.
@@ -333,25 +333,25 @@
         </p>
 
         <p>
-            We have already considered the statement <sq><em><m>1/n</m> is less than</em> <m>\cdot 01</m> <em>for large values of <m>n</m>.</em></sq>
-            This, we saw, means that the inequality <m>1/n \lt \cdot 01</m> is true for all values of <m>n</m> greater than some definite value, in fact greater than 100.
-            Similarly it is true that <sq><em><m>1/n</m> is less than</em> <m>\cdot 0001</m> <em>for large values of <m>n</m></em></sq>: in fact <m>1/n \lt \cdot 0001</m> if <m>n \gt 10000</m>.
-            And instead of <m>\cdot 01</m> or <m>\cdot 0001</m> we might take <m>\cdot 000001</m> or <m>\cdot 00000001</m>, or indeed any positive number we like.
+            We have already considered the statement <sq><em><m>1/n</m> is less than</em> <m>.01</m> <em>for large values of <m>n</m>.</em></sq>
+            This, we saw, means that the inequality <m>1/n \lt .01</m> is true for all values of <m>n</m> greater than some definite value, in fact greater than 100.
+            Similarly it is true that <sq><em><m>1/n</m> is less than</em> <m>.0001</m> <em>for large values of <m>n</m></em></sq>: in fact <m>1/n \lt .0001</m> if <m>n \gt 10000</m>.
+            And instead of <m>.01</m> or <m>.0001</m> we might take <m>.000001</m> or <m>.00000001</m>, or indeed any positive number we like.
         </p>
 
         <p>
-            It is obviously convenient to have some way of expressing the fact that <em>any</em> such statement as <sq><em><m>1/n</m> is less than</em> <m>\cdot 01</m> <em>for large values of <m>n</m></em></sq> is true, when we substitute for <m>\cdot 01</m> some smaller number, such as <m>\cdot 0001</m> or <m>\cdot 000001</m> or any other number we care to choose.
+            It is obviously convenient to have some way of expressing the fact that <em>any</em> such statement as <sq><em><m>1/n</m> is less than</em> <m>.01</m> <em>for large values of <m>n</m></em></sq> is true, when we substitute for <m>.01</m> some smaller number, such as <m>.0001</m> or <m>.000001</m> or any other number we care to choose.
             And clearly we can do this by saying that <sq><em>however small <m>\delta</m> may be</em> (provided of course it is positive) <m>1/n \lt \delta</m> <em>for sufficiently large values of <m>n</m>.</em></sq>
             That this is true is obvious.
             For <m>1/n \lt \delta</m> if <m>n \gt 1/\delta</m>; so that our <sq>sufficiently large</sq> values of <m>n</m> need only all be greater than <m>1/\delta</m>.
-            The assertion is however a complex one, in that it really stands for the whole class of assertions which we obtain by giving to <m>\delta</m> special values such as <m>\cdot 01</m>.
+            The assertion is however a complex one, in that it really stands for the whole class of assertions which we obtain by giving to <m>\delta</m> special values such as <m>.01</m>.
             And of course the smaller is <m>\delta</m> and the larger <m>1/\delta</m> the larger must the least of the <sq>sufficiently large</sq> values of <m>n</m> be, values which are sufficiently large when <m>\delta</m> has one value being inadequate when it has another.
         </p>
 
         <p>
             <!-- page 116 (PDF 136) -->
             The last statement italicised is what is really meant by the statement (<m>a</m>), that <m>1/n</m> is small when <m>n</m> is large.
-            Similarly for (<m>b</m>), which really means <q><em>if <m>\phi(n)=1-(1/n)</m>, then the statement <sq><m>1-\phi(n) \lt \delta</m> for sufficiently large values of <m>n</m></sq> is true whatever positive value (such as</em> <m>\cdot 01</m> <em>or</em> <m>\cdot 0001</m><em>) we attribute to <m>\delta</m>.</em></q>
+            Similarly for (<m>b</m>), which really means <q><em>if <m>\phi(n)=1-(1/n)</m>, then the statement <sq><m>1-\phi(n) \lt \delta</m> for sufficiently large values of <m>n</m></sq> is true whatever positive value (such as</em> <m>.01</m> <em>or</em> <m>.0001</m><em>) we attribute to <m>\delta</m>.</em></q>
             That the statement (<m>b</m>) is true is obvious from the fact that <m>1-\phi(n)=1/n</m>.
         </p>
 
@@ -383,10 +383,10 @@
         <p>
             The reader should imagine himself confronted by an opponent who questions the truth of the statement.
             He would name a series of numbers growing smaller and smaller.
-            He might begin with <m>\cdot 001</m>.
-            The reader would reply that <m>1/n \lt \cdot 001</m> as soon as <m>n \gt 1000</m>.
-            The opponent would be bound to admit this, but would try again with some smaller number, such as <m>\cdot 0000001</m>.
-            The reader would reply that <m>1/n \lt \cdot 0000001</m> as soon as <m>n \gt 10000000</m>: and so on.
+            He might begin with <m>.001</m>.
+            The reader would reply that <m>1/n \lt .001</m> as soon as <m>n \gt 1000</m>.
+            The opponent would be bound to admit this, but would try again with some smaller number, such as <m>.0000001</m>.
+            The reader would reply that <m>1/n \lt .0000001</m> as soon as <m>n \gt 10000000</m>: and so on.
             In this simple case it is evident that the reader would always have the better of the argument.
         </p>
         <!-- small type ends -->
@@ -457,7 +457,7 @@
             But although the meaning of this statement should be clear enough after the preceding explanations, it is not, as it stands, precise enough to serve as a strict mathematical definition.
             <!-- page 118 (PDF 138) -->
             It is, in fact, equivalent to a whole class of statements of the type <sq><em>for sufficiently large values of <m>n</m>, <m>\phi(n)</m> differs from <m>l</m> by less than <m>\delta</m>.</em></sq>
-            This statement has to be true for <m>\delta=\cdot 01</m> or <m>\cdot 0001</m> or <em>any</em> positive number; and for any such value of <m>\delta</m> it has to be true for <em>any</em> value of <m>n</m> after a certain definite value <m>n_0</m>, though, the smaller <m>\delta</m>, the larger (as a rule) will be this value <m>n_0</m>.
+            This statement has to be true for <m>\delta=.01</m> or <m>.0001</m> or <em>any</em> positive number; and for any such value of <m>\delta</m> it has to be true for <em>any</em> value of <m>n</m> after a certain definite value <m>n_0</m>, though, the smaller <m>\delta</m>, the larger (as a rule) will be this value <m>n_0</m>.
         </p>
 
         <p>
@@ -1100,7 +1100,7 @@
                 <p>
                     Determine the least value of <m>n_0</m> such that
                     <md>
-                        (a)\ \ n/(n^2+1) \lt \cdot 0001.\quad (b)\ \ (1/n)+\{(-1)^n/n^2\} \lt \cdot 000001, \text{ for } n \geqq n_0.
+                        (a)\ \ n/(n^2+1) \lt .0001.\quad (b)\ \ (1/n)+\{(-1)^n/n^2\} \lt .000001, \text{ for } n \geqq n_0.
                     </md>
                 </p>
                 <p>
@@ -1109,7 +1109,7 @@
                     <md>
                         (1/n)+\{(-1)^n/n^2\} \leqq (n+1)/n^2,
                     </md>
-                    and it is easy to see that the least value of <m>n_0</m> such that <m>(n+1)/n^2 \lt \cdot 000001</m>, for <m>n \geqq n_0</m>, is 1000002.
+                    and it is easy to see that the least value of <m>n_0</m> such that <m>(n+1)/n^2 \lt .000001</m>, for <m>n \geqq n_0</m>, is 1000002.
                     But the inequality given is satisfied by <m>n=1000001</m>, and this is the value of <m>n_0</m> required.]
                 </p>
             </exercise>
@@ -1137,7 +1137,7 @@
         </p>
 
         <p>
-            Let <m>\delta</m> be any assigned positive number (e.g. <m>\cdot 001</m>, <m>\cdot 0000001</m>, <m>\dots</m>).
+            Let <m>\delta</m> be any assigned positive number (e.g. <m>.001</m>, <m>.0000001</m>, <m>\dots</m>).
             We require to show that a number <m>n_0</m> can be found such that
             <md>
                 <mrow xml:id="ch4-art-56-eq-1">|\phi(n)+\psi(n)-a-b| \lt \delta, \tag{1}</mrow>
@@ -2550,7 +2550,7 @@
                 <title>Recurring decimals</title>
                 <p>
                     The commonest example of an infinite geometric series is given by an ordinary recurring decimal.
-                    Consider for example the decimal <m>\cdot 217\dot{1}\dot{3}</m>.
+                    Consider for example the decimal <m>.217\dot{1}\dot{3}</m>.
                     This stands, according to the ordinary rules of arithmetic, for
                     <md>
                         \frac{2}{10}+\frac{1}{10^2}+\frac{7}{10^3}+\frac{1}{10^4}+\frac{3}{10^5}+\frac{1}{10^6}+\frac{3}{10^7}+\dots=\frac{217}{1000}+\frac{13}{10^5}\Big/\left(1-\frac{1}{10^2}\right)=\frac{2687}{12375}.
@@ -2563,7 +2563,7 @@
                     Show that in general<fn xml:id="ch4-corrected-9">The original prints <m>a_n</m>, an apparent misprint. There are <m>m</m> figures that do not recur.</fn>
                     <!-- At 600 dpi two letters are distinguished: the non-recurring digits are the light, round italic a; the recurring (dotted) digits are the bolder, hooked α. -->
                     <md>
-                        \cdot a_1a_2\dots a_m\dot{\alpha}_1\alpha_2\dots\dot{\alpha}_n=\frac{a_1a_2\dots a_m\alpha_1\dots\alpha_n-a_1a_2\dots a_m}{99\dots 900\dots 0},
+                        .a_1a_2\dots a_m\dot{\alpha}_1\alpha_2\dots\dot{\alpha}_n=\frac{a_1a_2\dots a_m\alpha_1\dots\alpha_n-a_1a_2\dots a_m}{99\dots 900\dots 0},
                     </md>
                     the denominator containing <m>n</m> 9's and <m>m</m> 0's.
                 </p>
@@ -2599,10 +2599,10 @@
                     To the results of <xref ref="ch4-ex-XXXI-2" text="custom">Exs. 2</xref><ndash/><xref ref="ch4-ex-XXXI-5" text="custom">5</xref> we must add that of <xref ref="ch1-ex-I-4" text="custom">Ex. I. 4</xref>.
                     Finally, if we observe that
                     <md>
-                        \cdot\dot{9}=\frac{9}{10}+\frac{9}{10^2}+\frac{9}{10^3}+\dots=1,
+                        .\dot{9}=\frac{9}{10}+\frac{9}{10^2}+\frac{9}{10^3}+\dots=1,
                     </md>
                     we see that every terminating decimal can also be expressed as a mixed recurring decimal whose recurring part is composed entirely of 9's.
-                    For example, <m>\cdot 217=\cdot 216\dot{9}</m>.
+                    For example, <m>.217=.216\dot{9}</m>.
                     Thus every proper fraction can be expressed as a recurring decimal, and conversely.
                 </p>
             </exercise>
@@ -2611,19 +2611,19 @@
                 <p>
                     <!-- The digits in this example are the light, round italic a (checked at 600 dpi), as in the non-recurring part of Ex. 2 and paired with b below. -->
                     Any decimal, whether recurring or not, corresponds to a definite number between 0 and 1.
-                    For the decimal <m>\cdot a_1a_2a_3a_4\dots</m> stands for the series
+                    For the decimal <m>.a_1a_2a_3a_4\dots</m> stands for the series
                     <md>
                         \frac{a_1}{10}+\frac{a_2}{10^2}+\frac{a_3}{10^3}+\dots.
                     </md>
-                    Since all the digits <m>a_r</m> are positive the sum <m>s_n</m> of the first <m>n</m> terms of this series increases with <m>n</m>: also it is certainly less than <m>\cdot\dot{9}</m> or 1.
+                    Since all the digits <m>a_r</m> are positive the sum <m>s_n</m> of the first <m>n</m> terms of this series increases with <m>n</m>: also it is certainly less than <m>.\dot{9}</m> or 1.
                     Hence <m>s_n</m> tends to a limit between 0 and 1.
                 </p>
                 <p>
                     Moreover no two decimals can correspond to the same number (except in the special case noticed in <xref ref="ch4-ex-XXXI-6" text="custom">Ex. 6</xref>).
-                    For suppose that <m>\cdot a_1a_2a_3\dots</m>, <m>\cdot b_1b_2b_3\dots</m> are two decimals which agree as far as the figures <m>a_{r-1}</m>, <m>b_{r-1}</m>, while <m>a_r \gt b_r</m>.
+                    For suppose that <m>.a_1a_2a_3\dots</m>, <m>.b_1b_2b_3\dots</m> are two decimals which agree as far as the figures <m>a_{r-1}</m>, <m>b_{r-1}</m>, while <m>a_r \gt b_r</m>.
                     Then <m>a_r \geqq b_r+1 \gt b_r\,.\,b_{r+1}b_{r+2}\dots</m> (unless <m>b_{r+1}</m>, <m>b_{r+2}</m>, <m>\dots</m> are all 9's), and so
                     <md>
-                        \cdot a_1a_2\dots a_ra_{r+1}\dots \gt \cdot b_1b_2\dots b_rb_{r+1}\dots.
+                        .a_1a_2\dots a_ra_{r+1}\dots \gt .b_1b_2\dots b_rb_{r+1}\dots.
                     </md>
                 </p>
                 <p>
@@ -2637,17 +2637,17 @@
                     If it lies in <m>r/10</m>, <m>(r+1)/10</m> the first figure is <m>r</m>: by subdividing this interval into 10 parts we can determine the second figure; and so on.
                 </p>
                 <p>
-                    Thus we see that the decimal <m>1{\cdot}414\dots</m>, obtained by the ordinary process for the extraction of <m>\sqrt{2}</m>, cannot recur.
+                    Thus we see that the decimal <m>1.414\dots</m>, obtained by the ordinary process for the extraction of <m>\sqrt{2}</m>, cannot recur.
                 </p>
             </exercise>
             <exercise xml:id="ch4-ex-XXXI-8">
                 <p>
-                    The decimals <m>\cdot 1010010001000010\dots</m> and <m>\cdot 2020020002000020\dots</m>, in which the number of zeros between two 1's or 2's increases by one at each stage, represent irrational numbers.
+                    The decimals <m>.1010010001000010\dots</m> and <m>.2020020002000020\dots</m>, in which the number of zeros between two 1's or 2's increases by one at each stage, represent irrational numbers.
                 </p>
             </exercise>
             <exercise xml:id="ch4-ex-XXXI-9">
                 <p>
-                    The decimal <m>\cdot 11101010001010\dots</m>, in which the <m>n</m>th figure is 1 if <m>n</m> is prime, and zero otherwise, represents an irrational number.
+                    The decimal <m>.11101010001010\dots</m>, in which the <m>n</m>th figure is 1 if <m>n</m> is prime, and zero otherwise, represents an irrational number.
                     [Since the number of primes is infinite the decimal does not terminate.
                     Nor can it recur: for if it did we could determine <m>m</m> and <m>p</m> so that <m>m</m>, <m>m+p</m>, <m>m+2p</m>, <m>m+3p</m>, <m>\dots</m> are all prime numbers; and this is absurd, since the series includes <m>m+mp</m>.]<!-- Original: footnote * on page 147 --><fn xml:id="ch4-fn-3">All the results of <xref ref="ch4-examples-XXXI" text="custom">Exs. XXXI.</xref> may be extended, with suitable modifications, to decimals in any scale of notation. For a fuller discussion see Bromwich, <pubtitle>Infinite Series</pubtitle>, Appendix I.</fn>
                 </p>

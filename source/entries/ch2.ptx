@@ -2748,7 +2748,7 @@
             </exercise>
             <exercise xml:id="ch2-ex-XVIII-7">
                 <p>
-                    Show that if <m>a</m> is small and positive (e.g. <m>a={\cdot}01</m>) the equation
+                    Show that if <m>a</m> is small and positive (e.g. <m>a=.01</m>) the equation
                     <md>
                         x-a=\tfrac{1}{2}\pi\sin^2 x
                     </md>

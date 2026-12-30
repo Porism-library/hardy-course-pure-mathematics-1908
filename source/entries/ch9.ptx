@@ -219,7 +219,7 @@
             <!-- page 345 (PDF 365) -->
             Thus <m>\sqrt{x}</m>, <m>\sqrt[3]{x}</m>, <m>\sqrt[4]{x}</m>, <m>\dots</m> are such functions.
             We may say generally that <m>x^\alpha</m>, where <m>\alpha</m> is any positive rational number, is of the <m>\alpha</m>th order of greatness when <m>x</m> is large.
-            We may suppose <m>\alpha</m> as small as we please, e.g. less than ·0000001.
+            We may suppose <m>\alpha</m> as small as we please, e.g. less than .0000001.
             And it might be thought that by giving <m>\alpha</m> all possible values we should exhaust the possible <sq>orders of infinity</sq> of <m>f(x)</m>.
             At any rate it might be supposed that if <m>f(x)</m> tends to <m>+\infty</m> with <m>x</m>, however slowly, we could always find a value of <m>\alpha</m> so small that <m>x^\alpha</m> would tend to <m>+\infty</m> more slowly still: and conversely that if <m>f(x)</m> tends to <m>+\infty</m> with <m>x</m>, however rapidly, we could always find a value of <m>\alpha</m> so great that <m>x^\alpha</m> would tend to <m>+\infty</m> more rapidly still.
         </p>
@@ -251,7 +251,7 @@
             <md>
                 \log x \lt (x^\beta - 1)/\beta \lt x^\beta/\beta.
             </md>
-            Now if <m>\alpha</m> is any positive number (e.g. ·01) we can choose a smaller positive value of <m>\beta</m> (e.g. ·001).
+            Now if <m>\alpha</m> is any positive number (e.g. .01) we can choose a smaller positive value of <m>\beta</m> (e.g. .001).
             And then
             <md>
                 0 \lt (\log x)/x^\alpha \lt x^{\beta-\alpha}/\beta \quad (x \gt 1).
@@ -850,7 +850,7 @@
 
         <p>
             It is no part of our purpose in this book to go into details concerning the practical uses of logarithms.
-            If the reader is not familiar with them he should consult some text-book on Elementary Algebra or Trigonometry<!-- Original: footnote * on page 353 --><fn xml:id="ch9-fn-2">See for example Chrystal's <pubtitle>Algebra</pubtitle>, vol. I., ch. XXI. The value of <m>\log_e 10</m> is 2·302<ellipsis/> and that of its reciprocal ·434<ellipsis/>.</fn>.
+            If the reader is not familiar with them he should consult some text-book on Elementary Algebra or Trigonometry<!-- Original: footnote * on page 353 --><fn xml:id="ch9-fn-2">See for example Chrystal's <pubtitle>Algebra</pubtitle>, vol. I., ch. XXI. The value of <m>\log_e 10</m> is 2.302<ellipsis/> and that of its reciprocal .434<ellipsis/>.</fn>.
         </p>
 
         <!-- Original: Examples LXXXIX. -->
@@ -1147,15 +1147,15 @@
                     To determine roughly the size of the large positive root we may proceed as follows.
                     If <m>e^x = x^{1000000}</m> then
                     <md>
-                        x = 10^6\log x,\quad \log x = 13\cdot 82 + \log\log x,\quad \log\log x = 2\cdot 63 + \log\left(1+\frac{\log\log x}{13\cdot 82}\right),
+                        x = 10^6\log x,\quad \log x = 13.82 + \log\log x,\quad \log\log x = 2.63 + \log\left(1+\frac{\log\log x}{13.82}\right),
                     </md>
-                    roughly, since approximate values of <m>\log 10^6</m> and <m>\log\log 10^6</m> are 13·82 and 2·63 respectively.
-                    It is easy to see from these equations that the ratios <m>\log x : 13\cdot 82</m> and <m>\log\log x : 2\cdot 63</m> are not very far from ratios of equality, and that
+                    roughly, since approximate values of <m>\log 10^6</m> and <m>\log\log 10^6</m> are 13.82 and 2.63 respectively.
+                    It is easy to see from these equations that the ratios <m>\log x : 13.82</m> and <m>\log\log x : 2.63</m> are not very far from ratios of equality, and that
                     <md>
-                        x = 10^6(13\cdot 82 + \log\log x) = 10^6(13\cdot 82 + 2\cdot 63) = 16450000
+                        x = 10^6(13.82 + \log\log x) = 10^6(13.82 + 2.63) = 16450000
                     </md>
                     <!-- page 357 (PDF 377) -->
-                    gives a tolerable approximation to the root, the error involved being roughly measured by <m>10^6(\log\log x - 2\cdot 63)</m>, which is not very far from being in a ratio of equality with <m>(10^6\log\log x)/13\cdot 8</m> or <m>(10^6\times 2\cdot 63)/13\cdot 8</m>, which is less than 200,000.
+                    gives a tolerable approximation to the root, the error involved being roughly measured by <m>10^6(\log\log x - 2.63)</m>, which is not very far from being in a ratio of equality with <m>(10^6\log\log x)/13.8</m> or <m>(10^6\times 2.63)/13.8</m>, which is less than 200,000.
                     The approximations are of course very rough, but suffice to give us a good idea of the scale of magnitude of the root.]
                 </p>
             </exercise>
@@ -1335,7 +1335,7 @@
                         </md>
                         or <m>0 \lt \phi(n) \lt 1-(1/n) \lt 1</m>.
                         Hence <m>\phi(n)\to l</m> where <m>0 \lt l \leqq 1</m>.
-                        The value of <m>l</m> is in fact ·577<ellipsis/>, and <m>l</m> is usually called <term>Euler's constant</term>.]
+                        The value of <m>l</m> is in fact .577<ellipsis/>, and <m>l</m> is usually called <term>Euler's constant</term>.]
                     </p>
                 </exercise>
                 <exercise xml:id="ch9-ex-XCI-2">
@@ -1851,7 +1851,7 @@
                 <p>
                     Let us consider the error committed in taking <m>8\tfrac{3}{16}</m> (the value given by the first two terms) as an approximate value.
                     After the second term the terms alternate in sign and decrease.
-                    Hence the error is one of excess, and is numerically less than <m>3^2/(8\,.\,64^2) \lt \cdot 0003</m>.
+                    Hence the error is one of excess, and is numerically less than <m>3^2/(8\,.\,64^2) \lt .0003</m>.
                 </p>
             </exercise>
             <exercise xml:id="ch9-ex-XCIV-3">
@@ -2021,14 +2021,14 @@
         <title>Miscellaneous Examples on Chapter IX</title>
         <exercise xml:id="ch9-misc-1">
             <p>
-                Given<!-- Original: footnote * on page 368, attached to the heading --><fn xml:id="ch9-fn-7">A considerable number of these examples are taken from Bromwich's <pubtitle>Infinite Series</pubtitle>.</fn> that <m>\log_{10}e = \cdot 4343</m> and that <m>2^{10}</m>, <m>3^{21}</m> are nearly equal to powers of 10, calculate <m>\log_{10}2</m>, <m>\log_{10}3</m> to four places of decimals.
+                Given<!-- Original: footnote * on page 368, attached to the heading --><fn xml:id="ch9-fn-7">A considerable number of these examples are taken from Bromwich's <pubtitle>Infinite Series</pubtitle>.</fn> that <m>\log_{10}e = .4343</m> and that <m>2^{10}</m>, <m>3^{21}</m> are nearly equal to powers of 10, calculate <m>\log_{10}2</m>, <m>\log_{10}3</m> to four places of decimals.
                 (<em>Math. Trip.</em> 1905.)
             </p>
         </exercise>
         <exercise xml:id="ch9-misc-2">
             <p>
                 Determine which of <m>(\frac{1}{2}e)^{\sqrt{3}}</m>, <m>(\sqrt{2})^{\frac{1}{2}\pi}</m> is the greater.
-                [Take logarithms and observe that <m>\sqrt{3}/(\sqrt{3}+\frac{1}{4}\pi) \lt \frac{2}{5}\sqrt{3} \lt \cdot 6929 \lt \log 2</m>.]
+                [Take logarithms and observe that <m>\sqrt{3}/(\sqrt{3}+\frac{1}{4}\pi) \lt \frac{2}{5}\sqrt{3} \lt .6929 \lt \log 2</m>.]
             </p>
         </exercise>
         <exercise xml:id="ch9-misc-3">

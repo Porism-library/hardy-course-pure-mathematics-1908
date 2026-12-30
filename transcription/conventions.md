@@ -16,6 +16,7 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **∼ (difference sign)**: A tilde between two quantities, 'av ∼ bu', means the positive difference of the two quantities. Write \sim. Write: `\sim`. (see PDF 233)
 - **raised decimal point**: Decimals have a centred point: ·01, ·0001. Write \cdot in mathematics or the middle dot in prose. Write: `\cdot 01`. (see PDF 33)
 - **l / 1**: Italic l is the book's usual letter for a limit ('tend to the limit l', 'lim φ(x) = l', '|φ(n) − l|'). On the image it is a slanted stroke with a turned foot; the digit 1 is upright with a flag and a serif base. The OCR often reads l as '1' or '/' (PDF 179, 178). Write l for the limit, never 1, and keep the digit only where 1 is printed (e.g. 'Definition 1'). Write: `l, 1`. (see PDF 138, 179)
+- **a / α in small type**: The examples set in small type mix a and α for one and the same quantity (Exs. LXXXVI 2-4 and 9; Misc. Exs. 28, 44, 48 on Chapter IX). Write the letter that the mathematics uses, throughout the example, with a comment. (see PDF 366, 391, 393, 394) (Settled 2026-12-30 from the list of open questions.)
 
 ## Corrected misprints
 

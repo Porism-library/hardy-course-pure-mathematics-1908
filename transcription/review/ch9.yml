@@ -5,7 +5,9 @@ decisions:
     where: "Examples LXXXVI, Exs. 2, 3 ('where α is any rational number'), Ex. 4 answer (α ≠ β, α = β, α′ = β′, α″ < β″), Ex. 9 display (numerators)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as α: the small type of these examples mixes a and α for one quantity, and the letter that the mathematics uses is written throughout, with the comment. Now a rule in conventions.md."
     note: "The 400-dpi photograph of PDF 366 (zooms p366-ex2-line, p366-ex2-close, p366-ex3-close, p366-ex3-mid, p366-ex4-display) leaves no doubt about the shapes. The exponents x^α, (log x)^α, α′, α″ in Exs. 2–4 are the heavy α. This is the same glyph as in 'for all positive values of α' beside x^α in Misc. Ex. 40 (p393-ex40-alpha), where glyph and sense agree. The letter in 'where a is any rational number' (Exs. 2, 3) is the light italic a, the same shape as the true a in 'provided a and b are positive' (PDF 394, p394-ex47-a). No photograph was supplied for PDF 367 (Ex. 4 answer, Ex. 9), so those places rest on the earlier 300-dpi reading. The photograph shows that the page mixes the two signs for one quantity. It cannot show which of the two is the wrong sort. The transcription keeps α throughout, and that choice rests on the mathematics (the letter on the line names the exponent), not on what is printed. Decide: keep α with the comment, or print a where the page prints a, with a misprint comment. A book-wide rule for the small type may be wanted."
   - pdf_page: 366
     where: "comment before Examples LXXXVI"
@@ -30,19 +32,25 @@ decisions:
     where: "Misc. Ex. 28, 'the form L cosh(ax − α)'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as α, by the same rule: the constant of the bracket is the α of A and B on the next line."
     note: "The 400-dpi photograph (p391-ex28-cosh, p391-ex28-AB) shows 'L cosh (ax − a)' with both letters in the bracket of one and the same light italic a. The second has no trace of the heavy form. The exponents in A = ½Le^{−α}, B = ½Le^{α} on the next line are plainly the heavy α. So the page prints a in the bracket. The transcription keeps α, and that choice rests on the mathematics alone: the form needs an arbitrary constant, the same α as in A and B. Decide with the Examples LXXXVI question: keep α, or print a with a misprint comment."
   - pdf_page: 393
     where: "Misc. Ex. 44, display, exponent of e"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as a, by the same rule: the limit is e to the power a, the a of 1 + ax."
     note: "The 400-dpi photograph (p393-ex44-display, p393-ex44-exp) shows that the exponent of e is the heavy α. It matches the heavy α of Misc. Ex. 40 on the same page (p393-ex40-alpha). The letters in 1 + ax, a², 8 + 3a and a³ are all the light italic a. So the page prints e^α. The transcription keeps a, and that choice rests on the mathematics alone: (1 + ax)^{1/x} → e^a. The comment in the entry already records the heavy glyph. This is the reverse case of the others: decide whether to keep a, or print α as on the page with a misprint comment."
   - pdf_page: 394
     where: "Misc. Ex. 48, formulae (β² > αγ, the denominator, the surds, αγ > β²)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as α, by the same rule: the formulae use the α that the prose names."
     note: "The 400-dpi photograph (p394-ex48-line1, p394-ex48-line2, p394-ex48-tight, p394-ex48-denom) shows that 'if α, β, γ are all positive' and 'while if α is positive' have the heavy α. In 'β² > aγ', 'aγ > β²' and the denominator 'ax² + 2βx + γ' the letter is the light italic a. On the same line as the heavy α, it has the shape of the true a in 'provided a and b are positive' (Ex. 47, p394-ex47-a). So the formulae print a. The transcription writes α throughout, and that choice rests on the mathematics alone: the formulae use the α the prose names. Decide with the Examples LXXXVI question."
   - pdf_page: 364
     where: 'p. 344'

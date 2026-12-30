@@ -147,7 +147,7 @@
         <p>
             <!-- page 379 (PDF 399) -->
             We can now prove a relation of inequality satisfied by the modulus of the integral <xref ref="ch10-art-201-eq-2" text="custom">(2)</xref>.
-            For<fn xml:id="ch10-corrected-1">The original prints the lower limit <m>t_2</m>, an apparent misprint. The first line has the same limits.</fn>
+            For<fn xml:id="ch10-corrected-1">The original prints the lower limit <m>t_2</m>, an apparent misprint for <m>t_0</m>. The first line has the same limits.</fn>
             <md>
                 <mrow>\left| \int_C f(z)\, dz \right| = \left| \int_{t_0}^{t_1} (u + iv)(\phi' + i\psi')\, dt \right| \amp \leqq \int_{t_0}^{t_1} \surd\{(u^2 + v^2)(\phi'^2 + \psi'^2)\}\, dt</mrow>
                 <mrow>\amp \leqq M\int_{t_0}^{t_1} \surd(\phi'^2 + \psi'^2)\, dt,</mrow>
@@ -217,8 +217,8 @@
             the path of integration being any curve <m>x = \phi(t)</m>, <m>y = \psi(t)</m> in the plane <m>(x, y)</m>, subject only to the restrictions (i) that it does not pass through the origin, (ii) that <m>\phi</m> and <m>\psi</m> satisfy the conditions of <xref ref="ch7-art-137" text="custom">§§ 137</xref> <em>et seq.</em>
             The first condition is of course required because of the discontinuity of <m>1/z</m> for <m>z = 0</m>.
             Thus (<xref ref="ch10-figure-69" text="custom">Fig. 69</xref>) the paths <m>(a)</m>, <m>(b)</m>, <m>(c)</m> are paths such as are contemplated in the definition.
-            The value of <m>\operatorname{Log} \zeta</m> is thus defined<fn xml:id="ch10-corrected-2">The original prints <m>z</m>, an apparent misprint. The argument is <m>\zeta</m> throughout the article.</fn> when the particular path of integration has been chosen.
-            But at present it is not clear how far the value of <m>\operatorname{Log} \zeta</m> resulting from<fn xml:id="ch10-corrected-3">The original prints <m>z</m>, an apparent misprint. The argument is <m>\zeta</m> throughout the article.</fn> the definition depends upon what path is chosen.
+            The value of <m>\operatorname{Log} \zeta</m> is thus defined<fn xml:id="ch10-corrected-2">The original prints <m>z</m>, an apparent misprint for <m>\zeta</m>. The argument is <m>\zeta</m> throughout the article.</fn> when the particular path of integration has been chosen.
+            But at present it is not clear how far the value of <m>\operatorname{Log} \zeta</m> resulting from<fn xml:id="ch10-corrected-3">The original prints <m>z</m>, an apparent misprint for <m>\zeta</m>. The argument is <m>\zeta</m> throughout the article.</fn> the definition depends upon what path is chosen.
             Suppose for example that <m>\zeta</m> is real and positive, say equal to <m>\xi</m>.
             Then one possible path of integration is the straight line from 1 to <m>\xi</m>, a path which we may suppose to be defined by the equations <m>x = t</m>, <m>y = 0</m>.
             In this case and with this particular choice of the path of integration
@@ -2121,7 +2121,7 @@
             <md>
                 \frac{1}{1 + u} = 1 - u + u^2 - \dots + (-1)^{m-1}u^{m-1} + \frac{(-1)^m u^m}{1 + u},
             </md>
-            and from this (using the results of <xref ref="ch10-art-202" text="custom">§ 202</xref>) we deduce<fn xml:id="ch10-corrected-4">The original prints <m>(-1)^m</m>, an apparent misprint. The first terms have these signs.</fn>
+            and from this (using the results of <xref ref="ch10-art-202" text="custom">§ 202</xref>) we deduce<fn xml:id="ch10-corrected-4">The original prints <m>(-1)^m</m>, an apparent misprint for <m>(-1)^{m-1}</m>. The first terms have these signs.</fn>
             <md>
                 \log(1 + z) = z - \tfrac{1}{2}z^2 + \tfrac{1}{3}z^3 - \dots + \frac{(-1)^{m-1}}{m}z^m + R_m,
             </md>
@@ -2352,7 +2352,7 @@
 
         <!-- small type begins -->
         <p>
-            If we write <m>\pm iz</m> for <m>z</m> in <xref ref="ch10-art-218-eq-2" text="custom">(2)</xref> we obtain<fn xml:id="ch10-corrected-5">The original prints a plus sign before <m>\tfrac{1}{4}z^4</m>, an apparent misprint. <m>(iz)^4 = z^4</m>, and the series has a minus sign there.</fn>
+            If we write <m>\pm iz</m> for <m>z</m> in <xref ref="ch10-art-218-eq-2" text="custom">(2)</xref> we obtain<fn xml:id="ch10-corrected-5">The original prints a plus sign before <m>\tfrac{1}{4}z^4</m>, an apparent misprint for a minus sign. <m>(iz)^4 = z^4</m>, and the series has a minus sign there.</fn>
             <md>
                 \log(1 \pm iz) = \pm iz - \tfrac{1}{2}z^2 \mp \tfrac{1}{3}iz^3 - \tfrac{1}{4}z^4 \pm \tfrac{1}{5}iz^5 - \dots.
             </md>

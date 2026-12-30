@@ -1116,7 +1116,7 @@
             </md>
             <!-- page 16 (PDF 36) -->
             The right-hand side of this equation is not rational: but exactly the same reasoning which leads us to suppose that the line contains a point <m>x</m> for which <m>x^3 = 2</m> (or any other rational number) also leads us to the conclusion that it contains a point <m>z_1</m> for which <m>z_1^3 = 4 + \sqrt{15}</m>.
-            Thus we find a point <m>P'</m> such that<fn xml:id="ch1-corrected-1">The original prints <m>4 - \sqrt{15}</m>, an apparent misprint. The text before has <m>z_1^3 = 4 + \sqrt{15}</m>.</fn>
+            Thus we find a point <m>P'</m> such that<fn xml:id="ch1-corrected-1">The original prints <m>4 - \sqrt{15}</m>, an apparent misprint for <m>4 + \sqrt{15}</m>. The text before has <m>z_1^3 = 4 + \sqrt{15}</m>.</fn>
             <md>
                 z_1 = A_0P' = {}^3\!\surd(4 + \sqrt{15}).
             </md>
@@ -1608,7 +1608,7 @@
                 where <m>l_1</m>, <m>m_1</m>, ... are rational.
             </p>
             <p>
-                Similarly<fn xml:id="ch1-corrected-2">The original prints <m>r_1</m>, an apparent misprint. It is the line for <m>x^2</m>.</fn>
+                Similarly<fn xml:id="ch1-corrected-2">The original prints <m>r_1</m>, an apparent misprint for <m>r_2</m>. It is the line for <m>x^2</m>.</fn>
                 <md>
                     <mrow>x^2 \amp = l_2 + m_2\alpha + \dots + r_2\alpha^{(n-1)/n},</mrow>
                     <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>

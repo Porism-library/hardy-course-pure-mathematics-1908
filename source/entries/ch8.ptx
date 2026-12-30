@@ -450,7 +450,7 @@
 
         <p>
             (2) We begin with the single term <m>u_0v_0</m> for which both suffixes are zero; then we take the terms <m>u_1v_0</m>, <m>u_1v_1</m>, <m>u_0v_1</m> which involve a suffix 1 but no higher suffix; then the terms <m>u_2v_0</m>, <m>u_2v_1</m>, <m>u_2v_2</m>, <m>u_1v_2</m>, <m>u_0v_2</m> which involve a suffix 2, but no higher suffix; and so on.
-            The sums of these groups of terms are respectively equal to<fn xml:id="ch8-corrected-1">The original prints <m>(u_0+u_1)(u_0+u_2)</m>, an apparent misprint. It is the sum of the groups before.</fn>
+            The sums of these groups of terms are respectively equal to<fn xml:id="ch8-corrected-1">The original prints <m>(u_0+u_1)(u_0+u_2)</m>, an apparent misprint for <m>(u_0+u_1)(v_0+v_1)</m>. It is the sum of the groups before.</fn>
             <md>
                 <mrow>\amp u_0v_0,\quad (u_0+u_1)(v_0+v_1)-u_0v_0,</mrow>
                 <mrow>\amp \qquad\qquad (u_0+u_1+u_2)(v_0+v_1+v_2)-(u_0+u_1)(v_0+v_1),\ \dots</mrow>
@@ -580,7 +580,7 @@
             To say that <m>nu_n\to 0</m> is the same thing as to say that, given any positive number <m>\delta</m>, however small, we can find <m>n_0</m> so that <m>nu_n \lt \delta</m> for <m>n \geqq n_0</m>.
             If this is not the case there must be <em>some</em> such positive number <m>\delta</m> for which <em>no</em> choice of <m>n_0</m> will ensure the satisfaction of this inequality; i.e. such that there is an infinite sequence of values of <m>n</m> for which <m>nu_n \geqq \delta</m>.
             Let <m>n_1</m> be the first such value of <m>n</m>; <m>n_2</m> the next such value of <m>n</m> which is more than twice as large as <m>n_1</m>; <m>n_3</m> the next such value of <m>n</m> which is more than twice as large as <m>n_2</m>; and so on.
-            Then we have a sequence of numbers <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, <m>\dots</m> such that <m>n_2 \gt 2n_1</m>, <m>n_3 \gt 2n_2</m>, <m>\dots</m> and so <m>n_2-n_1 \gt \frac{1}{2}n_2</m>, <m>n_3-n_2 \gt \frac{1}{2}n_3</m><fn xml:id="ch8-corrected-2">The original prints <m>n_3-n_1</m>, an apparent misprint. It follows from <m>n_3 &gt; 2n_2</m>, as the first from <m>n_2 &gt; 2n_1</m>.</fn>, <m>\dots</m>; and also
+            Then we have a sequence of numbers <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, <m>\dots</m> such that <m>n_2 \gt 2n_1</m>, <m>n_3 \gt 2n_2</m>, <m>\dots</m> and so <m>n_2-n_1 \gt \frac{1}{2}n_2</m>, <m>n_3-n_2 \gt \frac{1}{2}n_3</m><fn xml:id="ch8-corrected-2">The original prints <m>n_3-n_1</m>, an apparent misprint for <m>n_3-n_2</m>. It follows from <m>n_3 &gt; 2n_2</m>, as the first from <m>n_2 &gt; 2n_1</m>.</fn>, <m>\dots</m>; and also
             <md>
                 n_1u_{n_1} \geqq \delta,\quad n_2u_{n_2} \geqq \delta,\quad \dots.
             </md>
@@ -818,7 +818,7 @@
             </md>
             <!-- page 308 (PDF 328) -->
             If <m>s \gt 1</m>, <m>\xi^{1-s}\to 0</m> as <m>\xi\to+\infty</m>, and <m>\Phi(\xi)\to 1/(s-1)=l</m>, say.
-            But if <m>s \lt 1</m>, <m>\xi^{1-s}\to+\infty</m> with <m>\xi</m>, and so<fn xml:id="ch8-corrected-3">The original prints <m>x</m>, an apparent misprint. It is <m>\xi</m> that tends to infinity.</fn> <m>\Phi(\xi)\to+\infty</m>.
+            But if <m>s \lt 1</m>, <m>\xi^{1-s}\to+\infty</m> with <m>\xi</m>, and so<fn xml:id="ch8-corrected-3">The original prints <m>x</m>, an apparent misprint for <m>\xi</m>. It is <m>\xi</m> that tends to infinity.</fn> <m>\Phi(\xi)\to+\infty</m>.
             Hence we derive the result
         </p>
 
@@ -1542,7 +1542,7 @@
                     <!-- page 319 (PDF 339) -->
                     It is clear that we can choose a number <m>A'</m> between <m>a</m> and <m>A</m>, such that <m>\phi(x)</m> is positive in <m>(a, A')</m>.
                     If <m>\phi(x)</m> is positive in the whole interval <m>(a, A)</m> we can of course identify <m>A'</m> and <m>A</m>.
-                    Then<fn xml:id="ch8-corrected-4">The original prints <m>a-\epsilon</m> in both integrals, an apparent misprint. The interval lies to the right of <m>a</m>.</fn>
+                    Then<fn xml:id="ch8-corrected-4">The original prints <m>a-\epsilon</m> in both integrals, an apparent misprint for <m>a+\epsilon</m>. The interval lies to the right of <m>a</m>.</fn>
                     <md>
                         \int_{a+\epsilon}^A\phi(x)\,dx=\int_{a+\epsilon}^{A'}\phi(x)\,dx+\int_{A'}^A\phi(x)\,dx.
                     </md>
@@ -1551,7 +1551,7 @@
                     The first integral on the right-hand side of the above equation increases as <m>\epsilon</m> decreases, and therefore tends to a limit or to <m>+\infty</m>; and the truth of the result stated becomes evident.
                 </p>
                 <p>
-                    If the condition is not satisfied, <m>\displaystyle\int_{a+\epsilon}^A\phi(x)\,dx\to+\infty</m><fn xml:id="ch8-corrected-5">The original prints <m>a-\epsilon</m>, an apparent misprint. The interval lies to the right of <m>a</m>.</fn>.
+                    If the condition is not satisfied, <m>\displaystyle\int_{a+\epsilon}^A\phi(x)\,dx\to+\infty</m><fn xml:id="ch8-corrected-5">The original prints <m>a-\epsilon</m>, an apparent misprint for <m>a+\epsilon</m>. The interval lies to the right of <m>a</m>.</fn>.
                     We shall then say that the integral <m>\displaystyle\int_a^A\phi(x)\,dx</m> <term>diverges</term> to <m>+\infty</m>.
                     It is clear that, if <m>\phi(x)\to+\infty</m> as <m>x\to a+0</m>, convergence and divergence to <m>+\infty</m> are the only alternatives for the integral.
                     Similarly we may discuss the case in which <m>\phi(x)\to-\infty</m>.
@@ -2501,7 +2501,7 @@
 
         <p>
             On the other hand the series cannot converge at any point <m>P'</m> <em>outside</em> the circle.
-            For if it converged at <m>P'</m> it would converge absolutely at all points nearer to <m>O</m> than <m>P'</m>:<fn xml:id="ch8-corrected-6">The original prints <m>P</m>, an apparent misprint. The convergence is supposed at <m>P'</m>.</fn> and this is absurd, as it does not converge at any point between <m>A</m> and <m>Q'</m> (<xref ref="ch8-figure-66" text="custom">Fig. 66</xref>).
+            For if it converged at <m>P'</m> it would converge absolutely at all points nearer to <m>O</m> than <m>P'</m>:<fn xml:id="ch8-corrected-6">The original prints <m>P</m>, an apparent misprint for <m>P'</m>. The convergence is supposed at <m>P'</m>.</fn> and this is absurd, as it does not converge at any point between <m>A</m> and <m>Q'</m> (<xref ref="ch8-figure-66" text="custom">Fig. 66</xref>).
         </p>
 
         <p>
@@ -2553,7 +2553,7 @@
                 <p>
                     <!-- The page prints "= λx" at the end of the display, not "λ|x|" (checked at 300 dpi); kept as printed. -->
                     Generally if <m>|a_{n+1}|/|a_n|\to\lambda</m> or <m>|a_n|^{1/n}\to\lambda</m> as <m>n\to\infty</m>, the series <m>a_0+a_1x+a_2x^2+\dots</m> has <m>1/\lambda</m> as its radius of convergence.
-                    For in the first case<fn xml:id="ch8-corrected-7">The original prints <m>\lambda x</m>, an apparent misprint. It is a limit of moduli.</fn>
+                    For in the first case<fn xml:id="ch8-corrected-7">The original prints <m>\lambda x</m>, an apparent misprint for <m>\lambda|x|</m>. It is a limit of moduli.</fn>
                     <md>
                         \lim|a_{n+1}x^{n+1}|/|a_nx^n|=\lambda|x|
                     </md>
@@ -2633,7 +2633,7 @@
             <exercise xml:id="ch8-ex-LXXXIII-5">
                 <title>The Binomial Theorem for a negative integral exponent</title>
                 <p>
-                    If <m>|x| \lt 1</m> and <m>n</m> is a positive integer, then<fn xml:id="ch8-corrected-8">The original prints <m>n^2</m>, an apparent misprint. It is a power series in <m>x</m>.</fn>
+                    If <m>|x| \lt 1</m> and <m>n</m> is a positive integer, then<fn xml:id="ch8-corrected-8">The original prints <m>n^2</m>, an apparent misprint for <m>x^2</m>. It is a power series in <m>x</m>.</fn>
                     <md>
                         \frac{1}{(1-x)^n}=1+nx+\frac{n(n+1)}{1\,.\,2}x^2+\dots+\frac{n(n+1)\dots(n+r-1)}{1\,.\,2\dots r}x^r+\dots
                     </md>
@@ -2753,7 +2753,7 @@
                 are convergent.
                 [For if <m>(u_1+u_2+\dots+u_n)/n=v_n</m>, then <m>v_1, v_2, v_3, \dots</m> is also a decreasing sequence whose limit is zero (see <xref ref="ch4" text="custom">Ch. IV</xref>, <xref ref="ch4-misc-9" text="custom">Misc. Ex. 9</xref>).
                 This shows that the first series is convergent; the second we leave to the reader.
-                In particular the series<fn xml:id="ch8-corrected-9">The original prints <m>\tfrac{1}{5}</m>, an apparent misprint. The next bracket has the terms in order.</fn>
+                In particular the series<fn xml:id="ch8-corrected-9">The original prints <m>\tfrac{1}{5}</m>, an apparent misprint for <m>\tfrac{1}{3}</m>. The next bracket has the terms in order.</fn>
                 <md>
                     1-\tfrac{1}{2}(1+\tfrac{1}{2})+\tfrac{1}{3}(1+\tfrac{1}{2}+\tfrac{1}{3})-\dots,\quad 1-\tfrac{1}{3}(1+\tfrac{1}{3})+\tfrac{1}{5}(1+\tfrac{1}{3}+\tfrac{1}{5})-\dots
                 </md>

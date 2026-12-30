@@ -1,0 +1,9 @@
+figure: ch2-figure-12
+findings:
+  - kind: missing
+    severity: minor
+    where: "lower end of the vertical axis, near (434, 8)"
+    scan_shows: "the vertical axis ends at the bottom in a small triangular blob of ink, a little like an arrowhead pointing down. No other axis end has one, and the right end of the horizontal axis has only a round blob, so this is most likely where the pen started or a printing flaw, not an arrowhead."
+    redraw_shows: "a plain end with no mark"
+    confidence: low
+summary: "Faithful. All three curves (thin, dashed and thick) and both axes match the scan in place, shape, ends, style and topology: all pass through the origin, the thin and thick curves touch the axis there, and the thick curve crosses the axis near x = 805. No labels are printed, and the annotations describe the figure correctly in the text's terms. The only finding is a doubtful ink mark at the foot of the vertical axis."

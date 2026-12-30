@@ -1,0 +1,9 @@
+figure: ch2-figure-21
+findings:
+  - kind: place
+    severity: minor
+    where: "contour 4000, the diagonal branch just below and left of the self-crossing, near (412, 305)"
+    scan_shows: "The diagonal stroke of the figure of eight runs as a smooth, nearly straight line through the crossing at about (420, 311)."
+    redraw_shows: "The spline is forced through the crossing point X three times, which leaves a slight visible kink in the diagonal just below the crossing. The slope changes from about 0.7 to about 1.1. Only a close look shows it."
+    confidence: low
+summary: "Faithful. All six contours, the figure-of-eight crossing, which loop holds which 5000 curve, and all six labels match the scan in place and shape, and the annotations are correct. The only difference is a faint kink in the 4000 diagonal at its crossing."

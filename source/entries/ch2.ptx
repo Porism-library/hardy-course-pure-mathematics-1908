@@ -20,8 +20,52 @@
         <!-- Original: Fig. 5 (no caption printed); printed inside the paragraph, after "along two straight lines L, M. And" -->
         <figure xml:id="ch2-figure-5">
             <caption/>
-            <image source="ch2-figure-5" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-5.pdf, which stays beside it. -->
                 <description><p>Two parallel horizontal lines. On the upper line, L, the point A sub 0 and, to its right, the point P; the distance between them is marked x. On the lower line, M, the point B sub 0 and, to its right, the point Q; the distance between them is marked y.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-5-diagram">
+                    <diagram dimensions="(1188,283)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1188,283)">
+                        <definition>A0=(240,236.6)</definition>
+                        <definition>P=(756,238)</definition>
+                        <definition>B0=(213,32)</definition>
+                        <definition>Q=(870.2,32.8)</definition>
+
+                        <line at="line-L" endpoints="((16,236),(1126,238.8))" thickness="2.5"/>
+                        <line at="line-M" endpoints="((17.5,31.8),(1125,33.2))" thickness="2.5"/>
+
+                        <line at="A0" endpoints="((240,232),(240,242))" thickness="1.5"/>
+                        <line at="P" endpoints="((756,233),(756,244))" thickness="1.5"/>
+                        <line at="B0" endpoints="((213,32),(213,42))" thickness="1.5"/>
+                        <line at="Q" endpoints="((870.2,32.8),(870.2,46))" thickness="1.5"/>
+
+                        <label at="lab-L" anchor="(1141,236)" alignment="c"><m>\mathrm{L}</m></label>
+                        <label at="lab-M" anchor="(1142,34)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-A0" anchor="(249,212)" alignment="c"><m>\mathrm{A}_0</m></label>
+                        <label at="lab-P" anchor="(759,218)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-B0" anchor="(222,13)" alignment="c"><m>\mathrm{B}_0</m></label>
+                        <label at="lab-Q" anchor="(873,13)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-x" anchor="(476,252)" alignment="c"><m>x</m></label>
+                        <label at="lab-y" anchor="(502,12)" alignment="c"><m>y</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two parallel horizontal straight lines, L above and M below. On L the fixed point A nought and the point P, at distance x apart; on M the fixed point B nought and the point Q, at distance y apart. Two parts.">
+                          <annotation ref="line-L" text="The line L, the upper line. It carries A nought and, to its right, P; the distance A nought P is x.">
+                            <annotation ref="lab-L"/>
+                            <annotation ref="A0" text="A nought, the fixed point on L from which x is measured, marked by a short tick."><annotation ref="lab-A0"/></annotation>
+                            <annotation ref="dist-x" text="The distance A nought P along L, marked x above the line between the two points."><annotation ref="lab-x"/></annotation>
+                            <annotation ref="P" text="P, a point on L to the right of A nought, marked by a short tick."><annotation ref="lab-P"/></annotation>
+                          </annotation>
+                          <annotation ref="line-M" text="The line M, the lower line, parallel to L. It carries B nought and, to its right, Q; the distance B nought Q is y.">
+                            <annotation ref="lab-M"/>
+                            <annotation ref="B0" text="B nought, the fixed point on M from which y is measured, marked by a short tick."><annotation ref="lab-B0"/></annotation>
+                            <annotation ref="dist-y" text="The distance B nought Q along M, marked y below the line between the two points."><annotation ref="lab-y"/></annotation>
+                            <annotation ref="Q" text="Q, a point on M to the right of B nought, marked by a short tick. Its position is determined by that of P."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -210,8 +254,70 @@
         <!-- Original: Fig. 6 (no caption printed) -->
         <figure xml:id="ch2-figure-6">
             <caption/>
-            <image source="ch2-figure-6" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-6.pdf, which stays beside it. -->
                 <description><p>Axes OX (horizontal, arrow to the right) and OY (vertical, arrow upwards) meeting at O. The point A lies on OX at distance a from O. Above OX, the points B and B prime on OY, at heights b, with the points P and P prime level with them above A, so that OAPB is a rectangle. Below OX, the point B double prime on the line of OY and P double prime below A.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-6-diagram">
+                    <diagram dimensions="(950,679)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,950,679)">
+                        <definition>O=(373,272.3)</definition>
+                        <definition>A=(599.2,273.2)</definition>
+                        <definition>B=(371.8,521.5)</definition>
+                        <definition>P=(598,521.5)</definition>
+                        <definition>B1=(372.6,380.6)</definition>
+                        <definition>P1=(598.6,380.6)</definition>
+                        <definition>B2=(374.2,24.3)</definition>
+                        <definition>P2=(600.4,24.3)</definition>
+
+                        <line at="OX" endpoints="((50,270.9),(888.8,274.4))" thickness="2.5" arrows="1" arrow-width="7" arrow-angles="(25,60)"/>
+                        <line at="OY" endpoints="(B2,(371.2,647.8))" thickness="2.5" arrows="1" arrow-width="7" arrow-angles="(25,60)"/>
+                        <line at="AP" endpoints="(P2,P)" thickness="2.5"/>
+                        <line at="BP" endpoints="(B,P)" thickness="2"/>
+                        <line at="B1P1" endpoints="(B1,P1)" thickness="2"/>
+                        <line at="B2P2" endpoints="(B2,P2)" thickness="2"/>
+
+                        <label at="lab-X" anchor="(895,256.9)" alignment="c" scale="1.7"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(391.3,636.5)" alignment="c" scale="1.7"><m>\mathrm{Y}</m></label>
+                        <label at="lab-O" anchor="(355,256)" alignment="c" scale="1.7"><m>\mathrm{O}</m></label>
+                        <label at="lab-A" anchor="(614.7,256)" alignment="c" scale="1.7"><m>\mathrm{A}</m></label>
+                        <label at="lab-a" anchor="(477,256)" alignment="c" scale="1.7"><m>a</m></label>
+                        <label at="lab-b" anchor="(359,319.6)" alignment="c" scale="1.7"><m>b</m></label>
+                        <label at="lab-B" anchor="(356,520)" alignment="c" scale="1.7"><m>\mathrm{B}</m></label>
+                        <label at="lab-P" anchor="(614.7,520)" alignment="c" scale="1.7"><m>\mathrm{P}</m></label>
+                        <label at="lab-B1" anchor="(355,381)" alignment="c" scale="1.7"><m>\mathrm{B}'</m></label>
+                        <label at="lab-P1" anchor="(617.6,379)" alignment="c" scale="1.7"><m>\mathrm{P}'</m></label>
+                        <label at="lab-B2" anchor="(356,25.6)" alignment="c" scale="1.7"><m>\mathrm{B}''</m></label>
+                        <label at="lab-P2" anchor="(625,25.6)" alignment="c" scale="1.7"><m>\mathrm{P}''</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y at right angles, meeting at the origin O, with the point A on O X at distance a, and the points P, P prime, P double prime above and below A, level with B, B prime, B double prime on the line of O Y. Three parts.">
+                          <annotation ref="axes" text="The axes, crossing at O.">
+                            <annotation ref="OX" text="The axis O X, horizontal, drawn across the whole figure, with an arrowhead at its right end showing the positive direction. It carries O and A."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="OY" text="The axis O Y, vertical, with an arrowhead at its top showing the positive direction. It is drawn down below O to B double prime, and carries B, B prime, O and B double prime from top to bottom. The letter b is printed beside it, between O and B prime."><annotation ref="lab-Y"/><annotation ref="lab-b"/></annotation>
+                            <annotation ref="O" text="O, the origin, where the axes cross."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="abscissa" text="The abscissa a.">
+                            <annotation ref="A" text="A, on O X to the right of O. The distance O A is marked a."><annotation ref="lab-A"/><annotation ref="lab-a"/></annotation>
+                            <annotation ref="AP" text="The vertical line through A, parallel to O Y, from P double prime below O X up to P. It carries P, P prime, A and P double prime from top to bottom."/>
+                          </annotation>
+                          <annotation ref="points" text="The points with abscissa a, each joined to the axis O Y by a horizontal line, from top to bottom.">
+                            <annotation ref="BP" text="The line B P, completing the rectangle O A P B with O B and A P.">
+                              <annotation ref="B" text="B, on O Y above O, so that O B is b."><annotation ref="lab-B"/></annotation>
+                              <annotation ref="P" text="P, above A and level with B: the corner of the rectangle O A P B opposite O."><annotation ref="lab-P"/></annotation>
+                            </annotation>
+                            <annotation ref="B1P1" text="The line B prime P prime, between B P and O X as drawn.">
+                              <annotation ref="B1" text="B prime, on O Y between O and B as drawn."><annotation ref="lab-B1"/></annotation>
+                              <annotation ref="P1" text="P prime, above A and level with B prime."><annotation ref="lab-P1"/></annotation>
+                            </annotation>
+                            <annotation ref="B2P2" text="The line B double prime P double prime, below O X.">
+                              <annotation ref="B2" text="B double prime, on the line of O Y below O."><annotation ref="lab-B2"/></annotation>
+                              <annotation ref="P2" text="P double prime, below A and level with B double prime."><annotation ref="lab-P2"/></annotation>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -269,8 +375,82 @@
                 <!-- Original: Fig. 7 (no caption printed); printed inside Ex. 6, after "parallel to the old"; it belongs to Ex. 5. -->
                 <figure xml:id="ch2-figure-7">
                     <caption/>
-                    <image source="ch2-figure-7" width="60%">
+                    <image width="60%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-7.pdf, which stays beside it. -->
                         <description><p>Axes OX and OY at right angles meeting at O, with a second pair of axes OX prime and OY prime through O, OX prime making the angle theta with OX. A point P in the first quadrant; PA is perpendicular to OX at A and PB perpendicular to OY at B; PA prime is perpendicular to OX prime at A prime, and PB prime meets OY prime at B prime. Arrows mark the directions of the four axes.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-7-diagram">
+                            <diagram dimensions="(875,475)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,875,475)">
+                                <definition>O=(319.5,40)</definition>
+                                <definition>Xend=(835,43.5)</definition>
+                                <definition>TX=(649,42.4)</definition>
+                                <definition>Yend=(317,452)</definition>
+                                <definition>TY=(318,287)</definition>
+                                <definition>Xpend=(795,373)</definition>
+                                <definition>TXp1=(542.5,196)</definition>
+                                <definition>TXp2=(612,244.6)</definition>
+                                <definition>Ypend=(58,421)</definition>
+                                <definition>TYp=(208.8,201.3)</definition>
+                                <definition>P=(514,324.5)</definition>
+                                <definition>A=(516,41.7)</definition>
+                                <definition>B=(318,324)</definition>
+                                <definition>Ap=(582.5,224)</definition>
+                                <definition>Bp=(260.3,126.2)</definition>
+
+                                <group at="OX">
+                                  <line endpoints="(O,TX)" thickness="2.5" arrows="1"/>
+                                  <line endpoints="(TX,Xend)" thickness="2.5"/>
+                                </group>
+                                <group at="OY">
+                                  <line endpoints="(O,TY)" thickness="2.5" arrows="1"/>
+                                  <line endpoints="(TY,Yend)" thickness="2.5"/>
+                                </group>
+                                <group at="OXp">
+                                  <line endpoints="(O,TXp1)" thickness="2.5" arrows="1"/>
+                                  <line endpoints="(TXp1,TXp2)" thickness="2.5" arrows="1"/>
+                                  <line endpoints="(TXp2,Xpend)" thickness="2.5"/>
+                                </group>
+                                <group at="OYp">
+                                  <line endpoints="(O,TYp)" thickness="2.5" arrows="1"/>
+                                  <line endpoints="(TYp,Ypend)" thickness="2.5"/>
+                                </group>
+                                <line at="PA" endpoints="(P,A)" thickness="2.5"/>
+                                <line at="PB" endpoints="(P,B)" thickness="2.5"/>
+                                <line at="PAp" endpoints="(P,Ap)" thickness="2.5"/>
+                                <line at="PBp" endpoints="(P,Bp)" thickness="2.5"/>
+
+                                <label at="lab-O" anchor="(322,24)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-X" anchor="(830.6,26)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Y" anchor="(330.6,443)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-Xp" anchor="(807.7,358.6)" alignment="c"><m>\mathrm{X}'</m></label>
+                                <label at="lab-Yp" anchor="(42.6,413)" alignment="c"><m>\mathrm{Y}'</m></label>
+                                <label at="lab-P" anchor="(529,333)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-A" anchor="(516,24)" alignment="c"><m>\mathrm{A}</m></label>
+                                <label at="lab-B" anchor="(302,320)" alignment="c"><m>\mathrm{B}</m></label>
+                                <label at="lab-Ap" anchor="(591,207)" alignment="c"><m>\mathrm{A}'</m></label>
+                                <label at="lab-Bp" anchor="(244,117)" alignment="c"><m>\mathrm{B}'</m></label>
+                                <label at="lab-theta" anchor="(416,68)" alignment="c"><m>\theta</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Change of axes. Old axes O X and O Y at right angles, new axes O X prime and O Y prime through the same origin O, turned through the angle theta. A point P with its perpendiculars to both pairs of axes. Four parts.">
+                                  <annotation ref="O" text="The origin O, at the lower middle, where all four axes start."><annotation ref="lab-O"/></annotation>
+                                  <annotation ref="old" text="The old axes and the coordinates of P on them.">
+                                    <annotation ref="OX" text="The axis O X, horizontal, arrow pointing right. A is on it, with O A equal to x."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="OY" text="The axis O Y, vertical, arrow pointing up. B is on it, with O B equal to y."><annotation ref="lab-Y"/></annotation>
+                                    <annotation ref="PA" text="P A, perpendicular from P to O X, meeting it at A."><annotation ref="lab-A"/></annotation>
+                                    <annotation ref="PB" text="P B, perpendicular from P to O Y, meeting it at B."><annotation ref="lab-B"/></annotation>
+                                  </annotation>
+                                  <annotation ref="P" text="The point P, in the first quadrant of both pairs of axes."><annotation ref="lab-P"/></annotation>
+                                  <annotation ref="new" text="The new axes, making the angle theta with the old, and the coordinates of P on them.">
+                                    <annotation ref="OXp" text="The axis O X prime, rising to the right at the angle theta above O X, with two arrows pointing away from O. A prime is on it, with O A prime equal to x prime."><annotation ref="lab-Xp"/><annotation ref="lab-theta"/></annotation>
+                                    <annotation ref="OYp" text="The axis O Y prime, rising to the left, at right angles to O X prime, arrow pointing away from O. B prime is on it, with O B prime equal to y prime."><annotation ref="lab-Yp"/></annotation>
+                                    <annotation ref="PAp" text="P A prime, perpendicular from P to O X prime, meeting it at A prime."><annotation ref="lab-Ap"/></annotation>
+                                    <annotation ref="PBp" text="P B prime, perpendicular from P to O Y prime, meeting it at B prime; as drawn it runs parallel to O X prime."><annotation ref="lab-Bp"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -576,8 +756,56 @@
         <!-- Original: Fig. 8 (no caption printed); set beside the opening lines of § 12 -->
         <figure xml:id="ch2-figure-8">
             <caption/>
-            <image source="ch2-figure-8" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-8.pdf, which stays beside it. -->
                 <description><p>Axes meeting at O. A point P in the first quadrant, with PM perpendicular to the horizontal axis at M and PN perpendicular to the vertical axis at N. OM is marked x, MP is marked y, OP is marked r, and the angle MOP is marked theta.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-8-diagram">
+                    <diagram dimensions="(450,379)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,450,379)">
+                        <definition>O=(48,46)</definition>
+                        <definition>P=(343.8,281)</definition>
+                        <definition>M=(343.8,48)</definition>
+                        <definition>N=(47.5,280)</definition>
+                        <line at="axis-x" endpoints="(O,(435,48))" thickness="2.5"/>
+                        <line at="axis-y" endpoints="(O,(45,374))" thickness="2.5"/>
+                        <line at="PN" endpoints="(N,P)" thickness="2.5"/>
+                        <line at="PM" endpoints="(P,M)" thickness="2.5"/>
+                        <line at="OP" endpoints="((51,48),P)" thickness="2"/>
+                        <label at="lab-O" anchor="(50,25)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-N" anchor="(31,275)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-P" anchor="(362,282)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-M" anchor="(346,25)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-x" anchor="(205,35)" alignment="c"><m>x</m></label>
+                        <label at="lab-y" anchor="(360,150)" alignment="c"><m>y</m></label>
+                        <label at="lab-r" anchor="(193,180)" alignment="c"><m>r</m></label>
+                        <label at="lab-theta" anchor="(122,71)" alignment="c"><m>\theta</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Cartesian and polar coordinates of a point P. Two axes meet at O; P lies in the first quadrant, with perpendiculars P M and P N to the axes and the segment O P. Four parts.">
+                          <annotation ref="axes" text="The two axes, meeting at O.">
+                            <annotation ref="O" text="O, the origin, where the axes meet."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="axis-x" text="The horizontal axis, from O to the right. It carries M."/>
+                            <annotation ref="axis-y" text="The vertical axis, from O upward. It carries N."/>
+                          </annotation>
+                          <annotation ref="P" text="The point P, at the upper right corner of the rectangle O M P N, where P M and P N meet.">
+                            <annotation ref="lab-P"/>
+                          </annotation>
+                          <annotation ref="cartesian" text="The cartesian coordinates of P: O M equals x, M P equals y.">
+                            <annotation ref="axis-x" text="O M, along the horizontal axis, marked x."><annotation ref="lab-x"/></annotation>
+                            <annotation ref="PM" text="M P, perpendicular from P to the horizontal axis, meeting it at M; marked y.">
+                              <annotation ref="lab-M"/>
+                              <annotation ref="lab-y"/>
+                            </annotation>
+                            <annotation ref="PN" text="P N, perpendicular from P to the vertical axis, meeting it at N."><annotation ref="lab-N"/></annotation>
+                          </annotation>
+                          <annotation ref="polar" text="The polar coordinates of P: O P equals r, and the angle M O P equals theta.">
+                            <annotation ref="OP" text="O P, from O to P, marked r. It is the diagonal of the rectangle O M P N."><annotation ref="lab-r"/></annotation>
+                            <annotation ref="angle-MOP" text="The angle M O P, between the horizontal axis and O P, marked theta inside the angle near O."><annotation ref="lab-theta"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -672,8 +900,65 @@
             <!-- Original: Fig. 9 (no caption printed) -->
             <figure xml:id="ch2-figure-9">
                 <caption/>
-                <image source="ch2-figure-9" width="70%">
+                <image width="70%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-9.pdf, which stays beside it. -->
                     <description><p>The parabola y equals x squared, touching the horizontal axis at the origin (0, 0), with the vertical axis through the origin. The points (1, 1) and (minus 1, 1) are marked on the curve. Further up the right-hand branch are the points P sub 0 and P sub 1, joined by a chord; a horizontal line from P sub 0 meets at N the vertical line through P sub 1. The curve is labelled y equals x squared.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-9-diagram">
+                        <diagram dimensions="(1117,683)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1117,683)">
+                            <definition>O=(505,33)</definition>
+                            <definition>P0=(707,158.5)</definition>
+                            <definition>P1=(883,544.5)</definition>
+                            <definition>N=(883,158.5)</definition>
+                            <definition>A=(246,248.5)</definition>
+                            <definition>B=(764,248)</definition>
+
+                            <line at="x-axis" endpoints="((5,31.5),(1110,32.8))" thickness="2.5"/>
+                            <line at="y-axis" endpoints="((505,32.5),(506.2,661))" thickness="2.5"/>
+
+                            <spline at="curve" stroke="black" thickness="2.5"
+                              points="((95,656),(100,633),(140,502),(180,391),(220,298.5),A,(300,162.5),(340,115.8),(380,81.2),(420,56.5),(460,41.5),O,(560,43.5),(600,61.8),(640,89.2),(680,126.8),P0,(760,238.5),(800,317.8),(840,415.2),P1,(905,625),(916,675))"/>
+
+                            <line at="tick-A" endpoints="((237,248.8),(254,248.8))" thickness="2"/>
+                            <line at="tick-B" endpoints="((758,248),(768,248))" thickness="2"/>
+
+                            <line at="chord" endpoints="(P0,P1)" thickness="2.5"/>
+                            <line at="P0N" endpoints="(P0,N)" thickness="2.5"/>
+                            <line at="NP1" endpoints="((883,33),P1)" thickness="2.5"/>
+
+                            <label at="lab-O" anchor="(498,8)" alignment="c"><m>(0,0)</m></label>
+                            <label at="lab-A" anchor="(298,248)" alignment="c"><m>(-1,1)</m></label>
+                            <label at="lab-B" anchor="(803,248)" alignment="c"><m>(1,1)</m></label>
+                            <label at="lab-P0" anchor="(686,164)" alignment="c"><m>\mathrm{P}_0</m></label>
+                            <label at="lab-P1" anchor="(860,557)" alignment="c"><m>\mathrm{P}_1</m></label>
+                            <label at="lab-N" anchor="(900,161)" alignment="c"><m>\mathrm{N}</m></label>
+                            <label at="lab-curve" anchor="(935,568)" alignment="c"><m>y=x^2</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="The graph of y equals x squared: a parabola resting on the horizontal axis at the origin, symmetric about the vertical axis, with a chord from P nought to P one and the lines meeting at N. Four parts.">
+                              <annotation ref="axes" text="The axes.">
+                                <annotation ref="x-axis" text="The horizontal axis, touched by the curve at the origin."/>
+                                <annotation ref="y-axis" text="The vertical axis, through the origin, the curve's axis of symmetry as drawn."/>
+                              </annotation>
+                              <annotation ref="curve" text="The curve y equals x squared, through minus one one, the origin, P nought, one one and P one.">
+                                <annotation ref="lab-curve"/>
+                                <annotation ref="tick-A" text="The point minus one one on the left branch, marked by a short tick."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="O" text="The origin, nought nought, the lowest point of the curve, where it touches the horizontal axis."><annotation ref="lab-O"/></annotation>
+                                <annotation ref="P0" text="P nought, on the right branch, a little below one one as drawn."><annotation ref="lab-P0"/></annotation>
+                                <annotation ref="tick-B" text="The point one one on the right branch, marked by a short tick, between P nought and P one."><annotation ref="lab-B"/></annotation>
+                                <annotation ref="P1" text="P one, higher up the right branch, beside the label y equals x squared."><annotation ref="lab-P1"/></annotation>
+                              </annotation>
+                              <annotation ref="chord" text="The chord P nought P one, lying above the arc of the curve between them."/>
+                              <annotation ref="triangle" text="The lines through N.">
+                                <annotation ref="P0N" text="The horizontal line from P nought to N."/>
+                                <annotation ref="NP1" text="The vertical line through P one, from the horizontal axis up to P one, meeting the line from P nought at N."/>
+                                <annotation ref="N" text="N, where the horizontal through P nought meets the vertical through P one."><annotation ref="lab-N"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -725,15 +1010,104 @@
             <!-- Original: Figs. 10 and 11 (no captions printed), side by side, printed inside the paragraph, after "Fig. 11 shows the curves" -->
             <figure xml:id="ch2-figure-10">
                 <caption/>
-                <image source="ch2-figure-10" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-10.pdf, which stays beside it. -->
                     <description><p>The curves y equals x squared (thin line) and y equals x to the fourth (dotted line), both touching the horizontal axis at O and crossing at the points A and A prime, one on each side of the vertical axis. A thick broken line runs from M on the horizontal axis to N along the axis, with vertical lines rising from M and N through A prime and A.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-10-diagram">
+                        <diagram dimensions="(542,442)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,542,442)">
+                            <definition>O=(226,53)</definition>
+                            <definition>A=(380,212)</definition>
+                            <definition>Ap=(72,224)</definition>
+                            <definition>M=(74.5,52.5)</definition>
+                            <definition>N=(380,52.5)</definition>
+
+                            <line at="axis" endpoints="((226,52),(226,383))" thickness="2.5"/>
+
+                            <polygon at="broken" points="((74.5,385),M,N,(380,386))" stroke="black" thickness="7"/>
+
+                            <spline at="sq" stroke="black" thickness="2"
+                              points="((16,373),(30,330),(40,300),(51,270),(62.5,240),Ap,(80,202.5),(90,181.8),(100,161),(120,125.5),(140,96),(160,75.5),(180,63.5),(200,56),O,(250,54),(270,57),(290,69),(310,85),(330,110.5),(350,147),(370,190),A,(390,233.5),(400,261.5),(410,292.5),(420,325),(435,378))"/>
+
+                            <spline at="fourth" stroke="black" thickness="2" dash="5 3"
+                              points="((46.5,377),(50,359),(55,320),(58,300),(61.2,280),(68.2,240),Ap,(80,186),(90,152.5),(100,124),(110,104.5),(130,80.5),(150,66.8),(170,58.8),(190,54.5),O,(260,55),(290,61.5),(330,85.5),(350,112),(360,135),(370,168),A,(386,240),(390,260),(393,280),(396,300),(399,340),(402,360),(404,380),(405.5,412))"/>
+
+                            <label at="lab-A" anchor="(398,212)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-Ap" anchor="(55,206)" alignment="c"><m>\mathrm{A}'</m></label>
+                            <label at="lab-M" anchor="(80,32)" alignment="c"><m>\mathrm{M}</m></label>
+                            <label at="lab-O" anchor="(228,33)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-N" anchor="(378,33)" alignment="c"><m>\mathrm{N}</m></label>
+                            <label at="lab-fourth" anchor="(444,402)" alignment="c"><m>y=x^4</m></label>
+                            <label at="lab-sq" anchor="(468,346)" alignment="c"><m>y=x^2</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 10: the curves y equals x squared, solid, and y equals x to the fourth, dashed, both touching the horizontal axis at O and crossing at A and A prime, with a thick broken line M N and the vertical axis through O. Five parts.">
+                              <annotation ref="axis" text="The vertical axis, rising from O. Both curves are symmetrical about it.">
+                                <annotation ref="O" text="O, the origin, at the foot of the vertical axis, where both curves touch the horizontal axis."><annotation ref="lab-O"/></annotation>
+                              </annotation>
+                              <annotation ref="sq" text="The curve y equals x squared, a thin solid line, coming down from the upper left through A prime, touching the horizontal axis at O, and rising through A to the upper right.">
+                                <annotation ref="lab-sq"/>
+                              </annotation>
+                              <annotation ref="fourth" text="The curve y equals x to the fourth, a dashed line. It is flatter than y equals x squared near O, lying below it between A prime and A, and steeper beyond A and A prime, lying above it there.">
+                                <annotation ref="lab-fourth"/>
+                              </annotation>
+                              <annotation ref="crossings" text="The two points where the curves cross, one on each side of the vertical axis.">
+                                <annotation ref="Ap" text="A prime, on the left, where the two curves cross, on the vertical line through M."><annotation ref="lab-Ap"/></annotation>
+                                <annotation ref="A" text="A, on the right, where the two curves cross, on the vertical line through N."><annotation ref="lab-A"/></annotation>
+                              </annotation>
+                              <annotation ref="broken" text="The thick broken line: a vertical line coming down through A prime to M, the horizontal axis from M through O to N, and a vertical line rising from N through A. The curves y equals x to the m approach it as the even number m grows.">
+                                <annotation ref="M" text="M, on the horizontal axis below A prime, the left corner of the broken line."><annotation ref="lab-M"/></annotation>
+                                <annotation ref="N" text="N, on the horizontal axis below A, the right corner of the broken line."><annotation ref="lab-N"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
             <figure xml:id="ch2-figure-11">
                 <caption/>
-                <image source="ch2-figure-11" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-11.pdf, which stays beside it. -->
                     <description><p>The straight line y equals x and the curve y equals x cubed, both passing through O and crossing at A, above and to the right of O, and A prime, below and to the left. A thick broken line runs horizontally from a vertical line through A prime to a vertical line through A, along the horizontal axis through O, with the vertical lines rising upwards on the right and downwards on the left.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-11-diagram">
+                        <diagram dimensions="(600,579)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,600,579)">
+                            <definition>O=(287,261)</definition>
+                            <definition>A=(422,367)</definition>
+                            <definition>Ap=(153,156)</definition>
+
+                            <line at="axis" endpoints="((288,24),(286,510))" thickness="2.5"/>
+
+                            <polygon at="broken" points="((153,16),(153,259.5),(422,259.5),(422,511))" stroke="black" thickness="6"/>
+
+                            <line at="line" endpoints="((24,55),(538,457.5))" thickness="2.5"/>
+
+                            <spline at="cubic" points="((121,17),(130,60),(143,120),Ap,(170,201),(190,231.5),(220,250),(255,258),O,(320,263.5),(350,267.5),(380,285),(400,313),A,(437.5,420),(452,480),(464,540))" stroke="black" thickness="2.2"/>
+
+                            <label at="lab-O" anchor="(305,238)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-A" anchor="(441,357)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-Ap" anchor="(132,159)" alignment="c"><m>\mathrm{A}'</m></label>
+                            <label at="lab-line" anchor="(546,424)" alignment="c"><m>y=x</m></label>
+                            <label at="lab-cubic" anchor="(506,510)" alignment="c"><m>y=x^3</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 11: the line y equals x and the curve y equals x cubed, both through O, crossing again at A and A prime, with a thick broken line showing the form y equals x to the m approaches for large odd m. Four parts.">
+                              <annotation ref="axis" text="The vertical axis through O.">
+                                <annotation ref="O" text="O, the origin, where the axis, the line, the curve and the thick broken line all meet."><annotation ref="lab-O"/></annotation>
+                              </annotation>
+                              <annotation ref="line" text="The straight line y equals x, rising from lower left to upper right through A prime, O and A."><annotation ref="lab-line"/></annotation>
+                              <annotation ref="cubic" text="The curve y equals x cubed, steep below A prime, flat through O, steep again above A. It crosses y equals x at A prime, O and A.">
+                                <annotation ref="lab-cubic"/>
+                                <annotation ref="Ap" text="A prime, lower left, where the curve crosses the line y equals x and the left vertical of the thick broken line."><annotation ref="lab-Ap"/></annotation>
+                                <annotation ref="A" text="A, upper right, where the curve crosses the line y equals x and the right vertical of the thick broken line."><annotation ref="lab-A"/></annotation>
+                              </annotation>
+                              <annotation ref="broken" text="The thick broken line, the form to which y equals x to the m approximates for larger odd m: a vertical rising from the bottom through A prime, a horizontal through O from the left vertical, above A prime, to the right vertical, below A, and a vertical rising through A to the top."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -746,8 +1120,35 @@
             <!-- Original: Fig. 12 (no caption printed) -->
             <figure xml:id="ch2-figure-12">
                 <caption/>
-                <image source="ch2-figure-12" width="55%">
+                <image width="55%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-12.pdf, which stays beside it. -->
                     <description><p>Three curves through the origin, with the axes. A thin parabola, y equals 2 x squared, opens upwards. A dotted curve, y equals minus x cubed, falls from upper left to lower right, flat at the origin. A thick curve, y equals 2 x squared minus x cubed, comes down from the upper left, touches the horizontal axis at the origin, rises to a low hump on the right, and then falls steeply, crossing the axis.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-12-diagram">
+                        <diagram dimensions="(950,625)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,950,625)">
+                            <definition>O=(436,315)</definition>
+                            <line at="x-axis" endpoints="((12,314.2),(931,312.5))" thickness="2"/>
+                            <line at="y-axis" endpoints="((434.5,12),(438.4,607))" thickness="2"/>
+                            <spline at="thin" stroke="black" thickness="1.5"
+                              points="((99,605),(125,560),(150,521),(200,456),(250,403.8),(300,362),(350,331.2),(400,317.5),O,(475,316.5),(525,335.2),(575,367.2),(625,411.5),(675,466.2),(725,533.5),(766,603))"/>
+                            <spline at="dotted" stroke="black" thickness="2" dash="10 6"
+                              points="((76,567),(100,507.2),(125,460.2),(150,429),(200,388.2),(250,358.2),(300,335.5),(350,323),(400,316.5),O,(500,309),(545,300),(600,274),(657,225),(700,178),(720,150),(748,100),(771.5,50),(787,15))"/>
+                            <spline at="thick" stroke="black" thickness="4"
+                              points="((196,580),(225,507),(250,462.5),(275,424.2),(300,390.5),(325,362.8),(350,342),(375,327.5),(400,318),O,(475,316),(500,321.5),(550,331.8),(600,346),(650,355),(700,358.8),(750,347.8),(775,336.2),(800,319.8),(825,295.8),(850,259),(875,208),(900,136.8),(911,107))"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Graph of y equals 2 x squared minus x cubed, built by adding the ordinates of two simpler curves, with the axes; the vertical scale is one quarter of the horizontal. No letters are printed. Three curves and the axes follow.">
+                              <annotation ref="axes" text="The axes, crossing at the origin near the middle of the figure.">
+                                <annotation ref="x-axis" text="The horizontal axis, the axis of x."/>
+                                <annotation ref="y-axis" text="The vertical axis, the axis of y."/>
+                              </annotation>
+                              <annotation ref="thin" text="The thin line, y equals 2 x squared: a parabola opening upwards, touching the horizontal axis at the origin."/>
+                              <annotation ref="dotted" text="The dotted line, drawn in short dashes, y equals minus x cubed: it falls from upper left to lower right through the origin, flat there."/>
+                              <annotation ref="thick" text="The thick line, y equals 2 x squared minus x cubed, the sum of the other two. It comes down from upper left, touches the horizontal axis at the origin, rises to a low hump on the right, then falls steeply, crossing the horizontal axis and running down below it."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -932,15 +1333,77 @@
         <!-- Original: Figs. 13 and 14 (no captions printed), side by side at the foot of page 40, inside the sentence above; they belong to Ex. XIII. 1 -->
         <figure xml:id="ch2-figure-13">
             <caption/>
-            <image source="ch2-figure-13" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-13.pdf, which stays beside it. -->
                 <description><p>The rectangular hyperbola y equals 1 over x, with the axes: one branch in the first quadrant through the point (1, 1), the other in the third quadrant through the point (minus 1, minus 1), each approaching both axes.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-13-diagram">
+                    <diagram dimensions="(592,554)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,592,554)">
+                        <definition>P=(400.5,325.5)</definition>
+                        <definition>Q=(232,167.8)</definition>
+                        <line at="x-axis" endpoints="((18,249.8),(578,246.5))" thickness="3"/>
+                        <line at="y-axis" endpoints="((312,38),(315.2,527))" thickness="3"/>
+                        <spline at="branch-one" stroke="black" thickness="2.5" points="((333.3,544),(335,510),(338.5,480),(342.5,460),(346.5,440),(352,420),(358.8,400),(367,380),(377,360),(390.2,340),P,(420,311.2),(440,298.2),(460,289),(480,281.2),(500,276.2),(530,269.8),(560,265.5),(578,263.5))"/>
+                        <spline at="branch-three" stroke="black" thickness="2.5" points="((18,234.5),(50,232.2),(80,228.8),(110,222.8),(140,215),(170,203.5),(200,189.5),(220,176.2),Q,(250,144.5),(260,128),(270,107),(280,77.5),(286.5,50),(290,30),(292.8,10),(293.8,1))"/>
+                        <line at="tick-P" endpoints="((397.8,322.2),(403.6,327.8))" thickness="2"/>
+                        <line at="tick-Q" endpoints="((229.2,165.4),(235.4,170.4))" thickness="2"/>
+                        <label at="lab-P" anchor="(451,330)" alignment="c"><m>(1,1)</m></label>
+                        <label at="lab-Q" anchor="(168,148)" alignment="c"><m>(-1,-1)</m></label>
+                        <label at="lab-curve" anchor="(390,124)" alignment="c"><m>y=\frac{1}{x}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The graph of y equals 1 over x, with the axes. One branch in the first quadrant through the point 1, 1, the other in the third quadrant through minus 1, minus 1. Two parts: the axes and the curve.">
+                          <annotation ref="axes" text="The axes, crossing at the origin. The function is not defined at x equals 0.">
+                            <annotation ref="x-axis" text="The horizontal axis, the x axis."/>
+                            <annotation ref="y-axis" text="The vertical axis, the y axis."/>
+                          </annotation>
+                          <annotation ref="curve" text="The curve y equals 1 over x, named by its equation printed in the fourth quadrant. Two branches.">
+                          <annotation ref="lab-curve"/>
+                          <annotation ref="branch-one" text="The branch in the first quadrant, falling from high up beside the vertical axis down towards the horizontal axis, approaching both.">
+                            <annotation ref="tick-P" text="The point 1, 1 on this branch, marked by a short stroke across the curve."><annotation ref="lab-P"/></annotation>
+                          </annotation>
+                          <annotation ref="branch-three" text="The branch in the third quadrant, falling from just below the horizontal axis on the left steeply down beside the vertical axis, approaching both.">
+                            <annotation ref="tick-Q" text="The point minus 1, minus 1 on this branch, marked by a short stroke across the curve."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
         <figure xml:id="ch2-figure-14">
             <caption/>
-            <image source="ch2-figure-14" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-14.pdf, which stays beside it. -->
                 <description><p>The curve y equals 1 over x squared, with the axes: two branches above the horizontal axis, symmetrical about the vertical axis, each rising steeply near the vertical axis and approaching the horizontal axis far from it.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-14-diagram">
+                    <diagram dimensions="(562,604)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,562,604)">
+                        <line at="x-axis" endpoints="((14.5,257.8),(545,259.2))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="((272.2,6),(273.5,555.5))" thickness="2.5"/>
+                        <spline at="left-branch" stroke="black" thickness="2.5"
+                          points="((10,271.5),(50,273.5),(90,276.8),(120,282.8),(145,290),(165,298.8),(185,314),(200,331),(212,349),(222,370),(230,392),(236,413),(241,435),(245,457),(248,480),(250.4,505),(252.4,530),(254,555),(256,585))"/>
+                        <spline at="right-branch" stroke="black" thickness="2.5"
+                          points="((291.2,585),(291.8,555),(293.5,530),(296,505),(298.6,482),(302,460),(306,438),(311,416),(318,393),(326,373),(336,352),(348,333),(363,316),(380,301.2),(400,291.8),(425,284.3),(455,278.3),(490,274.2),(520,272.2),(545,271.5))"/>
+                        <label at="lab-curve" anchor="(348,87)" alignment="c"><m>y=\dfrac{1}{x^2}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The graph of y equals 1 over x squared, with the axes. The curve is not defined at x equals 0 and has two branches above the horizontal axis, one on each side of the vertical axis. Two parts: the axes and the curve.">
+                          <annotation ref="axes" text="The axes, crossing at the origin.">
+                            <annotation ref="x-axis" text="The horizontal axis, the x axis."/>
+                            <annotation ref="y-axis" text="The vertical axis, the y axis."/>
+                          </annotation>
+                          <annotation ref="curve" text="The curve y equals 1 over x squared, in two branches, symmetrical about the vertical axis as drawn.">
+                            <annotation ref="lab-curve"/>
+                            <annotation ref="left-branch" text="The left branch, for negative x: it lies close above the horizontal axis far to the left and rises ever more steeply as it nears the vertical axis."/>
+                            <annotation ref="right-branch" text="The right branch, for positive x: it rises steeply beside the vertical axis and falls towards the horizontal axis far to the right."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1270,8 +1733,47 @@
                 <!-- Original: Fig. 15 (no caption printed) -->
                 <figure xml:id="ch2-figure-15">
                     <caption/>
-                    <image source="ch2-figure-15" width="55%">
+                    <image width="55%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-15.pdf, which stays beside it. -->
                         <description><p>The graph of y equals sine of 1 over x for positive x, drawn between the horizontal lines y equals 1 and y equals minus 1, with the horizontal axis between them and the vertical axis on the left. Far to the right the curve lies just above the axis, approaching it slowly; moving left it rises to touch y equals 1, falls to touch y equals minus 1, and then oscillates between the two lines faster and faster as it nears the vertical axis.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-15-diagram">
+                            <diagram dimensions="(800,458)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,800,458)">
+                                <definition>A=(191,216.5)</definition>
+                                <definition>P1=(215.7,332.6)</definition>
+                                <definition>T1=(233.7,123.6)</definition>
+                                <definition>P2=(257,332.8)</definition>
+                                <definition>T2=(309.5,124.2)</definition>
+                                <definition>P3=(484,333.8)</definition>
+                                <definition>E=(784,242)</definition>
+                                <line at="y-axis" endpoints="((178,12),(174.5,449))" thickness="2.5"/>
+                                <line at="x-axis" endpoints="((62,228),(760,230.3))" thickness="2.5"/>
+                                <line at="line-plus-one" endpoints="((18,332.8),(661,335))" thickness="2.5"/>
+                                <line at="line-minus-one" endpoints="((82,122),(697,124.5))" thickness="2.5"/>
+                                <group at="curve">
+                                  <spline points="(A,(191.8,230),(194.2,250),(197.2,270),(201.2,290),(205.2,310),(209,321),P1)" stroke="black" thickness="2.5"/>
+                                  <spline points="(P1,(217.2,325),(218.4,310),(219.4,285),(220.2,250),(221.5,220),(223.5,190),(225.5,160),(228,138),(230.5,127),T1)" stroke="black" thickness="2.5"/>
+                                  <spline points="(T1,(236.5,130),(236,150),(235.5,170),(235.6,200),(236.2,230),(237.4,260),(240.2,290),(244.2,310),(248.5,321),(253,329),P2)" stroke="black" thickness="2.5"/>
+                                  <spline points="(P2,(261,329),(263.5,320),(269.2,300),(273.2,280),(278.5,250),(282.5,230),(287,200),(291,170),(294,150),(296.5,138),(300.5,129),T2)" stroke="black" thickness="2.5"/>
+                                  <spline points="(T2,(320,128.5),(340,149.5),(360,176),(380,204.2),(400,235.8),(420,268),(440,297),(460,320.5),(472,329.5),P3)" stroke="black" thickness="2.5"/>
+                                  <spline points="(P3,(500,329.5),(530,321.2),(560,310),(590,296.2),(620,280.5),(650,268.5),(680,259.8),(710,252.2),(740,247.2),E)" stroke="black" thickness="2.5"/>
+                                </group>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="The graph of y equals sine of 1 over x for positive x, between the lines y equals 1 and y equals minus 1. No letters are printed. Three parts follow: the axes, the two bounding lines, and the curve.">
+                                  <annotation ref="axes" text="The axes.">
+                                    <annotation ref="y-axis" text="The vertical axis, on the left, running the full height of the figure."/>
+                                    <annotation ref="x-axis" text="The horizontal axis, y equals 0, midway between the two bounding lines."/>
+                                  </annotation>
+                                  <annotation ref="bounds" text="The two horizontal lines between which the curve is entirely comprised.">
+                                    <annotation ref="line-plus-one" text="The line y equals 1, above the axis. The curve touches it three times as drawn."/>
+                                    <annotation ref="line-minus-one" text="The line y equals minus 1, below the axis. The curve touches it twice as drawn."/>
+                                  </annotation>
+                                  <annotation ref="curve" text="The curve y equals sine of 1 over x. Far to the right it lies a little above the axis and falls slowly towards it. Moving left it rises to touch y equals 1, falls to touch y equals minus 1, and oscillates faster and faster towards the vertical axis, rising to y equals 1 twice more and touching minus 1 once more, and stops just below the axis, a little to the right of the vertical axis."/>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -1285,8 +1787,40 @@
                 <!-- Original: Fig. 16 (no caption printed) -->
                 <figure xml:id="ch2-figure-16">
                     <caption/>
-                    <image source="ch2-figure-16" width="55%">
+                    <image width="55%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-16.pdf, which stays beside it. -->
                         <description><p>The graph of y equals x times sine of 1 over x for positive x, with the lines y equals x and y equals minus x crossing at the origin, the horizontal axis, and a horizontal line y equals 1 above it. Far to the right the curve rises slowly towards the line y equals 1; moving left it dips below the axis and then oscillates between the lines y equals x and y equals minus x, ever faster and with smaller swings, as it nears the origin.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-16-diagram">
+                            <diagram dimensions="(875,512)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,875,512)">
+                                <definition>P1=(392.5,268.3)</definition>
+                                <definition>M2=(382.5,195.6)</definition>
+                                <definition>P2=(367,237.4)</definition>
+                                <definition>E=(365,213.7)</definition>
+                                <line at="axis" endpoints="((18,223.5),(858,223.8))" thickness="3"/>
+                                <line at="one" endpoints="((14,321.8),(815,323.5))" thickness="3"/>
+                                <line at="plus-x" endpoints="((172.3,0),(576.5,492.8))" thickness="3"/>
+                                <line at="minus-x" endpoints="((67,495.5),(565,21.5))" thickness="3"/>
+                                <group at="curve">
+                                  <spline points="((816,315.2),(760,313.5),(700,308.2),(640,301.2),(580,291.8),(540,282),(500,268.8),(476,258),(456,246.2),(444,235.5),(434,223.8),(427.5,214.5),(420,193.5),(415,176),(411.5,170.2),(408.5,172),(405,195),(402,221),(400,235.5),(398,254),(395,264),P1)" stroke="black" thickness="3"/>
+                                  <spline points="(P1,(390.5,262),(388.5,241),(387,224),(385,208),M2)" stroke="black" thickness="3"/>
+                                  <spline points="(M2,(379,206),(374.4,221),(369.5,234),P2)" stroke="black" thickness="3"/>
+                                  <spline points="(P2,(365.6,232),(365.2,224),E)" stroke="black" thickness="3"/>
+                                </group>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="The graph of y equals x sine of 1 over x for positive x, between the lines y equals x and y equals minus x, with the axis and the line y equals 1. Two parts: the four straight lines, and the curve.">
+                                  <annotation ref="lines" text="The straight lines.">
+                                    <annotation ref="axis" text="The horizontal axis, y equals 0. The lines y equals x and y equals minus x cross on it, at the origin."/>
+                                    <annotation ref="one" text="The horizontal line y equals 1, above the axis."/>
+                                    <annotation ref="plus-x" text="The line y equals x, rising to the right through the origin."/>
+                                    <annotation ref="minus-x" text="The line y equals minus x, falling to the right through the origin."/>
+                                  </annotation>
+                                  <annotation ref="curve" text="The curve y equals x sine of 1 over x. Far to the right it rises slowly towards the line y equals 1. Moving left it crosses the axis, touches y equals minus x, rises to touch y equals x, and swings between the two lines ever faster and smaller towards the origin; as drawn it stops on y equals minus x just right of the origin."/>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -1436,28 +1970,242 @@
                         <sidebyside>
                             <figure xml:id="ch2-figure-17a">
                                 <caption/>
-                                <image source="ch2-figure-17a">
+                                <image>
+                                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-17a.pdf, which stays beside it. -->
                                     <description><p>Graph of y equals the integer part of x: a staircase of horizontal steps of unit length, each including its left end, at heights 0 for x from 0 to 1, 1 from 1 to 2, 2 from 2 to 3, and minus 1 and minus 2 to the left of the origin; dotted vertical lines join the steps. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-17a-diagram">
+                                        <diagram dimensions="(562,450)" margins="(0,0,0,0)">
+                                          <coordinates bbox="(0,0,562,450)">
+                                            <definition>O=(261.2,195.3)</definition>
+                                            <group at="axes">
+                                              <line at="x-axis" endpoints="((13,194.8),(548,195.8))" thickness="2"/>
+                                              <line at="y-axis" endpoints="((262.2,0),(260.2,442))" thickness="2"/>
+                                            </group>
+                                            <label at="lab-0" anchor="(275.6,175.5)" alignment="c"><m>0</m></label>
+                                            <label at="lab-1" anchor="(358.8,175.5)" alignment="c"><m>1</m></label>
+                                            <label at="lab-2" anchor="(459,175.5)" alignment="c"><m>2</m></label>
+                                            <line at="tick-2" endpoints="((459,191.5),(459,199))" thickness="1.5"/>
+
+                                            <line at="step-m2" endpoints="((71.5,51.8),(166,51.8))" thickness="7"/>
+                                            <line at="riser-m1" endpoints="((165.8,52),(165.8,122.6))" thickness="2" dash="5 3"/>
+                                            <line at="step-m1" endpoints="((165,122.8),(261,122.8))" thickness="7"/>
+                                            <line at="step-0" endpoints="((261,196.5),(357.5,196.3))" thickness="5"/>
+                                            <line at="riser-1" endpoints="((358.5,197),(358.5,268.5))" thickness="2" dash="5 3"/>
+                                            <line at="step-1" endpoints="((357.5,268.5),(459.5,268.5))" thickness="7"/>
+                                            <line at="riser-2" endpoints="((458.5,268.5),(458.5,339))" thickness="2" dash="5 3"/>
+                                            <line at="step-2" endpoints="((458,339.2),(550,339.2))" thickness="7"/>
+                                          </coordinates>
+                                          <annotations>
+                                            <annotation ref="figure" text="Figure 17 a: the graph of y equals the integer part of x, a staircase of horizontal steps of unit length, one unit higher at each integer, joined by dotted vertical lines. Two parts: the axes and the staircase.">
+                                              <annotation ref="axes" text="The axes, crossing at the origin. The points 0, 1 and 2 are marked on the horizontal axis.">
+                                                <annotation ref="x-axis" text="The horizontal axis, the x axis."/>
+                                                <annotation ref="y-axis" text="The vertical axis, the y axis."/>
+                                                <annotation ref="mark-0" text="The point 0, the origin."><annotation ref="lab-0"/></annotation>
+                                                <annotation ref="mark-1" text="The point 1 on the x axis, where the step at height 0 ends."><annotation ref="lab-1"/></annotation>
+                                                <annotation ref="mark-2" text="The point 2 on the x axis, with a short mark across the axis."><annotation ref="tick-2"/><annotation ref="lab-2"/></annotation>
+                                              </annotation>
+                                              <annotation ref="staircase" text="The graph, five horizontal steps from left to right, at heights minus 2, minus 1, 0, 1 and 2, each one unit long. The dotted vertical lines join the end of one step to the start of the next.">
+                                                <annotation ref="step-m2" text="The step at height minus 2, for x from minus 2 to minus 1."/>
+                                                <annotation ref="riser-m1" text="A dotted vertical line at x equals minus 1, rising from the step at minus 2 to the step at minus 1."/>
+                                                <annotation ref="step-m1" text="The step at height minus 1, for x from minus 1 to 0, ending on the y axis."/>
+                                                <annotation ref="step-0" text="The step at height 0, for x from 0 to 1, lying along the x axis. No dotted line joins it to the step at minus 1: the y axis lies there."/>
+                                                <annotation ref="riser-1" text="A dotted vertical line at x equals 1, rising from the x axis to the step at height 1."/>
+                                                <annotation ref="step-1" text="The step at height 1, for x from 1 to 2."/>
+                                                <annotation ref="riser-2" text="A dotted vertical line at x equals 2, rising to the step at height 2."/>
+                                                <annotation ref="step-2" text="The step at height 2, for x from 2 to 3."/>
+                                              </annotation>
+                                            </annotation>
+                                          </annotations>
+                                        </diagram>
+                                    </prefigure>
                                 </image>
                             </figure>
                             <figure xml:id="ch2-figure-17b">
                                 <caption/>
-                                <image source="ch2-figure-17b">
+                                <image>
+                                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-17b.pdf, which stays beside it. -->
                                     <description><p>Graph of y equals x minus the integer part of x: a saw-tooth of parallel straight segments, each rising from height 0 at an integer to height 1 just before the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-17b-diagram">
+                                        <diagram dimensions="(550,450)" margins="(0,0,0,0)">
+                                          <coordinates bbox="(0,0,550,450)">
+                                            <definition>Xm1=(136.5,197)</definition>
+                                            <definition>O=(238.5,197)</definition>
+                                            <definition>X1=(340.5,197)</definition>
+                                            <definition>X2=(442,197)</definition>
+                                            <line at="x-axis" endpoints="((18,197),(535,197))" thickness="2"/>
+                                            <line at="y-axis" endpoints="((238.5,2),(238.5,441))" thickness="2"/>
+                                            <group at="teeth">
+                                              <line at="tooth-m2" endpoints="((96,243.5),(135,271.5))" thickness="6.5"/>
+                                              <line at="tooth-m1" endpoints="((137.5,199),(237.5,271))" thickness="6.5"/>
+                                              <line at="tooth-0" endpoints="((239.5,199.5),(339.5,274.5))" thickness="6.5"/>
+                                              <line at="tooth-1" endpoints="((341.5,198),(441,272.5))" thickness="6.5"/>
+                                              <line at="tooth-2" endpoints="((443,197.5),(505,241.5))" thickness="5.5"/>
+                                            </group>
+                                            <group at="ordinates">
+                                              <line at="ord-m1" endpoints="((136.5,198),(136.5,274))" thickness="2.5" dash="7 4.5"/>
+                                              <line at="ord-1" endpoints="((340.5,198),(340.5,278))" thickness="2.5" dash="7 4.5"/>
+                                              <line at="ord-2" endpoints="((442,198),(442,276))" thickness="2.5" dash="7 4.5"/>
+                                            </group>
+                                            <label at="lab-0" anchor="(253,178)" alignment="c"><m>0</m></label>
+                                            <label at="lab-1" anchor="(344.5,178)" alignment="c"><m>1</m></label>
+                                            <label at="lab-2" anchor="(448,178)" alignment="c"><m>2</m></label>
+                                          </coordinates>
+                                          <annotations>
+                                            <annotation ref="figure" text="Graph of y equals x minus the integer part of x: a saw-tooth of parallel rising segments between the x-axis and a height of one unit, with dotted ordinates at the integers. Three parts.">
+                                              <annotation ref="axes" text="The axes, crossing at the origin.">
+                                                <annotation ref="x-axis" text="The x-axis, marked 0, 1 and 2.">
+                                                  <annotation ref="O" text="The origin, marked 0."><annotation ref="lab-0"/></annotation>
+                                                  <annotation ref="X1" text="The point x equals 1, marked 1."><annotation ref="lab-1"/></annotation>
+                                                  <annotation ref="X2" text="The point x equals 2, marked 2."><annotation ref="lab-2"/></annotation>
+                                                </annotation>
+                                                <annotation ref="y-axis" text="The y-axis, through 0; no dotted line is drawn beside it."/>
+                                              </annotation>
+                                              <annotation ref="teeth" text="The graph: five parallel heavy segments, from left to right, each rising from the x-axis at an integer to a height of one unit just before the next integer.">
+                                                <annotation ref="tooth-m2" text="The upper part of the segment for x between minus 2 and minus 1, ending at height one above minus 1."/>
+                                                <annotation ref="tooth-m1" text="The segment for x between minus 1 and 0, rising from the axis at minus 1 to height one at the y-axis."/>
+                                                <annotation ref="tooth-0" text="The segment for x between 0 and 1, rising from the origin to height one above 1."/>
+                                                <annotation ref="tooth-1" text="The segment for x between 1 and 2, rising from the axis at 1 to height one above 2."/>
+                                                <annotation ref="tooth-2" text="The segment starting at 2, drawn only part way up."/>
+                                              </annotation>
+                                              <annotation ref="ordinates" text="Dotted vertical lines at minus 1, 1 and 2, each joining the top of one segment to the foot of the next.">
+                                                <annotation ref="ord-m1" text="The dotted line at x equals minus 1."/>
+                                                <annotation ref="ord-1" text="The dotted line at x equals 1."/>
+                                                <annotation ref="ord-2" text="The dotted line at x equals 2."/>
+                                              </annotation>
+                                            </annotation>
+                                          </annotations>
+                                        </diagram>
+                                    </prefigure>
                                 </image>
                             </figure>
                         </sidebyside>
                         <sidebyside>
                             <figure xml:id="ch2-figure-17c">
                                 <caption/>
-                                <image source="ch2-figure-17c">
+                                <image>
+                                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-17c.pdf, which stays beside it. -->
                                     <description><p>Graph of y equals the square root of x minus the integer part of x: a row of identical arcs, each rising steeply from height 0 at an integer and flattening towards height 1 just before the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-17c-diagram">
+                                        <diagram dimensions="(567,446)" margins="(0,0,0,0)">
+                                          <coordinates bbox="(0,0,567,446)">
+                                            <line at="x-axis" endpoints="((14,222.2),(557,222.2))" thickness="2.5"/>
+                                            <line at="y-axis" endpoints="((251,15),(251,431))" thickness="2.5"/>
+                                            <group at="arcs">
+                                              <spline at="arc-left" points="((105,286.5),(124,290.8),(146.5,295.3))" stroke="black" thickness="5"/>
+                                              <spline at="arc-m1" points="((146.5,222.5),(152,232.8),(160,246),(176,264.5),(200,281.5),(224,290.8),(250,296))" stroke="black" thickness="5"/>
+                                              <spline at="arc-0" points="((251,222.5),(255.8,228),(262.8,240),(271.8,252),(283.8,264),(300.2,276),(318.2,284),(328.5,288),(354.5,295))" stroke="black" thickness="5"/>
+                                              <spline at="arc-1" points="((355.5,222.5),(360.2,228),(367.5,240),(375,252),(385.8,264),(401.2,276),(416.8,284),(432,290),(458.5,296.5))" stroke="black" thickness="5"/>
+                                              <spline at="arc-2" points="((461,228),(472,245.5),(484,262.5))" stroke="black" thickness="5"/>
+                                            </group>
+                                            <group at="ordinates">
+                                              <line at="ord-m1" endpoints="((146,222.2),(146,296))" thickness="2" dash="6 4"/>
+                                              <line at="ord-1" endpoints="((355,222.2),(355,295.5))" thickness="2" dash="6 4"/>
+                                              <line at="ord-2" endpoints="((459,222.2),(459,297))" thickness="2" dash="6 4"/>
+                                            </group>
+                                            <label at="lab-0" anchor="(262.5,206)" alignment="c" scale="1.6"><m>0</m></label>
+                                            <label at="lab-1" anchor="(357,204)" alignment="c" scale="1.6"><m>1</m></label>
+                                            <label at="lab-2" anchor="(462,205)" alignment="c" scale="1.6"><m>2</m></label>
+                                          </coordinates>
+                                          <annotations>
+                                            <annotation ref="figure" text="Graph of y equals the square root of x minus the integer part of x: a row of equal arcs, each rising steeply from the x-axis at an integer and flattening towards height 1 just before the next integer, with dotted verticals at the integers. Four parts.">
+                                              <annotation ref="x-axis" text="The x-axis, with 0, 1 and 2 marked below it.">
+                                                <annotation ref="pt-0" text="0, the origin, where the y-axis crosses."><annotation ref="lab-0"/></annotation>
+                                                <annotation ref="pt-1" text="1, one unit to the right."><annotation ref="lab-1"/></annotation>
+                                                <annotation ref="pt-2" text="2, two units to the right."><annotation ref="lab-2"/></annotation>
+                                              </annotation>
+                                              <annotation ref="y-axis" text="The y-axis, through 0. Above the axis it also stands where the dotted vertical at 0 would be."/>
+                                              <annotation ref="arcs" text="The graph: identical arcs, one per unit interval, left to right.">
+                                                <annotation ref="arc-left" text="The end of an arc to the left of minus 1, ending just before minus 1, nearly at height 1, where the dotted vertical drops to the axis."/>
+                                                <annotation ref="arc-m1" text="From minus 1 to 0: starts on the x-axis at minus 1, rises steeply, then flattens, reaching almost height 1 just before 0."/>
+                                                <annotation ref="arc-0" text="From 0 to 1: starts on the x-axis at the origin and rises to almost height 1 just before 1."/>
+                                                <annotation ref="arc-1" text="From 1 to 2: starts on the x-axis at 1 and rises to almost height 1 just before 2."/>
+                                                <annotation ref="arc-2" text="The beginning of the arc from 2, rising steeply from the x-axis, broken off a little to the right of 2."/>
+                                              </annotation>
+                                              <annotation ref="ordinates" text="Dotted verticals at minus 1, 1 and 2, each joining the top end of an arc to the x-axis below it, where the next arc begins.">
+                                                <annotation ref="ord-m1" text="Dotted vertical at minus 1."/>
+                                                <annotation ref="ord-1" text="Dotted vertical at 1."/>
+                                                <annotation ref="ord-2" text="Dotted vertical at 2."/>
+                                              </annotation>
+                                            </annotation>
+                                          </annotations>
+                                        </diagram>
+                                    </prefigure>
                                 </image>
                             </figure>
                             <figure xml:id="ch2-figure-17d">
                                 <caption/>
-                                <image source="ch2-figure-17d">
+                                <image>
+                                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-17d.pdf, which stays beside it. -->
                                     <description><p>Graph of y equals the integer part of x plus the square root of x minus the integer part: a chain of arcs, each starting on the dotted line y equals x at an integer and bulging above it to rejoin the line at the next integer, with dotted vertical lines at the integers. The points 0, 1, 2 are marked on the horizontal axis.</p></description>
+                                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-17d-diagram">
+                                        <diagram dimensions="(542,483)" margins="(0,0,0,0)">
+                                          <coordinates bbox="(0,0,542,483)">
+                                            <definition>O=(243,228)</definition>
+                                            <definition>Am=(172,162.7)</definition>
+                                            <definition>A1=(312,291.5)</definition>
+                                            <definition>A2=(384,357.7)</definition>
+                                            <definition>A3=(451,419.4)</definition>
+                                            <definition>X1=(312,229.6)</definition>
+                                            <definition>X2=(384,230.5)</definition>
+                                            <definition>X3=(451,231.3)</definition>
+
+                                            <group at="axes">
+                                              <line at="x-axis" endpoints="((15,227),(525,231.6))" thickness="1.5"/>
+                                              <line at="y-axis" endpoints="((243.6,2),(242.3,473))" thickness="1.5"/>
+                                            </group>
+
+                                            <group at="diagonal">
+                                              <line at="diag-dashed" endpoints="((23,25.5),O)" thickness="1.6" dash="6 5"/>
+                                              <line at="diag-solid" endpoints="(O,(500,465))" thickness="1.2"/>
+                                            </group>
+
+                                            <group at="arcs">
+                                              <spline at="arc-m1" stroke="black" thickness="4" points="(Am,(172.8,172),(176.2,185),(181.8,195),(189,205),(200,215),(210,221.2),(220,225.2),(230,227.4),O)"/>
+                                              <spline at="arc-0" stroke="black" thickness="4" points="(O,(246,240),(250,251),(260,268.5),(270,279.5),(280,286.5),(290,291),(301,293.5),A1)"/>
+                                              <spline at="arc-1" stroke="black" thickness="4" points="(A1,(315.5,300),(318,310),(322.5,320),(330,332.5),(340,342.3),(350,349.2),(360,353.5),(370,355.8),A2)"/>
+                                              <spline at="arc-2" stroke="black" thickness="4" points="(A2,(385,365),(387.5,375),(391.8,385),(398,395),(410,406.6),(420,412.8),(430,416.7),(440,418.8),A3)"/>
+                                            </group>
+
+                                            <group at="ordinates">
+                                              <line at="ord-1" endpoints="(X1,A1)" thickness="1.3" dash="5 3"/>
+                                              <line at="ord-2" endpoints="(X2,A2)" thickness="1.3" dash="5 3"/>
+                                              <line at="ord-3" endpoints="(X3,A3)" thickness="1.3" dash="5 3"/>
+                                            </group>
+
+                                            <label at="lab-0" anchor="(257,212.5)" alignment="c"><m>0</m></label>
+                                            <label at="lab-1" anchor="(313,212)" alignment="c"><m>1</m></label>
+                                            <label at="lab-2" anchor="(384,212.5)" alignment="c"><m>2</m></label>
+                                          </coordinates>
+
+                                          <annotations>
+                                            <annotation ref="figure" text="Figure 17 d: the graph of y equals the integer part of x plus the square root of x minus the integer part of x. A chain of arcs above the line y equals x, with dashed ordinates at the integers. Four parts.">
+                                              <annotation ref="axes" text="The axes, crossing at the origin.">
+                                                <annotation ref="x-axis" text="The x axis. The points 0, 1 and 2 are marked below it.">
+                                                  <annotation ref="lab-0"/>
+                                                  <annotation ref="lab-1"/>
+                                                  <annotation ref="lab-2"/>
+                                                </annotation>
+                                                <annotation ref="y-axis" text="The y axis."/>
+                                              </annotation>
+                                              <annotation ref="diagonal" text="The straight line y equals x, through the origin, on which each arc begins and ends.">
+                                                <annotation ref="diag-dashed" text="Its part to the left of the origin, drawn dashed."/>
+                                                <annotation ref="diag-solid" text="Its part to the right of the origin, drawn solid."/>
+                                              </annotation>
+                                              <annotation ref="arcs" text="The graph: four heavy arcs, one over each interval between integers, from x equals minus 1 to x equals 3. Each starts on the line y equals x, rises steeply, flattens, and meets the line again at the next integer.">
+                                                <annotation ref="arc-m1" text="The arc from x equals minus 1 to 0, below the x axis, ending at the origin."/>
+                                                <annotation ref="arc-0" text="The arc from x equals 0 to 1, starting at the origin and rising to height 1."/>
+                                                <annotation ref="arc-1" text="The arc from x equals 1 to 2, rising from height 1 to height 2."/>
+                                                <annotation ref="arc-2" text="The arc from x equals 2 to 3, rising from height 2 to height 3."/>
+                                              </annotation>
+                                              <annotation ref="ordinates" text="Dashed vertical lines from the x axis up to the line y equals x at x equals 1, 2 and 3, where the arcs meet.">
+                                                <annotation ref="ord-1" text="The ordinate at x equals 1."/>
+                                                <annotation ref="ord-2" text="The ordinate at x equals 2."/>
+                                                <annotation ref="ord-3" text="The ordinate at x equals 3, unlabelled."/>
+                                              </annotation>
+                                            </annotation>
+                                          </annotations>
+                                        </diagram>
+                                    </prefigure>
                                 </image>
                             </figure>
                         </sidebyside>
@@ -1547,8 +2295,72 @@
                 <!-- Original: Fig. 18 (no caption printed); printed inside the sentence above, after "straightforward which is" -->
                 <figure xml:id="ch2-figure-18">
                     <caption/>
-                    <image source="ch2-figure-18" width="55%">
+                    <image width="55%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-18.pdf, which stays beside it. -->
                         <description><p>Axes crossing at the origin. A short curved arc L through the origin. A vertical line P standing on the horizontal axis to the right, crossing it. A straight segment M sloping upwards in the first quadrant and a segment N sloping downwards in the fourth quadrant. Isolated points: A at (minus 2.5, 0) on the horizontal axis, B at (minus 1, 1), C at (minus 1, minus 1), and D at (1.5, minus 1).</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-18-diagram">
+                            <diagram dimensions="(900,629)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,900,629)">
+                                <definition>O=(412.5,308.4)</definition>
+                                <definition>A=(95,308.5)</definition>
+                                <definition>B=(271.9,431.3)</definition>
+                                <definition>C=(280,208.8)</definition>
+                                <definition>D=(585.9,201.5)</definition>
+
+                                <line at="x-axis" endpoints="((17,308.2),(881,310))" thickness="3"/>
+                                <line at="y-axis" endpoints="((410.2,612.5),(414.1,4))" thickness="3"/>
+
+                                <spline at="L" points="((367.8,268.3),(377.5,273.8),(397.5,290),(406,300.5),O,(420,321),(432.5,333.7),(446,346),(455.6,356.2))" stroke="black" thickness="2.5"/>
+                                <label at="lab-L" anchor="(368,251)" alignment="c">L</label>
+
+                                <line at="P" endpoints="((820.3,448.8),(823.5,177.8))" thickness="3"/>
+                                <label at="lab-P" anchor="(839,329.7)" alignment="c">P</label>
+
+                                <line at="M" endpoints="((535.6,429.4),(666.9,517.5))" thickness="3"/>
+                                <label at="lab-M" anchor="(587.5,490.6)" alignment="c">M</label>
+
+                                <line at="N" endpoints="((522.2,203.8),(631.2,115))" thickness="3"/>
+                                <label at="lab-N" anchor="(554.7,150)" alignment="c">N</label>
+
+                                <line at="A" endpoints="(A,(95,298.8))" thickness="2"/>
+                                <label at="lab-A" anchor="(101.5,329)" alignment="c">A</label>
+                                <label at="lab-A-coord" anchor="(93.8,267)" alignment="c"><m>(-2.5,0)</m></label>
+
+                                <point at="B" p="B" size="3" fill="black"/>
+                                <label at="lab-B" anchor="(292.8,429.7)" alignment="c">B</label>
+                                <label at="lab-B-coord" anchor="(262.5,461.5)" alignment="c"><m>(-1,1)</m></label>
+
+                                <point at="C" p="C" size="3" fill="black"/>
+                                <label at="lab-C" anchor="(284.4,228.7)" alignment="c">C</label>
+                                <label at="lab-C-coord" anchor="(275.3,182.2)" alignment="c"><m>(-1,-1)</m></label>
+
+                                <point at="D" p="D" size="2" fill="black"/>
+                                <label at="lab-D" anchor="(604.7,201.4)" alignment="c">D</label>
+                                <label at="lab-D-coord" anchor="(671.2,173.7)" alignment="c"><m>(1.5,-1)</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="The graph of an arbitrary function y of x, drawn on axes crossing at the origin: the curved arc L, the vertical line P, the lines M and N, and four isolated points A, B, C, D. Three parts.">
+                                  <annotation ref="axes" text="The axes, crossing at the origin.">
+                                    <annotation ref="x-axis" text="The axis of x, horizontal."/>
+                                    <annotation ref="y-axis" text="The axis of y, vertical."/>
+                                  </annotation>
+                                  <annotation ref="pieces" text="The four connected pieces of the graph: L, M, N and P.">
+                                    <annotation ref="L" text="The curved arc L, y equals sine x for x from minus one half to one half. It passes through the origin, rising from lower left to upper right."><annotation ref="lab-L"/></annotation>
+                                    <annotation ref="M" text="The line M, y equals x for x greater than 1 and up to 2, in the first quadrant, rising to the right. Its middle point and its end nearest the axis of x are to be taken out, though the line is drawn whole."><annotation ref="lab-M"/></annotation>
+                                    <annotation ref="N" text="The line N, y equals minus x for x greater than 1 and up to 2, in the fourth quadrant, falling to the right. Its middle point and its end nearest the axis of x are to be taken out, though the line is drawn whole."><annotation ref="lab-N"/></annotation>
+                                    <annotation ref="P" text="The line P, vertical, crossing the axis of x at x equals 3: y takes every value from minus 1 to plus 1 there. It stands right of M and N."><annotation ref="lab-P"/></annotation>
+                                  </annotation>
+                                  <annotation ref="points" text="The four isolated points, each marked with its coordinates.">
+                                    <annotation ref="A" text="A, at minus 2.5, 0, on the axis of x, marked by a short tick below the axis. Printed with the coordinates minus 2.5, 0 beneath it."><annotation ref="lab-A"/><annotation ref="lab-A-coord"/></annotation>
+                                    <annotation ref="B" text="B, a dot at minus 1, 1, above the axis of x. Printed with the coordinates minus 1, 1 above it."><annotation ref="lab-B"/><annotation ref="lab-B-coord"/></annotation>
+                                    <annotation ref="C" text="C, a dot at minus 1, minus 1, below the axis of x, directly under B as drawn. Printed with the coordinates minus 1, minus 1 beneath it."><annotation ref="lab-C"/><annotation ref="lab-C-coord"/></annotation>
+                                    <annotation ref="D" text="D, a small dot at 1.5, minus 1, just above the middle of N as drawn: y is minus 1 when x is one and a half. Printed with the coordinates 1.5, minus 1 beside it."><annotation ref="lab-D"/><annotation ref="lab-D-coord"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -1566,8 +2378,263 @@
                 <!-- Original: Fig. 19 (no caption printed) -->
                 <figure xml:id="ch2-figure-19">
                     <caption/>
-                    <image source="ch2-figure-19" width="65%">
+                    <image width="65%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-19.pdf, which stays beside it. -->
                         <description><p>Axes crossing at the origin, and the straight line y equals x drawn through the origin from lower left to upper right. Above the line in the first quadrant, a swarm of isolated dots crowds round the line, densest near it; in the second quadrant a similar swarm of dots crowds round the undrawn line y equals minus x.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-19-diagram">
+                            <diagram dimensions="(1100,771)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,1100,771)">
+                                <definition>O=(504,368.5)</definition>
+
+                                <group at="axes">
+                                  <line at="x-axis" endpoints="((12,368.4),(1087,369.4))" thickness="3"/>
+                                  <line at="y-axis" endpoints="((501.9,79),(503.3,710))" thickness="3"/>
+                                </group>
+
+                                <group at="line">
+                                  <line endpoints="((53.6,0.9),(893.4,686.4))" thickness="2.2"/>
+                                  <line endpoints="((925,713.5),(983.5,760.8))" thickness="2"/>
+                                </group>
+                                <line at="tick" endpoints="((491,363.8),(496,351.5))" thickness="2.5"/>
+
+                                <group at="left-dots">
+                                  <point p="(61,743)" size="0.8" fill="black"/>
+                                  <point p="(71.1,733.7)" size="1.6" fill="black"/>
+                                  <point p="(79.4,727.9)" size="1.6" fill="black"/>
+                                  <point p="(89.9,720.2)" size="1.6" fill="black"/>
+                                  <point p="(97.9,713.5)" size="1.6" fill="black"/>
+                                  <point p="(106.2,705.8)" size="0.8" fill="black"/>
+                                  <point p="(78,703.9)" size="1.5" fill="black"/>
+                                  <point p="(115.1,697.5)" size="1.5" fill="black"/>
+                                  <point p="(100.7,695.3)" size="1" fill="black"/>
+                                  <point p="(124.7,689.1)" size="1.6" fill="black"/>
+                                  <point p="(59.9,686.5)" size="0.8" fill="black"/>
+                                  <point p="(87.3,683.4)" size="1.3" fill="black"/>
+                                  <point p="(133.8,681.2)" size="1.6" fill="black"/>
+                                  <point p="(112.8,673.1)" size="1.6" fill="black"/>
+                                  <point p="(143.8,673.9)" size="1.6" fill="black"/>
+                                  <point p="(151.8,665.3)" size="1.6" fill="black"/>
+                                  <point p="(44.3,666.2)" size="1.3" fill="black"/>
+                                  <point p="(88,661.2)" size="1.3" fill="black"/>
+                                  <point p="(133.3,661.2)" size="1.5" fill="black"/>
+                                  <point p="(162.8,658.2)" size="1.6" fill="black"/>
+                                  <point p="(112.3,648.8)" size="1.9" fill="black"/>
+                                  <point p="(143.5,648.8)" size="1.6" fill="black"/>
+                                  <point p="(170.7,649.9)" size="1.6" fill="black"/>
+                                  <point p="(64.6,643.4)" size="1.6" fill="black"/>
+                                  <point p="(186,638.1)" size="1.6" fill="black"/>
+                                  <point p="(94.6,632.9)" size="1.6" fill="black"/>
+                                  <point p="(44.2,617.7)" size="1.5" fill="black"/>
+                                  <point p="(200.5,626)" size="1.6" fill="black"/>
+                                  <point p="(220,625)" size="0.8" fill="black"/>
+                                  <point p="(242.9,639.8)" size="1.8" fill="black"/>
+                                  <point p="(266.6,631.6)" size="1.6" fill="black"/>
+                                  <point p="(230,621.2)" size="1.8" fill="black"/>
+                                  <point p="(248.4,622.6)" size="1.6" fill="black"/>
+                                  <point p="(298.3,626.4)" size="1.6" fill="black"/>
+                                  <point p="(214,615.6)" size="1.8" fill="black"/>
+                                  <point p="(327.6,614.1)" size="1.6" fill="black"/>
+                                  <point p="(248.9,605.9)" size="1.8" fill="black"/>
+                                  <point p="(273.9,608.3)" size="1.5" fill="black"/>
+                                  <point p="(294.5,603.3)" size="1.5" fill="black"/>
+                                  <point p="(233,599.1)" size="1.8" fill="black"/>
+                                  <point p="(264.5,596.1)" size="1.8" fill="black"/>
+                                  <point p="(318.6,595.8)" size="1.3" fill="black"/>
+                                  <point p="(349.3,592.5)" size="1.8" fill="black"/>
+                                  <point p="(245.6,588.8)" size="1.8" fill="black"/>
+                                  <point p="(282.1,583.5)" size="1.8" fill="black"/>
+                                  <point p="(374.1,581)" size="2" fill="black"/>
+                                  <point p="(260.1,576.9)" size="1.6" fill="black"/>
+                                  <point p="(272.6,576.4)" size="1.6" fill="black"/>
+                                  <point p="(303.3,574.8)" size="1.6" fill="black"/>
+                                  <point p="(321.9,573.9)" size="2" fill="black"/>
+                                  <point p="(351.4,573.5)" size="1.8" fill="black"/>
+                                  <point p="(291.9,566.3)" size="2" fill="black"/>
+                                  <point p="(276.5,562.1)" size="1.8" fill="black"/>
+                                  <point p="(311.9,559.6)" size="1.8" fill="black"/>
+                                  <point p="(328.9,557.4)" size="1.8" fill="black"/>
+                                  <point p="(361.8,556.5)" size="2.2" fill="black"/>
+                                  <point p="(291.1,549.3)" size="1.6" fill="black"/>
+                                  <point p="(395.3,548.1)" size="2" fill="black"/>
+                                  <point p="(300.8,541.3)" size="1.6" fill="black"/>
+                                  <point p="(331.3,537.8)" size="2" fill="black"/>
+                                  <point p="(350.3,540)" size="2" fill="black"/>
+                                  <point p="(368,537)" size="2" fill="black"/>
+                                  <point p="(309,533.1)" size="1.6" fill="black"/>
+                                  <point p="(319.6,525.4)" size="1.6" fill="black"/>
+                                  <point p="(349.3,522.3)" size="1.6" fill="black"/>
+                                  <point p="(388.1,525.5)" size="2" fill="black"/>
+                                  <point p="(328.6,517.9)" size="1.6" fill="black"/>
+                                  <point p="(338.9,509.1)" size="1.5" fill="black"/>
+                                  <point p="(359.8,509.3)" size="1.6" fill="black"/>
+                                  <point p="(381.6,506.6)" size="2" fill="black"/>
+                                  <point p="(346,504.1)" size="1.5" fill="black"/>
+                                  <point p="(354.3,495.5)" size="1.6" fill="black"/>
+                                  <point p="(361.8,489.8)" size="1.5" fill="black"/>
+                                  <point p="(394.1,493.3)" size="1.8" fill="black"/>
+                                  <point p="(373.3,480.5)" size="1.8" fill="black"/>
+                                  <point p="(385.6,479.8)" size="1.6" fill="black"/>
+                                  <point p="(382.5,471.6)" size="1.5" fill="black"/>
+                                  <point p="(391.3,464.4)" size="1.6" fill="black"/>
+                                  <point p="(425.1,549.8)" size="2" fill="black"/>
+                                  <point p="(418.5,533)" size="2" fill="black"/>
+                                  <point p="(407.1,508)" size="1.8" fill="black"/>
+                                  <point p="(412.4,486.8)" size="1.5" fill="black"/>
+                                  <point p="(426.5,488.6)" size="1.6" fill="black"/>
+                                  <point p="(448.8,483.4)" size="1.6" fill="black"/>
+                                  <point p="(407.3,473.4)" size="1.5" fill="black"/>
+                                  <point p="(423.3,467.8)" size="1.3" fill="black"/>
+                                  <point p="(450.4,468.8)" size="1.6" fill="black"/>
+                                  <point p="(403.6,464.6)" size="1.5" fill="black"/>
+                                  <point p="(436.6,462.5)" size="1.5" fill="black"/>
+                                  <point p="(414.8,455.6)" size="1" fill="black"/>
+                                  <point p="(404,452.6)" size="1.5" fill="black"/>
+                                  <point p="(457.3,454.8)" size="1.6" fill="black"/>
+                                  <point p="(429,449.4)" size="1.6" fill="black"/>
+                                  <point p="(414.4,444)" size="1.6" fill="black"/>
+                                  <point p="(424,436)" size="1.6" fill="black"/>
+                                  <point p="(435.3,437.4)" size="1.6" fill="black"/>
+                                  <point p="(448.1,437.5)" size="1.6" fill="black"/>
+                                  <point p="(466.5,438.3)" size="1.8" fill="black"/>
+                                  <point p="(432.4,427.3)" size="1.6" fill="black"/>
+                                  <point p="(441,422.3)" size="1.6" fill="black"/>
+                                  <point p="(450.6,425.6)" size="1.5" fill="black"/>
+                                  <point p="(461.4,422)" size="1.6" fill="black"/>
+                                  <point p="(478.5,418.9)" size="1.8" fill="black"/>
+                                  <point p="(451.3,413.5)" size="1.6" fill="black"/>
+                                  <point p="(471.3,409)" size="1.6" fill="black"/>
+                                  <point p="(461.3,403.9)" size="1.6" fill="black"/>
+                                  <point p="(486.4,401.1)" size="1.8" fill="black"/>
+                                  <point p="(471,396.6)" size="1.8" fill="black"/>
+                                  <point p="(481.5,389.1)" size="1.8" fill="black"/>
+                                </group>
+
+                                <group at="right-dots">
+                                  <point p="(522.9,398)" size="1.8" fill="black"/>
+                                  <point p="(540.3,411)" size="1.6" fill="black"/>
+                                  <point p="(525.6,426.1)" size="1.8" fill="black"/>
+                                  <point p="(556.6,423.8)" size="1.6" fill="black"/>
+                                  <point p="(540.9,431.8)" size="1.8" fill="black"/>
+                                  <point p="(570.3,434.6)" size="1.6" fill="black"/>
+                                  <point p="(544,446.6)" size="2" fill="black"/>
+                                  <point p="(559.1,446.9)" size="1.8" fill="black"/>
+                                  <point p="(577.3,447.3)" size="1.8" fill="black"/>
+                                  <point p="(587.8,449.8)" size="1.6" fill="black"/>
+                                  <point p="(572.8,457.1)" size="1.6" fill="black"/>
+                                  <point p="(557.8,465.4)" size="1.8" fill="black"/>
+                                  <point p="(589.5,466.9)" size="1.8" fill="black"/>
+                                  <point p="(575.9,477.6)" size="2" fill="black"/>
+                                  <point p="(570.3,510.5)" size="1.8" fill="black"/>
+                                  <point p="(596,497.9)" size="2.2" fill="black"/>
+                                  <point p="(595.4,534.8)" size="1.6" fill="black"/>
+                                  <point p="(604.6,463.8)" size="1.6" fill="black"/>
+                                  <point p="(602.1,483.1)" size="1.6" fill="black"/>
+                                  <point p="(622.9,478.3)" size="1.6" fill="black"/>
+                                  <point p="(638.6,489.8)" size="1.6" fill="black"/>
+                                  <point p="(621.9,496.5)" size="1.6" fill="black"/>
+                                  <point p="(652.1,503.1)" size="1.6" fill="black"/>
+                                  <point p="(612.1,509.4)" size="1.8" fill="black"/>
+                                  <point p="(638.4,509.8)" size="1.6" fill="black"/>
+                                  <point p="(657.9,514.4)" size="1.5" fill="black"/>
+                                  <point p="(670.3,516.1)" size="1.1" fill="black"/>
+                                  <point p="(632.9,524)" size="1.5" fill="black"/>
+                                  <point p="(653.5,528)" size="1.6" fill="black"/>
+                                  <point p="(673.4,533.5)" size="1.6" fill="black"/>
+                                  <point p="(687.9,531.9)" size="1.6" fill="black"/>
+                                  <point p="(649.8,543)" size="2" fill="black"/>
+                                  <point p="(670.4,546.3)" size="1.8" fill="black"/>
+                                  <point p="(687.5,551)" size="1.5" fill="black"/>
+                                  <point p="(707.3,546.5)" size="1.6" fill="black"/>
+                                  <point p="(636,561.6)" size="1.5" fill="black"/>
+                                  <point p="(677.4,565.3)" size="1.6" fill="black"/>
+                                  <point p="(710,567.1)" size="1.8" fill="black"/>
+                                  <point p="(727.1,562.3)" size="1.8" fill="black"/>
+                                  <point p="(692.9,573.1)" size="1.6" fill="black"/>
+                                  <point p="(746.4,578.5)" size="1.6" fill="black"/>
+                                  <point p="(663.5,583)" size="1.8" fill="black"/>
+                                  <point p="(730.9,583.3)" size="1.6" fill="black"/>
+                                  <point p="(711.1,588.8)" size="1.6" fill="black"/>
+                                  <point p="(763.9,593.8)" size="1.6" fill="black"/>
+                                  <point p="(731.1,598.1)" size="1.6" fill="black"/>
+                                  <point p="(750.3,599.5)" size="1.6" fill="black"/>
+                                  <point p="(702.9,604.9)" size="1.6" fill="black"/>
+                                  <point p="(782.1,608.3)" size="1.6" fill="black"/>
+                                  <point p="(766.4,611.1)" size="1.5" fill="black"/>
+                                  <point p="(744.8,614.1)" size="1.6" fill="black"/>
+                                  <point p="(692,620.9)" size="1.6" fill="black"/>
+                                  <point p="(799.4,622.8)" size="1.6" fill="black"/>
+                                  <point p="(763.9,627.3)" size="1.5" fill="black"/>
+                                  <point p="(782.9,627.3)" size="1.5" fill="black"/>
+                                  <point p="(736.9,630)" size="1.6" fill="black"/>
+                                  <point p="(717.1,641.6)" size="1.8" fill="black"/>
+                                  <point p="(783.9,643.8)" size="1.5" fill="black"/>
+                                  <point p="(716.9,663.9)" size="1.6" fill="black"/>
+                                  <point p="(750.1,659.8)" size="1.8" fill="black"/>
+                                  <point p="(774.3,663.9)" size="1.6" fill="black"/>
+                                  <point p="(745.8,683.9)" size="1.6" fill="black"/>
+                                  <point p="(782.4,681.9)" size="1.8" fill="black"/>
+                                  <point p="(804.1,639.3)" size="1.6" fill="black"/>
+                                  <point p="(817.8,638.9)" size="1.8" fill="black"/>
+                                  <point p="(834.6,652.3)" size="1.6" fill="black"/>
+                                  <point p="(803.8,661.3)" size="1.6" fill="black"/>
+                                  <point p="(825.8,670)" size="1.6" fill="black"/>
+                                  <point p="(850.3,667.5)" size="1.6" fill="black"/>
+                                  <point p="(841,681.3)" size="1.6" fill="black"/>
+                                  <point p="(866.3,678)" size="1.5" fill="black"/>
+                                  <point p="(806.8,699.3)" size="1.6" fill="black"/>
+                                  <point p="(825.1,696.3)" size="1.8" fill="black"/>
+                                  <point p="(857.8,696)" size="1.8" fill="black"/>
+                                  <point p="(883.5,691.8)" size="1.6" fill="black"/>
+                                  <point p="(880.8,711.4)" size="1.8" fill="black"/>
+                                </group>
+
+                                <group at="top-dots">
+                                  <point p="(990.8,756.5)" size="1.3" fill="black"/>
+                                  <point p="(983.1,749.8)" size="1.3" fill="black"/>
+                                  <point p="(998.6,747.5)" size="0.9" fill="black"/>
+                                  <point p="(973.8,741.6)" size="0.8" fill="black"/>
+                                  <point p="(986.4,736.5)" size="0.8" fill="black"/>
+                                  <point p="(1010.1,736.3)" size="1.3" fill="black"/>
+                                  <point p="(964.9,732.4)" size="1.1" fill="black"/>
+                                  <point p="(978.8,728.9)" size="1.1" fill="black"/>
+                                  <point p="(955.6,725)" size="1.1" fill="black"/>
+                                  <point p="(995.1,722.5)" size="1.3" fill="black"/>
+                                  <point p="(1048.6,724.5)" size="1.6" fill="black"/>
+                                  <point p="(946.3,718)" size="1.1" fill="black"/>
+                                  <point p="(967.9,716.4)" size="1.3" fill="black"/>
+                                  <point p="(1007.8,716.3)" size="1.1" fill="black"/>
+                                  <point p="(937.3,710.8)" size="1.3" fill="black"/>
+                                  <point p="(958.3,709.8)" size="1.3" fill="black"/>
+                                  <point p="(982.1,712.4)" size="1.3" fill="black"/>
+                                  <point p="(1035.1,702.9)" size="1.6" fill="black"/>
+                                  <point p="(946,697.6)" size="1.5" fill="black"/>
+                                  <point p="(974.5,697.6)" size="1.5" fill="black"/>
+                                  <point p="(1017.3,696.1)" size="1.5" fill="black"/>
+                                  <point p="(933.5,690.6)" size="1.5" fill="black"/>
+                                  <point p="(999.8,686.4)" size="1.3" fill="black"/>
+                                  <point p="(961.6,681.8)" size="1.3" fill="black"/>
+                                  <point p="(977.5,661.4)" size="1.5" fill="black"/>
+                                  <point p="(1000.3,658.8)" size="1.8" fill="black"/>
+                                  <point p="(959.4,646.8)" size="1.8" fill="black"/>
+                                </group>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="The graph of y equals x for irrational x and y equals the square root of one plus p squared over one plus q squared for rational x equal to p over q. Axes, the straight line y equals x, and swarms of isolated dots. Five parts.">
+                                  <annotation ref="axes" text="The axes, crossing at the origin.">
+                                    <annotation ref="x-axis" text="The horizontal axis, the axis of x."/>
+                                    <annotation ref="y-axis" text="The vertical axis, the axis of y."/>
+                                  </annotation>
+                                  <annotation ref="line" text="The straight line y equals x, through the origin from lower left to upper right, which the irrational values of x appear to fill. Near the top right it is broken by a short gap and then runs on, as drawn.">
+                                    <annotation ref="tick" text="A short stroke crossing the line just below and to the left of the origin, as printed."/>
+                                  </annotation>
+                                  <annotation ref="right-dots" text="Dots for rational x between 0 and 1, above the line y equals x and crowding towards it, densest near it, running from the origin up to the right as far as the gap in the line, near the point (1, 1)."/>
+                                  <annotation ref="top-dots" text="Dots for rational x greater than 1, below the line y equals x: a cluster of smaller dots at the top right, just below and to the right of the line where it runs on beyond its gap."/>
+                                  <annotation ref="left-dots" text="Dots for negative rational x, in the second quadrant, lying in a band that rises to the upper left from near the origin, about the undrawn line y equals minus x, as drawn."/>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -2044,8 +3111,72 @@
                 <!-- Original: Fig. 20 (no caption printed); cited in Ex. 5 and Ex. 7 -->
                 <figure xml:id="ch2-figure-20">
                     <caption/>
-                    <image source="ch2-figure-20" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-20.pdf, which stays beside it. -->
                         <description><p>Perspective drawing of axes OX, OY, OZ, with the plane z equals a through O prime on OZ, in which lines O prime X prime and O prime Y prime are parallel to OX and OY. A curve in the plane XOY, running from near X to near Y, and an identical curve in the plane z equals a above it, joined by vertical lines: part of a cylinder standing on the curve.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-20-diagram">
+                            <diagram dimensions="(683,646)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,683,646)">
+                                <definition>O=(279,262.5)</definition>
+                                <definition>Op=(279,465)</definition>
+                                <definition>Xend=(43,39)</definition>
+                                <definition>Yend=(631,262.3)</definition>
+                                <definition>Zend=(278.6,611)</definition>
+                                <definition>Xpend=(38,303.5)</definition>
+                                <definition>Ypend=(638,465.8)</definition>
+                                <definition>A1=(74.5,70.5)</definition>
+                                <definition>A2=(596.5,262.5)</definition>
+                                <definition>B1=(74.5,328)</definition>
+                                <definition>B2=(596.5,465.2)</definition>
+
+                                <line at="OZ" endpoints="(O,Zend)" thickness="2"/>
+                                <line at="OX" endpoints="(O,Xend)" thickness="1.2"/>
+                                <line at="OY" endpoints="(O,Yend)" thickness="2"/>
+                                <line at="OpX" endpoints="(Op,Xpend)" thickness="2"/>
+                                <line at="OpY" endpoints="(Op,Ypend)" thickness="2"/>
+
+                                <spline at="lower-curve" stroke="black" thickness="2" points="(A1,(100,72),(130,77),(160,85),(178,91.5),(200,99.5),(230,111.8),(248,119.5),(270,128.5),(300,139.8),(340,150.5),(380,159.8),(420,168.5),(460,179),(500,193.5),(540,214.5),(570,236),(588,253),A2)"/>
+                                <spline at="upper-curve" stroke="black" thickness="2" points="((78,327),(100,327.2),(130,330.2),(160,336),(178,341),(200,346.8),(230,356.8),(248,362.5),(270,369.8),(300,377.8),(340,385),(367,389.5),(400,393.2),(440,398.8),(470,404.2),(489.5,409),(510,416.2),(540,428.8),(570,445.2),(588,458.5),B2)"/>
+
+                                <group at="verticals">
+                                  <line at="v1" endpoints="(A1,B1)" thickness="1.5"/>
+                                  <line at="v2" endpoints="((178,91.5),(178,341))" thickness="1.5"/>
+                                  <line at="v3" endpoints="((248,119.5),(248,362.5))" thickness="1.5"/>
+                                  <line at="v4" endpoints="((367,262),(367,389.5))" thickness="1.5"/>
+                                  <line at="v5" endpoints="((489.5,262),(489.5,409))" thickness="1.5"/>
+                                  <line at="v6" endpoints="(A2,B2)" thickness="1.5"/>
+                                </group>
+
+                                <label at="lab-Z" anchor="(293,617)" alignment="c"><m>\mathrm{Z}</m></label>
+                                <label at="lab-Op" anchor="(298,483)" alignment="c"><m>\mathrm{O}'</m></label>
+                                <label at="lab-O" anchor="(290,248)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-Yp" anchor="(645,450)" alignment="c"><m>\mathrm{Y}'</m></label>
+                                <label at="lab-Y" anchor="(639,246)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-Xp" anchor="(40,326)" alignment="c"><m>\mathrm{X}'</m></label>
+                                <label at="lab-X" anchor="(60,25)" alignment="c"><m>\mathrm{X}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figure 20: axes O X, O Y, O Z in perspective, the plane z equals a through O prime with axes O prime X prime and O prime Y prime, and one plane curve repeated in both planes, joined by vertical lines: part of a cylinder. Three parts.">
+                                  <annotation ref="axes" text="The axes O X, O Y, O Z, meeting at O.">
+                                    <annotation ref="O" text="O, the origin, where the three axes meet."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="OX" text="The axis O X, drawn slanting down to the left from O."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="OY" text="The axis O Y, horizontal, to the right of O."><annotation ref="lab-Y"/></annotation>
+                                    <annotation ref="OZ" text="The axis O Z, vertical, up from O. It passes through O prime."><annotation ref="lab-Z"/></annotation>
+                                  </annotation>
+                                  <annotation ref="plane-a" text="The plane z equals a, cutting O Z at O prime, with axes O prime X prime and O prime Y prime parallel to O X and O Y.">
+                                    <annotation ref="Op" text="O prime, on O Z, a distance a above O."><annotation ref="lab-Op"/></annotation>
+                                    <annotation ref="OpX" text="O prime X prime, the axis in this plane matching O X, slanting down to the left, drawn less steep than O X."><annotation ref="lab-Xp"/></annotation>
+                                    <annotation ref="OpY" text="O prime Y prime, parallel to O Y, horizontal."><annotation ref="lab-Yp"/></annotation>
+                                  </annotation>
+                                  <annotation ref="cylinder" text="The cylinder: the curve f of x, y equals 0 in the plane z equals 0, the same curve in the plane z equals a, and lines parallel to O Z joining them.">
+                                    <annotation ref="lower-curve" text="The curve f of x, y equals 0, z equals 0, in the plane X O Y, running from a point on O X to a point on O Y, rising as drawn."/>
+                                    <annotation ref="upper-curve" text="The same curve in the plane z equals a, running from a point on O prime X prime to a point on O prime Y prime."/>
+                                    <annotation ref="verticals" text="Six lines parallel to O Z joining the two curves, the first at the ends on O X and O prime X prime, the last at the ends on O Y and O prime Y prime. The fourth and fifth are drawn only down to O Y."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -2060,8 +3191,59 @@
                 <!-- Original: Fig. 21 (no caption printed) -->
                 <figure xml:id="ch2-figure-21">
                     <caption/>
-                    <image source="ch2-figure-21" width="55%">
+                    <image width="55%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-21.pdf, which stays beside it. -->
                         <description><p>A contour map. Two open curves at the bottom are marked 1000 and 2000. Above them a closed curve marked 3000 encloses a figure-of-eight curve marked 4000, each loop of which encloses a small closed curve marked 5000.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-21-diagram">
+                            <diagram dimensions="(875,492)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,875,492)">
+                                <definition>X=(420,311.5)</definition>
+
+                                <spline at="c1000" stroke="black" thickness="2.5" points="((129,23),(150,12.8),(180,6.5),(210,5.5),(250,8.5),(300,17.8),(350,30),(400,42.5),(450,53.5),(500,60.5),(550,63.2),(600,66.5),(638,75.5))"/>
+                                <label at="lab-1000" anchor="(449,31)" alignment="c" scale="1.8">1000</label>
+
+                                <spline at="c2000" stroke="black" thickness="2.5" points="((12,156),(20,137),(30,121),(50,102.5),(70,92),(100,84.5),(120,84),(150,88.8),(200,102.2),(250,119.5),(300,136.2),(350,150.2),(400,161),(450,170.2),(500,177.2),(550,183),(600,186.8),(650,188.5),(700,189),(750,190.2),(800,196.5),(830,204.2),(850.5,212))"/>
+                                <label at="lab-2000" anchor="(525,152)" alignment="c" scale="1.8">2000</label>
+
+                                <spline at="c3000" stroke="black" thickness="2.5" closed="yes" points="((72,225),(78,250),(90,274),(100,289),(120,310),(150,336),(180,353.8),(200,363),(250,378),(300,385.5),(350,394.5),(400,404.8),(450,422.2),(500,441),(550,458.5),(600,473.5),(650,482.8),(680,484.8),(700,482.5),(730,476.2),(760,462.8),(780,447.2),(795,428),(802,410),(804,390),(802.2,370),(795.2,350),(781,330),(760.8,310),(740,298),(720,291.2),(700,287.2),(650,279),(600,272),(550,266),(500,259.2),(450,248.5),(400,236),(350,221.2),(300,204.5),(250,187.5),(200,172.8),(170,166.8),(150,165),(130,164),(110,167.5),(90,179.8),(80,191.8),(74,208),(72,225))"/>
+                                <label at="lab-3000" anchor="(798,316)" alignment="c" scale="1.8">3000</label>
+
+                                <spline at="c4000" stroke="black" thickness="2.5" closed="yes" points="(X,(440,334),(460,354),(480,372.8),(510,395),(550,413.5),(585,421.5),(605,420.8),(629,410),(645.5,390),(652,370),(650,352),(640,327.5),(620,308.5),(590,294),(560,289.8),(520,289.5),(480,296.5),(440,305.5),X,(400,317),(350,331),(300,341.5),(270,342.5),(230,338),(200,324.5),(180,304.5),(172,285),(170.5,268),(174,250),(190,230),(220,218.8),(240,217.2),(270,221.5),(300,230.8),(320,240.2),(340,251.5),(370,273),(400,296.8),X)"/>
+                                <label at="lab-4000" anchor="(649,322)" alignment="c" scale="1.8">4000</label>
+
+                                <spline at="c5000-left" stroke="black" thickness="2.5" closed="yes" points="((260,280),(270,290.8),(285,298.5),(310,303),(325,301),(333,292),(330,284.5),(320,277.5),(300,270.2),(285,268.6),(270,270.2),(260,280))"/>
+                                <label at="lab-5000-left" anchor="(273,245)" alignment="c" scale="1.8">5000</label>
+
+                                <spline at="c5000-right" stroke="black" thickness="2.5" closed="yes" points="((499,331),(505,341),(520,350),(540,356),(555,355.5),(566,350),(567,342),(560,334),(550,328),(540,324.8),(525,322.2),(510,322.5),(501,326),(499,331))"/>
+                                <label at="lab-5000-right" anchor="(531,302)" alignment="c" scale="1.8">5000</label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="A contour map of a surface z equals f of x y: each curve is the projection of the section of the surface by a plane z equals a, marked with its height a. Six contour lines at five heights, 1000 to 5000, in five parts from lowest to highest.">
+                                  <annotation ref="c1000" text="Contour 1000, an open curve along the bottom of the map, rising gently from left to right.">
+                                    <annotation ref="lab-1000"/>
+                                  </annotation>
+                                  <annotation ref="c2000" text="Contour 2000, an open curve above 1000, dipping at the left and running across the whole width.">
+                                    <annotation ref="lab-2000"/>
+                                  </annotation>
+                                  <annotation ref="c3000" text="Contour 3000, a long closed curve tilted up to the right, enclosing all the higher contours.">
+                                    <annotation ref="lab-3000"/>
+                                  </annotation>
+                                  <annotation ref="c4000" text="Contour 4000, a figure of eight inside 3000, crossing itself in the middle; each loop encloses one contour 5000.">
+                                    <annotation ref="lab-4000"/>
+                                  </annotation>
+                                  <annotation ref="tops" text="The two contours 5000, small closed curves, one in each loop of the figure of eight.">
+                                    <annotation ref="c5000-left" text="Contour 5000 in the left loop of 4000.">
+                                      <annotation ref="lab-5000-left"/>
+                                    </annotation>
+                                    <annotation ref="c5000-right" text="Contour 5000 in the right loop of 4000.">
+                                      <annotation ref="lab-5000-right"/>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -2082,8 +3264,73 @@
                 <!-- Original: Figs. 22 and 23 (no captions printed), side by side, printed inside the paragraph above, after "its projections" -->
                 <figure xml:id="ch2-figure-22">
                     <caption/>
-                    <image source="ch2-figure-22" width="40%">
+                    <image width="40%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-22.pdf, which stays beside it. -->
                         <description><p>Perspective drawing of a double right circular cone with vertex at the origin O and axis along OZ, with the axes OX and OY. A point P on the upper nappe, with C its projection on OZ, so that CP is a radius of the upper circle, and P prime its projection on the plane XOY.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-22-diagram">
+                            <diagram dimensions="(617,633)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,617,633)">
+                                <definition>O=(262,261.5)</definition>
+                                <definition>C=(261.5,540)</definition>
+                                <definition>P=(305,514.5)</definition>
+                                <definition>Pp=(310,232.5)</definition>
+                                <definition>A1=(135.5,540)</definition>
+                                <definition>A2=(386,540)</definition>
+                                <definition>B1=(149,21)</definition>
+                                <definition>B2=(370,21)</definition>
+
+                                <line at="axis-z" endpoints="((261.5,266),(261.5,630))" thickness="2.5"/>
+                                <line at="axis-y" endpoints="((268.5,260.8),(595,262))" thickness="2.5"/>
+                                <line at="axis-x" endpoints="(O,(28,60))" thickness="2.5"/>
+
+                                <ellipse at="upper-circle" center="(260.8,540)" axes="(125.3,27.5)" stroke="black" thickness="2.5"/>
+                                <line at="diameter" endpoints="(A1,A2)" thickness="2.5"/>
+                                <line at="gen-upper-left" endpoints="(A1,O)" thickness="2.5"/>
+                                <line at="gen-upper-right" endpoints="(A2,O)" thickness="2.5"/>
+                                <line at="gen-lower-left" endpoints="(O,B1)" thickness="2.5"/>
+                                <line at="gen-lower-right" endpoints="(O,B2)" thickness="2.5"/>
+                                <ellipse at="lower-circle" center="(259.5,20.5)" axes="(110.5,19.5)" stroke="black" thickness="2.5"/>
+
+                                <line at="OP" endpoints="((264,267),P)" thickness="2"/>
+                                <line at="CP" endpoints="(C,P)" thickness="2"/>
+                                <line at="PPp" endpoints="((307.5,514),Pp)" thickness="2.5"/>
+                                <line at="OPp" endpoints="(O,Pp)" thickness="2"/>
+
+                                <label at="lab-Z" anchor="(277,614)" alignment="c"><m>\mathrm{Z}</m></label>
+                                <label at="lab-C" anchor="(246,537)" alignment="c"><m>\mathrm{C}</m></label>
+                                <label at="lab-P" anchor="(324,502)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-O" anchor="(240,262)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-Y" anchor="(587,249)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-Pp" anchor="(321,220)" alignment="c"><m>\mathrm{P}'</m></label>
+                                <label at="lab-X" anchor="(26,46)" alignment="c"><m>\mathrm{X}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="A right circular cone in perspective, with vertex at the origin O and axis along OZ, extending both ways from O, with the axes OX and OY. A point P on the upper part, with its projections C on OZ and P prime on the plane XOY. Three parts.">
+                                  <annotation ref="axes" text="The axes OX, OY and OZ, meeting at O.">
+                                    <annotation ref="origin" text="O, the origin and the vertex of the cone, where all the lines meet."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="axis-z" text="The axis OZ, upward from O; it is the axis of the cone and passes through C."><annotation ref="lab-Z"/></annotation>
+                                    <annotation ref="axis-x" text="The axis OX, drawn in perspective down to the left from O."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="axis-y" text="The axis OY, to the right from O."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="cone" text="The cone, with vertex O, opening upward and downward.">
+                                    <annotation ref="upper-circle" text="The upper circle of the cone, drawn as an ellipse, with centre C on OZ. P lies on it."/>
+                                    <annotation ref="diameter" text="A diameter of the upper circle through C, drawn across the ellipse."/>
+                                    <annotation ref="gen-upper-left" text="The left outline of the upper part, from the end of the diameter down to O."/>
+                                    <annotation ref="gen-upper-right" text="The right outline of the upper part, from the other end of the diameter down to O."/>
+                                    <annotation ref="gen-lower-left" text="The left outline of the lower part, from O down to the lower circle."/>
+                                    <annotation ref="gen-lower-right" text="The right outline of the lower part, from O down to the lower circle."/>
+                                    <annotation ref="lower-circle" text="The lower circle of the cone, drawn as an ellipse, at the bottom of the figure."/>
+                                  </annotation>
+                                  <annotation ref="point-P" text="The point P on the cone and its projections.">
+                                    <annotation ref="OP" text="The line OP, a generator of the cone from O to P on the upper circle."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="CP" text="The radius CP of the upper circle, from C on OZ to P."><annotation ref="lab-C"/></annotation>
+                                    <annotation ref="PPp" text="The line from P straight down to P prime, its projection on the plane XOY."><annotation ref="lab-Pp"/></annotation>
+                                    <annotation ref="OPp" text="The line OP prime in the plane XOY, equal in length to CP."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch2-figure-23">

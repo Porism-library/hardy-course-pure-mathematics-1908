@@ -1,0 +1,9 @@
+figure: ch10-figure-74
+findings:
+  - kind: style
+    severity: minor
+    where: "the dot on the axis at 3 pi, x = 877"
+    scan_shows: "a heavy, slightly drop-shaped ring whose white centre is only a small speck, so at reading size it looks nearly filled, between the clearly open circle at minus pi and the solid dot at pi"
+    redraw_shows: "a thick-stroked open circle with a clearly visible white centre, much like the one at minus pi"
+    confidence: low
+summary: "The redraw matches the scan: the axis, the three rising segments, the three dashed jumps (the one at 3 pi stops at the axis), the open, solid and ringed dots, the ticks at O and 2 pi, and all five labels are in place with the same crossings, and the annotations are correct. The only difference is a doubtful one: the 3 pi dot looks a little more open than the heavy ring in the scan."

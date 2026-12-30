@@ -1,0 +1,9 @@
+figure: ch1-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, under the diameter L N: the stops 'LM-part' and 'MN-part'"
+    scan_shows: "LN is one unbroken line, with L M marked 2 and M N marked 1."
+    redraw_shows: "The annotations point at ids 'LM-part' and 'MN-part', but no element in diagram.xml has those ids; the only line drawn is 'LN'. Their text is correct and a listener reaches them, but nothing is highlighted at those stops. Either draw the two parts as their own segments (L to M, M to N) with those ids, or tie the labels 2 and 1 straight to LN. Low confidence that this breaks anything beyond the missing highlight."
+    confidence: low
+summary: "The redraw matches the scan closely: the triangle, the semicircle (a true circle: its top, ends and side points agree within a unit or two), the diameter, the perpendicular MP ending on the arc at P, and all ten labels, each on the correct side. The annotations are correct and complete. The only flaw is that two annotation stops point at ids nothing in the drawing has."

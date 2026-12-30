@@ -1,0 +1,9 @@
+figure: ch2-figure-19
+findings:
+  - kind: style
+    severity: minor
+    where: "a few dots: top-right cluster near (1035, 703) and (1000, 659); left band near (298, 626), (327, 614), (44, 618)"
+    scan_shows: "These dots print as open or partly open rings (C- or O-shaped). This is most likely worn or under-inked type, not a deliberate open/closed distinction."
+    redraw_shows: "Filled dots, the same as all the others."
+    confidence: low
+summary: "Faithful. The axes, the line y = x with its gap at the upper right and the short stroke below the origin, and all three swarms of dots match the scan in place, count and size. The annotations correctly describe the dots above the line for 0 < x < 1, below it for x > 1, and in the second quadrant. The only difference is a few worn, ring-shaped dots drawn filled, which is probably print wear."

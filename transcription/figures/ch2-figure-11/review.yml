@@ -1,0 +1,3 @@
+figure: ch2-figure-11
+findings: []
+summary: "The redraw is faithful: same parts in the same places, with the same crossings. Checked closely: the vertical axis, the thick broken line (corners near (153,259) and (422,259), its vertical ends), the line y = x, the curve y = x^3 (flat through O, crossing the line and the thick verticals at A and A′, end points), and the labels O, A, A′, y = x, y = x^3. The annotations are correct and state every incidence the text relies on."

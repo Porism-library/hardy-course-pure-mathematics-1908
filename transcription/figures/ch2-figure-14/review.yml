@@ -1,0 +1,9 @@
+figure: ch2-figure-14
+findings:
+  - kind: label
+    severity: minor
+    where: "the label y = 1/x^2, centred near (348, 87)"
+    scan_shows: "The label is set large: it runs from about x = 304 to x = 392 and from y = 68 to y = 112 (the 1 of the numerator is about 20 units tall)."
+    redraw_shows: "The same label in the right place, with the correct reading (x squared). But it is about half the scan's size, roughly 40 units wide, so it looks much smaller next to the curve than in the print. A larger font size, e.g. \\large or bigger, would match better. This only shows side by side; the type itself is not at issue."
+    confidence: medium
+summary: "The axes, both branches (where they run, how they bend, where they end, the tops at about y = 585), the y axis stopping at about y = 555 and the crossing at the origin all match the scan within a line's width. The annotations are correct and complete. The only difference is that the label is noticeably smaller than the printed one."

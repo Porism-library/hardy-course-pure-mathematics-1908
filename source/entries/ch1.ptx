@@ -29,8 +29,66 @@
         <!-- Original: Fig. 1 (no caption printed) -->
         <figure xml:id="ch1-figure-1">
             <caption/>
-            <image source="ch1-figure-1" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                 <description><p>The line L with points marked on it from left to right: A sub minus m minus 1, A sub minus m, B, A sub minus 1, C, A sub 0, A sub 1, A sub 2, and further on A sub n and A sub n plus 1.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                    <diagram dimensions="(1233,108)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1233,108)">
+                        <polygon at="L" points="((102,51.8),(300,52.8),(450,53.5),(620,55.5),(700,56.2),(900,56.5),(1000,57),(1178,56.7))" stroke="black" thickness="2"/>
+                        <label at="lab-L" anchor="(56,52)" alignment="c" scale="2"><m>(L)</m></label>
+
+                        <line at="Am1m" endpoints="((159.2,48),(159.2,58.7))" thickness="1.6"/>
+                        <label at="lab-Am1m" anchor="(150,26)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle -m-1}</m></label>
+
+                        <line at="Amm" endpoints="((244.8,45.2),(244.8,57.8))" thickness="1.6"/>
+                        <label at="lab-Amm" anchor="(238,26)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle -m}</m></label>
+
+                        <line at="B" endpoints="((396,42.8),(396,60.2))" thickness="1.6"/>
+                        <label at="lab-B" anchor="(398,77)" alignment="c" scale="2"><m>\mathrm{B}</m></label>
+
+                        <line at="Am1" endpoints="((552,48.5),(552,60.8))" thickness="1.6"/>
+                        <label at="lab-Am1" anchor="(545,26)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle -1}</m></label>
+
+                        <line at="C" endpoints="((593,46.8),(593,60.8))" thickness="1.6"/>
+                        <label at="lab-C" anchor="(594,76)" alignment="c" scale="2"><m>\mathrm{C}</m></label>
+
+                        <line at="A0" endpoints="((633.5,50.5),(633.5,65.4))" thickness="1.6"/>
+                        <label at="lab-A0" anchor="(629,26)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle 0}</m></label>
+
+                        <line at="A1" endpoints="((720,51.5),(720,65.4))" thickness="1.6"/>
+                        <label at="lab-A1" anchor="(714,28)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle 1}</m></label>
+
+                        <line at="A2" endpoints="((807,49.5),(807,66))" thickness="1.6"/>
+                        <label at="lab-A2" anchor="(800,28)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle 2}</m></label>
+
+                        <line at="An" endpoints="((1012.5,46),(1012.5,64))" thickness="1.6"/>
+                        <label at="lab-An" anchor="(1003,29)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle n}</m></label>
+
+                        <line at="An1" endpoints="((1104,47),(1104,62.5))" thickness="1.6"/>
+                        <label at="lab-An1" anchor="(1098,27)" alignment="e" offset="(-5,4)" scale="2"><m>\mathrm{A}_{\scriptscriptstyle n+1}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A horizontal straight line L with ten points marked on it by short ticks, labelled from left to right A sub minus m minus 1, A sub minus m, B, A sub minus 1, C, A sub 0, A sub 1, A sub 2, A sub n, A sub n plus 1. Two parts.">
+                          <annotation ref="L" text="The line L, drawn across the whole figure; its label stands at the left end.">
+                            <annotation ref="lab-L"/>
+                          </annotation>
+                          <annotation ref="points" text="The ten marked points, from left to right along L.">
+                            <annotation ref="Am1m" text="A sub minus m minus 1, first from the left."><annotation ref="lab-Am1m"/></annotation>
+                            <annotation ref="Amm" text="A sub minus m, next to the right."><annotation ref="lab-Amm"/></annotation>
+                            <annotation ref="B" text="B, labelled above the line, between A sub minus m and A sub minus 1 as drawn."><annotation ref="lab-B"/></annotation>
+                            <annotation ref="Am1" text="A sub minus 1."><annotation ref="lab-Am1"/></annotation>
+                            <annotation ref="C" text="C, labelled above the line, between A sub minus 1 and A sub 0 as drawn. Length from B to C is positive."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="A0" text="A sub 0, the origin, or the point 0."><annotation ref="lab-A0"/></annotation>
+                            <annotation ref="A1" text="A sub 1, the point 1. A sub 0 A sub 1 is the unit segment."><annotation ref="lab-A1"/></annotation>
+                            <annotation ref="A2" text="A sub 2, one segment equal to A sub 0 A sub 1 further to the right."><annotation ref="lab-A2"/></annotation>
+                            <annotation ref="An" text="A sub n, further along to the right."><annotation ref="lab-An"/></annotation>
+                            <annotation ref="An1" text="A sub n plus 1, the last point marked, one segment beyond A sub n."><annotation ref="lab-An1"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -242,8 +300,64 @@
         <!-- Original: Fig. 2 (no caption printed), page 5; printed inside the paragraph above, between "triangle" and "ABC". -->
         <figure xml:id="ch1-figure-2">
             <caption/>
-            <image source="ch1-figure-2" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-2.pdf, which stays beside it. -->
                 <description><p>Two constructions. Left: a right-angled triangle ABC with the right angle at A, sides AB and AC both of length 1, and hypotenuse BC marked x. Right: a semicircle on the diameter LN, with M on LN so that LM is 2 and MN is 1; the perpendicular to LN at M meets the semicircle at P, and MP is marked x.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch1-figure-2-diagram">
+                    <diagram dimensions="(1192,392)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1192,392)">
+                        <definition>A=(63.5,37.2)</definition>
+                        <definition>B=(256,37.6)</definition>
+                        <definition>C=(63.2,262.5)</definition>
+                        <definition>O=(823,36.2)</definition>
+                        <definition>L=(496,35.2)</definition>
+                        <definition>N=(1150,37.2)</definition>
+                        <definition>M=(953,36.5)</definition>
+                        <definition>P=(953,336.3)</definition>
+
+                        <line at="AB" endpoints="(A,B)" thickness="2.5"/>
+                        <line at="AC" endpoints="(A,C)" thickness="2.5"/>
+                        <line at="BC" endpoints="(B,C)" thickness="2.5"/>
+                        <label at="lab-A" anchor="(67,17)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(257,18.5)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-C" anchor="(65,276)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-AB" anchor="(163,17)" alignment="c"><m>1</m></label>
+                        <label at="lab-AC" anchor="(49,145.5)" alignment="c"><m>1</m></label>
+                        <label at="lab-BC" anchor="(173.5,159)" alignment="c"><m>x</m></label>
+
+                        <arc at="semicircle" center="O" radius="327" range="(0,180)" degrees="yes" stroke="black" thickness="3"/>
+                        <line at="LN" endpoints="(L,N)" thickness="2.5"/>
+                        <line at="MP" endpoints="(M,P)" thickness="2.5"/>
+                        <label at="lab-L" anchor="(498,21)" alignment="c"><m>\mathrm{L}</m></label>
+                        <label at="lab-M" anchor="(953,21)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-N" anchor="(1150,21)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-P" anchor="(939,324.5)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-LM" anchor="(726,20)" alignment="c"><m>2</m></label>
+                        <label at="lab-MN" anchor="(1050,20)" alignment="c"><m>1</m></label>
+                        <label at="lab-MP" anchor="(966,180)" alignment="c"><m>x</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two constructions of a length x with x squared equal to 2. Left, an isosceles right-angled triangle A B C. Right, Euclid's mean proportional: a semicircle on L N with the perpendicular M P. Two parts.">
+                          <annotation ref="triangle" text="The triangle A B C, right-angled at A, with A B and A C each 1 and B C marked x.">
+                            <annotation ref="AB" text="Side A B, horizontal at the bottom, marked 1."><annotation ref="lab-A"/><annotation ref="lab-B"/><annotation ref="lab-AB"/></annotation>
+                            <annotation ref="AC" text="Side A C, vertical on the left, marked 1, perpendicular to A B at A."><annotation ref="lab-C"/><annotation ref="lab-AC"/></annotation>
+                            <annotation ref="BC" text="The hypotenuse B C, marked x."><annotation ref="lab-BC"/></annotation>
+                          </annotation>
+                          <annotation ref="mean-proportional" text="The mean proportional to 1 and 2: a semicircle on the diameter L N, with M on L N, L M marked 2 and M N marked 1, and the perpendicular at M meeting the semicircle at P, M P marked x.">
+                            <annotation ref="LN" text="The diameter L N, horizontal, with M between L and N.">
+                              <annotation ref="lab-L"/>
+                              <annotation ref="LM-part" text="The part L M, marked 2."><annotation ref="lab-LM"/></annotation>
+                              <annotation ref="lab-M"/>
+                              <annotation ref="MN-part" text="The part M N, marked 1."><annotation ref="lab-MN"/></annotation>
+                              <annotation ref="lab-N"/>
+                            </annotation>
+                            <annotation ref="semicircle" text="The semicircle on L N, above it, through P."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="MP" text="M P, perpendicular to L N at M, rising to P on the semicircle, marked x."><annotation ref="lab-MP"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -425,8 +539,71 @@
                 <!-- Original: Fig. 3 (no caption printed), page 8 -->
                 <figure xml:id="ch1-figure-3">
                     <caption/>
-                    <image source="ch1-figure-3" width="50%">
+                    <image width="50%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-3.pdf, which stays beside it. -->
                         <description><p>A circle with vertical diameter PQ, P at the top and Q at the bottom, and the horizontal tangents at P and Q. A line through P prime on the upper tangent, to the right of P, and Q prime on the lower tangent, to the left of Q, cuts the circle at M and N. Lines from P through M and through N meet the lower tangent at X, to the right of Q, and at Y, between Q prime and Q. Chords join N to P and to Q.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch1-figure-3-diagram">
+                            <diagram dimensions="(800,383)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,800,383)">
+                                <definition>P=(332.5,312.5)</definition>
+                                <definition>Q=(332.5,48)</definition>
+                                <definition>Pp=(626,312.5)</definition>
+                                <definition>Qp=(40,47.5)</definition>
+                                <definition>X=(733,48.3)</definition>
+                                <definition>Y=(165.8,47.8)</definition>
+                                <definition>M=(453.4,232.5)</definition>
+                                <definition>N=(215.5,126.5)</definition>
+
+                                <line at="tangent-P" endpoints="((50,312.6),(735,313))" thickness="2.6"/>
+                                <line at="tangent-Q" endpoints="((36,47.5),(756,48.6))" thickness="2.6"/>
+                                <circle at="circle" center="(333,180.5)" radius="131" stroke="black" thickness="2"/>
+                                <line at="PQ" endpoints="(P,Q)" thickness="2"/>
+                                <line at="PpQp" endpoints="(Pp,Qp)" thickness="2"/>
+                                <line at="PX" endpoints="(P,X)" thickness="2"/>
+                                <line at="PY" endpoints="(P,Y)" thickness="2"/>
+                                <line at="NQ" endpoints="(N,Q)" thickness="2"/>
+
+                                <label at="lab-P" anchor="(333,334)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-Q" anchor="(337,31)" alignment="c"><m>\mathrm{Q}</m></label>
+                                <label at="lab-Pp" anchor="(644,295)" alignment="c"><m>\mathrm{P}'</m></label>
+                                <label at="lab-Qp" anchor="(48,28)" alignment="c"><m>\mathrm{Q}'</m></label>
+                                <label at="lab-M" anchor="(442,207)" alignment="c"><m>\mathrm{M}</m></label>
+                                <label at="lab-N" anchor="(214,93)" alignment="c"><m>\mathrm{N}</m></label>
+                                <label at="lab-X" anchor="(735,30)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Y" anchor="(168,30)" alignment="c"><m>\mathrm{Y}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Klein's construction of the roots of a quadratic equation: a circle with vertical diameter P Q and the tangents at P and Q, a line P prime Q prime cutting the circle in M and N, and lines from P through M and N to the lower tangent. Three parts.">
+                                  <annotation ref="given" text="The given circle, its diameter and the two tangents.">
+                                    <annotation ref="circle" text="The circle, of unit radius. It carries P at the top, Q at the bottom, M on the right and N on the lower left."/>
+                                    <annotation ref="PQ" text="The vertical diameter P Q.">
+                                      <annotation ref="P" text="P, the top end of the diameter."><annotation ref="lab-P"/></annotation>
+                                      <annotation ref="Q" text="Q, the bottom end of the diameter."><annotation ref="lab-Q"/></annotation>
+                                    </annotation>
+                                    <annotation ref="tangent-P" text="The horizontal tangent at P, along the top. P prime lies on it to the right of P."/>
+                                    <annotation ref="tangent-Q" text="The horizontal tangent at Q, along the bottom. On it, from left to right as drawn: Q prime, Y, Q, X."/>
+                                  </annotation>
+                                  <annotation ref="PpQp" text="The line P prime Q prime, rising from lower left to upper right. From P prime it cuts the circle in M and then N, and crosses the diameter P Q.">
+                                    <annotation ref="Pp" text="P prime, on the tangent at P, to the right of P: P P prime is minus 2 a over b."><annotation ref="lab-Pp"/></annotation>
+                                    <annotation ref="M" text="M, where P prime Q prime cuts the circle on the right."><annotation ref="lab-M"/></annotation>
+                                    <annotation ref="N" text="N, where P prime Q prime cuts the circle on the lower left."><annotation ref="lab-N"/></annotation>
+                                    <annotation ref="Qp" text="Q prime, on the tangent at Q, to the left of Q: Q Q prime is minus c over 2 b."><annotation ref="lab-Qp"/></annotation>
+                                  </annotation>
+                                  <annotation ref="joins" text="The lines drawn from P through M and N, and the chord N Q.">
+                                    <annotation ref="PX" text="The line P M, from P through M down to X on the tangent at Q.">
+                                      <annotation ref="M" text="M, on the circle, where P M crosses P prime Q prime."/>
+                                      <annotation ref="X" text="X, where P M meets Q Q prime, to the right of Q. Q X is one root."><annotation ref="lab-X"/></annotation>
+                                    </annotation>
+                                    <annotation ref="PY" text="The line P N, from P through N down to Y on the tangent at Q; its part P N is a chord of the circle.">
+                                      <annotation ref="N" text="N, on the circle, where P N crosses P prime Q prime."/>
+                                      <annotation ref="Y" text="Y, where P N meets Q Q prime, between Q prime and Q. Q Y is the other root."><annotation ref="lab-Y"/></annotation>
+                                    </annotation>
+                                    <annotation ref="NQ" text="The chord N Q, joining N to Q."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -725,8 +902,76 @@
         <!-- Original: Fig. 4 (no caption printed), page 13 -->
         <figure xml:id="ch1-figure-4">
             <caption/>
-            <image source="ch1-figure-4" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-4.pdf, which stays beside it. -->
                 <description><p>A horizontal line with the point A sub 0 marked on it, and a vertical line crossing it at the point P. To the left of P, points marked T crowd more and more closely towards P; to the right of P, points marked U spread out away from it.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch1-figure-4-diagram">
+                    <diagram dimensions="(1042,417)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1042,417)">
+                        <definition>A0=(193.2,170.8)</definition>
+                        <definition>P=(483.6,170.8)</definition>
+                        <definition>T1=(304,170.8)</definition>
+                        <definition>T2=(364.5,170.8)</definition>
+                        <definition>T3=(406.5,170.8)</definition>
+                        <definition>T4=(432.3,170.8)</definition>
+                        <definition>T5=(456.8,170.8)</definition>
+                        <definition>U1=(505.2,170.8)</definition>
+                        <definition>U2=(543.8,170.8)</definition>
+                        <definition>U3=(629,170.8)</definition>
+                        <definition>U4=(749.5,170.8)</definition>
+
+                        <line at="L" endpoints="((22,170.8),(1025,170.8))" thickness="2.5"/>
+                        <polygon at="vertical" points="((482.8,10),(483.9,200),(482.6,394))" stroke="black" thickness="2.5"/>
+
+                        <line at="tick-A0" endpoints="((193.2,165),(193.2,177.5))" thickness="2"/>
+                        <label at="lab-A0" anchor="(203,146)" alignment="c"><m>\mathrm{A}_0</m></label>
+                        <label at="lab-P" anchor="(498.5,151)" alignment="c"><m>\mathrm{P}</m></label>
+
+                        <line at="tick-T1" endpoints="((304,161),(304,178))" thickness="2"/>
+                        <line at="tick-T2" endpoints="((364.5,163.5),(364.5,178))" thickness="2"/>
+                        <line at="tick-T3" endpoints="((406.5,163.5),(406.5,178))" thickness="2"/>
+                        <line at="tick-T4" endpoints="((432.3,164),(432.3,177))" thickness="2"/>
+                        <line at="tick-T5" endpoints="((456.8,164),(456.8,176))" thickness="2"/>
+                        <label at="lab-T1" anchor="(304,195)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-T2" anchor="(365,195)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-T3" anchor="(407,195)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-T4" anchor="(433,195)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-T5" anchor="(460,195)" alignment="c"><m>\mathrm{T}</m></label>
+
+                        <line at="tick-U1" endpoints="((505.2,166),(505.2,180))" thickness="2"/>
+                        <line at="tick-U2" endpoints="((543.8,163),(543.8,178))" thickness="2"/>
+                        <line at="tick-U3" endpoints="((629,163),(629,177))" thickness="2"/>
+                        <line at="tick-U4" endpoints="((749.5,169),(749.5,178))" thickness="2"/>
+                        <label at="lab-U1" anchor="(506.5,195)" alignment="c"><m>\mathrm{U}</m></label>
+                        <label at="lab-U2" anchor="(545,195)" alignment="c"><m>\mathrm{U}</m></label>
+                        <label at="lab-U3" anchor="(632,195)" alignment="c"><m>\mathrm{U}</m></label>
+                        <label at="lab-U4" anchor="(750,195)" alignment="c"><m>\mathrm{U}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The straight line L, with the point A nought marked on it and a vertical line crossing it at P. Points marked T crowd towards P from the left; points marked U spread out to the right. Four parts.">
+                          <annotation ref="L" text="The horizontal straight line L, running across the figure.">
+                            <annotation ref="tick-A0" text="A nought, a mark near the left end of L."><annotation ref="lab-A0"/></annotation>
+                          </annotation>
+                          <annotation ref="T-points" text="Five points of the class T, all to the left of P, each marked T above the line. They lie closer together the nearer they are to P.">
+                            <annotation ref="tick-T1" text="The first T, farthest from P."><annotation ref="lab-T1"/></annotation>
+                            <annotation ref="tick-T2" text="The second T."><annotation ref="lab-T2"/></annotation>
+                            <annotation ref="tick-T3" text="The third T."><annotation ref="lab-T3"/></annotation>
+                            <annotation ref="tick-T4" text="The fourth T."><annotation ref="lab-T4"/></annotation>
+                            <annotation ref="tick-T5" text="The fifth T, nearest to P on the left."><annotation ref="lab-T5"/></annotation>
+                          </annotation>
+                          <annotation ref="vertical" text="A vertical line crossing L at P, which divides the class T from the class U.">
+                            <annotation ref="P" text="P, where the vertical line crosses L. Its letter is printed just below L, to the right of the vertical line."><annotation ref="lab-P"/></annotation>
+                          </annotation>
+                          <annotation ref="U-points" text="Four points of the class U, all to the right of P, each marked U above the line. They lie farther apart the farther they are from P.">
+                            <annotation ref="tick-U1" text="The first U, nearest to P on the right."><annotation ref="lab-U1"/></annotation>
+                            <annotation ref="tick-U2" text="The second U."><annotation ref="lab-U2"/></annotation>
+                            <annotation ref="tick-U3" text="The third U."><annotation ref="lab-U3"/></annotation>
+                            <annotation ref="tick-U4" text="The fourth U, farthest from P."><annotation ref="lab-U4"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

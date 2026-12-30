@@ -238,8 +238,68 @@
         <!-- Original: Fig. 69, printed in the middle of the paragraph above, after "the paths (a), (b), (c)" -->
         <figure xml:id="ch10-figure-69">
             <caption/>
-            <image source="ch10-figure-69" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-69.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY with the point 1 on OX and a point zeta above and to the right of it. Path (a) is the straight segment from 1 to zeta. Path (b) is a solid curve from 1 that loops round the origin in a long ellipse and then rises and turns round to come to zeta from above. Path (c) is a dashed curve from 1 that passes below and to the left of the origin, crossing the negative y-axis, and returns to zeta from the left above the origin.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-69-diagram">
+                    <diagram dimensions="(775,596)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,775,596)">
+                        <definition>P1=(475,313.5)</definition>
+                        <definition>Z=(576.5,464.5)</definition>
+                        <definition>Ta=(530.4,395.6)</definition>
+                        <definition>Tb1=(376,280)</definition>
+                        <definition>Tb2=(583.8,257.5)</definition>
+                        <definition>Tc1=(388.8,410.6)</definition>
+                        <definition>Tc2=(310,44.4)</definition>
+                        <definition>Tc3=(601.2,204)</definition>
+
+                        <line at="x-axis" endpoints="((12,310.2),(706,315.4))" thickness="3"/>
+                        <line at="y-axis" endpoints="((337.6,15),(332.8,582))" thickness="3"/>
+                        <label at="lab-O" anchor="(314,296)" alignment="c" scale="1.6"><m>\mathbf{O}</m></label>
+                        <label at="lab-X" anchor="(699,296)" alignment="c" scale="1.6"><m>\mathbf{X}</m></label>
+                        <label at="lab-Y" anchor="(345,571)" alignment="c" scale="1.6"><m>\mathbf{Y}</m></label>
+                        <label at="lab-one" anchor="(482.5,296)" alignment="c" scale="1.6"><m>\mathbf{1}</m></label>
+                        <label at="lab-zeta" anchor="(597,468)" alignment="c" scale="1.6"><m>\zeta</m></label>
+
+                        <group at="path-a">
+                          <line endpoints="(P1,Ta)" thickness="3" arrows="1" arrow-width="7"/>
+                          <line endpoints="(Ta,Z)" thickness="3"/>
+                        </group>
+                        <label at="lab-a" anchor="(561,385)" alignment="c" scale="1.6"><m>(a)</m></label>
+
+                        <group at="path-b">
+                          <spline points="(P1,(450,305.8),(420,296.5),(400,289),Tb1)" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <spline points="(Tb1,(320,253.8),(260,219),(220,186.8),(195.2,160),(189.5,140),(210,123),(260,126.2),(360,151),(440,180),(520,218.5),Tb2)" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <spline points="(Tb2,(620,282.5),(660,313.5),(700,351.5),(742,402),(757,440),(758.8,463),(752.5,494),(735.5,520),(690,549.4),(640,545.8),(600,518.8),(580,486.2),Z)" stroke="black" thickness="3"/>
+                        </group>
+                        <label at="lab-b" anchor="(459,156)" alignment="c" scale="1.6"><m>(b)</m></label>
+
+                        <group at="path-c">
+                          <spline points="(Z,(550,454.8),(510,442.8),(470,431.2),(420,419),Tc1)" stroke="black" thickness="3" dash="10 7" arrows="1" arrow-width="7"/>
+                          <spline points="(Tc1,(340,393.2),(300,377.8),(260,359),(220,335.8),(185,310),(160,281),(143.5,260),(128,230),(121,200),(121,175),(127,150),(138,130),(153,110),(176,90),(212,70),(260,52.8),(290,46.5),Tc2)" stroke="black" thickness="3" dash="10 7" arrows="1" arrow-width="7"/>
+                          <spline points="(Tc2,(340,43),(370,45.2),(420,55.2),(460,68.8),(500,89),(540,118),(570,151.2),(590,182.5),Tc3)" stroke="black" thickness="3" dash="10 7" arrows="1" arrow-width="7"/>
+                          <spline points="(Tc3,(612,230),(620.8,260),(624.5,285),(624,310),(620.8,340),(612,370),(601.5,400),(590.5,430),Z)" stroke="black" thickness="3" dash="10 7"/>
+                        </group>
+                        <label at="lab-c" anchor="(90,188.5)" alignment="c" scale="1.6"><m>(c)</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y, with the point 1 on O X and a point zeta above and to the right of 1. Three paths of integration marked a, b and c, with arrows showing their direction: a and b run from 1 to zeta, c is a dashed loop through zeta round the origin. Four parts.">
+                          <annotation ref="axes" text="The axes, crossing at O.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal, through O and 1."><annotation ref="lab-X"/><annotation ref="lab-O"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, through O."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="one" text="The point 1 on O X, to the right of O, where paths a and b begin."><annotation ref="lab-one"/></annotation>
+                          <annotation ref="zeta" text="The point zeta, above O X and to the right of 1, where paths a and b end and the dashed loop c begins and ends."><annotation ref="lab-zeta"/></annotation>
+                          <annotation ref="paths" text="The three paths a, b and c.">
+                            <annotation ref="path-a" text="Path a, solid: the straight segment from 1 up to zeta, with an arrow pointing toward zeta."><annotation ref="lab-a"/></annotation>
+                            <annotation ref="path-b" text="Path b, solid: from 1 it runs left and down across O Y below O, swings round in a long ellipse that lies wholly below O X and passes beneath the origin without going round it, comes back right, crosses O X to the right of 1, turns up and round in a loop, and comes down to zeta from above. Arrows mark the direction."><annotation ref="lab-b"/></annotation>
+                            <annotation ref="path-c" text="Path c, dashed: a closed loop through zeta. From zeta it runs left across O Y above O, round the left of the origin, crosses O Y far below O, and comes back up across O X to the right of 1 to zeta. Arrows mark the direction, anticlockwise round the origin. As drawn, only c goes round the origin, and no dashed line joins c to 1: it begins and ends at zeta."><annotation ref="lab-c"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -316,8 +376,54 @@
         <!-- Original: Fig. 70, set beside the paragraph above -->
         <figure xml:id="ch10-figure-70">
             <caption/>
-            <image source="ch10-figure-70" width="30%">
+            <image width="30%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-70.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY with the point 1 on OX. A straight segment runs from 1 up to the point zeta; a line from O to zeta makes the angle phi with OX, marked by a dashed arc, and a line from O to a point of the segment makes a smaller angle theta with OX.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-70-diagram">
+                    <diagram dimensions="(571,333)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,571,333)">
+                        <definition>O=(213,88)</definition>
+                        <definition>U=(362,88)</definition>
+                        <definition>Z=(484,273)</definition>
+                        <definition>T=(401,149)</definition>
+                        <line at="x-axis" endpoints="((8,85.5),(563,89.2))" thickness="3.5"/>
+                        <line at="y-axis" endpoints="((213.6,0),(210,318))" thickness="3"/>
+                        <line at="O-zeta" endpoints="(O,Z)" thickness="3.5"/>
+                        <line at="segment" endpoints="(U,Z)" thickness="3"/>
+                        <line at="O-t" endpoints="(O,T)" thickness="3"/>
+                        <arc at="theta-arc" center="O" radius="96.4" range="(0,17)" degrees="yes" stroke="black" thickness="3"/>
+                        <arc at="phi-arc" center="O" radius="243" range="(0,34.6)" degrees="yes" stroke="black" thickness="3" dash="11 5"/>
+                        <label at="lab-O" anchor="(197,66)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(541,68)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(225,305)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-1" anchor="(364,67.5)" alignment="c"><m>1</m></label>
+                        <label at="lab-zeta" anchor="(497,264)" alignment="c"><m>\zeta</m></label>
+                        <label at="lab-theta" anchor="(326,106)" alignment="c"><m>\theta</m></label>
+                        <label at="lab-phi" anchor="(477,136)" alignment="c"><m>\phi</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The straight path of integration from 1 to zeta in the plane of axes O X and O Y, with the angle phi of zeta and the angle theta of a point moving along the path. Four parts.">
+                          <annotation ref="axes" text="The axes, crossing at the origin O.">
+                            <annotation ref="origin" text="The origin O, where the axes cross; the lines to zeta and to the path start here."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="x-axis" text="The axis O X, horizontal.">
+                              <annotation ref="lab-X"/>
+                              <annotation ref="one" text="The point 1 on O X, to the right of O, where the path begins."><annotation ref="lab-1"/></annotation>
+                            </annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, through O."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="segment" text="The path of integration: the straight segment from 1 on O X up and to the right to the point zeta."><annotation ref="lab-zeta"/></annotation>
+                          <annotation ref="phi-group" text="The amplitude phi of zeta.">
+                            <annotation ref="O-zeta" text="The line from O to zeta, rising at the angle phi to O X."/>
+                            <annotation ref="phi-arc" text="A dashed arc about O from O X to the line O zeta, crossing the segment, marking the angle phi."><annotation ref="lab-phi"/></annotation>
+                          </annotation>
+                          <annotation ref="theta-group" text="The amplitude theta of a point of the path.">
+                            <annotation ref="O-t" text="A line from O to a point of the segment between 1 and zeta, at a smaller angle theta to O X."/>
+                            <annotation ref="theta-arc" text="A small solid arc about O from O X to this line, marking the angle theta."><annotation ref="lab-theta"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -349,8 +455,74 @@
         <!-- Original: Fig. 71, set beside the two paragraphs above -->
         <figure xml:id="ch10-figure-71">
             <caption/>
-            <image source="ch10-figure-71" width="30%">
+            <image width="30%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-71.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY with the point 1 on OX and the point zeta above and to the right. A thick solid path leaves 1, crosses below the origin to a point P in the third quadrant, sweeps round below the x-axis, crosses OX at a point Q beyond 1, and rises to zeta. A dashed path leaves 1, loops to the left above the origin and reaches zeta from the left. A straight segment joins 1 and zeta.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-71-diagram">
+                    <diagram dimensions="(542,471)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,542,471)">
+                        <definition>O=(175.3,224.3)</definition>
+                        <definition>one=(302.5,224.3)</definition>
+                        <definition>zeta=(409,379)</definition>
+                        <definition>P=(52,58)</definition>
+                        <definition>Q=(379,224.3)</definition>
+                        <definition>A1=(207.7,129.3)</definition>
+                        <definition>A2=(397.6,276.2)</definition>
+                        <definition>D1=(104,299.6)</definition>
+                        <definition>D2=(278,386.2)</definition>
+
+                        <group at="axes">
+                          <line at="OX" endpoints="((40,224.3),(515,224.3))" thickness="2.5"/>
+                          <line at="OY" endpoints="((175.3,31),(175.3,465))" thickness="2"/>
+                          <label at="lab-O" anchor="(195,205)" alignment="c"><m>\mathrm{O}</m></label>
+                          <label at="lab-X" anchor="(508,205)" alignment="c"><m>\mathrm{X}</m></label>
+                          <label at="lab-Y" anchor="(190,446)" alignment="c"><m>\mathrm{Y}</m></label>
+                        </group>
+
+                        <line at="segment" endpoints="(one,zeta)" thickness="2"/>
+                        <line at="OP" endpoints="(O,P)" thickness="1.5"/>
+
+                        <group at="thick">
+                          <spline points="(one,(310,218.8),(319,208),(320.2,198),(316,184),(303,170),(286.8,160),(265.8,150),(238.5,140),A1)" stroke="black" thickness="2.5" arrows="1" arrow-width="4"/>
+                          <spline points="(A1,(175,118.5),(140,105.5),(100,87.5),(70,70),P,(42,40),(42,26),(52,17),(75,13.5),(110,15.8),(150,24),(175,31),(200,43),(230,60.5),(260,80.8),(290,105.5),(320,134.5),(350,169.8),(370,202.5),Q,(392.8,260),A2)" stroke="black" thickness="2.5" arrows="1" arrow-width="4"/>
+                          <spline points="(A2,(401.8,300),(405.8,320),(408.2,340),(409.8,360),zeta)" stroke="black" thickness="2.5"/>
+                        </group>
+
+                        <group at="dotted">
+                          <spline points="(one,(317,228.7),(331,234),(341,242),(347,256),(344,267),(335,277.5),(321,281.7),(300,285.8),(270,287.5),(240,285),(200,278),(175,272),(150,266.5),(130,268.8),(114,279),D1)" stroke="black" thickness="3" dash="8 5" arrows="1" arrow-width="4"/>
+                          <spline points="(D1,(102,312),(105.4,331),(112,340),(122.6,350.5),(135,358.7),(149,364.5),(175,373),(217,381),(254.6,385.6),D2)" stroke="black" thickness="3" dash="8 5" arrows="1" arrow-width="4"/>
+                          <spline points="(D2,(310,386),(340,385),(360,383.2),(390,380.5),zeta)" stroke="black" thickness="3" dash="8 5"/>
+                        </group>
+
+                        <label at="lab-one" anchor="(292,237)" alignment="c"><m>1</m></label>
+                        <label at="lab-zeta" anchor="(425,370)" alignment="c"><m>\zeta</m></label>
+                        <label at="lab-P" anchor="(28,55)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(391,205)" alignment="c"><m>\mathrm{Q}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 71. Axes O X and O Y, the point 1 on O X and the point zeta above and to the right, joined by a straight segment and by two other paths, a thick curve and a dotted curve. Four parts.">
+                          <annotation ref="axes" text="The axes, crossing at the origin O.">
+                            <annotation ref="lab-O"/>
+                            <annotation ref="OX" text="The axis O X, horizontal. It carries the point 1 and, further right, Q."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="OY" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="segment" text="The straight line from 1 to zeta, rising to the right.">
+                            <annotation ref="one" text="The point 1 on O X, to the right of O, where all three paths begin."><annotation ref="lab-one"/></annotation>
+                            <annotation ref="zeta" text="The point zeta, above and to the right of 1, where all three paths end."><annotation ref="lab-zeta"/></annotation>
+                          </annotation>
+                          <annotation ref="thick" text="The thick curve from 1 to zeta. It loops right and down below O X, runs down to the left to P, swings round below the origin and up to the right, crosses O X at Q and rises to zeta. Arrowheads show the direction. The area between it and the straight line does not include the origin.">
+                            <annotation ref="P" text="P, on the thick curve below and to the left of O, just above its leftmost turn. A straight line joins O to P, making the angle X O P with O X.">
+                              <annotation ref="lab-P"/>
+                              <annotation ref="OP" text="The straight line from O to P."/>
+                            </annotation>
+                            <annotation ref="Q" text="Q, where the thick curve crosses O X, to the right of 1."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          <annotation ref="dotted" text="The dotted curve from 1 to zeta. It loops right above O X, crosses the straight line, runs left above the origin across O Y, turns upward at the left, and runs back right across O Y to zeta. Arrowheads show the direction. With the straight line it bounds two areas, neither including the origin."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -376,8 +548,85 @@
         <!-- Original: Fig. 72, set beside the two paragraphs above -->
         <figure xml:id="ch10-figure-72">
             <caption/>
-            <image source="ch10-figure-72" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-72.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY. A thick solid path starts at the point 1 on OX, runs once round the origin on a small circle to cross OX at P, runs round again on a larger circle to cross OX at Q, and then rises to the point zeta in the first quadrant. A dashed path starts at 1, goes round the origin in the opposite (clockwise) sense, and reaches zeta from the left.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-72-diagram">
+                    <diagram dimensions="(571,458)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,571,458)">
+                        <definition>O=(229.6,241.5)</definition>
+                        <definition>ONE=(313.5,239.5)</definition>
+                        <definition>P=(384,238.2)</definition>
+                        <definition>Q=(492.2,236)</definition>
+                        <definition>ZETA=(416,445.5)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="((13,245),(561,234.2))" thickness="2"/>
+                          <line at="y-axis" endpoints="((224,1),(234.3,448))" thickness="2"/>
+                          <label at="lab-X" anchor="(563,217)" alignment="c"><m>\mathrm{X}</m></label>
+                          <label at="lab-Y" anchor="(248,438)" alignment="c"><m>\mathrm{Y}</m></label>
+                          <label at="lab-O" anchor="(250,262)" alignment="c"><m>\mathrm{O}</m></label>
+                        </group>
+
+                        <label at="lab-1" anchor="(321,222)" alignment="c"><m>1</m></label>
+                        <label at="lab-zeta" anchor="(441,444)" alignment="c"><m>\zeta</m></label>
+
+                        <group at="thick">
+                          <spline at="thick-1" stroke="black" thickness="2.5" arrows="1"
+                            points="(ONE,(314.5,256),(310,273),(300,294),(285,312),(260,328),(235,336),(210,335.5),(180,328),(155,314),(131.2,291.9))"/>
+                          <spline at="thick-2" stroke="black" thickness="2.5" arrows="1"
+                            points="((131.2,291.9),(120,267),(113.8,240),(114.5,220),(118.8,195),(127.5,170),(140,152.5),(155,135),(175,121),(195,112.5),(240,104.5),(280,109),(320,126.8),(345.6,148.1))"/>
+                          <spline at="thick-3" stroke="black" thickness="2.5" arrows="1"
+                            points="((345.6,148.1),(370,183.5),(381.8,220),P,(384.5,260),(375.8,300),(356,340),(318,380),(284,400),(250,411),(220,414.5),(180,411.5),(140,399),(100,375.8),(60,334),(41,300),(32.5,278.8))"/>
+                          <spline at="thick-4" stroke="black" thickness="2.5" arrows="1"
+                            points="((32.5,278.8),(28,255),(26.5,230),(27.5,200),(31.2,180),(36.2,160),(43.2,140),(53,120),(65.2,100),(81,80),(101,60),(120,44.8),(140,32.2),(165.5,20),(190,12),(215,6.5),(240,5.2),(260,5.8),(280,7.8),(300,11.8),(320,17),(340,24.2),(360,33.8),(380,45.2),(400,60),(420,78),(439.2,100),(453.2,120),(464.5,140),(473.5,160),(480.8,180),(486,200),(491.2,225),Q,(492.8,260),(490.5,290),(485.6,314.4))"/>
+                          <spline at="thick-5" stroke="black" thickness="1.8"
+                            points="((485.6,314.4),(479,340),(467,370),(451.5,400),(437.8,420),ZETA)"/>
+                          <label at="lab-P" anchor="(403,217)" alignment="c"><m>\mathrm{P}</m></label>
+                          <label at="lab-Q" anchor="(513,217)" alignment="c"><m>\mathrm{Q}</m></label>
+                        </group>
+
+                        <group at="dotted">
+                          <spline at="dotted-1" stroke="black" thickness="2" dash="10 5" arrows="1"
+                            points="((311,237),(300,217.8),(290,211),(270,201.5),(250,199.2),(230,201.5),(210,208.5),(190,223.8),(176.8,240),(167.8,260),(164.4,271.2))"/>
+                          <spline at="dotted-2" stroke="black" thickness="2" dash="10 5" arrows="1"
+                            points="((164.4,271.2),(162.8,285),(163,300),(167.2,320),(180,345),(200,367.2),(230,386.5),(268,405),(300,416.2),(330,426),(363,436.5))"/>
+                          <spline at="dotted-3" stroke="black" thickness="2" dash="10 5"
+                            points="((363,436.5),(390,441),(410,444.5))"/>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 72. Axes O X and O Y, with the point 1 on O X and the point zeta in the first quadrant. A thick path from 1 to zeta winds twice round the origin counterclockwise; a dotted path from 1 to zeta winds once round it clockwise. Four parts.">
+                          <annotation ref="axes" text="The axes: O X horizontal, O Y vertical, meeting at the origin O.">
+                            <annotation ref="x-axis" text="The axis O X, running to the right. The point 1, P and Q lie on it, in that order from O."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, running upward."><annotation ref="lab-Y"/></annotation>
+                            <annotation ref="origin" text="The origin O, where the axes cross. Neither path passes through it."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="ends" text="The two ends of every path: the point 1 and the point zeta.">
+                            <annotation ref="one" text="The point 1 on O X, to the right of O, where both paths start."><annotation ref="lab-1"/></annotation>
+                            <annotation ref="zeta" text="The point zeta, above and to the right of O, where both paths end."><annotation ref="lab-zeta"/></annotation>
+                          </annotation>
+                          <annotation ref="thick" text="The thick path, from 1 to zeta, winding twice round the origin in the positive, counterclockwise, sense, with arrows along it. It crosses O X at P after the first turn and at Q after the second.">
+                            <annotation ref="thick-1" text="From 1 the path rises and turns left over the origin, crossing O Y, with an arrow on the upper left."/>
+                            <annotation ref="thick-2" text="It passes left of O, crosses O X, and sweeps under the origin, with an arrow on the lower right."/>
+                            <annotation ref="thick-3" text="It crosses O X at P, beyond 1, then turns on a larger loop over the origin and down the far left, with an arrow there.">
+                              <annotation ref="P" text="P, where the thick path crosses O X after one turn round the origin."><annotation ref="lab-P"/></annotation>
+                            </annotation>
+                            <annotation ref="thick-4" text="It sweeps under everything and crosses O X at Q, beyond P, with an arrow pointing up.">
+                              <annotation ref="Q" text="Q, where the thick path crosses O X after two turns round the origin."><annotation ref="lab-Q"/></annotation>
+                            </annotation>
+                            <annotation ref="thick-5" text="From Q the path rises to the left and ends at zeta."/>
+                          </annotation>
+                          <annotation ref="dotted" text="The dotted path, from 1 to zeta, winding once round the origin in the opposite, clockwise, sense, with arrows along it.">
+                            <annotation ref="dotted-1" text="From 1 it runs down and to the left, under the origin, and up across O X left of O, with an arrow pointing up."/>
+                            <annotation ref="dotted-2" text="It rises on the left, crosses the inner and then the outer turn of the thick path, and curves right over the origin, crossing O Y, with an arrow pointing right."/>
+                            <annotation ref="dotted-3" text="It reaches zeta from the left."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1899,8 +2148,71 @@
         <!-- Original: Fig. 73, set beside the paragraph above -->
         <figure xml:id="ch10-figure-73">
             <caption/>
-            <image source="ch10-figure-73" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-73.pdf, which stays beside it. -->
                 <description><p>The unit circle about O, cutting the real axis at A, marked minus 1, on the left and at 1 on the right. Two positions of the point z, each labelled P, are joined to O: one above and to the right, with a point u on the segment OP joined to A by a dashed line; the other below and to the left of O. Solid lines join A to each position of P.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-73-diagram">
+                    <diagram dimensions="(629,592)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,629,592)">
+                        <definition>C=(328.2,300.5)</definition>
+                        <definition>A=(55,299)</definition>
+                        <definition>E=(602.5,301.5)</definition>
+                        <definition>O=(330,302)</definition>
+                        <definition>P=(466.2,431)</definition>
+                        <definition>Q=(288.7,182.2)</definition>
+                        <definition>u=O+0.488*(P-O)</definition>
+                        <circle at="circle" center="C" radius="274.3" stroke="black" thickness="1.6"/>
+                        <line at="axis" endpoints="(A,E)" thickness="2.2"/>
+                        <line at="OP" endpoints="(O,P)" thickness="2"/>
+                        <line at="AP" endpoints="(A,P)" thickness="2.2"/>
+                        <line at="Au" endpoints="(A,u)" thickness="2.4" dash="8 4.5"/>
+                        <line at="OQ" endpoints="(O,Q)" thickness="2"/>
+                        <line at="AQ" endpoints="(A,Q)" thickness="2.2"/>
+                        <label at="lab-A" anchor="(37,298)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-m1" anchor="(37,228)" alignment="c"><m>-1</m></label>
+                        <label at="lab-1" anchor="(608,228)" alignment="c"><m>1</m></label>
+                        <label at="lab-O" anchor="(343,286)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-P" anchor="(462,447)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-z" anchor="(472,416)" alignment="c"><m>z</m></label>
+                        <label at="lab-u" anchor="(410,357)" alignment="c"><m>u</m></label>
+                        <label at="lab-Q" anchor="(306,180)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-zQ" anchor="(281,170)" alignment="c"><m>z</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 73. The unit circle about O in the plane of z, with A at minus one. Two positions of the point z, each lettered P, are joined to O and to A; a point u on O P is joined to A. Four parts.">
+                          <annotation ref="circle" text="The circle of radius one about O, the circle modulus z equals one. It cuts the real axis at A, minus one, and at one.">
+                            <annotation ref="lab-1"/>
+                          </annotation>
+                          <annotation ref="axis" text="The real axis, a diameter of the circle, from A through O to the point one.">
+                            <annotation ref="A" text="A, the point z equals minus one, on the circle at the left.">
+                              <annotation ref="lab-A"/>
+                              <annotation ref="lab-m1"/>
+                            </annotation>
+                            <annotation ref="O" text="O, the origin, the centre of the circle."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="upper" text="The first position of z, P, above and to the right of O, inside the circle.">
+                            <annotation ref="P" text="P, the point z.">
+                              <annotation ref="lab-P"/>
+                              <annotation ref="lab-z"/>
+                            </annotation>
+                            <annotation ref="OP" text="The segment O P, the path of integration from 0 to z.">
+                              <annotation ref="u" text="u, a point on O P, about halfway along as drawn."><annotation ref="lab-u"/></annotation>
+                            </annotation>
+                            <annotation ref="Au" text="A dashed line from A to u; its length is the modulus of one plus u."/>
+                            <annotation ref="AP" text="A solid line from A to P."/>
+                          </annotation>
+                          <annotation ref="lower" text="The second position of z, P, below and to the left of O, inside the circle.">
+                            <annotation ref="Q" text="P, the point z in this position.">
+                              <annotation ref="lab-Q"/>
+                              <annotation ref="lab-zQ"/>
+                            </annotation>
+                            <annotation ref="OQ" text="The segment O P, from O down to this P."/>
+                            <annotation ref="AQ" text="A solid line from A to this P."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1967,8 +2279,74 @@
         <!-- Original: Fig. 74 -->
         <figure xml:id="ch10-figure-74">
             <caption/>
-            <image source="ch10-figure-74" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-74.pdf, which stays beside it. -->
                 <description><p>A saw-tooth graph over a horizontal axis marked minus pi, O, pi, 2 pi and 3 pi. On each interval between consecutive odd multiples of pi a straight segment rises, crossing the axis at the even multiple of pi; at each odd multiple of pi a vertical dashed line joins the top of one segment to the bottom of the next, and a dot on the axis marks the value zero there.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-74-diagram">
+                    <diagram dimensions="(1029,221)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1029,221)">
+                        <definition>Pm=(243.5,105.2)</definition>
+                        <definition>P1=(547.5,108.8)</definition>
+                        <definition>P3=(877.5,112.4)</definition>
+                        <definition>O=(399.6,106.6)</definition>
+                        <definition>P2=(712.2,110.6)</definition>
+
+                        <polygon at="axis" points="((26,103.1),Pm,O,P1,P2,P3,(1017,113.7))" stroke="black" thickness="2.5"/>
+                        <line at="tick-O" endpoints="((399.6,100.5),(399.6,114))" thickness="2.2"/>
+                        <line at="tick-2pi" endpoints="((712.2,105.5),(712.2,119))" thickness="1.8"/>
+
+                        <line at="seg-1" endpoints="((12,79),(243.5,194))" thickness="2.8"/>
+                        <line at="seg-2" endpoints="((243.5,9.5),(547.2,199.8))" thickness="2.6"/>
+                        <line at="seg-3" endpoints="((547.5,17),(877.5,203.5))" thickness="2.2"/>
+
+                        <line at="jump-m" endpoints="((243.5,194),(243.5,9.5))" dash="6 5" thickness="2.5"/>
+                        <line at="jump-1" endpoints="((547.3,199.8),(547.3,17))" dash="6 5" thickness="2.5"/>
+                        <line at="jump-3" endpoints="((877.5,203.5),P3)" dash="6 5" thickness="2.5"/>
+
+                        <point at="dot-m" p="Pm" size="4" fill="white" stroke="black" thickness="2"/>
+                        <point at="dot-1" p="P1" size="5.5" fill="black"/>
+                        <point at="dot-3" p="P3" size="4.5" fill="white" stroke="black" thickness="3"/>
+
+                        <label at="lab-m" anchor="(275,87.5)" alignment="c"><m>-\pi</m></label>
+                        <label at="lab-O" anchor="(402.5,87)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-1" anchor="(564,89.4)" alignment="c"><m>\pi</m></label>
+                        <label at="lab-2" anchor="(717.5,88.8)" alignment="c"><m>2\pi</m></label>
+                        <label at="lab-3" anchor="(876,91)" alignment="c"><m>3\pi</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Fig. 74. The graph of the sum of the series sine theta minus one half sine two theta plus and so on: a saw-tooth over a horizontal axis of theta, marked minus pi, O, pi, 2 pi and 3 pi. Two parts: the axis, and the graph.">
+                          <annotation ref="axis" text="The axis of theta, drawn left to right, marked at minus pi, O, pi, 2 pi and 3 pi.">
+                            <annotation ref="origin" text="The origin O, marked by a short upright tick on the axis.">
+                              <annotation ref="tick-O"/>
+                              <annotation ref="lab-O"/>
+                            </annotation>
+                            <annotation ref="tick-2pi" text="2 pi, marked by a short upright tick on the axis."><annotation ref="lab-2"/></annotation>
+                          </annotation>
+                          <annotation ref="graph" text="The graph: straight segments rising to the right, one on each interval between consecutive odd multiples of pi, broken at each odd multiple of pi.">
+                            <annotation ref="seg-1" text="The segment to the left of minus pi, entering at the left edge below the axis, crossing the axis and rising to its top end above minus pi."/>
+                            <annotation ref="pt-m" text="At minus pi: a dashed vertical line joins the top of the segment on the left to the bottom of the segment on the right, and a small open circle on the axis marks the value zero there.">
+                              <annotation ref="jump-m"/>
+                              <annotation ref="dot-m"/>
+                              <annotation ref="lab-m"/>
+                            </annotation>
+                            <annotation ref="seg-2" text="The segment from minus pi to pi, rising from far below the axis, crossing it at O, to far above. Its value is one half theta."/>
+                            <annotation ref="pt-1" text="At pi: a dashed vertical line from the top of the segment on the left to the bottom of the next, and a black dot on the axis marking the value zero.">
+                              <annotation ref="jump-1"/>
+                              <annotation ref="dot-1"/>
+                              <annotation ref="lab-1"/>
+                            </annotation>
+                            <annotation ref="seg-3" text="The segment from pi to 3 pi, rising from below the axis, crossing it at 2 pi, to its top above 3 pi."/>
+                            <annotation ref="pt-3" text="At 3 pi: a dashed vertical line from the top of the segment down to the axis only, with a dot on the axis marking the value zero. No segment is drawn beyond 3 pi; the axis runs on to the right.">
+                              <annotation ref="jump-3"/>
+                              <annotation ref="dot-3"/>
+                              <annotation ref="lab-3"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -2511,8 +2889,173 @@
             <!-- Original: Fig. 75, page 412 (PDF 432), printed between Misc. Exs. 27 and 28 -->
             <figure xml:id="ch10-figure-75">
                 <caption/>
-                <image source="ch10-figure-75" width="70%">
+                <image width="70%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-75.pdf, which stays beside it. -->
                     <description><p>Level curves of the function (1 + z root 3 + z squared) over z, drawn on axes marked from minus 6 to 3 along the real axis and from minus 5 to 5 along the imaginary axis. The curves are marked I to VII where they cross the real axis. Small closed curves surround two points to the left of the imaginary axis, one above and one below the real axis, and a figure of eight encloses both; a small closed loop, marked VII, surrounds the origin; larger closed curves surround everything, the thick one being heart-shaped with its notch at the point 1.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch10-figure-75-diagram">
+                        <diagram dimensions="(1171,1200)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1171,1200)">
+                            <definition>O=(773.8,597.5)</definition>
+                            <definition>N1=(894.3,597.7)</definition>
+                            <definition>Nm1=(658.3,597.2)</definition>
+                            <definition>Z1=(669.8,652.3)</definition>
+                            <definition>Z2=(670.6,543.4)</definition>
+
+                            <!-- axes -->
+                            <line at="real-axis" endpoints="((12,594.2),(1155,598.7))" thickness="2"/>
+                            <line at="imag-axis" endpoints="((770.8,1196),(779,10.5))" thickness="2"/>
+
+                            <point at="t-m6" p="(76.7,594.5)" size="2.5" fill="black"/>
+                            <point at="t-m5" p="(192.7,594.9)" size="2.5" fill="black"/>
+                            <point at="t-m4" p="(309.6,595.4)" size="2.5" fill="black"/>
+                            <point at="t-m3" p="(425.3,595.8)" size="2.5" fill="black"/>
+                            <point at="t-m2" p="(541.8,596.3)" size="2.5" fill="black"/>
+                            <point at="t-m1" p="Nm1" size="2.5" fill="black"/>
+                            <point at="t-0" p="O" size="2.5" fill="black"/>
+                            <point at="t-1" p="N1" size="2.5" fill="black"/>
+                            <point at="t-2" p="(1008.2,598.1)" size="2.5" fill="black"/>
+                            <point at="t-3" p="(1125.3,598.6)" size="2.5" fill="black"/>
+                            <label at="l-m6" anchor="(76.5,609)" alignment="c" scale="1.4"><m>-6</m></label>
+                            <label at="l-m5" anchor="(194,609)" alignment="c" scale="1.4"><m>-5</m></label>
+                            <label at="l-m4" anchor="(309,609)" alignment="c" scale="1.4"><m>-4</m></label>
+                            <label at="l-m3" anchor="(430,609)" alignment="c" scale="1.4"><m>-3</m></label>
+                            <label at="l-m2" anchor="(543,610)" alignment="c" scale="1.4"><m>-2</m></label>
+                            <label at="l-m1" anchor="(657.5,611.5)" alignment="c" scale="1.4"><m>-1</m></label>
+                            <label at="l-0" anchor="(780.5,611)" alignment="c" scale="1.4"><m>0</m></label>
+                            <label at="l-1" anchor="(896,613)" alignment="c" scale="1.4"><m>1</m></label>
+                            <label at="l-2" anchor="(1008,613)" alignment="c" scale="1.4"><m>2</m></label>
+                            <label at="l-3" anchor="(1125,613)" alignment="c" scale="1.4"><m>3</m></label>
+
+                            <point at="u-5" p="(770.9,1184)" size="2.5" fill="black"/>
+                            <point at="u-4" p="(771.7,1066)" size="2.5" fill="black"/>
+                            <point at="u-3" p="(772.4,949)" size="2.5" fill="black"/>
+                            <point at="u-2" p="(773.2,832.5)" size="2.5" fill="black"/>
+                            <point at="u-1" p="(774,714.5)" size="2.5" fill="black"/>
+                            <point at="u-m1" p="(775.5,481)" size="2.5" fill="black"/>
+                            <point at="u-m2" p="(776.3,365)" size="2.5" fill="black"/>
+                            <point at="u-m3" p="(777,249)" size="2.5" fill="black"/>
+                            <point at="u-m4" p="(777.8,133.5)" size="2.5" fill="black"/>
+                            <point at="u-m5" p="(778.6,17.3)" size="2.5" fill="black"/>
+                            <label at="lu-5" anchor="(761,1184)" alignment="c" scale="1.4"><m>5</m></label>
+                            <label at="lu-4" anchor="(761,1066)" alignment="c" scale="1.4"><m>4</m></label>
+                            <label at="lu-3" anchor="(761,949)" alignment="c" scale="1.4"><m>3</m></label>
+                            <label at="lu-2" anchor="(762,832.5)" alignment="c" scale="1.4"><m>2</m></label>
+                            <label at="lu-1" anchor="(763,713)" alignment="c" scale="1.4"><m>1</m></label>
+                            <label at="lu-m1" anchor="(759,481)" alignment="c" scale="1.4"><m>-1</m></label>
+                            <label at="lu-m2" anchor="(758,365)" alignment="c" scale="1.4"><m>-2</m></label>
+                            <label at="lu-m3" anchor="(758,249)" alignment="c" scale="1.4"><m>-3</m></label>
+                            <label at="lu-m4" anchor="(757,133)" alignment="c" scale="1.4"><m>-4</m></label>
+                            <label at="lu-m5" anchor="(759,17)" alignment="c" scale="1.4"><m>-5</m></label>
+
+                            <!-- I: two small loops round the zeros -->
+                            <spline at="I-upper" closed="yes" stroke="black" thickness="2"
+                              points="((660,653),(661.5,662),(668.5,664.4),(677,662),(683,654),(681,645),(673,640.5),(663,642.5),(660,653))"/>
+                            <spline at="I-lower" closed="yes" stroke="black" thickness="2"
+                              points="((661.5,545),(663.8,554),(670,556.3),(679,554),(685,545),(682,536),(673,531.3),(664,534),(661.5,545))"/>
+                            <point at="zero-upper" p="Z1" size="2" fill="black"/>
+                            <point at="zero-lower" p="Z2" size="2" fill="black"/>
+                            <label at="l-I-upper" anchor="(654.5,647)" alignment="c" scale="1.4">I</label>
+                            <label at="l-I-lower" anchor="(660,528)" alignment="c" scale="1.4">I</label>
+
+                            <!-- II: figure of eight through -1 (thick) -->
+                            <spline at="II-upper" stroke="black" thickness="4"
+                              points="(Nm1,(648,609),(640.5,620),(633,640),(636.5,660),(648.8,680),(668,693.5),(684.2,680),(697.8,660),(699,651),(694.5,640),(688,630.8),(679,620),Nm1)"/>
+                            <spline at="II-lower" stroke="black" thickness="4"
+                              points="(Nm1,(673,580),(690.2,560),(698.8,540),(689,520),(667,501),(645.8,520),(635.2,540),(635.8,560),(646,580),Nm1)"/>
+                            <label at="l-II" anchor="(626.5,633.5)" alignment="c" scale="1.4">II</label>
+
+                            <!-- III -->
+                            <spline at="III" closed="yes" stroke="black" thickness="2"
+                              points="((606.5,598),(609.2,620),(614.8,640),(624.2,660),(636.5,680),(656.2,700),(670,706),(681,700.8),(698,680),(709.8,660),(705.8,640),(696.8,620),(691,598),(694.2,580),(704,560),(710.2,540),(700.8,520),(686.8,500),(672,489),(650.8,500),(632.5,520),(620.5,540),(612.5,560),(607.8,580),(606.5,598))"/>
+                            <label at="l-III" anchor="(598,610)" alignment="c" scale="1.4">III</label>
+
+                            <!-- IV -->
+                            <spline at="IV" closed="yes" stroke="black" thickness="2"
+                              points="((504.2,598),(509.5,640),(525.8,680),(557.8,720),(600,748.8),(640,761.5),(680,755),(704,740.5),(723.2,720),(734,680),(728.2,640),(723.5,600),(727.2,560),(735.2,520),(735,500),(727.5,480),(711.8,460),(682.8,440),(640,433.5),(600,444.8),(552.5,480),(523.2,520),(508.5,560),(504.2,598))"/>
+                            <label at="l-IV" anchor="(494,610)" alignment="c" scale="1.4">IV</label>
+
+                            <!-- V -->
+                            <spline at="V" closed="yes" stroke="black" thickness="2"
+                              points="((373.8,598),(384,672),(400,719.2),(440,782.8),(480,820.2),(520,845.2),(560,859.8),(600,866.8),(640,866.2),(680,858.5),(720,839.8),(746,820),(764.2,800),(778.2,780),(787.8,760),(793,740),(792.5,720),(787.2,700),(777,680),(766,660),(754.5,640),(745,620),(740.5,598),(743.8,580),(752.8,560),(764,540),(775.2,520),(788.2,500),(795.2,480),(797.2,460),(793.2,440),(784,419),(760,385.8),(744,369.8),(720,352.8),(688,337.8),(640,327),(600,327),(560,334.2),(520,350),(480,375),(440,412.2),(408,460.2),(392,495.5),(384,520),(376,558),(373.8,598))"/>
+                            <label at="l-V" anchor="(366.5,610)" alignment="c" scale="1.4">V</label>
+
+                            <!-- VI (thick): outer heart and inner loop, crossing at 1 -->
+                            <spline at="VI-outer" stroke="black" thickness="4"
+                              points="(N1,(912.8,620),(934.2,660),(945,700),(948.8,740),(946.5,780),(938,820),(923,860),(902,900),(874.5,940),(834.2,980),(760,1023.2),(680,1045.2),(600,1050.5),(520,1044.8),(440,1026.2),(360,988.2),(280,920.8),(232,860),(200,800),(178.8,740),(165.5,680),(160,640),(159,600),(160.8,560),(166,520),(174.2,480),(186.2,440),(201,400),(220,360),(244.5,320),(277.5,280),(317.2,240),(371.5,200),(468.8,160),(560,145.5),(640,146.5),(720,159),(800,191.2),(863.8,240),(896.5,280),(918.5,320),(934,360),(944.8,400),(949.8,440),(947.5,480),(939.2,520),(923.8,560),(911,580),N1)"/>
+                            <spline at="VI-inner" stroke="black" thickness="4"
+                              points="(N1,(880,610.8),(864,621.8),(848,630.2),(832,636.2),(816,639.8),(800,641.5),(784,639),(768,632.8),(760,625.8),(752,614.2),(748.2,598),(752,583.8),(760,572),(768,564.5),(784,558.2),(800,555.8),(816,556.2),(832,560.5),(848,565.5),(864,573.5),(880,585),N1)"/>
+                            <label at="l-VI" anchor="(149,610)" alignment="c" scale="1.4">VI</label>
+
+                            <!-- VII: outer curve and small loop round the origin -->
+                            <spline at="VII-outer" closed="yes" stroke="black" thickness="2"
+                              points="((62.2,598),(64.5,560),(69.5,520),(76,480),(86.8,440),(100.8,400),(118.2,360),(139.8,320),(165.2,280),(194.8,240),(232,200),(277,160),(335.2,120),(400,87),(480,61),(560,51),(640,51.2),(720,62.5),(800,86.8),(859.8,120),(908.5,160),(945.8,200),(976,240),(999.2,280),(1015.5,320),(1026.8,360),(1035,400),(1040.8,440),(1045,480),(1047.8,520),(1049.8,560),(1050,600),(1049.2,640),(1047,680),(1044.8,720),(1040,760),(1033.5,800),(1024.2,840),(1012.8,880),(995.8,920),(971.8,960),(939.8,1000),(901,1040),(848,1080),(776,1117),(720,1133.5),(640,1143.5),(560,1144),(480,1133.2),(400,1108.5),(341,1080),(281.8,1040),(234.8,1000),(195.8,960),(164.8,920),(139,880),(117.8,840),(100.2,800),(86.8,760),(76,720),(68.2,680),(63.5,640),(62.2,598))"/>
+                            <spline at="VII-inner" closed="yes" stroke="black" thickness="2"
+                              points="((756,598),(760,612.5),(768,620.5),(776,624),(792,625.8),(808,621.2),(816,615.5),(823,606),(824,598),(822,588),(816,578.8),(808,573.2),(792,569.2),(776,570.2),(768,574.5),(760,583.2),(756,598))"/>
+                            <label at="l-VII-outer" anchor="(50,610)" alignment="c" scale="1.4">VII</label>
+                            <label at="l-VII-inner" anchor="(832,612)" alignment="c" scale="1.4">VII</label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Fig. 75. Level curves of the modulus of one plus z root three plus z squared, all over z, drawn on the real and imaginary axes. The curves are marked one to seven in Roman numerals, mostly where they cross the real axis. Eight parts: the axes, then the curves in order of increasing level.">
+                              <annotation ref="axes" text="The axes, crossing at the origin.">
+                                <annotation ref="real-axis" text="The real axis, horizontal, with dots at the integers from minus 6 to 3.">
+                                  <annotation ref="t-m6" text="Minus 6."><annotation ref="l-m6"/></annotation>
+                                  <annotation ref="t-m5" text="Minus 5."><annotation ref="l-m5"/></annotation>
+                                  <annotation ref="t-m4" text="Minus 4."><annotation ref="l-m4"/></annotation>
+                                  <annotation ref="t-m3" text="Minus 3."><annotation ref="l-m3"/></annotation>
+                                  <annotation ref="t-m2" text="Minus 2."><annotation ref="l-m2"/></annotation>
+                                  <annotation ref="t-m1" text="Minus 1, where curve II crosses itself."><annotation ref="l-m1"/></annotation>
+                                  <annotation ref="t-0" text="0, the origin, where the axes cross."><annotation ref="l-0"/></annotation>
+                                  <annotation ref="t-1" text="1, where the two parts of curve VI cross."><annotation ref="l-1"/></annotation>
+                                  <annotation ref="t-2" text="2."><annotation ref="l-2"/></annotation>
+                                  <annotation ref="t-3" text="3."><annotation ref="l-3"/></annotation>
+                                </annotation>
+                                <annotation ref="imag-axis" text="The imaginary axis, vertical, with dots at the integers from 5 at the top to minus 5 at the bottom.">
+                                  <annotation ref="u-5" text="5."><annotation ref="lu-5"/></annotation>
+                                  <annotation ref="u-4" text="4."><annotation ref="lu-4"/></annotation>
+                                  <annotation ref="u-3" text="3."><annotation ref="lu-3"/></annotation>
+                                  <annotation ref="u-2" text="2."><annotation ref="lu-2"/></annotation>
+                                  <annotation ref="u-1" text="1."><annotation ref="lu-1"/></annotation>
+                                  <annotation ref="u-m1" text="Minus 1."><annotation ref="lu-m1"/></annotation>
+                                  <annotation ref="u-m2" text="Minus 2."><annotation ref="lu-m2"/></annotation>
+                                  <annotation ref="u-m3" text="Minus 3."><annotation ref="lu-m3"/></annotation>
+                                  <annotation ref="u-m4" text="Minus 4."><annotation ref="lu-m4"/></annotation>
+                                  <annotation ref="u-m5" text="Minus 5."><annotation ref="lu-m5"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="curve-I" text="Curve I, level 0.10: two small closed loops left of the imaginary axis, one above and one below the real axis, each round a dot.">
+                                <annotation ref="I-upper" text="The upper loop, round a dot near minus 0.87 plus half i as drawn.">
+                                  <annotation ref="l-I-upper"/>
+                                  <annotation ref="zero-upper" text="The dot inside the upper loop."/>
+                                </annotation>
+                                <annotation ref="I-lower" text="The lower loop, round a dot near minus 0.87 minus half i as drawn.">
+                                  <annotation ref="l-I-lower"/>
+                                  <annotation ref="zero-lower" text="The dot inside the lower loop."/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="curve-II" text="Curve II, thick, level 2 minus root 3, about 0.27: a figure of eight crossing itself at minus 1, its two lobes enclosing the two loops of curve I.">
+                                <annotation ref="l-II"/>
+                                <annotation ref="II-upper" text="The upper lobe, round the upper loop of curve I."/>
+                                <annotation ref="II-lower" text="The lower lobe, round the lower loop of curve I."/>
+                                <annotation ref="t-m1" text="The crossing point, minus 1 on the real axis."/>
+                              </annotation>
+                              <annotation ref="III" text="Curve III, level 0.40: a closed curve round the figure of eight, crossing the real axis a little left and right of minus 1, its right side pinched in at the real axis."><annotation ref="l-III"/></annotation>
+                              <annotation ref="IV" text="Curve IV, level 1: a larger closed curve round curve III, crossing the real axis near minus 2.3 and minus 0.4, flattened on its right."><annotation ref="l-IV"/></annotation>
+                              <annotation ref="V" text="Curve V, level 2: a closed curve round curve IV, crossing the real axis near minus 3.4 and just left of the origin. On the right it bulges across the imaginary axis above and below, and turns in to pass left of the origin."><annotation ref="l-V"/></annotation>
+                              <annotation ref="curve-VI" text="Curve VI, thick, level 2 plus root 3, about 3.73: two loops crossing at the point 1.">
+                                <annotation ref="l-VI"/>
+                                <annotation ref="VI-outer" text="The outer loop, heart-shaped, round curve V, crossing the real axis near minus 5.3 on the left, with its notch at 1."/>
+                                <annotation ref="VI-inner" text="The inner loop, from 1 round the origin, passing between curve V and the small loop of curve VII."/>
+                                <annotation ref="t-1" text="The crossing point, 1 on the real axis."/>
+                              </annotation>
+                              <annotation ref="curve-VII" text="Curve VII, level 4.53: two separate closed curves.">
+                                <annotation ref="VII-outer" text="The outer curve, round everything else, crossing the real axis near minus 6.1 and 2.4."><annotation ref="l-VII-outer"/></annotation>
+                                <annotation ref="VII-inner" text="The small loop round the origin, inside the inner loop of curve VI."><annotation ref="l-VII-inner"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </exercise>
@@ -2538,14 +3081,222 @@
             <!-- Original: Figs. 76 and 77, page 413 (PDF 433), printed side by side between Misc. Exs. 29 and 30 -->
             <figure xml:id="ch10-figure-76">
                 <caption/>
-                <image source="ch10-figure-76" width="25%">
+                <image width="25%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-76.pdf, which stays beside it. -->
                     <description><p>Level curves of sin z, drawn about the origin O between the points minus pi over 2 and pi over 2 on the real axis. The curves marked I to III are closed ovals round the origin; curve IV is an eye-shaped curve through the crossing points at minus pi over 2 and pi over 2; the curves V to VIII are wavy lines above and below, running across the figure.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch10-figure-76-diagram">
+                        <diagram dimensions="(342,421)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,342,421)">
+                            <definition>O=(164.2,213.5)</definition>
+                            <definition>A=(32.8,213.5)</definition>
+                            <definition>B=(292.2,213.5)</definition>
+
+                            <!-- axes -->
+                            <group at="axes">
+                              <line at="real-axis" endpoints="((9,213.5),(317.5,213.5))" thickness="1.8"/>
+                              <line at="axis-end" endpoints="((308,213.5),(317,213.5))" thickness="2.8"/>
+                              <line at="imag-axis" endpoints="((164.3,16),(164.8,411.5))" thickness="1.8"/>
+                            </group>
+                            <label at="lab-O" anchor="(169,206)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-A" anchor="(25,235)" alignment="c"><m>-\frac{\pi}{2}</m></label>
+                            <label at="lab-B" anchor="(293,234)" alignment="c"><m>\frac{\pi}{2}</m></label>
+
+                            <!-- closed ovals I, II, III -->
+                            <circle at="c1" center="(163.3,213.4)" radius="26.3" stroke="black" thickness="1.6"/>
+                            <ellipse at="c2" center="(164,213)" axes="(43.5,38.2)" stroke="black" thickness="1.6"/>
+                            <ellipse at="c3" center="(164.6,213.8)" axes="(61.3,51.6)" stroke="black" thickness="1.6"/>
+
+                            <!-- curve IV: the eye through -pi/2 and pi/2, with short tails beyond -->
+                            <group at="c4">
+                              <spline at="c4-upper" stroke="black" thickness="1.6"
+                                points="(A,(50,231.2),(70,248.2),(90,262.5),(110,273.5),(130,281.2),(150,284.2),(170,285.3),(190,283.5),(210,277.2),(230,267),(250,252.8),(270,235),B)"/>
+                              <spline at="c4-lower" stroke="black" thickness="1.6"
+                                points="(A,(50,196.8),(70,177.8),(90,163.5),(110,152.8),(130,145.8),(150,141.5),(170,140.2),(190,142.2),(210,147.8),(230,158.5),(250,173),(270,190.2),B)"/>
+                              <line endpoints="((19.8,227.8),A)" thickness="1.6"/>
+                              <line endpoints="((19.8,201.2),A)" thickness="1.6"/>
+                              <line endpoints="(B,(305,228.1))" thickness="1.6"/>
+                              <line endpoints="(B,(304,200.6))" thickness="1.6"/>
+                            </group>
+
+                            <!-- curves V to VIII above -->
+                            <spline at="c5" stroke="black" thickness="1.6"
+                              points="((43.8,286.6),(70,288.5),(100,295.2),(130,303.5),(160,307),(190,305),(220,297),(250,288.2),(287.3,281))"/>
+                            <spline at="c6" stroke="black" thickness="1.6"
+                              points="((62.3,323),(90,326.2),(120,330.8),(160,331.8),(200,329.8),(240,324),(289.5,317.8))"/>
+                            <spline at="c7" stroke="black" thickness="1.6"
+                              points="((57.3,353.4),(90,353.8),(130,356.2),(170,357.2),(210,355.2),(250,352),(290,348.8))"/>
+                            <spline at="c8" stroke="black" thickness="1.6"
+                              points="((43.1,382.4),(100,382.5),(160,383),(220,380.5),(260,378.8),(292.1,376.8))"/>
+
+                            <!-- the corresponding curves below -->
+                            <spline at="d5" stroke="black" thickness="1.6"
+                              points="((38.8,142.2),(70,138.2),(100,131.5),(130,123.2),(160,118.5),(190,120.2),(220,125.5),(250,134),(289.6,142.8))"/>
+                            <spline at="d6" stroke="black" thickness="1.6"
+                              points="((41,107.2),(70,102.5),(100,98.5),(130,95),(160,94),(200,95.5),(240,99.8),(289,107))"/>
+                            <spline at="d7" stroke="black" thickness="1.6"
+                              points="((41.5,75.4),(80,74),(120,71.8),(160,70.2),(200,71),(240,72.2),(291.6,75))"/>
+                            <spline at="d8" stroke="black" thickness="1.6"
+                              points="((43.5,44.8),(100,44),(160,42.8),(220,44.3),(260,46),(292,47.8))"/>
+
+                            <!-- numerals, just right of the imaginary axis -->
+                            <label at="lab-c1" anchor="(163,233.5)" alignment="e" scale="0.7"><m>\mathrm{I}</m></label>
+                            <label at="lab-c2" anchor="(163,246.5)" alignment="e" scale="0.6"><m>\mathrm{II}</m></label>
+                            <label at="lab-c3" anchor="(162.5,259.5)" alignment="e" scale="0.75"><m>\mathrm{III}</m></label>
+                            <label at="lab-c4" anchor="(162.5,277.5)" alignment="e" scale="0.9"><m>\mathrm{IV}</m></label>
+                            <label at="lab-c5" anchor="(163,298.5)" alignment="e" scale="0.9"><m>\mathrm{V}</m></label>
+                            <label at="lab-c6" anchor="(162.5,323.5)" alignment="e" scale="0.9"><m>\mathrm{VI}</m></label>
+                            <label at="lab-c7" anchor="(163,348)" alignment="e" scale="0.85"><m>\mathrm{VII}</m></label>
+                            <label at="lab-c8" anchor="(163.5,375)" alignment="e" scale="0.85"><m>\mathrm{VIII}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Figure 76: level curves of the modulus of sine z, drawn about the origin O, with minus pi over 2 and pi over 2 marked on the real axis. Curves marked one to eight correspond to k from .35 to 4.00. Four parts.">
+                              <annotation ref="axes" text="The real axis, horizontal, and the imaginary axis, vertical, crossing at the origin O.">
+                                <annotation ref="lab-O"/>
+                                <annotation ref="real-axis" text="The real axis, thickened at its right end.">
+                                  <annotation ref="axis-end" text="The thickened right end of the real axis."/>
+                                </annotation>
+                                <annotation ref="imag-axis" text="The imaginary axis. The curve numerals are printed just to its right, where each curve crosses it above the real axis."/>
+                              </annotation>
+                              <annotation ref="ovals" text="Curves one to three, for k equal to .35, .50 and .71: closed ovals round the origin, one inside the next.">
+                                <annotation ref="c1" text="Curve one, k equal to .35, the innermost, nearly a circle round O."><annotation ref="lab-c1"/></annotation>
+                                <annotation ref="c2" text="Curve two, k equal to .50, an oval round curve one."><annotation ref="lab-c2"/></annotation>
+                                <annotation ref="c3" text="Curve three, k equal to .71, a wider oval round curve two."><annotation ref="lab-c3"/></annotation>
+                              </annotation>
+                              <annotation ref="c4" text="Curve four, k equal to 1.00: an eye-shaped curve round the ovals, its two arcs crossing each other on the real axis at minus pi over 2 and at pi over 2, and running a little beyond those points.">
+                                <annotation ref="lab-c4"/>
+                                <annotation ref="A" text="The point minus pi over 2 on the real axis, where the arcs of curve four cross."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="B" text="The point pi over 2 on the real axis, where the arcs of curve four cross."><annotation ref="lab-B"/></annotation>
+                              </annotation>
+                              <annotation ref="wavy" text="Curves five to eight, for k equal to 1.41, 2.00, 2.83 and 4.00: wavy lines running across the figure, four above curve four and four below it. Outward, each is flatter.">
+                                <annotation ref="wavy-above" text="The four numbered curves above curve four.">
+                                  <annotation ref="c5" text="Curve five, k equal to 1.41, just above curve four, bowing upward over the imaginary axis."><annotation ref="lab-c5"/></annotation>
+                                  <annotation ref="c6" text="Curve six, k equal to 2.00, above curve five."><annotation ref="lab-c6"/></annotation>
+                                  <annotation ref="c7" text="Curve seven, k equal to 2.83, above curve six."><annotation ref="lab-c7"/></annotation>
+                                  <annotation ref="c8" text="Curve eight, k equal to 4.00, the topmost, almost straight."><annotation ref="lab-c8"/></annotation>
+                                </annotation>
+                                <annotation ref="wavy-below" text="Four unnumbered curves below curve four, mirroring curves five to eight across the real axis as drawn.">
+                                  <annotation ref="d5" text="The first curve below curve four, bowing downward under the imaginary axis, opposite curve five."/>
+                                  <annotation ref="d6" text="The second curve below, opposite curve six."/>
+                                  <annotation ref="d7" text="The third curve below, opposite curve seven."/>
+                                  <annotation ref="d8" text="The lowest curve, almost straight, opposite curve eight."/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <figure xml:id="ch10-figure-77">
                 <caption/>
-                <image source="ch10-figure-77" width="35%">
+                <image width="35%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-77.pdf, which stays beside it. -->
                     <description><p>Level curves of the modulus of exp z minus 1 in the strip between the horizontal lines at height pi and minus pi, with the real axis marked minus 3, minus 2, minus 1, 0 and 1. Curves I and II are closed curves round the origin; curves III and IV are longer closed curves extending to the left; curves V, VI and VII run from the top line of the strip to the bottom line, bowing to the right round the origin.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch10-figure-77-diagram">
+                        <diagram dimensions="(471,571)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,471,571)">
+                            <definition>O=(311.5,283.6)</definition>
+
+                            <!-- axes and the lines y = pi, y = -pi -->
+                            <line at="real-axis" endpoints="((19.3,283.8),(456.5,283.8))" thickness="1.6"/>
+                            <line at="imag-axis" endpoints="((312.8,6.3),(310.3,567))" thickness="1.6"/>
+                            <line at="line-pi" endpoints="((18,537.3),(456.5,538.5))" thickness="1.8"/>
+                            <line at="line-minus-pi" endpoints="((20.5,32.6),(456.5,33))" thickness="2.2"/>
+
+                            <point at="dot-minus-3" p="(70.5,283.8)" size="1.1" fill="black"/>
+                            <point at="dot-minus-2" p="(150.5,283.8)" size="1.1" fill="black"/>
+                            <point at="dot-minus-1" p="(231.5,283.8)" size="1.1" fill="black"/>
+                            <point at="dot-0" p="O" size="1.1" fill="black"/>
+                            <point at="dot-1" p="(392,283.8)" size="1.1" fill="black"/>
+
+                            <label at="lab-minus-3" anchor="(67,293)" alignment="c"><m>-3</m></label>
+                            <label at="lab-minus-2" anchor="(150,293)" alignment="c"><m>-2</m></label>
+                            <label at="lab-minus-1" anchor="(229,294)" alignment="c"><m>-1</m></label>
+                            <label at="lab-0" anchor="(304,294)" alignment="c"><m>0</m></label>
+                            <label at="lab-1" anchor="(391,294)" alignment="c"><m>1</m></label>
+                            <label at="lab-pi" anchor="(299.5,549)" alignment="c"><m>\pi</m></label>
+                            <label at="lab-minus-pi" anchor="(295,44.4)" alignment="c"><m>-\pi</m></label>
+
+                            <!-- I: small closed curve round the origin -->
+                            <spline at="curve-I" closed="yes" stroke="black" thickness="1.8"
+                              points="((276,284),(278.8,270),(286.8,260),(300,254.8),(310,255),(320,257.5),(330,266.2),(335.5,280),(335,290),(331.5,300),(320,310),(310,313.2),(300,313.5),(290,311.2),(280,301.5),(276,284))"/>
+                            <label at="lab-I" anchor="(274,296.5)" alignment="c"><m>\mathrm{I}</m></label>
+
+                            <!-- II -->
+                            <spline at="curve-II" closed="yes" stroke="black" thickness="1.8"
+                              points="((173.5,284),(175.6,300),(183.8,320),(200,339.5),(220,352.8),(245,361),(270,362.5),(290,359.8),(310,353),(330,339.5),(350,316),(358.2,284),(353.5,260),(340,237.8),(320,220.2),(300,211.2),(270,206),(240,209.2),(220,216.5),(200,229.5),(183.8,250),(175,270),(173.5,284))"/>
+                            <label at="lab-II" anchor="(177.5,324.4)" alignment="c"><m>\mathrm{II}</m></label>
+
+                            <!-- III -->
+                            <spline at="curve-III" closed="yes" stroke="black" thickness="1.3"
+                              points="((67,284),(69,300),(75,320),(86.2,340),(109,360),(130,371.2),(160,380.2),(190,385),(220,386.5),(250,383.8),(280,377.2),(300,370),(320,359.2),(343.5,340),(351.8,330),(358.2,320),(362.5,310),(365.8,300),(366.8,291),(367,284),(366.3,275),(364.5,265),(359.5,250),(353.5,240),(335.2,220),(320,208.5),(300,197.8),(280,190.5),(260,185.5),(230,182.7),(200,183.5),(180,185),(160,188.8),(140,194.5),(120,202.8),(94.5,220),(79.2,240),(70.2,260),(67,284))"/>
+                            <label at="lab-III" anchor="(110,374)" alignment="c"><m>\mathrm{III}</m></label>
+
+                            <!-- IV: two branches entering from the left -->
+                            <spline at="curve-IV" stroke="black" thickness="1.3"
+                              points="((69.4,407.5),(100,407),(130,407),(160,405.5),(190,402.8),(220,398.8),(250,392.5),(280,383.5),(300,375),(320,364),(347,340),(355.2,330),(361.2,320),(365.2,310),(367.8,300),(368.8,291),(369,284),(368.4,275),(366.8,265),(362.5,250),(357,240),(341,220),(320,203.2),(300,192.5),(280,184.5),(260,178),(240,173.2),(220,169.8),(190,166),(160,164.5),(130,162.8),(100,162),(71.3,162.9))"/>
+                            <label at="lab-IV" anchor="(85,418.8)" alignment="c"><m>\mathrm{IV}</m></label>
+
+                            <!-- V -->
+                            <spline at="curve-V" stroke="black" thickness="1.3"
+                              points="((62,537.5),(63,520),(70,500),(85,480),(108,460),(143.2,440),(192.2,420),(220,410.5),(250,399.8),(280,388.8),(300,380.5),(320,368.8),(340,353),(351.5,340),(358.5,330),(364,320),(368,310),(370.2,300),(370.9,291),(371,284),(370.5,275),(369.2,265),(365,250),(360.5,240),(345.5,220),(330,204.8),(300,187),(270,175),(240,164.2),(200,150.5),(160,134.5),(120,113.8),(100.8,100),(80,80),(68,60),(63.5,40),(63,32.5))"/>
+                            <label at="lab-V" anchor="(87,490)" alignment="c"><m>\mathrm{V}</m></label>
+
+                            <!-- VI -->
+                            <spline at="curve-VI" stroke="black" thickness="1.8"
+                              points="((190,537.5),(190.5,520),(196.5,500),(207.2,480),(222.2,460),(242,440),(268.2,420),(297.5,400),(320,383),(340,365.2),(360.8,340),(371,320),(375.5,300),(376.3,284),(374.2,260),(367.8,240),(355.5,220),(340,202.2),(320,183.8),(301.2,170),(272.8,150),(247,130),(225.5,110),(209.8,90),(199.2,70),(192.5,50),(190.5,32.5))"/>
+                            <label at="lab-VI" anchor="(199,527)" alignment="c"><m>\mathrm{VI}</m></label>
+
+                            <!-- VII -->
+                            <spline at="curve-VII" stroke="black" thickness="1.8"
+                              points="((351.5,537.5),(352.5,520),(355.2,500),(359.2,480),(365.2,460),(373.2,440),(383.2,420),(393.2,400),(401.8,380),(408,360),(412.5,340),(416,320),(417.5,300),(418,284),(417.2,260),(415.5,240),(411.5,220),(406,200),(399.5,180),(390.8,160),(381.2,140),(372,120),(365,100),(358.8,80),(355.8,60),(353.8,40),(353.5,32.5))"/>
+                            <label at="lab-VII" anchor="(362.5,527)" alignment="c"><m>\mathrm{VII}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Level curves of the modulus of e to the z minus 1, in the strip between heights pi and minus pi: seven curves, I to VII, for increasing k. Three parts: the axes and strip; curves I to IV, three closed and one open; curves V to VII, crossing the strip.">
+                              <annotation ref="frame" text="The axes and the two lines bounding the strip.">
+                                <annotation ref="real-axis" text="The real axis, with dots at minus 3, minus 2, minus 1, 0 and 1.">
+                                  <annotation ref="dot-minus-3" text="Minus 3, beside where curve III crosses the axis."><annotation ref="lab-minus-3"/></annotation>
+                                  <annotation ref="dot-minus-2" text="Minus 2."><annotation ref="lab-minus-2"/></annotation>
+                                  <annotation ref="dot-minus-1" text="Minus 1."><annotation ref="lab-minus-1"/></annotation>
+                                  <annotation ref="dot-0" text="0, the origin, where the axes cross."><annotation ref="lab-0"/></annotation>
+                                  <annotation ref="dot-1" text="1."><annotation ref="lab-1"/></annotation>
+                                </annotation>
+                                <annotation ref="imag-axis" text="The imaginary axis, through 0."/>
+                                <annotation ref="line-pi" text="The horizontal line at height pi, the top of the strip."><annotation ref="lab-pi"/></annotation>
+                                <annotation ref="line-minus-pi" text="The horizontal line at height minus pi, the bottom of the strip."><annotation ref="lab-minus-pi"/></annotation>
+                              </annotation>
+                              <annotation ref="closed-curves" text="Curves I to IV, for log k equal to minus 1, minus point 2, minus point 05 and 0. I, II and III are closed round the origin, each inside the next; IV wraps round III but is open on the left.">
+                                <annotation ref="curve-I" text="Curve I, log k minus 1: a small closed curve round the origin.">
+                                  <annotation ref="lab-I"/>
+                                </annotation>
+                                <annotation ref="curve-II" text="Curve II, log k minus point 2: a closed oval round the origin, crossing the real axis a little right of minus 2 and about halfway from 0 to 1.">
+                                  <annotation ref="lab-II"/>
+                                </annotation>
+                                <annotation ref="curve-III" text="Curve III, log k minus point 05: a longer closed curve, crossing the real axis near minus 3 on the left and pressed close to the others on the right of the origin.">
+                                  <annotation ref="lab-III"/>
+                                </annotation>
+                                <annotation ref="curve-IV" text="Curve IV, log k 0, k equal to 1: it bends round the right of the origin, and its two branches run off to the left, nearly level, above and below the real axis, and stop open above and below minus 3, well inside the strip.">
+                                  <annotation ref="lab-IV"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="open-curves" text="Curves V to VII, for log k equal to point 05, point 2 and 1. Each runs from the top line of the strip to the bottom line, bowing to the right round the origin.">
+                                <annotation ref="curve-V" text="Curve V, log k point 05: from the top line near minus 3, close round the right of curve IV, back to the bottom line near minus 3.">
+                                  <annotation ref="lab-V"/>
+                                </annotation>
+                                <annotation ref="curve-VI" text="Curve VI, log k point 2: from the top line about halfway between minus 2 and minus 1, round the right of curve V, back to the bottom line.">
+                                  <annotation ref="lab-VI"/>
+                                </annotation>
+                                <annotation ref="curve-VII" text="Curve VII, log k 1: from the top line just right of the imaginary axis, swinging out beyond 1 on the real axis, back to the bottom line.">
+                                  <annotation ref="lab-VII"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </exercise>
@@ -2557,14 +3308,227 @@
             <!-- Original: Figs. 78 and 79, page 413 (PDF 433), printed side by side after Misc. Ex. 30 -->
             <figure xml:id="ch10-figure-78">
                 <caption/>
-                <image source="ch10-figure-78" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-78.pdf, which stays beside it. -->
                     <description><p>Level curves of sin z minus one half, drawn on axes with the points minus pi over 2, 0, pi over 2, pi and 3 pi over 2 marked on the real axis. Small closed curves surround two points on the real axis, one between 0 and pi over 2 and one between pi over 2 and pi; a figure of eight crossing at pi over 2 encloses both; larger closed curves surround it, the largest passing through the crossing points at minus pi over 2 and 3 pi over 2; and wavy lines above and below run across the figure. The curves are marked I to VIII along the vertical axis.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch10-figure-78-diagram">
+                        <diagram dimensions="(621,658)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,621,658)">
+                            <definition>L=(50.6,325.8)</definition>
+                            <definition>C=(312.5,326.8)</definition>
+                            <definition>R=(566,327)</definition>
+                            <definition>Z1=(224.8,326.2)</definition>
+                            <definition>Z2=(397.8,327)</definition>
+
+                            <!-- axes -->
+                            <polygon at="real-axis" points="((15,325.2),(150,325.8),(300,326.5),(450,327),(612,327.8))" stroke="black" thickness="2.2"/>
+                            <polygon at="imag-axis" points="((180.3,641),(181.2,580),(182.5,495),(183.8,400),(184.5,200),(185.2,10))" stroke="black" thickness="2"/>
+
+                            <!-- small open circles at the two centres -->
+                            <group at="centres">
+                              <circle center="Z1" radius="2.2" stroke="black" fill="white" thickness="1.6"/>
+                              <circle center="Z2" radius="2.2" stroke="black" fill="white" thickness="1.6"/>
+                            </group>
+
+                            <!-- curve I: two small circles -->
+                            <group at="curve-I">
+                              <circle center="(225,325.8)" radius="11" stroke="black" thickness="2.4"/>
+                              <circle center="Z2" radius="12.2" stroke="black" thickness="2.4"/>
+                            </group>
+
+                            <!-- curve II: two ovals -->
+                            <group at="curve-II">
+                              <spline closed="yes" stroke="black" thickness="2.4" points="((266.3,326),(262.8,340),(254.5,350),(244,355.8),(230,357.8),(216,355),(205.8,350),(197,340),(194.3,326),(196,315),(201.5,305),(210,298.5),(221.8,295),(232,294),(241,295),(253,300),(262.2,310),(266.3,326))"/>
+                              <spline closed="yes" stroke="black" thickness="2.4" points="((429,327),(426,342),(420,348.5),(410,355.2),(400,357.8),(390,358.2),(380,356.2),(370,352),(362,344),(357.5,327),(362,310),(370,301.5),(380,296.8),(390,295.5),(400,295.2),(410,298.5),(420,305),(426,313),(429,327))"/>
+                            </group>
+
+                            <!-- curve III: figure of eight crossing at pi/2 -->
+                            <group at="curve-III">
+                              <spline stroke="black" thickness="2.4" points="(C,(300,338),(290,347),(280,355.2),(260,367.2),(240,373.2),(220,371.5),(200,361),(193.8,355),(187.8,345),(185.3,335),(185,326),(185.5,315),(187.8,310),(192.5,300),(200,291),(220,280.5),(240,279.2),(260,285),(280,298),(300,314.5),C)"/>
+                              <spline stroke="black" thickness="2.4" points="(C,(320,334.2),(330,343),(340,351.5),(360,365),(380,372),(400,371.8),(420,363.8),(430,355.2),(438.2,340),(440.2,327),(438.2,315),(430,299.5),(420,289.8),(400,281.8),(380,281),(360,287.8),(340,301),(330,309.2),(320,318.5),C)"/>
+                            </group>
+
+                            <!-- curve IV: oval with shallow dimples -->
+                            <spline at="curve-IV" closed="yes" stroke="black" thickness="2.4" points="((471.2,327),(469.8,340),(465.5,355),(460,364.2),(450,377),(440,384.8),(420,393.8),(400,397.5),(380,398.2),(360,396.8),(340,393.8),(320,393.8),(300,393.8),(280,395.5),(260,397),(240,398.2),(220,397),(200,391.5),(180,381),(170,372.2),(160,359.5),(154.2,345),(152.5,327),(155,305),(160,292.5),(170,279.5),(180,271.5),(200,261.5),(220,256.2),(240,254.2),(260,254.2),(280,256),(300,258.5),(320,259),(340,258),(360,256.5),(380,256.2),(400,256.5),(420,260.8),(440,269.5),(450,277.5),(460,289.5),(466,300),(469.5,310),(471,318),(471.2,327))"/>
+
+                            <!-- curve V: lens through -pi/2 and 3pi/2, branches run a little past -->
+                            <group at="curve-V">
+                              <spline stroke="black" thickness="2.4" points="((38.1,314.4),L,(70,345),(100,371.5),(130,393.8),(160,412.2),(190,424.5),(220,432.2),(250,436.8),(280,438.8),(310,440),(340,439.8),(370,438),(400,433.2),(430,425.5),(460,413.2),(490,395.5),(520,372.2),(545,348.5),R,(581.9,311.2))"/>
+                              <spline stroke="black" thickness="2.4" points="((38.1,335),L,(70,307.5),(100,282),(130,258.5),(160,239.2),(190,226.5),(220,219.8),(250,216.2),(280,213.8),(310,213.5),(340,213.8),(370,216.2),(400,220.5),(430,228.8),(460,241.5),(490,259.5),(520,283.5),(545,306),R,(583.1,346.9))"/>
+                            </group>
+
+                            <!-- curves VI to VIII: wavy lines above and below -->
+                            <group at="curve-VI">
+                              <spline stroke="black" thickness="2.6" points="((51,438.8),(60,439.2),(100,444.2),(150,454.5),(200,466.5),(250,475.8),(300,478.2),(350,476.8),(400,471.8),(450,460),(500,447.2),(530,443),(563,440))"/>
+                              <spline stroke="black" thickness="2.6" points="((55,211.3),(60,211),(100,206.5),(150,196.5),(200,184.5),(250,177.2),(300,175.5),(350,176.5),(400,181.8),(450,194.2),(500,207.5),(530,212.8),(562,215.6))"/>
+                            </group>
+                            <group at="curve-VII">
+                              <spline stroke="black" thickness="2.6" points="((52,493),(100,493.2),(150,497.5),(200,505.5),(250,512.8),(300,515.8),(350,513.8),(400,508.2),(450,502.8),(500,497.8),(530,496),(563,494.8))"/>
+                              <spline stroke="black" thickness="2.6" points="((51,156.5),(100,156.8),(140,154),(190,147),(250,139.8),(300,137.8),(350,140),(400,146),(450,153.2),(500,158.2),(530,161.2),(560,163))"/>
+                            </group>
+                            <group at="curve-VIII">
+                              <spline stroke="black" thickness="2.4" points="((51,601),(100,600.5),(150,603.2),(200,606),(250,608.8),(300,610.8),(350,609.5),(400,607.2),(450,605),(500,602),(530,600.8),(558,600))"/>
+                              <spline stroke="black" thickness="2.6" points="((55,51),(100,51),(150,49.5),(200,47),(250,45),(300,44),(350,44),(400,46.2),(450,50.5),(500,53.5),(530,55.5),(562,55.8))"/>
+                            </group>
+
+                            <!-- labels on the real axis -->
+                            <label at="lab-mpi2" anchor="(46,346)" alignment="c"><m>-\frac{\pi}{2}</m></label>
+                            <label at="lab-0" anchor="(177,337)" alignment="c"><m>0</m></label>
+                            <label at="lab-pi2" anchor="(311,345.5)" alignment="c"><m>\frac{\pi}{2}</m></label>
+                            <label at="lab-pi" anchor="(450,335)" alignment="c"><m>\pi</m></label>
+                            <label at="lab-3pi2" anchor="(567.5,346)" alignment="c"><m>\frac{3\pi}{2}</m></label>
+
+                            <!-- curve numbers along the imaginary axis -->
+                            <label at="lab-I" anchor="(237.5,342.5)" alignment="c"><m>\mathrm{I}</m></label>
+                            <label at="lab-II" anchor="(227,363.5)" alignment="c"><m>\mathrm{II}</m></label>
+                            <label at="lab-III" anchor="(210.5,378.5)" alignment="c"><m>\mathrm{III}</m></label>
+                            <label at="lab-IV" anchor="(193.5,402.5)" alignment="c"><m>\mathrm{IV}</m></label>
+                            <label at="lab-V" anchor="(190,436.5)" alignment="c"><m>\mathrm{V}</m></label>
+                            <label at="lab-VI" anchor="(190.8,476)" alignment="c"><m>\mathrm{VI}</m></label>
+                            <label at="lab-VII" anchor="(191.5,515.5)" alignment="c"><m>\mathrm{VII}</m></label>
+                            <label at="lab-VIII" anchor="(192.5,617.5)" alignment="c"><m>\mathrm{VIII}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Figure 78: level curves of the modulus of sine z minus one half, with c equal to one half. Two axes, two small marked points, and eight families of curves numbered one to eight. Three parts.">
+                              <annotation ref="axes" text="The axes.">
+                                <annotation ref="real-axis" text="The real axis, horizontal, marked minus pi over 2, 0, pi over 2, pi and 3 pi over 2 from left to right.">
+                                  <annotation ref="x-mpi2" text="Minus pi over 2, near the left end, where the two branches of curve five cross."><annotation ref="lab-mpi2"/></annotation>
+                                  <annotation ref="x-0" text="0, where the vertical axis crosses."><annotation ref="lab-0"/></annotation>
+                                  <annotation ref="x-pi2" text="Pi over 2, where the figure of eight, curve three, crosses itself."><annotation ref="lab-pi2"/></annotation>
+                                  <annotation ref="x-pi" text="Pi, just inside the right end of curve four as drawn."><annotation ref="lab-pi"/></annotation>
+                                  <annotation ref="x-3pi2" text="3 pi over 2, near the right end, where the two branches of curve five cross."><annotation ref="lab-3pi2"/></annotation>
+                                </annotation>
+                                <annotation ref="imag-axis" text="The imaginary axis, vertical, through 0. The curve numbers are printed beside it."/>
+                              </annotation>
+                              <annotation ref="centres" text="Two tiny open circles on the real axis, one between 0 and pi over 2, the other between pi over 2 and pi. All the closed curves surround them."/>
+                              <annotation ref="curves" text="The level curves, numbered one to eight from the inside outward; curve one has k equal to point 29, two point 37, three point 50, four point 87.">
+                                <annotation ref="curve-I" text="Curve one: two small circles, one round each tiny open circle."><annotation ref="lab-I"/></annotation>
+                                <annotation ref="curve-II" text="Curve two: two ovals, one round each circle of curve one."><annotation ref="lab-II"/></annotation>
+                                <annotation ref="curve-III" text="Curve three: a figure of eight crossing itself on the real axis at pi over 2, one loop round each oval of curve two. Its left loop just touches the vertical axis as drawn.">
+                                  <annotation ref="lab-III"/>
+                                  <annotation ref="x-pi2" text="Pi over 2, the crossing point of the figure of eight."/>
+                                </annotation>
+                                <annotation ref="curve-IV" text="Curve four: one closed oval round the figure of eight, slightly pinched in at the top and bottom above and below pi over 2."><annotation ref="lab-IV"/></annotation>
+                                <annotation ref="curve-V" text="Curve five: a lens-shaped curve round curve four, its upper and lower branches crossing on the real axis at minus pi over 2 and 3 pi over 2 and running a little beyond.">
+                                  <annotation ref="lab-V"/>
+                                  <annotation ref="x-mpi2" text="Minus pi over 2, the left crossing of curve five."/>
+                                  <annotation ref="x-3pi2" text="3 pi over 2, the right crossing of curve five."/>
+                                </annotation>
+                                <annotation ref="curve-VI" text="Curve six: two wavy lines across the whole figure, one above curve five bulging upward, one below bulging downward."><annotation ref="lab-VI"/></annotation>
+                                <annotation ref="curve-VII" text="Curve seven: two wavy lines across the figure, farther out above and below than curve six."><annotation ref="lab-VII"/></annotation>
+                                <annotation ref="curve-VIII" text="Curve eight: two nearly straight lines across the figure, the outermost, near the top and bottom edges."><annotation ref="lab-VIII"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <figure xml:id="ch10-figure-79">
                 <caption/>
-                <image source="ch10-figure-79" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-79.pdf, which stays beside it. -->
                     <description><p>Level curves of sin z minus 2, drawn on axes with the points minus pi over 2, 0, pi over 2 and 3 pi over 2 marked on the real axis. Two small circles, marked I, lie one above and one below the point pi over 2; curve II is a figure of eight crossing at pi over 2 and enclosing them; curve III is an oval round it; curve IV is a lozenge-shaped curve through the crossing points at minus pi over 2 and 3 pi over 2; and the curves V to VII are wavy lines above and below running across the figure.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch10-figure-79-diagram">
+                        <diagram dimensions="(579,608)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,579,608)">
+                            <definition>A=(33.8,295.3)</definition>
+                            <definition>B=(286.9,295.1)</definition>
+                            <definition>C=(541,294.6)</definition>
+
+                            <line at="x-axis" endpoints="((5,295.3),(567,295))" thickness="1.6"/>
+                            <line at="y-axis" endpoints="((158.2,2),(158.8,603))" thickness="1.6"/>
+
+                            <spline at="I-upper" closed="yes" stroke="black" thickness="1.8"
+                              points="((313.6,396.4),(305.6,415.7),(286.2,423.9),(266.8,415.7),(258.8,396.4),(266.8,377.1),(286.2,369),(305.6,377.1),(313.6,396.4))"/>
+                            <spline at="I-lower" closed="yes" stroke="black" thickness="1.8"
+                              points="((312.4,193.3),(304.6,212.4),(285.5,220.3),(266.4,212.4),(258.6,193.3),(266.4,174.2),(285.5,166.4),(304.6,174.2),(312.4,193.3))"/>
+
+                            <spline at="II" closed="yes" stroke="black" thickness="1.8"
+                              points="(B,(306.8,320),(322.5,340),(335.8,370),(337.5,392),(333.5,410),(318.2,430),(286.5,441.5),(254.5,430),(239.5,410),(234.5,392),(236.8,370),(249.2,340),(263.8,320),B,(307.2,270),(322,250),(333,230),(337.8,205),(333,180),(317,160),(286,149.5),(252,160),(237.5,180),(233,205),(238.5,230),(249.2,250),(265.2,270),B)"/>
+
+                            <spline at="III" closed="yes" stroke="black" thickness="1.8"
+                              points="((391,300),(388.2,340),(381.5,370),(369.8,400),(349.5,430),(321,450),(286,457),(254,450),(224,430),(201.8,400),(190.5,370),(184.8,340),(181.2,300),(182.2,270),(185.5,240),(193,210),(208,180),(223,160),(252,140),(286,134),(319,140),(346.8,160),(363.2,180),(377,210),(384.8,240),(389.2,270),(391,300))"/>
+
+                            <spline at="IV-upper" stroke="black" thickness="1.8"
+                              points="((15.6,277.5),A,(60,320),(100,357.8),(140,397),(180,434.5),(220,464),(260,479.8),(286,482.2),(320,477.2),(360,462.5),(400,434),(440,394.5),(480,354.8),(520,314.8),C,(557.5,278))"/>
+                            <spline at="IV-lower" stroke="black" thickness="1.8"
+                              points="((12.5,315.6),A,(60,270.2),(100,230.5),(140,192),(180,153.5),(220,124.5),(260,109.2),(290,106.6),(320,110.5),(360,125.8),(400,156.2),(440,195.2),(480,235),(520,274.5),C,(561,314.4))"/>
+
+                            <spline at="V-upper" stroke="black" thickness="1.8"
+                              points="((38,443.6),(80,452.5),(120,465.8),(160,480.5),(200,496.8),(240,507),(290,513),(340,506.5),(380,496),(420,481.8),(460,466),(500,453.8),(538,448.1))"/>
+                            <spline at="VI-upper" stroke="black" thickness="1.8"
+                              points="((41,502),(80,506.8),(120,515.5),(160,527.5),(200,536.2),(240,542.2),(290,545.2),(340,542.2),(380,536.2),(420,527),(460,516.5),(500,509),(537.5,505.4))"/>
+                            <spline at="VII-upper" stroke="black" thickness="1.8"
+                              points="((42,562.5),(80,564.5),(120,568),(160,571.8),(200,576.8),(240,579.2),(290,581.5),(340,579.5),(380,575.8),(420,572.8),(460,570),(500,568.5),(538,567.8))"/>
+                            <spline at="V-lower" stroke="black" thickness="1.8"
+                              points="((37,146.5),(80,137),(120,122.8),(160,106.5),(200,92.2),(240,81.5),(290,77.5),(340,82.2),(380,93),(420,108.5),(460,123.2),(500,136.2),(533,141))"/>
+                            <spline at="VI-lower" stroke="black" thickness="1.8"
+                              points="((38,88),(80,82.8),(120,73.8),(160,62.5),(200,53),(240,46.5),(290,44.2),(340,47),(380,53.5),(420,62.8),(460,72),(500,80.8),(530,83.2))"/>
+                            <spline at="VII-lower" stroke="black" thickness="1.8"
+                              points="((38,26.3),(80,25),(120,21.2),(160,15.8),(200,11.5),(240,8),(290,7.5),(340,9.2),(380,11.5),(420,15.2),(460,18.8),(500,21),(531,20.4))"/>
+
+                            <label at="lab-A" anchor="(27,316)" alignment="c"><m>-\frac{\pi}{2}</m></label>
+                            <label at="lab-O" anchor="(164.5,304.5)" alignment="c"><m>0</m></label>
+                            <label at="lab-B" anchor="(317,306)" alignment="c"><m>\frac{\pi}{2}</m></label>
+                            <label at="lab-C" anchor="(544,315)" alignment="c"><m>\frac{3\pi}{2}</m></label>
+
+                            <label at="lab-I" anchor="(284.5,414)" alignment="c"><m>\mathrm{I}.</m></label>
+                            <label at="lab-II" anchor="(285,433)" alignment="c"><m>\mathrm{II}</m></label>
+                            <label at="lab-III" anchor="(285,450)" alignment="c"><m>\mathrm{III}</m></label>
+                            <label at="lab-IV" anchor="(285,471.5)" alignment="c"><m>\mathrm{IV}</m></label>
+                            <label at="lab-V" anchor="(285,503)" alignment="c"><m>\mathrm{V}</m></label>
+                            <label at="lab-VI" anchor="(285,535)" alignment="c"><m>\mathrm{VI}</m></label>
+                            <label at="lab-VII" anchor="(285.5,571)" alignment="c"><m>\mathrm{VII}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Level curves of the modulus of sine z minus 2, on the real and imaginary axes. Curves marked I to VII, for increasing k, nest around the point pi over 2. Two parts: the axes, then the curves.">
+                              <annotation ref="axes" text="The axes.">
+                                <annotation ref="x-axis" text="The real axis, horizontal, marked minus pi over 2, 0, pi over 2 and 3 pi over 2 from left to right.">
+                                  <annotation ref="A" text="Minus pi over 2, on the real axis, where curve IV crosses itself."><annotation ref="lab-A"/></annotation>
+                                  <annotation ref="lab-O"/>
+                                  <annotation ref="B" text="Pi over 2, on the real axis, where curve II crosses itself."><annotation ref="lab-B"/></annotation>
+                                  <annotation ref="C" text="3 pi over 2, on the real axis, where curve IV crosses itself."><annotation ref="lab-C"/></annotation>
+                                </annotation>
+                                <annotation ref="y-axis" text="The imaginary axis, vertical, through 0."/>
+                              </annotation>
+                              <annotation ref="curves" text="The level curves I to VII, for k equal to .58, 1.00, 1.73, 3.00, 5.20, 9.00 and 15.59. Their numerals stand in a column above pi over 2.">
+                                <annotation ref="I" text="Curve I, two small circles, one above and one below pi over 2.">
+                                  <annotation ref="lab-I"/>
+                                  <annotation ref="I-upper" text="The upper circle of curve I."/>
+                                  <annotation ref="I-lower" text="The lower circle of curve I."/>
+                                </annotation>
+                                <annotation ref="II" text="Curve II, a figure of eight crossing itself at pi over 2, its two loops enclosing the two circles of curve I."><annotation ref="lab-II"/><annotation ref="B" text="Pi over 2, the crossing of curve II."/></annotation>
+                                <annotation ref="III" text="Curve III, an oval round curve II, crossing the real axis between 0 and pi over 2 and between pi over 2 and 3 pi over 2."><annotation ref="lab-III"/></annotation>
+                                <annotation ref="IV" text="Curve IV, lozenge-shaped, round curve III, its upper and lower arcs crossing on the real axis at minus pi over 2 and 3 pi over 2 and running a little beyond.">
+                                  <annotation ref="lab-IV"/>
+                                  <annotation ref="IV-upper" text="The upper arc of curve IV."/>
+                                  <annotation ref="IV-lower" text="The lower arc of curve IV."/>
+                                  <annotation ref="A" text="Minus pi over 2, a crossing of curve IV."/>
+                                  <annotation ref="C" text="3 pi over 2, a crossing of curve IV."/>
+                                </annotation>
+                                <annotation ref="V" text="Curve V, two wavy lines running across the figure, one above curve IV, rising over pi over 2, and one below it, dipping under pi over 2.">
+                                  <annotation ref="lab-V"/>
+                                  <annotation ref="V-upper" text="The upper line of curve V."/>
+                                  <annotation ref="V-lower" text="The lower line of curve V."/>
+                                </annotation>
+                                <annotation ref="VI" text="Curve VI, two wavy lines across the figure, outside curve V above and below.">
+                                  <annotation ref="lab-VI"/>
+                                  <annotation ref="VI-upper" text="The upper line of curve VI."/>
+                                  <annotation ref="VI-lower" text="The lower line of curve VI."/>
+                                </annotation>
+                                <annotation ref="VII" text="Curve VII, two flatter wavy lines across the figure, outermost, at the top and bottom.">
+                                  <annotation ref="lab-VII"/>
+                                  <annotation ref="VII-upper" text="The upper line of curve VII."/>
+                                  <annotation ref="VII-lower" text="The lower line of curve VII."/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </exercise>

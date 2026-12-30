@@ -1,0 +1,9 @@
+figure: ch2-figure-17d
+findings:
+  - kind: missing
+    severity: minor
+    where: "the right-hand ends of arcs at A2 (384, 358) and A3 (451, 419)"
+    scan_shows: "At enlargement the heavy arc's end at each of these joins with the diagonal shows a tiny white hole ringed by ink, about 2 units across. It could be a small open circle at the endpoint, or just a gap in the ink like the white specks seen all along the heavy arcs. The function is continuous at the integers, so an open-circle mark is not expected mathematically."
+    redraw_shows: "The arcs end solid on the diagonal, with no mark at the joins."
+    confidence: low
+summary: "The redraw matches the scan closely: four heavy arcs from x = -1 to 3, each starting and ending on y = x; the diagonal dashed left of the origin and solid right of it; dashed ordinates at x = 1, 2, 3; labels 0, 1, 2 placed correctly; and accurate annotations. The only doubt is whether the tiny white rings at the A2/A3 joins are meant as marks or are just ink specks; they are probably specks."

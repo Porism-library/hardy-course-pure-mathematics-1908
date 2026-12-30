@@ -1,0 +1,9 @@
+figure: ch10-figure-69
+findings:
+  - kind: style
+    severity: minor
+    where: "all six arrowheads: on path a near (530,396), on path b near (376,280) and (584,258), on path c near (389,411), (310,44) and (601,204)"
+    scan_shows: "Open arrowheads: two thin barbs in a V, not filled (the barbs on b near (584,258) and on c near (310,44) are long and drawn by hand)."
+    redraw_shows: "Solid filled triangular arrowheads. They are in the same places and point the same way, so the directions read the same."
+    confidence: high
+summary: "Faithful. The axes, the points 1 and zeta, the straight path a, the solid path b (which stays below O and loops round to come down to zeta from above) and the dashed loop c all match the scan in place and shape. Every crossing matches: c with OX at x≈185 and x≈623, c with b just below OX near x≈622, b with OX near x≈660, and b and c with OY. The arrow directions and labels match too, and the annotations describe the figure as it is drawn. The only difference is that the redraw fills its arrowheads where the scan's are open."

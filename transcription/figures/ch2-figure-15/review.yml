@@ -1,0 +1,15 @@
+figure: ch2-figure-15
+findings:
+  - kind: place
+    severity: minor
+    where: "the first (leftmost) rising branch of the curve, near x = 202-211, y = 290-325"
+    scan_shows: "A smooth, evenly convex rise from the start (191, 216) to the first touch of y = 1 at about (216, 333); at y = 310 the branch is at x of about 208, at y = 321 about 211."
+    redraw_shows: "The branch runs about 2-3 units to the left of the scan's near the top (x = 205 at y = 310, 209 at y = 321), so there is a visible corner near (205, 310) before it turns up to the peak."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the first trough on y = -1, near x = 230-236"
+    scan_shows: "A narrow but rounded U-shaped bottom touching y = -1 at about x = 233."
+    redraw_shows: "A sharper, nearly V-shaped bottom: the rising branch leaves T1 almost vertically at x = 236 with no visible rounding."
+    confidence: low
+summary: "The redraw is faithful. Axes, the two bounding lines and the curve all match the scan in extent and position, touching y = 1 three times and y = -1 twice, with the start just below the axis. The annotations are correct. The only differences are small shape ones on the leftmost oscillation."

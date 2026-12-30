@@ -28,15 +28,96 @@
         <!-- Original: Fig. A. (label only, no caption) -->
         <figure xml:id="appendix-1-figure-A">
             <caption/>
-            <image source="appendix-1-figure-1">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/appendix-1-figure-1.pdf, which stays beside it. -->
                 <description><p>The z-plane with its two axes and a closed path gamma, shaped like a leaf, that begins and ends at the point z at its upper right, crosses both axes, and carries arrows showing that it is described from z downwards to the left, round the lower left, and back up to z along the upper side.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="appendix-1-figure-1-diagram">
+                    <diagram dimensions="(550,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,550,450)">
+                        <definition>Z=(514,403)</definition>
+                        <line at="x-axis" endpoints="((20,130),(531,130))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="((179.3,22),(179.3,404))" thickness="2.5"/>
+                        <spline at="gamma" stroke="black" thickness="2.5"
+                          points="(Z,(490,404.5),(440,401.5),(400,396.2),(340,382.8),(280,362.2),(250,349),(220,331.8),(180,305.5),(150,282.2),(120,256),(90,222.2),(60,173.5),(50,150.8),(45,130),(47,105),(57,85),(75,74),(95,71.5),(130,75.5),(180,95.5),(220,119.5),(260,151.5),(300,194),(350,249.8),(400,306.8),(450,355.2),(490,387),Z)"/>
+                        <line at="arrow-upper" endpoints="((264,357.5),(252,350.5))" arrows="1" arrow-width="6" thickness="2.5"/>
+                        <line at="arrow-lower" endpoints="((310,204.5),(320,216))" arrows="1" arrow-width="6" thickness="2.5"/>
+                        <label at="lab-gamma" anchor="(419,418)" alignment="c" scale="1.6"><m>\gamma</m></label>
+                        <label at="lab-z" anchor="(511,382)" alignment="c" scale="1.6"><m>z</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure A. The z-plane with its two axes and a closed path gamma, shaped like a leaf, beginning and ending at the point z at the upper right. Three parts.">
+                          <annotation ref="axes" text="The two axes of the z-plane, crossing at the origin, left of centre and low.">
+                            <annotation ref="x-axis" text="The horizontal axis."/>
+                            <annotation ref="y-axis" text="The vertical axis."/>
+                          </annotation>
+                          <annotation ref="gamma" text="The closed path gamma, followed in the direction of its arrows. From z it runs left along the upper side, crossing the vertical axis above the origin; rounds the lower left, crossing the horizontal axis left of the origin and the vertical axis below it; then climbs nearly straight, crossing the horizontal axis right of the origin, back to z. As drawn it encloses the origin.">
+                            <annotation ref="lab-gamma"/>
+                            <annotation ref="arrows" text="Two arrowheads give the direction of description: on the lower side pointing up to the right, towards z; on the upper side pointing to the left, away from z. So gamma is described counter-clockwise as drawn.">
+                              <annotation ref="arrow-lower" text="Arrowhead on the lower side, pointing up to the right."/>
+                              <annotation ref="arrow-upper" text="Arrowhead on the upper side, pointing to the left."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="point-z" text="The point z, the corner at the upper right where gamma begins and ends.">
+                            <annotation ref="lab-z"/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <!-- Original: Fig. B. (label only, no caption) -->
         <figure xml:id="appendix-1-figure-B">
             <caption/>
-            <image source="appendix-1-figure-2">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/appendix-1-figure-2.pdf, which stays beside it. -->
                 <description><p>The Z-plane with its two axes and two closed paths from the point Z at the upper right.  Path (a), drawn solid and labelled Gamma, is a loop that crosses the vertical axis but does not go round the origin.  Path (b), drawn dashed, is a longer loop that winds once round the origin, with arrows showing the positive direction.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="appendix-1-figure-2-diagram">
+                    <diagram dimensions="(588,483)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,588,483)">
+                        <definition>O=(143.7,155.5)</definition>
+                        <definition>Z=(542.5,419)</definition>
+
+                        <line at="x-axis" endpoints="((16,155.5),(557,155.5))" thickness="2"/>
+                        <line at="y-axis" endpoints="((144.8,5),(143.6,477))" thickness="2"/>
+
+                        <spline at="path-a" stroke="black" thickness="2.2" points="(Z,(500,424.8),(440,428),(380,425.2),(320,417.5),(260,402.8),(200,379.2),(160,357),(143.7,345),(130,330.2),(119,312),(115.2,295),(118.5,280),(127,269),(140,260.5),(160,255.2),(190,254.2),(230,262.8),(270,279),(310,299),(350,322.5),(390,345.5),(430,366.2),(470,385.5),(510,403),Z)"/>
+                        <line at="arrow-a-1" endpoints="((302,413.6),(295.6,411.9))" thickness="2" arrows="1" arrow-width="5"/>
+                        <line at="arrow-a-2" endpoints="((299,293.6),(305,296.9))" thickness="2" arrows="1" arrow-width="5"/>
+
+                        <spline at="path-b" stroke="black" thickness="2" dash="10 5" points="(Z,(490,409.8),(430,395.8),(370,373.5),(310,352),(250,328.8),(190,302.2),(150,281),(130,267),(110,248.8),(95.2,230),(82.5,210),(75.2,190),(73.5,165),(77.8,140),(89.8,120),(103.2,110),(120,98.5),(143.7,92.5),(170,91.8),(200,99),(240,117.8),(280,140),(306.2,160),(338.2,190),(366.5,220),(394.8,250),(420,278.5),(450,314.2),(480,349.8),(505,376),(524,397.5),(533,407),Z)"/>
+                        <line at="arrow-b-1" endpoints="((270,335.8),(264.4,333.75))" thickness="2" arrows="1" arrow-width="5"/>
+                        <line at="arrow-b-2" endpoints="((327,178),(331.9,182.5))" thickness="2" arrows="1" arrow-width="5"/>
+
+                        <label at="lab-Z" anchor="(554.4,400.6)" alignment="c" scale="1.8"><m>\mathbf{Z}</m></label>
+                        <label at="lab-Gamma" anchor="(472.5,445)" alignment="c" scale="1.8"><m>\Gamma</m></label>
+                        <label at="lab-a" anchor="(241.9,421.9)" alignment="c" scale="1.8"><m>(a)</m></label>
+                        <label at="lab-b" anchor="(385,208)" alignment="c" scale="1.8"><m>(b)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure B. The Z-plane, with two axes crossing at the origin, and two closed paths that start and end at the point Z at the upper right: path a, solid, which does not enclose the origin, and path b, dashed, which winds once round it. Four parts.">
+                          <annotation ref="axes" text="The two axes of the Z-plane, crossing at the origin, which is near the lower left.">
+                            <annotation ref="x-axis" text="The horizontal axis, across the lower part of the figure."/>
+                            <annotation ref="y-axis" text="The vertical axis, near the left side of the figure."/>
+                          </annotation>
+                          <annotation ref="Z-point" text="The point Z, at the upper right, where both paths begin and end. No dot is printed; the paths meet in a point there.">
+                            <annotation ref="lab-Z"/>
+                          </annotation>
+                          <annotation ref="path-a" text="Path a, drawn solid and labelled capital gamma: a long loop from Z to the left, crossing the vertical axis twice above the horizontal axis and turning back, without enclosing the origin. Arrows show it described from Z leftward along the upper side and back to Z along the lower side.">
+                            <annotation ref="lab-a"/>
+                            <annotation ref="lab-Gamma"/>
+                            <annotation ref="arrow-a-1" text="Arrow on the upper side of path a, pointing left, away from Z."/>
+                            <annotation ref="arrow-a-2" text="Arrow on the lower side of path a, pointing up to the right, back towards Z."/>
+                          </annotation>
+                          <annotation ref="path-b" text="Path b, drawn dashed: a longer loop from Z down to the left, crossing the vertical axis, going round below and to the left of the origin, crossing both axes again and returning to Z. It winds once round the origin in the positive direction.">
+                            <annotation ref="lab-b"/>
+                            <annotation ref="arrow-b-1" text="Arrow on the upper side of path b, pointing left, away from Z."/>
+                            <annotation ref="arrow-b-2" text="Arrow on the lower right side of path b, pointing up to the right, back towards Z."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </sidebyside>
@@ -62,15 +143,145 @@
         <!-- Original: Fig. C. (label only, no caption) -->
         <figure xml:id="appendix-1-figure-C">
             <caption/>
-            <image source="appendix-1-figure-3">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/appendix-1-figure-3.pdf, which stays beside it. -->
                 <description><p>The closed path gamma of Fig. A, from the point z, divided into smaller contours by a grid of equally spaced horizontal and vertical lines.  Arrows on the boundary and round one small square in the middle show each contour described in the same sense.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="appendix-1-figure-3-diagram">
+                    <diagram dimensions="(646,471)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,646,471)">
+                        <definition>Z=(619,454)</definition>
+
+                        <spline at="gamma" stroke="black" thickness="3" points="(Z,(580,447.5),(530,440.2),(480,431.8),(420,419.5),(370,406.5),(320,389.8),(270,370.2),(225,349),(180,321.5),(140,289.8),(100,250.2),(70,215),(50,181),(38,150),(31,120),(28,92),(31,70),(40,49),(55,34),(75,25),(100,22),(130,25.2),(165,35),(200,51.8),(235,72),(270,99.2),(310,138.8),(340,173.8),(365,207),(400,247.2),(450,300.5),(500,352.5),(550,399),(590,431.8),Z)"/>
+                        <line at="gamma-arrow-upper" endpoints="((240,357.2),(224,349.2))" thickness="2" arrows="1" arrow-width="5"/>
+                        <line at="gamma-arrow-lower" endpoints="((435,286.5),(447.5,299.5))" thickness="2" arrows="1" arrow-width="5"/>
+                        <label at="lab-gamma" anchor="(367,434)" alignment="c"><m>\gamma</m></label>
+                        <label at="lab-z" anchor="(613,429)" alignment="c"><m>z</m></label>
+
+                        <group at="horizontals">
+                          <line endpoints="((38,53.3),(200,53.3))" thickness="2.3"/>
+                          <line endpoints="((28,106),(274,106))" thickness="2.3"/>
+                          <line endpoints="((41,160.8),(328,160.8))" thickness="2.3"/>
+                          <line endpoints="((70,216),(363.5,216))" thickness="2.3"/>
+                          <line endpoints="((119,269.4),(419,269.4))" thickness="2.3"/>
+                          <line endpoints="((183,322.8),(473,322.8))" thickness="2.3"/>
+                          <line endpoints="((268,369.8),(520,369.8))" thickness="2.3"/>
+                          <line endpoints="((400,415),(569,415))" thickness="2.3"/>
+                        </group>
+                        <group at="verticals">
+                          <line endpoints="((46.3,41),(46.3,171))" thickness="2.3"/>
+                          <line endpoints="((94,22),(94,243))" thickness="2.3"/>
+                          <line endpoints="((147.5,28),(147.5,296))" thickness="2.3"/>
+                          <line endpoints="((200.8,52),(200.8,335))" thickness="2.3"/>
+                          <line endpoints="((255.5,87),(255.5,362))" thickness="2.3"/>
+                          <line endpoints="((311,139),(311,385))" thickness="2.3"/>
+                          <line endpoints="((365,210),(365,406))" thickness="2.3"/>
+                          <line endpoints="((420,268),(420,419))" thickness="2.3"/>
+                          <line endpoints="((473,323),(473,430))" thickness="2.3"/>
+                          <line endpoints="((524,376),(524,439))" thickness="2.3"/>
+                          <line endpoints="((571,415),(571,446))" thickness="2.3"/>
+                        </group>
+
+                        <group at="square-arrows">
+                          <line endpoints="((326,269.4),(341,269.4))" thickness="2.3" arrows="1" arrow-width="5"/>
+                          <line endpoints="((365,288),(365,303))" thickness="2.3" arrows="1" arrow-width="5"/>
+                          <line endpoints="((347,322.8),(332,322.8))" thickness="2.3" arrows="1" arrow-width="5"/>
+                          <line endpoints="((311,305),(311,290))" thickness="2.3" arrows="1" arrow-width="5"/>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure C. A closed path gamma, pointed at the point z, cut into smaller contours by equally spaced parallels to the axes. Arrows show gamma and one small square inside described in the same sense. Three parts.">
+                          <annotation ref="gamma" text="The closed path gamma, a long tear-drop shape running from its point z at the upper right round a broad rounded end at the lower left. Two arrows on it show it described counter-clockwise.">
+                            <annotation ref="lab-gamma"/>
+                            <annotation ref="lab-z"/>
+                            <annotation ref="gamma-arrow-lower" text="Arrow on the lower side of gamma, pointing up and to the right, towards z."/>
+                            <annotation ref="gamma-arrow-upper" text="Arrow on the upper side of gamma, pointing down and to the left, away from z."/>
+                          </annotation>
+                          <annotation ref="parallels" text="The dividing parallels, at equal distances delta one apart, running across gamma and cutting it into squares inside and part-squares along the boundary.">
+                            <annotation ref="horizontals" text="Eight horizontal parallels."/>
+                            <annotation ref="verticals" text="Eleven vertical parallels."/>
+                          </annotation>
+                          <annotation ref="square-arrows" text="One small square near the middle, with an arrow on each side: right along the bottom, up the right side, left along the top, down the left side. It is described counter-clockwise, in the same sense as gamma."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <!-- Original: Fig. D. (label only, no caption) -->
         <figure xml:id="appendix-1-figure-D">
             <caption/>
-            <image source="appendix-1-figure-4">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/appendix-1-figure-4.pdf, which stays beside it. -->
                 <description><p>A piece of the boundary of gamma, a slanting line at the top, above two adjacent cells formed by two vertical parallels and two horizontal parallels.  The common side PQ of the upper and lower cells carries two arrows in opposite directions, one from P to Q and one from Q to P, and each vertical side carries an arrow on either side of it, pointing opposite ways.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="appendix-1-figure-4-diagram">
+                    <diagram dimensions="(408,438)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,408,438)">
+                        <definition>P=(106.8,171.5)</definition>
+                        <definition>Q=(334,170.5)</definition>
+                        <definition>T=(203.7,329.4)</definition>
+                        <definition>A=(107,277.5)</definition>
+                        <definition>B=(334.2,388.8)</definition>
+
+                        <!-- piece of the boundary of gamma, with its arrow -->
+                        <group at="boundary">
+                          <spline at="boundary-upper" points="((384.8,412.6),(340,391.5),B,(300,373.2),(250,350),T)" stroke="black" thickness="2.5" arrows="1" arrow-width="5" arrow-angles="(30,90)"/>
+                          <spline at="boundary-lower" points="(T,(150,300.8),A,(60,251),(16,224))" stroke="black" thickness="2.5"/>
+                        </group>
+
+                        <!-- dividing parallels -->
+                        <line at="left-parallel" endpoints="((105.5,27.5),A)" thickness="2"/>
+                        <line at="right-parallel" endpoints="((333.8,27),B)" thickness="2"/>
+                        <line at="PQ-line" endpoints="((89.8,172),(359,170.5))" thickness="2"/>
+                        <line at="bottom-parallel" endpoints="((66,27.8),(368,26.8))" thickness="2"/>
+
+                        <!-- arrows of the upper cell -->
+                        <line at="arrow-upper-left" endpoints="((122.9,269),(123.5,191.9))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-upper-PQ" endpoints="((181.9,187.9),(274.4,187.9))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-upper-right" endpoints="((313.4,233.1),(312.9,319.4))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <!-- arrows of the lower cell -->
+                        <line at="arrow-lower-PQ" endpoints="((278.1,152.9),(176.9,152.9))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-lower-left" endpoints="((123.6,134.8),(121.6,55.5))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-lower-bottom" endpoints="((177.5,47.9),(275.6,47.9))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-lower-right" endpoints="((314.8,69.3),(314.8,142.9))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <!-- arrows of the cells beyond the right parallel -->
+                        <line at="arrow-right-upper" endpoints="((353.1,320.6),(353.1,234.4))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+                        <line at="arrow-right-lower" endpoints="((352,121.3),(351.4,55.5))" thickness="2" arrows="1" arrow-width="6" arrow-angles="(30,90)"/>
+
+                        <label at="lab-P" anchor="(88,155)" alignment="c" scale="1.5"><m>\mathbf{P}</m></label>
+                        <label at="lab-Q" anchor="(355,153)" alignment="c" scale="1.5"><m>\mathbf{Q}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Fig. D. A piece of the boundary of gamma, a slanting line at the top, over two cells cut off by two vertical and two horizontal parallels. The common side P Q of the upper and lower cells is described twice, in opposite directions. Five parts.">
+                          <annotation ref="boundary" text="The piece of the boundary of gamma, a slanting line rising to the right, with an arrow pointing down to the left along it."/>
+                          <annotation ref="parallels" text="The dividing parallels.">
+                            <annotation ref="left-parallel" text="The left vertical parallel, running down from the boundary of gamma; P is where it meets the horizontal P Q."/>
+                            <annotation ref="right-parallel" text="The right vertical parallel, running down from the boundary of gamma; Q is where it meets the horizontal P Q."/>
+                            <annotation ref="PQ-line" text="The horizontal parallel through P and Q, slightly overrunning both verticals; its segment P Q is the common side of the upper and lower cells.">
+                              <annotation ref="P-point" text="P, where the horizontal meets the left vertical. The letter P stands to its left, below the line."><annotation ref="lab-P"/></annotation>
+                              <annotation ref="Q-point" text="Q, where the horizontal meets the right vertical. The letter Q stands to its right, below the line."><annotation ref="lab-Q"/></annotation>
+                            </annotation>
+                            <annotation ref="bottom-parallel" text="The lower horizontal parallel, closing the lower cell at the bottom."/>
+                          </annotation>
+                          <annotation ref="upper-cell" text="The upper cell, between the two verticals, under the boundary of gamma and above P Q. Its arrows run round it in the same sense as the arrow on gamma: down the left side, from P to Q along P Q, up the right side.">
+                            <annotation ref="arrow-upper-left" text="Arrow pointing down, inside the cell beside the left vertical."/>
+                            <annotation ref="arrow-upper-PQ" text="Arrow pointing right, just above P Q: P Q described from P to Q."/>
+                            <annotation ref="arrow-upper-right" text="Arrow pointing up, inside the cell beside the right vertical."/>
+                          </annotation>
+                          <annotation ref="lower-cell" text="The lower cell, between the two verticals, below P Q. Its arrows run round it in the same sense: from Q to P along P Q, down the left side, rightward along the bottom, up the right side.">
+                            <annotation ref="arrow-lower-PQ" text="Arrow pointing left, just below P Q: P Q described from Q to P."/>
+                            <annotation ref="arrow-lower-left" text="Arrow pointing down, inside the cell beside the left vertical."/>
+                            <annotation ref="arrow-lower-bottom" text="Arrow pointing right, just above the bottom side."/>
+                            <annotation ref="arrow-lower-right" text="Arrow pointing up, inside the cell beside the right vertical."/>
+                          </annotation>
+                          <annotation ref="right-cells" text="Beyond the right vertical, two arrows pointing down, one above the level of P Q and one below, opposite to the upward arrows just inside the right vertical.">
+                            <annotation ref="arrow-right-upper" text="Arrow pointing down, right of the right vertical, above the level of P Q."/>
+                            <annotation ref="arrow-right-lower" text="Arrow pointing down, right of the right vertical, below the level of P Q."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </sidebyside>

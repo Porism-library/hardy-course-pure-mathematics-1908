@@ -1,0 +1,15 @@
+figure: ch2-figure-17b
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the 'teeth' group annotation"
+    scan_shows: "Five segments, but the leftmost (tooth-m2) shows only its upper part and the rightmost (tooth-2) only its lower part; neither runs from the axis to height one."
+    redraw_shows: "The group text says each of the five segments rises 'from the x-axis at an integer to a height of one unit', which the children tooth-m2 and tooth-2 then contradict. Suggest: 'three full segments and two partial ones at the ends'."
+    confidence: high
+  - kind: style
+    severity: minor
+    where: "tooth-0, from the origin to about x = 290"
+    scan_shows: "The segment rising from the origin is noticeably thinner near its foot (about 4 units) than the other full teeth, and thickens towards its top."
+    redraw_shows: "Uniform 6.5-unit stroke, the same as tooth-m1 and tooth-1. Probably uneven printing, not a deliberate difference."
+    confidence: low
+summary: "Faithful redraw: all five segments, the three dashed ordinates, both axes and the labels 0, 1, 2 match the scan in place, ends and topology. The only problems are a group annotation that overstates the partial end segments and a slight difference in stroke weight on tooth-0."

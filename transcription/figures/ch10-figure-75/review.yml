@@ -1,0 +1,15 @@
+figure: ch10-figure-75
+findings:
+  - kind: style
+    severity: minor
+    where: "the larger curves, most visibly VII outer on its right side (x = 1000 to 1050, y = 250 to 900) and the VI outer heart near its top and bottom"
+    scan_shows: "Smooth, evenly curving strokes everywhere."
+    redraw_shows: "In redraw.png the long curves look like chains of straight pieces, with slight corners at the control points (for example on VII outer near (1035,400), (1015,320), (976,240)). They are in the right place; only the smoothness differs. This may come from how the PNG was rasterised and not from the spline itself."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "tick label -6 at (76.5, 609), beside the label VII at (50, 610)"
+    scan_shows: "'VII' stands wholly left of curve VII where it crosses the real axis (x about 62), and '-6' stands wholly right of it, with a clear gap between them."
+    redraw_shows: "The wide typeset minus of '-6' (scale 1.4, centred at 76.5) reaches left to about x = 62. It runs into curve VII and sits just under the end of 'VII', so the two labels look jammed together. Moving the anchor of '-6' a few units right would fix it."
+    confidence: medium
+summary: "Every curve, crossing, dot, tick and label in the scan is in the redraw, in the right place and with the right topology: curve II crosses itself at -1, VI crosses itself at 1, the loops of I lie inside the lobes of II, VII inner lies inside VI inner, and II and VI are thick. The annotations agree with the text's levels and roots. The only findings are minor: the long curves look slightly faceted, and '-6' crowds 'VII'."

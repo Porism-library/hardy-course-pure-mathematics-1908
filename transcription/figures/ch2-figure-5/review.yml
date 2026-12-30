@@ -1,0 +1,9 @@
+figure: ch2-figure-5
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation nodes dist-x and dist-y"
+    scan_shows: "The distances A0P = x and B0Q = y are shown only by the labels x and y set between the points."
+    redraw_shows: "The annotation tree refers to dist-x and dist-y, but diagram.xml has no element with either handle. A listener still reaches them, and their text is right, but when they are selected nothing on the figure highlights except the label. It would be better to give the stretch A0 to P (and B0 to Q) an element of its own, or to put the text on lab-x and lab-y."
+    confidence: medium
+summary: "Faithful redraw. Both lines, all four ticks (the ticks for A0 and P cross L; the ticks for B0 and Q rise above M), all eight labels and the line ends match the scan to within a line's width. The only finding is a minor one: two annotation refs point to elements that do not exist in the diagram."

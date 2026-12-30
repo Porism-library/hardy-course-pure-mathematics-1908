@@ -1,0 +1,21 @@
+figure: ch2-figure-20
+findings:
+  - kind: style
+    severity: minor
+    where: "axis OX, the short tail beyond the curve's corner, from (74.5, 70.5) down to the end near X at (43, 39)"
+    scan_shows: "The tail of OX outside the cylinder, from the corner where the lower curve and the first vertical meet down to its end near X, is drawn heavy, as heavy as O'X'. Only the part from O to the corner, behind the surface, is drawn thin. The thin part also stops just short of the corner."
+    redraw_shows: "OX is one line of the same thin width (1.2) all the way from O to its end, so the tail near X is thinner than in the scan."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "where OX crosses the third vertical, near (248, 235)"
+    scan_shows: "The third vertical (x = 248) has a short break, about y = 235 to 243, just where OX meets it. Between that vertical and O, OX also seems slightly offset or broken. The printer may have meant this as a hidden-line break, or it may be a flaw in the ink."
+    redraw_shows: "Both lines are unbroken and simply cross."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "the foot of the third vertical, x = 248, near y = 120"
+    scan_shows: "The vertical stops at about y = 123.5, just short of the lower curve (about y = 119 at that x). There is a small gap."
+    redraw_shows: "The vertical runs all the way down to the lower curve at (248, 119.5)."
+    confidence: low
+summary: "The redraw is faithful. All axes, both curves, the six verticals (the fourth and fifth stopping at OY) and the seven labels are present and in place, and the annotations are correct. The only differences are small stroke details: the scan draws the outer tail of OX heavy, and it has a slight break and gap around the third vertical."

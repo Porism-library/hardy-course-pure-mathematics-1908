@@ -1,0 +1,21 @@
+figure: ch10-figure-71
+findings:
+  - kind: style
+    severity: minor
+    where: "all four arrowheads: dotted curve near (104,300) and (278,386); thick curve near (208,129) and (398,276)"
+    scan_shows: "Open chevron arrowheads (two thin barbs, like '>'), fairly large (barbs about 10-15 units long)."
+    redraw_shows: "Small filled triangular arrowheads at the same places pointing the same ways. Places and directions are right; only the arrowhead shape and size differ."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "left end of the dotted loop, x about 100-115, y about 295-345"
+    scan_shows: "The dotted curve turns at its left end in one smooth round bend (leftmost near x = 101, y = 310)."
+    redraw_shows: "The turn is angular. The curve runs nearly straight up from about y = 300 to y = 330, then bends sharply near (106,335). This looks like a corner where the spline is split for the arrowhead at D1. Only a side-by-side look shows it."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "thick curve at P (52,58)"
+    scan_shows: "The thick curve passes through P smoothly and makes its tight turn lower down, near (40,30)."
+    redraw_shows: "The curve bends a little more sharply right at P than the scan does, so it looks slightly pointed there. P still lies on the curve, and the line OP still ends on it."
+    confidence: low
+summary: "The redraw matches the scan closely. Every line, curve, label and arrowhead is present and in place. Crossings and incidences match: P is on the thick curve, Q is on OX, the dotted curve crosses the segment 1ζ, and all three paths join 1 to ζ. The annotations agree with the text. The only differences are cosmetic: arrowhead shape and two slightly angular bends."

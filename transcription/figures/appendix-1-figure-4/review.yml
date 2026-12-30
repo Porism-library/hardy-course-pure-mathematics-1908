@@ -1,0 +1,9 @@
+figure: appendix-1-figure-4
+findings:
+  - kind: style
+    severity: minor
+    where: "all ten arrowheads (the one on the boundary of gamma near (204,329) and the nine arrows in and beside the cells)"
+    scan_shows: "Open arrowheads drawn as two thin barbs (a V or harpoon-like head), longer than the redraw's; the arrow on gamma has two long open barbs about 10 units long."
+    redraw_shows: "Small filled triangular arrowheads (arrow-angles (30,90)). Directions and positions match; only the head shape differs."
+    confidence: high
+summary: "Faithful redraw: every line, crossing, arrow (in direction and place) and the labels P and Q match the scan, and the annotations correctly state the two opposite descriptions of PQ. The only difference is that the scan's open arrowheads are drawn as filled triangles."

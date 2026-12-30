@@ -1,0 +1,9 @@
+figure: ch10-figure-70
+findings:
+  - kind: style
+    severity: minor
+    where: "the theta arc about O, radius about 95, near x = 305, y = 90 to 120"
+    scan_shows: "The theta arc is a hairline, clearly thinner than the line O-t, the segment and the axes."
+    redraw_shows: "The theta arc is drawn at thickness 3, the same weight as the segment and O-t, so it looks as heavy as the main lines."
+    confidence: medium
+summary: "Faithful. Axes, the segment from 1 to zeta, the lines O-zeta and O-t, the dashed phi arc (it runs from OX to O-zeta and crosses the segment) and all seven labels match the scan in place, shape and topology, and the annotations are correct. The only difference is that the theta arc is heavier than the scan's hairline."

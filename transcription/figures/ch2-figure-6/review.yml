@@ -1,0 +1,9 @@
+figure: ch2-figure-6
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of B (and of O Y, which places the letter b)"
+    scan_shows: "The italic b is printed beside O Y between O and B prime (about y = 320), not beside the segment O B as a whole; the text says O B = b."
+    redraw_shows: "The O Y annotation correctly says b is printed between O and B prime, and B's annotation says 'so that O B is b'. Both are true to the text and to the figure, but a listener is not told that the one printed b stands for the distance O B. A short note such as 'the b printed beside O Y marks this distance' would connect them. This is a doubtful point."
+    confidence: low
+summary: "I zoomed in on the arrowheads, corners, labels and crossings, and found every line, arrowhead and label of the scan in place within a line's width, with nothing added. The only finding is a doubtful minor wording point: the annotations do not say that the printed b stands for the distance O B."

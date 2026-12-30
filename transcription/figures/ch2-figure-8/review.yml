@@ -1,0 +1,15 @@
+figure: ch2-figure-8
+findings:
+  - kind: place
+    severity: minor
+    where: "the corner at O, near (48, 46)"
+    scan_shows: "The horizontal axis begins about 4-5 units right of the vertical axis (near x = 53), and O P stops just short of O (near (51, 47)), so the printed lines nearly meet at O but leave a small gap. This is probably just how the line was printed."
+    redraw_shows: "The horizontal axis starts exactly at O and touches the vertical axis. O P starts at (51, 48), a hair off O. The corner is closed."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the cartesian group, the stop 'axis-x + lab-x'"
+    scan_shows: "x marks the segment O M only; the axis goes on past M to about x = 435."
+    redraw_shows: "The stop that says 'O M, along the horizontal axis, marked x' highlights the whole horizontal axis, including the part past M. A separate O M segment (or wording that mentions this) would match the text better."
+    confidence: medium
+summary: "Faithful redraw: every line, end point, label (O, N, P, M, x, y, r, theta) and the lighter stroke of O P match the scan to within a line's width, and the x-axis has no arrowhead, as in the scan. The only findings are a small gap at O in the print that may be an artifact, and a highlight for O M that covers the whole axis."

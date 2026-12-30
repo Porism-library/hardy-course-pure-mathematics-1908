@@ -1,0 +1,7 @@
+# ch10-figure-79 (Fig. 79, level curves of |sin z − 2|)
+
+- Measured with `sample 10` (columns and rows) and zooms on the three crossings, the line ends, and the column of numerals. Real axis at y ≈ 295, running x 5–567. Imaginary axis at x ≈ 158.5, running y 2–603 and leaning about one unit to the right going up. Crossings: −π/2 (33.8, 295.3), π/2 (286.9, 295.1), 3π/2 (541, 294.6).
+- Curve I: two circles of radius about 27, centred at (286.2, 396.4) and (285.5, 193.3). II: a figure of eight drawn as one closed spline that passes twice through the π/2 crossing. III: a closed oval traced row by row. IV: two arcs, upper and lower, that cross at −π/2 and 3π/2 and run about 20 units past each crossing, as printed. V, VI and VII: each is two separate open wavy lines, one above and one below; I traced their ends by zooming in.
+- The text (c = 2; curves I–VII for k = .58, 1.00, 1.73, 3.00, 5.20, 9.00, 15.59) agrees with what is drawn: k = 1 crosses itself at π/2, and k = 3 crosses itself at −π/2 and 3π/2. The text gives no other incidences, so I traced everything else from the scan, not from a formula.
+- Labels: the numerals I to VII stand in a column above π/2, just under each curve's top. The scan prints "I" followed by a small mid-height dot. I set it as "I." because I cannot tell whether the dot is a printed full stop or a speck. The axis labels −π/2, 0, π/2 and 3π/2 sit above the axis, as in the scan, but are set smaller than the scan's bold type.
+- Ignored as specks: a small mark near (49, 583), and dots near (156, 191) and (478, 288).

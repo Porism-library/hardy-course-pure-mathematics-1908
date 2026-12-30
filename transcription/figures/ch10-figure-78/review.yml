@@ -1,0 +1,9 @@
+figure: ch10-figure-78
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations x-pi and curve-III; the figure of eight's ends on the real axis, x = 185 (0) and x = 440 (pi)"
+    scan_shows: "The figure of eight (curve III) reaches the real axis at its left end at the origin, where it meets the vertical axis beside the label 0, and at its right end at x = 440, right where the label pi sits. This fits the function: |sin z - 1/2| = 1/2 at z = 0 and z = pi, which is curve III's value of k, .50. So the label pi marks the right end of the figure of eight."
+    redraw_shows: "The drawing matches the scan. But the annotations place pi 'just inside the right end of curve four as drawn' and say curve III's left loop 'just touches the vertical axis as drawn'. They never say that curve III passes through 0 and pi, so a listener can't tell that the loops end at those two marked points. Suggest: 'Pi, where the right loop of the figure of eight, curve three, meets the real axis', and 'its loops reach the real axis at 0 and at pi'. The surrounding text doesn't state this incidence, so this is minor, not must-fix."
+    confidence: medium
+summary: "Every curve, crossing, centre circle, label and stroke in the redraw matches the scan within a line's width, and the overlay shows no misplaced ink. The only finding is minor: the annotations could say that the figure of eight's loops end on the real axis at 0 and pi."

@@ -183,7 +183,7 @@
                         yf'(xy) = f'(x),\quad xf'(xy) = f'(y);
                     </md>
                     and so, eliminating <m>f'(xy)</m>, <m>xf'(x) = yf'(y)</m>.
-                    But if this is true<fn xml:id="ch9-corrected-1">The original prints <q>if this if true</q>, an apparent typo.</fn> for every pair of values of <m>x</m> and <m>y</m>, we must have <m>xf'(x) = C</m>, or <m>f'(x) = C/x</m>, where <m>C</m> is a constant.
+                    But if this is true<fn xml:id="ch9-corrected-1">The original prints <q>if this if true</q>, an apparent typo for <q>if this is true</q>.</fn> for every pair of values of <m>x</m> and <m>y</m>, we must have <m>xf'(x) = C</m>, or <m>f'(x) = C/x</m>, where <m>C</m> is a constant.
                     Hence
                     <md>
                         f(x) = \int \frac{C}{x}\, dx + C' = C\log x + C'.
@@ -301,7 +301,7 @@
             formed of two simply infinite series arranged one after the other.
             But this is not all.
             Consider the function <m>\log\log x</m>, the logarithm of <m>\log x</m>.
-            Since <m>(\log x)/x^\alpha \to 0</m>, for all positive values of <m>\alpha</m>, it follows<fn xml:id="ch9-corrected-2">The original prints <m>x</m>, an apparent misprint. The limit is taken in <m>x</m>.</fn> on putting <m>x = \log y</m> that
+            Since <m>(\log x)/x^\alpha \to 0</m>, for all positive values of <m>\alpha</m>, it follows<fn xml:id="ch9-corrected-2">The original prints <m>x</m>, an apparent misprint for <m>\alpha</m>. The limit is taken in <m>x</m>.</fn> on putting <m>x = \log y</m> that
             <md>
                 (\log\log y)/(\log y)^\alpha = (\log x)/x^\alpha \to 0.
             </md>
@@ -589,7 +589,7 @@
             <exercise xml:id="ch9-ex-LXXXVII-3">
                 <p>
                     Prove that <m>(e^{ax}-1)/x \to a</m> as <m>x\to 0</m>.
-                    [Applying the Mean Value Theorem, we obtain <m>e^{ax}-1 = axe^{a\xi}</m><fn xml:id="ch9-corrected-3">The original prints <m>ae^{a\xi}</m>, an apparent misprint. The Mean Value Theorem gives the factor <m>x</m>.</fn> where <m>0 \lt \xi \lt x</m>.]
+                    [Applying the Mean Value Theorem, we obtain <m>e^{ax}-1 = axe^{a\xi}</m><fn xml:id="ch9-corrected-3">The original prints <m>ae^{a\xi}</m>, an apparent misprint for <m>axe^{a\xi}</m>. The Mean Value Theorem gives the factor <m>x</m>.</fn> where <m>0 \lt \xi \lt x</m>.]
                 </p>
             </exercise>
         </exercises>
@@ -1056,7 +1056,7 @@
             <exercise xml:id="ch9-ex-LXXXIX-24">
                 <p>
                     If <m>y = \cosh x</m>, <m>x = \log\{y \pm \surd(y^2-1)\}</m>.
-                    If <m>y = \sinh x</m>, <m>x = \log\{y + \surd(y^2+1)\}</m><fn xml:id="ch9-corrected-4">The original prints <m>y^2-1</m>, an apparent misprint. It is the inverse of <m>\sinh</m>.</fn>.
+                    If <m>y = \sinh x</m>, <m>x = \log\{y + \surd(y^2+1)\}</m><fn xml:id="ch9-corrected-4">The original prints <m>y^2-1</m>, an apparent misprint for <m>y^2+1</m>. It is the inverse of <m>\sinh</m>.</fn>.
                     If <m>y = \tanh x</m>, <m>x = \frac{1}{2}\log\{(1+y)/(1-y)\}</m>.
                     Account for the ambiguity of sign in the first case.
                 </p>
@@ -1276,7 +1276,7 @@
                         \sum_{n_0}^\infty \frac{1}{n\log n\log_2n\dots\log_{k-1}n\,(\log_kn)^s},\quad \int_a^\infty \frac{dx}{x\log x\log_2x\dots\log_{k-1}x\,(\log_kx)^s}
                     </md>
                     <em>are convergent if <m>s \gt 1</m>, divergent if <m>s \leqq 1</m>,</em> <m>n_0</m> and <m>a</m> being any numbers sufficiently great to ensure that <m>\log_kn</m> and <m>\log_kx</m> are positive for <m>n \geqq n_0</m> or <m>x \geqq a</m>.
-                    [These values of <m>n_0</m> and <m>a</m> increase very rapidly as <m>k</m> increases: thus <m>\log x \gt 0</m> requires <m>x \gt 1</m>, <m>\log_2x \gt 0</m> requires <m>x \gt e</m>, <m>\log\log\log x \gt 0</m> requires <m>x \gt e^e</m><fn xml:id="ch9-corrected-5">The original prints <m>\log\log x</m>, an apparent misprint. <m>\log\log x</m> is <m>\log_2x</m>, of which the text has just spoken.</fn>, and so on; and it is easy to see that <m>e^e \gt 10</m>, <m>e^{e^e} \gt e^{10} \gt 20{,}000</m>, <m>e^{e^{e^e}} \gt e^{20{,}000} \gt 10^{8000}</m>.
+                    [These values of <m>n_0</m> and <m>a</m> increase very rapidly as <m>k</m> increases: thus <m>\log x \gt 0</m> requires <m>x \gt 1</m>, <m>\log_2x \gt 0</m> requires <m>x \gt e</m>, <m>\log\log\log x \gt 0</m> requires <m>x \gt e^e</m><fn xml:id="ch9-corrected-5">The original prints <m>\log\log x</m>, an apparent misprint for <m>\log\log\log x</m>. <m>\log\log x</m> is <m>\log_2x</m>, of which the text has just spoken.</fn>, and so on; and it is easy to see that <m>e^e \gt 10</m>, <m>e^{e^e} \gt e^{10} \gt 20{,}000</m>, <m>e^{e^{e^e}} \gt e^{20{,}000} \gt 10^{8000}</m>.
                     The reader should observe the extreme rapidity with which the higher exponential functions, such as <m>e^{e^x}</m> and <m>e^{e^{e^x}}</m>, increase with <m>x</m>.
                     The same remark of course applies to such functions as <m>a^{a^x}</m> and <m>a^{a^{a^x}}</m>, where <m>a</m> has any value greater than unity.
                     It has been computed that <m>9^{9^9}</m> has 369,693,100 figures, while <m>10^{10^{10}}</m> has of course 10,000,000,000.
@@ -1541,7 +1541,7 @@
             </exercise>
             <exercise xml:id="ch9-ex-XCII-8">
                 <p>
-                    Prove that <m>\Sigma(n/n!) = e</m>, <m>\Sigma(n^2/n!) = 2e</m>, <m>\Sigma(n^3/n!) = 5e</m>, and that <m>\Sigma(n^k/n!)</m>, where <m>k</m> is any positive integer<fn xml:id="ch9-corrected-7">The original prints <q>where <m>k</m> any</q>, an apparent misprint.</fn>, is a positive integral multiple of <m>e</m>.
+                    Prove that <m>\Sigma(n/n!) = e</m>, <m>\Sigma(n^2/n!) = 2e</m>, <m>\Sigma(n^3/n!) = 5e</m>, and that <m>\Sigma(n^k/n!)</m>, where <m>k</m> is any positive integer<fn xml:id="ch9-corrected-7">The original prints <q>where <m>k</m> any</q>, an apparent misprint for <q>where <m>k</m> is any</q>.</fn>, is a positive integral multiple of <m>e</m>.
                 </p>
             </exercise>
             <exercise xml:id="ch9-ex-XCII-9">
@@ -1625,7 +1625,7 @@
                 R_m = (-1)^m\int_0^\xi \frac{u^m\, du}{1-u},
             </md>
             which shows that <m>R_m</m> has the sign of <m>(-1)^m</m>.
-            Also, since the greatest value of <m>1/(1-u)</m> in the range of integration is <m>1/(1-\xi)</m>, we have<fn xml:id="ch9-corrected-8">The original prints <m>\xi^m</m>, an apparent misprint. It is the value of the integral.</fn>
+            Also, since the greatest value of <m>1/(1-u)</m> in the range of integration is <m>1/(1-\xi)</m>, we have<fn xml:id="ch9-corrected-8">The original prints <m>\xi^m</m>, an apparent misprint for <m>\xi^{m+1}</m>. It is the value of the integral.</fn>
             <md>
                 0 \lt |R_m| \lt \frac{1}{1-\xi}\int_0^\xi u^m\, du = \frac{\xi^{m+1}}{(m+1)(1-\xi)} \lt \frac{1}{(m+1)(1-\xi)}:
             </md>
@@ -2126,7 +2126,7 @@
         </exercise>
         <exercise xml:id="ch9-misc-13">
             <p>
-                Prove that if <m>x</m> is positive then <m>n\log\{\frac{1}{2}(1+x^{1/n})\}\to \frac{1}{2}\log x</m><fn xml:id="ch9-corrected-9">The original prints <m>-\frac{1}{2}\log x</m>, an apparent misprint. The function is positive when <m>x &gt; 1</m>.</fn> as <m>n\to\infty</m>.
+                Prove that if <m>x</m> is positive then <m>n\log\{\frac{1}{2}(1+x^{1/n})\}\to \frac{1}{2}\log x</m><fn xml:id="ch9-corrected-9">The original prints <m>-\frac{1}{2}\log x</m>, an apparent misprint for <m>\frac{1}{2}\log x</m>. The function is positive when <m>x &gt; 1</m>.</fn> as <m>n\to\infty</m>.
                 [We have
                 <md>
                     n\log\{\tfrac{1}{2}(1+x^{1/n})\} = n\log\{1 - \tfrac{1}{2}(1-x^{1/n})\} = \tfrac{1}{2}n(1-x^{1/n})\frac{\log(1-u)}{u}
@@ -2264,7 +2264,7 @@
             <p>
                 <!-- page 371 (PDF 391) -->
                 Prove that if <m>{D_x}^ne^{-x^2} = e^{-x^2}\phi_n(x)</m> then (i) <m>\phi_n(x)</m> is a polynomial of degree <m>n</m>, (ii) <m>\phi_{n+1} = -2x\phi_n + \phi_n'</m>, and (iii) all the roots of <m>\phi_n = 0</m> are real and distinct, and separated by those of <m>\phi_{n-1} = 0</m>.
-                [To prove (iii) assume the truth of the result for <m>n = 1, 2, \dots \kappa</m>, and consider the signs of <m>\phi_{\kappa+1}</m> for the <m>\kappa</m> values of <m>x</m> for which <m>\phi_\kappa = 0</m><fn xml:id="ch9-corrected-10">The original prints <m>n</m>, an apparent misprint. The degree of <m>\phi_\kappa</m> is <m>\kappa</m>.</fn> and for large (positive or negative) values of <m>x</m>.]
+                [To prove (iii) assume the truth of the result for <m>n = 1, 2, \dots \kappa</m>, and consider the signs of <m>\phi_{\kappa+1}</m> for the <m>\kappa</m> values of <m>x</m> for which <m>\phi_\kappa = 0</m><fn xml:id="ch9-corrected-10">The original prints <m>n</m>, an apparent misprint for <m>\kappa</m>. The degree of <m>\phi_\kappa</m> is <m>\kappa</m>.</fn> and for large (positive or negative) values of <m>x</m>.]
             </p>
         </exercise>
         <exercise xml:id="ch9-misc-28">

@@ -342,7 +342,7 @@
             </exercise>
             <exercise xml:id="ch2-ex-VIII-3">
                 <p>
-                    More generally, the point which divides <m>PQ</m><fn xml:id="ch2-corrected-1">The original prints <q>line</q>, an apparent typo. The coordinates that follow are those of a point.</fn> in the ratio <m>\mu : \lambda</m> is the point <m>(\lambda a+\mu\alpha)/(\lambda+\mu)</m>, <m>(\lambda b+\mu\beta)/(\lambda+\mu)</m>.
+                    More generally, the point which divides <m>PQ</m><fn xml:id="ch2-corrected-1">The original prints <q>line</q>, an apparent typo for <q>point</q>. The coordinates that follow are those of a point.</fn> in the ratio <m>\mu : \lambda</m> is the point <m>(\lambda a+\mu\alpha)/(\lambda+\mu)</m>, <m>(\lambda b+\mu\beta)/(\lambda+\mu)</m>.
                     These expressions give, if the ratio <m>\mu : \lambda</m> is properly chosen, the coordinates of any point on the line <m>PQ</m>.
                 </p>
             </exercise>
@@ -887,7 +887,7 @@
             </p>
 
             <p>
-                Any number of additional points on the graph may be found by assigning other special values to <m>x</m>: thus the values<fn xml:id="ch2-corrected-2">The original prints the last value as <m>3</m>, an apparent misprint. The value 3 stands before.</fn>
+                Any number of additional points on the graph may be found by assigning other special values to <m>x</m>: thus the values<fn xml:id="ch2-corrected-2">The original prints the last value as <m>3</m>, an apparent misprint for <m>-3</m>. The value 3 stands before.</fn>
                 <md>
                     x = \tfrac{1}{2},\ 2,\ 3,\ -\tfrac{1}{2},\ -2,\ -3
                 </md>
@@ -3505,7 +3505,7 @@
         </exercise>
         <exercise xml:id="ch2-misc-9">
             <p>
-                The roots of <m>x^4+nx^3+px^2+qx+r=0</m> are the abscissae of the points of intersection of the parabola <m>x^2=y-\frac{1}{2}nx</m>, and the circle<fn xml:id="ch2-corrected-3">The original prints <m>\tfrac{1}{8}n^2</m>, an apparent misprint. The elimination gives it.</fn>
+                The roots of <m>x^4+nx^3+px^2+qx+r=0</m> are the abscissae of the points of intersection of the parabola <m>x^2=y-\frac{1}{2}nx</m>, and the circle<fn xml:id="ch2-corrected-3">The original prints <m>\tfrac{1}{8}n^2</m>, an apparent misprint for <m>\tfrac{1}{8}n^3</m>. The elimination gives it.</fn>
                 <md>
                     x^2+y^2+(\tfrac{1}{8}n^3-\tfrac{1}{2}pn+\tfrac{1}{2}n+q)x+(p-1-\tfrac{1}{4}n^2)y+r=0.
                 </md>
@@ -3604,7 +3604,7 @@
         </exercise>
         <exercise xml:id="ch2-misc-21">
             <p>
-                The equation of the circle described on the line joining <m>(x', y')</m> and <m>(x'', y'')</m><fn xml:id="ch2-corrected-4">The original prints <m>(x, y)</m> and <m>(x', y')</m>, an apparent misprint. The equation has these points.</fn> as diameter is <m>(x-x')(x-x'')+(y-y')(y-y'')=0</m>.
+                The equation of the circle described on the line joining <m>(x', y')</m> and <m>(x'', y'')</m><fn xml:id="ch2-corrected-4">The original prints <m>(x, y)</m> and <m>(x', y')</m>, an apparent misprint for <m>(x', y')</m> and <m>(x'', y'')</m>. The equation has these points.</fn> as diameter is <m>(x-x')(x-x'')+(y-y')(y-y'')=0</m>.
             </p>
         </exercise>
         <exercise xml:id="ch2-misc-22">
@@ -3752,7 +3752,7 @@
         </exercise>
         <exercise xml:id="ch2-misc-37">
             <p>
-                If <m>L_r=a_rx+b_ry+c_r</m><fn xml:id="ch2-corrected-5">The original prints <m>\lambda_r</m>, an apparent misprint. The four lines are <m>L_1</m> to <m>L_4</m>.</fn>, the equation <m>\lambda L_1L_3+\mu L_2L_4=0</m> is the general equation of a conic circumscribing the quadrangle formed by the four lines <m>L_1=0</m>, <m>L_2=0</m>, <m>L_3=0</m>, <m>L_4=0</m> taken in order.
+                If <m>L_r=a_rx+b_ry+c_r</m><fn xml:id="ch2-corrected-5">The original prints <m>\lambda_r</m>, an apparent misprint for <m>L_r</m>. The four lines are <m>L_1</m> to <m>L_4</m>.</fn>, the equation <m>\lambda L_1L_3+\mu L_2L_4=0</m> is the general equation of a conic circumscribing the quadrangle formed by the four lines <m>L_1=0</m>, <m>L_2=0</m>, <m>L_3=0</m>, <m>L_4=0</m> taken in order.
             </p>
         </exercise>
         <exercise xml:id="ch2-misc-38">

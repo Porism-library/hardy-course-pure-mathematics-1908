@@ -835,12 +835,12 @@
                 <p>
                     A general proof of this theorem, applying not only to polynomials but to other classes of functions, will be given later.
                     The following is an algebraical proof valid for polynomials only.
-                    We suppose that <m>\alpha</m>, <m>\beta</m> are two successive roots, repeated respectively <m>m</m> and <m>n</m> times, so that<fn xml:id="ch6-corrected-1">The original prints <m>y-\beta</m>, an apparent misprint. <m>\beta</m> is a root of <m>\phi(x)</m>.</fn>
+                    We suppose that <m>\alpha</m>, <m>\beta</m> are two successive roots, repeated respectively <m>m</m> and <m>n</m> times, so that<fn xml:id="ch6-corrected-1">The original prints <m>y-\beta</m>, an apparent misprint for <m>x-\beta</m>. <m>\beta</m> is a root of <m>\phi(x)</m>.</fn>
                     <md>
                         \phi(x)=(x-\alpha)^m(x-\beta)^n\theta(x),
                     </md>
                     where <m>\theta(x)</m> is a polynomial which has the same sign, say the positive sign, for <m>\alpha \leqq x \leqq \beta</m>.
-                    Then<fn xml:id="ch6-corrected-2">The original prints <m>y-\beta</m> throughout, an apparent misprint. <m>\beta</m> is a root of <m>\phi(x)</m>.</fn>
+                    Then<fn xml:id="ch6-corrected-2">The original prints <m>y-\beta</m> throughout, an apparent misprint for <m>x-\beta</m>. <m>\beta</m> is a root of <m>\phi(x)</m>.</fn>
                     <md>
                         <mrow>\phi'(x)\amp =(x-\alpha)^m(x-\beta)^n\theta'(x)+\{m(x-\alpha)^{m-1}(x-\beta)^n+n(x-\alpha)^m(x-\beta)^{n-1}\}\theta(x)</mrow>
                         <mrow>\amp =(x-\alpha)^{m-1}(x-\beta)^{n-1}[(x-\alpha)(x-\beta)\theta'(x)+\{m(x-\beta)+n(x-\alpha)\}\theta(x)]</mrow>
@@ -1537,7 +1537,7 @@
         </p>
 
         <p>
-            But there <em>will certainly be a maximum for <m>x=\xi</m> if <m>\phi'(\xi)=0</m>, <m>\phi'(x) \gt 0</m> for all values of <m>x</m> less than but near to <m>\xi</m>, and <m>\phi'(x) \lt 0</m> for all values of <m>x</m> greater than but near to <m>\xi</m></em><fn xml:id="ch6-corrected-3">The original prints <m>x</m>, an apparent misprint. The maximum is at <m>\xi</m>.</fn><fn xml:id="ch6-corrected-4">The original prints <m>x</m>, an apparent misprint. The maximum is at <m>\xi</m>.</fn>: and if the signs of these two inequalities are reversed there will certainly be a minimum.
+            But there <em>will certainly be a maximum for <m>x=\xi</m> if <m>\phi'(\xi)=0</m>, <m>\phi'(x) \gt 0</m> for all values of <m>x</m> less than but near to <m>\xi</m>, and <m>\phi'(x) \lt 0</m> for all values of <m>x</m> greater than but near to <m>\xi</m></em><fn xml:id="ch6-corrected-3">The original prints <m>x</m>, an apparent misprint for <m>\xi</m>. The maximum is at <m>\xi</m>.</fn><fn xml:id="ch6-corrected-4">The original prints <m>x</m>, an apparent misprint for <m>\xi</m>. The maximum is at <m>\xi</m>.</fn>: and if the signs of these two inequalities are reversed there will certainly be a minimum.
         </p>
 
         <p>
@@ -1685,7 +1685,7 @@
                         <mrow>C_{2m}\amp =\cos x-1+\frac{x^2}{2!}-\dots-(-1)^m\frac{x^{2m}}{2m!},</mrow>
                         <mrow>S_{2m+1}\amp =\sin x-x+\frac{x^3}{3!}-\dots-(-1)^m\frac{x^{2m+1}}{(2m+1)!},</mrow>
                     </md>
-                    and <m>x \gt 0</m>, then <m>C_{2m} \gtrless 0</m><fn xml:id="ch6-corrected-5">The original prints <m>C_m</m>, an apparent misprint. It is the function just defined.</fn> and <m>S_{2m+1} \gtrless 0</m> according as <m>m</m> is odd or even.
+                    and <m>x \gt 0</m>, then <m>C_{2m} \gtrless 0</m><fn xml:id="ch6-corrected-5">The original prints <m>C_m</m>, an apparent misprint for <m>C_{2m}</m>. It is the function just defined.</fn> and <m>S_{2m+1} \gtrless 0</m> according as <m>m</m> is odd or even.
                 </p>
             </exercise>
             <exercise xml:id="ch6-ex-XLVIII-6">
@@ -1777,7 +1777,7 @@
             </exercise>
             <exercise xml:id="ch6-ex-XLVIII-19">
                 <p>
-                    Discuss the maxima and minima of the function<fn xml:id="ch6-corrected-6">The original prints <m>c</m> in the denominator, an apparent misprint. The next lines have <m>C</m> for this coefficient.</fn>
+                    Discuss the maxima and minima of the function<fn xml:id="ch6-corrected-6">The original prints <m>c</m> in the denominator, an apparent misprint for <m>C</m>. The next lines have <m>C</m> for this coefficient.</fn>
                     <md>
                         y=(ax^2+2bx+c)/(Ax^2+2Bx+C),
                     </md>
@@ -1785,7 +1785,7 @@
                 </p>
                 <p>
                     [We may suppose <m>a</m> and <m>A</m> positive.
-                    The derivative vanishes if<fn xml:id="ch6-corrected-7">The original prints <m>Bx+c</m>, an apparent misprint. The derivative of the fraction has it.</fn>
+                    The derivative vanishes if<fn xml:id="ch6-corrected-7">The original prints <m>Bx+c</m>, an apparent misprint for <m>Bx+C</m>. The derivative of the fraction has it.</fn>
                     <md>
                         <mrow xml:id="ch6-ex-XLVIII-19-eq-1">(ax+b)(Bx+C)-(Ax+B)(bx+c)=0 \tag{1}</mrow>
                     </md>
@@ -2241,7 +2241,7 @@
         </p>
 
         <p>
-            The derivative of <m>F\{f(x)\}</m> is by definition<fn xml:id="ch6-corrected-8">The original prints <m>F\{f(x+h)-f(x)\}</m>, an apparent misprint. It is the derivative of <m>F\{f(x)\}</m>.</fn>
+            The derivative of <m>F\{f(x)\}</m> is by definition<fn xml:id="ch6-corrected-8">The original prints <m>F\{f(x+h)-f(x)\}</m>, an apparent misprint for <m>F\{f(x+h)\}-F\{f(x)\}</m>. It is the derivative of <m>F\{f(x)\}</m>.</fn>
             <md>
                 \lim\frac{F\{f(x+h)\}-F\{f(x)\}}{h}.
             </md>
@@ -2295,7 +2295,7 @@
             <exercise xml:id="ch6-ex-L-1">
                 <p>
                     Consider<!-- Original: footnote * on page 217, on the heading "Examples L." --><fn xml:id="ch6-fn-6">In these examples it is assumed that the constants <m>a</m>, <m>b</m>, <m>\dots</m> which occur have such values that the functions which involve them are real.</fn> the function <m>\phi(x)=\surd(a^2+x^2)</m>.
-                    This function may be expressed in the form <m>F\{f(x)\}</m>, where <m>f(x)=a^2+x^2</m>, <m>F(y)=\sqrt{y}</m>, and so <m>f'(x)=2x</m>, <m>F'(y)=\frac{1}{2}/\sqrt{y}</m><fn xml:id="ch6-corrected-9">The original prints <m>\frac{1}{2}\sqrt{y}</m>, an apparent misprint. It is the derivative of <m>\sqrt{y}</m>.</fn>.
+                    This function may be expressed in the form <m>F\{f(x)\}</m>, where <m>f(x)=a^2+x^2</m>, <m>F(y)=\sqrt{y}</m>, and so <m>f'(x)=2x</m>, <m>F'(y)=\frac{1}{2}/\sqrt{y}</m><fn xml:id="ch6-corrected-9">The original prints <m>\frac{1}{2}\sqrt{y}</m>, an apparent misprint for <m>\frac{1}{2}/\sqrt{y}</m>. It is the derivative of <m>\sqrt{y}</m>.</fn>.
                     Thus <m>\phi'(x)=x/\surd(a^2+x^2)</m>.
                 </p>
             </exercise>
@@ -2540,7 +2540,7 @@
             <statement>
                 <p>
                     If <m>\psi(x)</m> is the derivative of <m>\phi(x)</m>, we call <m>\phi(x)</m> the <term>integral</term> or <term>integral function</term> of <m>\psi(x)</m>.
-                    The operation of forming <m>\phi(x)</m> from <m>\psi(x)</m><fn xml:id="ch6-corrected-10">The original prints <q><m>\psi(x)</m> from <m>\phi(x)</m></q>, an apparent misprint. <m>\phi(x)</m> is the integral of <m>\psi(x)</m>.</fn> we call <term>integration</term>.
+                    The operation of forming <m>\phi(x)</m> from <m>\psi(x)</m><fn xml:id="ch6-corrected-10">The original prints <q><m>\psi(x)</m> from <m>\phi(x)</m></q>, an apparent misprint for <q><m>\phi(x)</m> from <m>\psi(x)</m></q>. <m>\phi(x)</m> is the integral of <m>\psi(x)</m>.</fn> we call <term>integration</term>.
                 </p>
             </statement>
         </definition>
@@ -2997,7 +2997,7 @@
 
         <p>
             <!-- The a in "c = a²" is bolder than the a's beside it; read as a, the constant of the integral (4). -->
-            If in particular <m>a=1</m>, <m>b=0</m>, <m>c=a^2</m> we obtain<fn xml:id="ch6-corrected-11">The original prints <m>dt</m>, an apparent misprint. The variable is <m>x</m>.</fn>
+            If in particular <m>a=1</m>, <m>b=0</m>, <m>c=a^2</m> we obtain<fn xml:id="ch6-corrected-11">The original prints <m>dt</m>, an apparent misprint for <m>dx</m>. The variable is <m>x</m>.</fn>
             <md>
                 <mrow xml:id="ch6-art-118-eq-4">\int\frac{dx}{\surd(x^2+a^2)}=\log\{x+\surd(x^2+a^2)\} \tag{4}</mrow>
             </md>
@@ -4108,7 +4108,7 @@
                 <md>
                     f(x)=\{1/(\sin x-\sin a)\}-\{1/(x-a)\}\sec a,
                 </md>
-                then<fn xml:id="ch6-corrected-12">The original prints <m>f(a)</m>, an apparent misprint. The limit is taken as <m>x \to a</m>.</fn>
+                then<fn xml:id="ch6-corrected-12">The original prints <m>f(a)</m>, an apparent misprint for <m>f(x)</m>. The limit is taken as <m>x \to a</m>.</fn>
                 <md>
                     \frac{d}{da}\{\lim_{x\to a}f(x)\}-\lim_{x\to a}f'(x)=\tfrac{3}{4}\sec^3 a-\tfrac{5}{12}\sec a.
                 </md>
@@ -4277,7 +4277,7 @@
             </p>
             <p>
                 <!-- page 248 (PDF 268) -->
-                A formula such as this is called a <term>formula of reduction</term>; it enables us to calculate <m>\displaystyle\int\frac{dx}{(x^2+px+q)^n}</m> in terms of <m>\displaystyle\int\frac{dx}{(x^2+px+q)^{n-1}}</m>, and so<fn xml:id="ch6-corrected-13">The original prints <m>n+1</m>, an apparent misprint. The formula reduces the index.</fn> to evaluate the integral whenever <m>n</m> is a positive integer.]
+                A formula such as this is called a <term>formula of reduction</term>; it enables us to calculate <m>\displaystyle\int\frac{dx}{(x^2+px+q)^n}</m> in terms of <m>\displaystyle\int\frac{dx}{(x^2+px+q)^{n-1}}</m>, and so<fn xml:id="ch6-corrected-13">The original prints <m>n+1</m>, an apparent misprint for <m>n-1</m>. The formula reduces the index.</fn> to evaluate the integral whenever <m>n</m> is a positive integer.]
             </p>
             <p>
                 (ii) If <m>\displaystyle I_{p,q}=\int x^p(1+x)^q\,dx</m>, show that
@@ -4320,7 +4320,7 @@
                 </md>
             </p>
             <p>
-                (vii) If <m>\displaystyle I_n=\int\tan^n x\,dx</m>, then <m>I_n+I_{n-2}=(\tan^{n-1}x)/(n-1)</m><fn xml:id="ch6-corrected-14">The original prints <m>\theta</m>, an apparent misprint. The variable is <m>x</m>.</fn>.
+                (vii) If <m>\displaystyle I_n=\int\tan^n x\,dx</m>, then <m>I_n+I_{n-2}=(\tan^{n-1}x)/(n-1)</m><fn xml:id="ch6-corrected-14">The original prints <m>\theta</m>, an apparent misprint for <m>x</m>. The variable is <m>x</m>.</fn>.
             </p>
             <p>
                 (viii) If <m>\displaystyle I_{m,n}=\int\cos^m x\sin^n x\,dx</m>, then

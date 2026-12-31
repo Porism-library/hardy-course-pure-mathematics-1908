@@ -1,0 +1,9 @@
+figure: ch6-figure-15
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the label O, at (45, 28)"
+    scan_shows: "O is the point where the two axes meet. The text uses it in the area O N P P nought."
+    redraw_shows: "The label O hangs only under the vertical-axis node, not under the axes group (\"the axes, meeting at O\") or the horizontal axis. A listener can find it, but the grouping is lopsided."
+    confidence: low
+summary: "The redraw is faithful. The axes, curve, three ordinates, P R and all nine labels match the scan in place, shape and how they meet; I checked the curve at several x values and it lies within about 3 units of the scan. The only finding is a minor grouping choice in the annotations."

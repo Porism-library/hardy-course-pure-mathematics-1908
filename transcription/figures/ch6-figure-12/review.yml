@@ -1,0 +1,9 @@
+figure: ch6-figure-12
+findings:
+  - kind: place
+    severity: minor
+    where: "the upper-right parabola y = x^2, near (426, 508), just below where the wavy curve's last straight run joins it"
+    scan_shows: "The upper-right parabola runs smoothly from about (400, 440) to its top end at (440, 578). It bends evenly and has no corner where the wavy curve's straight run merges into it near y = 505."
+    redraw_shows: "The spline has a visible corner at about (426, 508). Its slope drops from about 2.9 to 2.3 between x = 412 and 426, then jumps to about 4.7, so the curve looks broken there (redraw.png, around pixel (845, 160)). The cause is the spline points (420,494),(426,508),(432,536). The curve stays within about a line's width of the scan's."
+    confidence: high
+summary: "Faithful: both parabolas, the axes, the label O, and the wavy curve with its touchings (upper at x≈257, 288, 342; lower at x≈271, 304, 369) and its merge into the upper parabola near (426, 508) all match the scan, and the annotations are correct. The one difference is a slight corner in the upper-right parabola near (426, 508)."

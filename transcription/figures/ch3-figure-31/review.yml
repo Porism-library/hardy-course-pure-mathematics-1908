@@ -1,0 +1,15 @@
+figure: ch3-figure-31
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation groups 'spokes' and 'chain'"
+    scan_shows: "n/a (annotation structure)"
+    redraw_shows: "The annotation tree refers to 'spokes' and 'chain', but no element in diagram.xml has at=\"spokes\" or at=\"chain\". The spokes OP, OP1..OP5 and the chain segments PQ..TU are separate top-level elements. The tree reads correctly in ./fig annotations, but these two group stops may not highlight anything on screen. Wrapping the elements in <group at=\"spokes\"> and <group at=\"chain\"> would fix this."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation OP5"
+    scan_shows: "P with the superscript (V)"
+    redraw_shows: "Says 'printed P with five in roman numerals' and leaves out 'superscript', unlike the OP4 annotation."
+    confidence: high
+summary: "Every segment, arrowhead (on OP, PQ, QR at its crossing with ST, RS, ST, TU), crossing and label matches the scan to within a line's width, and the annotations are correct. The only findings are two small annotation issues: group refs with no matching element, and a wording gap in OP5."

@@ -36,8 +36,82 @@
         <!-- Original: Fig. 42 (no caption printed), page 186 -->
         <figure xml:id="ch6-figure-42">
             <caption/>
-            <image source="ch6-figure-1" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-1.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y with a curve rising from left to right. P is a point on the curve above M on the axis of x; a horizontal line through P runs to points R on either side. On the right, a point Q of the curve lies above N, with the vertical line N R Q; on the left, a point Q of the curve lies below the horizontal line, on the vertical line N Q R. The chords P Q and the tangent P T are drawn, and the angle psi is marked between the tangent and the horizontal line at P.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-1-diagram">
+                    <diagram dimensions="(729,425)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,729,425)">
+                        <definition>O=(53.3,49.5)</definition>
+                        <definition>P=(353.5,234.2)</definition>
+                        <definition>M=(353.3,48.6)</definition>
+                        <definition>Q1=(194.6,155.6)</definition>
+                        <definition>N1=(194.4,49.2)</definition>
+                        <definition>R1=(194.6,234.6)</definition>
+                        <definition>Q2=(514.6,353.2)</definition>
+                        <definition>N2=(514.0,47.9)</definition>
+                        <definition>R2=(514.4,233.6)</definition>
+                        <definition>T=(671,393)</definition>
+
+                        <line at="x-axis" endpoints="(O,(638,47.3))" thickness="2"/>
+                        <line at="y-axis" endpoints="(O,(54,413))" thickness="2"/>
+
+                        <spline at="curve" stroke="black" thickness="2.2"
+                          points="((30,103),(100,121.5),Q1,(270,187.8),P,(440,291.8),Q2,(565.4,407))"/>
+
+                        <line at="PM" endpoints="(P,M)" thickness="2"/>
+                        <line at="PR" endpoints="(R1,R2)" thickness="2"/>
+                        <line at="NQR-left" endpoints="(N1,R1)" thickness="2"/>
+                        <line at="NRQ-right" endpoints="(N2,Q2)" thickness="2"/>
+
+                        <line at="chord-left" endpoints="(Q1,P)" thickness="2"/>
+                        <line at="chord-right" endpoints="(P,Q2)" thickness="2"/>
+                        <line at="tangent" endpoints="(P,T)" thickness="2"/>
+                        <arc at="angle-psi" center="P" radius="60.5" range="(0,26.5)" degrees="yes" stroke="black" thickness="2"/>
+
+                        <label at="lab-O" anchor="(52,30)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(635,30)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(36,401)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-M" anchor="(350,30)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-N1" anchor="(192.5,30)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-N2" anchor="(513.5,30)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-P" anchor="(370,215)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-R1" anchor="(178,235)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-R2" anchor="(532.5,233.5)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-Q1" anchor="(210,140)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-Q2" anchor="(531.5,346)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-T" anchor="(677.5,375)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-psi" anchor="(428,252.5)" alignment="c"><m>\psi</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 42. Axes O X and O Y, and a curve rising from left to right through a fixed point P. Two positions of a variable point Q are shown, one on each side of P, with the chords P Q and the tangent P T. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at O.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal. M and the two points N lie on it."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, from O upward."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve, rising from left to right and bending upward, as drawn. It passes through the left Q, then P, then the right Q."/>
+                          <annotation ref="fixed-point" text="The fixed point P and its lines.">
+                            <annotation ref="P" text="P, the fixed point on the curve."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="PM" text="P M, parallel to O Y, from P down to M on O X."><annotation ref="lab-M"/></annotation>
+                            <annotation ref="PR" text="The line P R, parallel to O X through P, running to R on either side."/>
+                            <annotation ref="tangent" text="The tangent P T at P, touching the curve there and running up to the right, below the curve beyond P as drawn."><annotation ref="lab-T"/></annotation>
+                            <annotation ref="angle-psi" text="The angle psi, marked by an arc at P between the line P R and the tangent P T."><annotation ref="lab-psi"/></annotation>
+                          </annotation>
+                          <annotation ref="positions-of-Q" text="The two positions of Q, each with its ordinate Q N, its point R and its chord P Q.">
+                            <annotation ref="right-Q" text="Q to the right of P, so that h is positive.">
+                              <annotation ref="NRQ-right" text="Q N, parallel to O Y, from N on O X up through R on P R to Q on the curve, above P R."><annotation ref="lab-N2"/><annotation ref="lab-R2"/><annotation ref="lab-Q2"/></annotation>
+                              <annotation ref="chord-right" text="The chord P Q to the right Q, lying just above the curve, and steeper than the tangent."/>
+                            </annotation>
+                            <annotation ref="left-Q" text="Q to the left of P, so that h is negative and R Q is negative.">
+                              <annotation ref="NQR-left" text="Q N, parallel to O Y, from N on O X up through Q on the curve, below P R, to R on P R."><annotation ref="lab-N1"/><annotation ref="lab-Q1"/><annotation ref="lab-R1"/></annotation>
+                              <annotation ref="chord-left" text="The chord P Q to the left Q, lying just above the curve."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -137,8 +211,61 @@
         <!-- Original: Fig. 43 (no caption printed), page 188 -->
         <figure xml:id="ch6-figure-43">
             <caption/>
-            <image source="ch6-figure-2" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-2.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y. A broken line: a straight segment rises gently from a point of the axis of y, making an angle alpha with the horizontal, to the point P above x sub 0; from P a second, steeper segment rises, making an angle beta with the horizontal. Dotted horizontal lines mark the angles; a vertical line joins P to x sub 0.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-2-diagram">
+                    <diagram dimensions="(488,275)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,488,275)">
+                        <definition>O=(58,38)</definition>
+                        <definition>A=(58,112)</definition>
+                        <definition>P=(252,170.5)</definition>
+                        <definition>X0=(252,38)</definition>
+                        <definition>E=(315,262.5)</definition>
+
+                        <line at="x-axis" endpoints="(O,(413,38))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="(O,(58,244))" thickness="2.5"/>
+                        <label at="lab-O" anchor="(48,20)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(414,19)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(37,231)" alignment="c"><m>\mathrm{Y}</m></label>
+
+                        <line at="seg-alpha" endpoints="(A,P)" thickness="2.5"/>
+                        <line at="seg-beta" endpoints="(P,E)" thickness="4"/>
+                        <line at="ordinate" endpoints="(P,X0)" thickness="2.5"/>
+                        <label at="lab-x0" anchor="(247,20)" alignment="c"><m>x_0</m></label>
+                        <label at="lab-P" anchor="(265,155)" alignment="c"><m>\mathrm{P}</m></label>
+
+                        <line at="dash-alpha" endpoints="(A,(413,111))" thickness="2" dash="7 5"/>
+                        <line at="dash-beta" endpoints="(P,(457,170))" thickness="2.5" dash="7 5"/>
+                        <arc at="arc-alpha" center="A" radius="132" range="(-0.5,16.8)" degrees="yes" stroke="black" thickness="2"/>
+                        <arc at="arc-beta" center="P" radius="82" range="(0,55.6)" degrees="yes" stroke="black" thickness="2"/>
+                        <label at="lab-alpha" anchor="(170,127)" alignment="c"><m>\alpha</m></label>
+                        <label at="lab-beta" anchor="(300,200)" alignment="c"><m>\beta</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y, and a curve made of two straight lines meeting in an angle at P, above x nought. The left line makes the angle alpha with the horizontal, the right one the steeper angle beta. Three parts.">
+                          <annotation ref="axes" text="The axes, O X horizontal and O Y vertical, meeting at O.">
+                            <annotation ref="x-axis" text="The axis O X, carrying x nought."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve: two straight lines meeting at P.">
+                            <annotation ref="left-line" text="The left line, rising gently from a point of O Y to P, at the angle alpha with the horizontal; slope tan alpha.">
+                              <annotation ref="seg-alpha" text="The line itself, from O Y to P."/>
+                              <annotation ref="dash-alpha" text="A dotted horizontal line from its foot on O Y, running to the right."/>
+                              <annotation ref="arc-alpha" text="An arc between the line and the dotted horizontal, marking the angle alpha."><annotation ref="lab-alpha"/></annotation>
+                            </annotation>
+                            <annotation ref="P" text="P, the corner, where the two lines meet, above x nought."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="right-line" text="The right line, rising more steeply from P, at the angle beta with the horizontal; slope tan beta.">
+                              <annotation ref="seg-beta" text="The line itself, from P up to the right."/>
+                              <annotation ref="dash-beta" text="A dotted horizontal line from P, running to the right."/>
+                              <annotation ref="arc-beta" text="An arc between the line and the dotted horizontal through P, marking the angle beta."><annotation ref="lab-beta"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="ordinate" text="The vertical line from P down to x nought on O X."><annotation ref="lab-x0"/></annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -186,8 +313,63 @@
             <!-- Original: Fig. 44 (no caption printed), page 189 -->
             <figure xml:id="ch6-figure-44">
                 <caption/>
-                <image source="ch6-figure-3" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-3.pdf, which stays beside it. -->
                     <description><p>Axes O X and O Y. Two rectangles share the corner O: O M P N, and the slightly larger O M prime P prime N prime, with M prime to the right of M and N prime above N. The horizontal line through N and P meets M prime P prime at R, and P is joined to P prime.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch6-figure-3-diagram">
+                        <diagram dimensions="(575,425)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,575,425)">
+                            <definition>O=(60,39)</definition>
+                            <definition>Xend=(556,43)</definition>
+                            <definition>Yend=(55.8,418)</definition>
+                            <definition>N=(57.4,269.2)</definition>
+                            <definition>Np=(57,329.8)</definition>
+                            <definition>M=(358.5,42.2)</definition>
+                            <definition>Mp=(441.3,43)</definition>
+                            <definition>P=(356.4,272.8)</definition>
+                            <definition>Pp=(437.8,334)</definition>
+                            <definition>R=(438.7,273.9)</definition>
+
+                            <line at="x-axis" endpoints="(O,Xend)" thickness="2.5"/>
+                            <line at="y-axis" endpoints="(O,Yend)" thickness="2.5"/>
+
+                            <line at="NP" endpoints="(N,R)" thickness="2.2"/>
+                            <line at="MP" endpoints="(M,P)" thickness="2.2"/>
+                            <line at="NpPp" endpoints="(Np,Pp)" thickness="2.2"/>
+                            <line at="MpPp" endpoints="(Mp,Pp)" thickness="2.2"/>
+                            <line at="PPp" endpoints="(P,Pp)" thickness="2.2"/>
+
+                            <label at="lab-O" anchor="(57,22)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-X" anchor="(549,23)" alignment="c"><m>\mathrm{X}</m></label>
+                            <label at="lab-Y" anchor="(37,404)" alignment="c"><m>\mathrm{Y}</m></label>
+                            <label at="lab-N" anchor="(36,268)" alignment="c"><m>\mathrm{N}</m></label>
+                            <label at="lab-Np" anchor="(38,328)" alignment="c"><m>\mathrm{N'}</m></label>
+                            <label at="lab-M" anchor="(364,22)" alignment="c"><m>\mathrm{M}</m></label>
+                            <label at="lab-Mp" anchor="(448,22)" alignment="c"><m>\mathrm{M'}</m></label>
+                            <label at="lab-P" anchor="(334,252)" alignment="c"><m>\mathrm{P}</m></label>
+                            <label at="lab-Pp" anchor="(456,332)" alignment="c"><m>\mathrm{P'}</m></label>
+                            <label at="lab-R" anchor="(455,271)" alignment="c"><m>\mathrm{R}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Rates of variation. Axes O X and O Y, the rectangle O M P N for x, the larger rectangle O M prime P prime N prime for x plus h, the point R where N P meets M prime P prime, and the segment P P prime. Three parts.">
+                              <annotation ref="axes" text="The axes, meeting at O.">
+                                <annotation ref="x-axis" text="O X, the axis of x, running right from O. It carries M and then M prime."><annotation ref="lab-O"/><annotation ref="lab-X"/><annotation ref="lab-M"/><annotation ref="lab-Mp"/></annotation>
+                                <annotation ref="y-axis" text="O Y, the axis of y, running up from O. It carries N and, above it, N prime."><annotation ref="lab-Y"/><annotation ref="lab-N"/><annotation ref="lab-Np"/></annotation>
+                              </annotation>
+                              <annotation ref="rect-x" text="The rectangle O M P N, completed from O M equal to x and O N equal to phi of x. P is the point on the graph.">
+                                <annotation ref="MP" text="M P, the ordinate at M, rising to P."><annotation ref="lab-P"/></annotation>
+                                <annotation ref="NP" text="N P, from N on O Y across to P, and continued beyond P to R on M prime P prime."><annotation ref="lab-R"/></annotation>
+                              </annotation>
+                              <annotation ref="rect-xh" text="The rectangle O M prime P prime N prime, for time t plus tau, with O M prime equal to x plus h.">
+                                <annotation ref="MpPp" text="M prime P prime, the ordinate at M prime, rising to P prime. N P meets it at R, below P prime; R P prime equals N N prime."><annotation ref="lab-Pp"/></annotation>
+                                <annotation ref="NpPp" text="N prime P prime, from N prime on O Y across to P prime, above N P."/>
+                                <annotation ref="PPp" text="P P prime, the segment joining P to P prime. With P R and R P prime it forms a right triangle; the ratio R P prime over P R tends to the limit l."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -354,8 +536,150 @@
         <!-- Original: Fig. 45 (no caption printed), page 191 -->
         <figure xml:id="ch6-figure-45">
             <caption/>
-            <image source="ch6-figure-4" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-4.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y, with four small diagrams side by side, labelled (a), (b), (c), (d). In each a curve has a vertical tangent at the point P, and a horizontal line through P meets vertical lines at points R, with points Q of the curve above and below. In (a) the curve rises through P from lower left to upper right; in (b) it falls through P from upper left to lower right. In (c) the curve turns at P, lying to the right of P, with one branch going up and one going down; in (d) it turns at P lying to the left of P.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-4-diagram">
+                    <diagram dimensions="(1021,508)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1021,508)">
+                        <definition>O=(42.5,44)</definition>
+                        <!-- (a) -->
+                        <definition>Pa=(252.8,303.5)</definition>
+                        <definition>Ra1=(216,303.5)</definition>
+                        <definition>Ra2=(290.8,303.5)</definition>
+                        <definition>Qa1=(216,160)</definition>
+                        <definition>Qa2=(290.8,455)</definition>
+                        <!-- (b) -->
+                        <definition>Pb=(460.5,305)</definition>
+                        <definition>Rb1=(421.5,305)</definition>
+                        <definition>Rb2=(498.8,305)</definition>
+                        <definition>Qb1=(421.5,456.4)</definition>
+                        <definition>Qb2=(498.8,158.4)</definition>
+                        <!-- (c) -->
+                        <definition>Pc=(669.5,306)</definition>
+                        <definition>Rc1=(705.8,306)</definition>
+                        <definition>Rc2=(723.8,306)</definition>
+                        <definition>Qc1=(705.8,460.3)</definition>
+                        <definition>Qc2=(723.8,162.8)</definition>
+                        <!-- (d) -->
+                        <definition>Pd=(880.4,306.8)</definition>
+                        <definition>Rd1=(843.6,306.8)</definition>
+                        <definition>Rd2=(827.7,306.8)</definition>
+                        <definition>Qd1=(843.6,456)</definition>
+                        <definition>Qd2=(827.7,169.4)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="((42.5,43.5),(997,44.6))" thickness="3"/>
+                          <line at="y-axis" endpoints="(O,(42.5,490))" thickness="3"/>
+                          <label at="lab-O" anchor="(40,26)" alignment="c"><m>\mathrm{O}</m></label>
+                          <label at="lab-X" anchor="(988,25)" alignment="c"><m>\mathrm{X}</m></label>
+                          <label at="lab-Y" anchor="(25,485)" alignment="c"><m>\mathrm{Y}</m></label>
+                        </group>
+
+                        <group at="panel-a">
+                          <line at="tangent-a" endpoints="((252.8,153),(252.8,447.6))" thickness="2.5"/>
+                          <line at="PR-a" endpoints="(Ra1,Ra2)" thickness="2"/>
+                          <line at="RQ-a1" endpoints="(Ra1,Qa1)" thickness="2"/>
+                          <line at="RQ-a2" endpoints="(Ra2,Qa2)" thickness="2"/>
+                          <spline at="curve-a" stroke="black" thickness="1.5" points="(Qa1,(226,180),(234,200),(240.8,220),(245.8,240),(249.2,260),(251.6,280),Pa,(254.4,330),(257.8,360),(261.2,380),(267.2,400),(275,420),(283.8,440),Qa2)"/>
+                          <label at="lab-Pa" anchor="(237,317)" alignment="c"><m>\mathrm{P}</m></label>
+                          <label at="lab-Ra1" anchor="(200,307)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Ra2" anchor="(310,307)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Qa1" anchor="(210,143)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-Qa2" anchor="(305,462)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-a" anchor="(238,90)" alignment="c"><m>(a)</m></label>
+                        </group>
+
+                        <group at="panel-b">
+                          <line at="tangent-b" endpoints="((460.5,150),(460.5,460))" thickness="2.5"/>
+                          <line at="PR-b" endpoints="(Rb1,Rb2)" thickness="2"/>
+                          <line at="RQ-b1" endpoints="(Rb1,Qb1)" thickness="2"/>
+                          <line at="RQ-b2" endpoints="(Rb2,Qb2)" thickness="2"/>
+                          <spline at="curve-b" stroke="black" thickness="1.5" points="(Qb1,(430,440),(438.5,420),(446,400),(451.5,380),(455.8,360),(458.8,335),Pb,(462.6,275),(465.2,250),(469.8,230),(475.5,210),(483,190),(491.5,170),Qb2)"/>
+                          <label at="lab-Pb" anchor="(476,320)" alignment="c"><m>\mathrm{P}</m></label>
+                          <label at="lab-Rb1" anchor="(402,307)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Rb2" anchor="(516,307)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Qb1" anchor="(402,460)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-Qb2" anchor="(520,143)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-b" anchor="(490,90)" alignment="c"><m>(b)</m></label>
+                        </group>
+
+                        <group at="panel-c">
+                          <line at="tangent-c" endpoints="((669.5,154),(669.5,461.4))" thickness="2.5"/>
+                          <line at="PR-c" endpoints="(Pc,Rc2)" thickness="2"/>
+                          <line at="RQ-c1" endpoints="(Rc1,Qc1)" thickness="2"/>
+                          <line at="RQ-c2" endpoints="(Rc2,Qc2)" thickness="2"/>
+                          <spline at="curve-c" stroke="black" thickness="1.5" points="(Qc1,(697.5,440),(689,420),(682.2,400),(677.2,380),(674,360),(671,335),Pc,(671.5,285),(675,270),(680.5,250),(687,230),(695.2,210),(705.5,190),(716.8,170),Qc2)"/>
+                          <label at="lab-Pc" anchor="(650,307)" alignment="c"><m>\mathrm{P}</m></label>
+                          <label at="lab-Rc1" anchor="(690,323)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Rc2" anchor="(740,309)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Qc1" anchor="(722,468)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-Qc2" anchor="(736,150)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-c" anchor="(697,90)" alignment="c"><m>(c)</m></label>
+                        </group>
+
+                        <group at="panel-d">
+                          <line at="tangent-d" endpoints="((880.4,153),(880.4,459.2))" thickness="2.5"/>
+                          <line at="PR-d" endpoints="(Rd2,Pd)" thickness="2"/>
+                          <line at="RQ-d1" endpoints="(Rd1,Qd1)" thickness="2"/>
+                          <line at="RQ-d2" endpoints="(Rd2,Qd2)" thickness="2"/>
+                          <spline at="curve-d" stroke="black" thickness="1.5" points="(Qd1,(850.2,440),(859,420),(866,400),(871.2,380),(876,360),(879,335),Pd,(878.4,290),(875.2,275),(869.2,250),(863.2,230),(855,210),(844.8,190),(837.8,180),Qd2)"/>
+                          <label at="lab-Pd" anchor="(898,311)" alignment="c"><m>\mathrm{P}</m></label>
+                          <label at="lab-Rd1" anchor="(856,323)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Rd2" anchor="(809,307)" alignment="c"><m>\mathrm{R}</m></label>
+                          <label at="lab-Qd1" anchor="(822,465)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-Qd2" anchor="(815,148)" alignment="c"><m>\mathrm{Q}</m></label>
+                          <label at="lab-d" anchor="(854,89)" alignment="c"><m>(d)</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Fig. 45. Axes O X and O Y, and four small graphs side by side, labelled a, b, c and d. In each the curve has a tangent parallel to O Y at a point P. Five parts.">
+                          <annotation ref="axes" text="The axes, meeting at O at the lower left: O X along the bottom, O Y up the left side.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                            <annotation ref="origin" text="O, the origin, where the axes meet."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="panel-a" text="Case a: the curve rises through P from lower left to upper right, its tangent at P vertical.">
+                            <annotation ref="lab-a"/>
+                            <annotation ref="curve-a" text="The curve, from Q at the lower left, up through P, to Q at the upper right. It touches the vertical line at P."/>
+                            <annotation ref="tangent-a" text="The vertical tangent at P, parallel to O Y."/>
+                            <annotation ref="PR-a" text="A horizontal line through P, from R on the left to R on the right."/>
+                            <annotation ref="Pa" text="P, where the curve meets its vertical tangent and the horizontal line."><annotation ref="lab-Pa"/></annotation>
+                            <annotation ref="RQ-a1" text="Left of P, a vertical line from R down to Q on the curve."><annotation ref="lab-Ra1"/><annotation ref="lab-Qa1"/></annotation>
+                            <annotation ref="RQ-a2" text="Right of P, a vertical line from R up to Q on the curve."><annotation ref="lab-Ra2"/><annotation ref="lab-Qa2"/></annotation>
+                          </annotation>
+                          <annotation ref="panel-b" text="Case b: the curve falls through P from upper left to lower right, its tangent at P vertical.">
+                            <annotation ref="lab-b"/>
+                            <annotation ref="curve-b" text="The curve, from Q at the upper left, down through P, to Q at the lower right. It touches the vertical line at P."/>
+                            <annotation ref="tangent-b" text="The vertical tangent at P, parallel to O Y."/>
+                            <annotation ref="PR-b" text="A horizontal line through P, from R on the left to R on the right."/>
+                            <annotation ref="Pb" text="P, where the curve meets its vertical tangent and the horizontal line."><annotation ref="lab-Pb"/></annotation>
+                            <annotation ref="RQ-b1" text="Left of P, a vertical line from R up to Q on the curve."><annotation ref="lab-Rb1"/><annotation ref="lab-Qb1"/></annotation>
+                            <annotation ref="RQ-b2" text="Right of P, a vertical line from R down to Q on the curve."><annotation ref="lab-Rb2"/><annotation ref="lab-Qb2"/></annotation>
+                          </annotation>
+                          <annotation ref="panel-c" text="Case c: the curve turns back at P and lies to the right of P, with an upper branch phi one and a lower branch phi two.">
+                            <annotation ref="lab-c"/>
+                            <annotation ref="curve-c" text="The curve, from Q at the top, down to P at its leftmost point, and back right to Q at the bottom. The upper part is phi one, the lower phi two."/>
+                            <annotation ref="tangent-c" text="The vertical tangent at P, parallel to O Y, to the left of the curve."/>
+                            <annotation ref="PR-c" text="A horizontal line from P to the right, through the first R to the second R."/>
+                            <annotation ref="Pc" text="P, the curve's leftmost point, on the vertical tangent."><annotation ref="lab-Pc"/></annotation>
+                            <annotation ref="RQ-c1" text="The nearer R, with a vertical line up to Q on the upper branch."><annotation ref="lab-Rc1"/><annotation ref="lab-Qc1"/></annotation>
+                            <annotation ref="RQ-c2" text="The farther R, with a vertical line down to Q on the lower branch."><annotation ref="lab-Rc2"/><annotation ref="lab-Qc2"/></annotation>
+                          </annotation>
+                          <annotation ref="panel-d" text="Case d: the curve turns back at P and lies to the left of P, with an upper branch phi one and a lower branch phi two.">
+                            <annotation ref="lab-d"/>
+                            <annotation ref="curve-d" text="The curve, from Q at the top, down to P at its rightmost point, and back left to Q at the bottom. The upper part is phi one, the lower phi two."/>
+                            <annotation ref="tangent-d" text="The vertical tangent at P, parallel to O Y, to the right of the curve."/>
+                            <annotation ref="PR-d" text="A horizontal line from P to the left, through the first R to the second R."/>
+                            <annotation ref="Pd" text="P, the curve's rightmost point, on the vertical tangent."><annotation ref="lab-Pd"/></annotation>
+                            <annotation ref="RQ-d1" text="The nearer R, with a vertical line up to Q on the upper branch."><annotation ref="lab-Rd1"/><annotation ref="lab-Qd1"/></annotation>
+                            <annotation ref="RQ-d2" text="The farther R, with a vertical line down to Q on the lower branch."><annotation ref="lab-Rd2"/><annotation ref="lab-Qd2"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -529,8 +853,86 @@
         <!-- Original: Fig. 46 (no caption printed), page 193 -->
         <figure xml:id="ch6-figure-46">
             <caption/>
-            <image source="ch6-figure-5" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-5.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y, with the points x and 2 x marked on the axis of x. Two increasing curves start from a common point below O: the steeper is labelled y equals phi of x, the other y equals f of x. The point P prime of the first curve above x and the point P of the second above 2 x lie on a horizontal line ending at L. The tangents P prime T prime and P T are drawn, and vertical and horizontal lines complete a rectangle construction relating the two curves.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-5-diagram">
+                    <diagram dimensions="(833,500)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,833,500)">
+                        <definition>S=(50,10)</definition>
+                        <definition>Pp=(230,348)</definition>
+                        <definition>P=(419.2,348)</definition>
+                        <definition>Q=(299.5,409)</definition>
+                        <definition>R=(537.8,409)</definition>
+                        <definition>Tp=(310,452)</definition>
+                        <definition>T=(562.5,445)</definition>
+                        <definition>L=(581,348)</definition>
+
+                        <line at="axis-x" endpoints="((51,180.6),(804,183.3))" thickness="2.5"/>
+                        <line at="axis-y" endpoints="(S,(50.6,463.7))" thickness="2.5"/>
+
+                        <spline at="curve-phi" stroke="black" thickness="2.5"
+                          points="(S,(68.2,60),(93,120),(132.5,200),(181.2,280),Pp,(266,380),Q,(348,447))"/>
+                        <spline at="curve-f" stroke="black" thickness="2.5"
+                          points="(S,(92.2,60),(146.2,120),(226,200),(318.8,280),(374.5,320),P,(460,371.8),(500,392),R,(583,429.4))"/>
+
+                        <line at="tangent-Pp" endpoints="(Pp,Tp)" thickness="2.5"/>
+                        <line at="tangent-P" endpoints="(P,T)" thickness="2.5"/>
+
+                        <line at="line-L" endpoints="(Pp,L)" thickness="2.5"/>
+                        <line at="top-line" endpoints="(Q,R)" thickness="2.5"/>
+
+                        <line at="ord-Pp" endpoints="((229.8,181.5),Pp)" thickness="2.5"/>
+                        <line at="ord-Q" endpoints="((299.5,181.5),Q)" thickness="2.5"/>
+                        <line at="ord-P" endpoints="((419.2,182),P)" thickness="2.5"/>
+                        <line at="ord-R" endpoints="((537.8,182.3),R)" thickness="2.5"/>
+
+                        <label at="lab-Y" anchor="(33.5,444)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-O" anchor="(32,178)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(796,164)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-x" anchor="(229,162.5)" alignment="c"><m>x</m></label>
+                        <label at="lab-2x" anchor="(423,162.5)" alignment="c"><m>2x</m></label>
+                        <label at="lab-Pp" anchor="(248,332)" alignment="c"><m>\mathrm{P}'</m></label>
+                        <label at="lab-P" anchor="(434,332)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Tp" anchor="(320,466)" alignment="c"><m>\mathrm{T}'</m></label>
+                        <label at="lab-T" anchor="(570,459)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-L" anchor="(599,348)" alignment="c"><m>\mathrm{L}</m></label>
+                        <label at="lab-phi" anchor="(410,441)" alignment="c"><m>y=\phi(x)</m></label>
+                        <label at="lab-f" anchor="(640,430)" alignment="c"><m>y=f(x)</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Construction of the graph of y equals phi of x, where phi of x equals f of 2 x, from the graph of y equals f of x. Axes, two curves from a common point below O, a construction of vertical and horizontal lines, and the tangents at P prime and P. Five parts.">
+                          <annotation ref="axes" text="The axes O X and O Y, meeting at O.">
+                            <annotation ref="axis-x" text="The axis O X, horizontal, with the points x and 2 x marked on it."><annotation ref="lab-O"/><annotation ref="lab-X"/><annotation ref="lab-x"/><annotation ref="lab-2x"/></annotation>
+                            <annotation ref="axis-y" text="The axis O Y, vertical, running down below O to the common starting point of the two curves."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve-f" text="The curve y equals f of x, the lower and less steep, rising from the point below O, crossing O X, through P and on to the upper right.">
+                            <annotation ref="lab-f"/>
+                            <annotation ref="pt-P" text="P, on the curve f above 2 x, at the height of P prime."><annotation ref="lab-P"/></annotation>
+                          </annotation>
+                          <annotation ref="curve-phi" text="The curve y equals phi of x, the steeper, rising from the same point below O, crossing O X, through P prime and on to the upper right.">
+                            <annotation ref="lab-phi"/>
+                            <annotation ref="pt-Pp" text="P prime, on the curve phi above x, at the height of P."><annotation ref="lab-Pp"/></annotation>
+                          </annotation>
+                          <annotation ref="construction" text="The construction: vertical and horizontal lines joining a point of the curve phi to the point of the curve f at the same height and about twice the abscissa, as drawn. Two such constructions, one through P prime and P, one higher up.">
+                            <annotation ref="ord-Pp" text="The ordinate at x, rising from the axis to P prime on the curve phi."/>
+                            <annotation ref="ord-P" text="The ordinate at 2 x, rising from the axis to P on the curve f."/>
+                            <annotation ref="line-L" text="The horizontal line P prime L, through P prime and P and ending at L, to the right of the curve f."><annotation ref="lab-L"/></annotation>
+                            <annotation ref="rectangle" text="A second pair of ordinates, unlettered, joined by a horizontal line higher up: the left one rises to the curve phi, the right one, at about twice the abscissa as drawn, to the curve f at the same height.">
+                              <annotation ref="ord-Q" text="The left ordinate, rising to the curve phi."/>
+                              <annotation ref="top-line" text="The horizontal line joining the tops of the two ordinates, one on each curve."/>
+                              <annotation ref="ord-R" text="The right ordinate, rising to the curve f."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="tangents" text="The tangents at P prime and P. The text says phi prime of x is the tangent of angle L P prime T prime, and f prime of 2 x the tangent of angle L P T.">
+                            <annotation ref="tangent-Pp" text="The tangent P prime T prime to the curve phi at P prime, rising to the upper right, the steeper of the two tangents."><annotation ref="lab-Tp"/></annotation>
+                            <annotation ref="tangent-P" text="The tangent P T to the curve f at P, rising to the upper right."><annotation ref="lab-T"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1510,8 +1912,82 @@
         <!-- Original: Fig. 47 (no caption printed), page 206 -->
         <figure xml:id="ch6-figure-47">
             <caption/>
-            <image source="ch6-figure-6" width="75%">
+            <image width="75%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-6.pdf, which stays beside it. -->
                 <description><p>A wavy curve above and below a horizontal axis. Short horizontal tangent lines mark its turning points: maxima A sub 1, A sub 2, A sub 3 at the crests and minima B sub 1, B sub 2, B sub 3 at the troughs, B sub 2 lying below the axis. At the right the curve has a horizontal tangent at the point C, where it flattens out and then continues to rise.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-6-diagram">
+                    <diagram dimensions="(1150,417)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1150,417)">
+                        <definition>A1=(115,354.5)</definition>
+                        <definition>B1=(250,245.5)</definition>
+                        <definition>A2=(377,346.2)</definition>
+                        <definition>B2=(563,51)</definition>
+                        <definition>A3=(712,226.5)</definition>
+                        <definition>B3=(823,128)</definition>
+                        <definition>C=(1030,280)</definition>
+
+                        <line at="axis" endpoints="((53,155.3),(1012,161.2))" thickness="3.5"/>
+
+                        <spline at="curve-main" stroke="black" thickness="2.8" points="((17,268),(40,302.5),(70,331),(95,347),A1,(140,344.8),(170,319.8),(200,286.8),(225,257),B1,(275,256.5),(310,296.5),(340,327.5),(362,343),A2,(392,333),(420,289.8),(460,215.5),(500,134.2),(530,80.8),(550,55),B2,(578,59),(600,97.5),(640,163.5),(670,201.8),(695,221.5),A3,(735,217.5),(770,181.2),(800,142.2),B3,(845,140.5),(870,173.5),(910,218),(950,253.2),(980,269.2),(1005,278),C)"/>
+                        <spline at="curve-end" stroke="black" thickness="1.5" points="(C,(1060,291.2),(1090,316),(1110,342),(1127,377))"/>
+
+                        <line at="tan-A1" endpoints="((12,356),(197,356))" thickness="2.5"/>
+                        <line at="tan-B1" endpoints="((168,245),(329,245))" thickness="2.5"/>
+                        <line at="tan-A2" endpoints="((288,346.5),(430,346.5))" thickness="2.5"/>
+                        <line at="tan-B2" endpoints="((463,49.8),(661,51.2))" thickness="2.5"/>
+                        <line at="tan-A3" endpoints="((646,227.2),(789,227.8))" thickness="2.5"/>
+                        <line at="tan-B3" endpoints="((716,127.2),(936,128.2))" thickness="2.5"/>
+                        <line at="tan-C" endpoints="((920,279.8),(1132,279.8))" thickness="2.5"/>
+
+                        <label at="lab-A1" anchor="(114,379)" alignment="c" scale="1.6"><m>\mathrm{A}_1</m></label>
+                        <label at="lab-B1" anchor="(256,225)" alignment="c" scale="1.6"><m>\mathrm{B}_1</m></label>
+                        <label at="lab-A2" anchor="(379,373)" alignment="c" scale="1.6"><m>\mathrm{A}_2</m></label>
+                        <label at="lab-B2" anchor="(575,31)" alignment="c" scale="1.6"><m>\mathrm{B}_2</m></label>
+                        <label at="lab-A3" anchor="(718,249)" alignment="c" scale="1.6"><m>\mathrm{A}_3</m></label>
+                        <label at="lab-B3" anchor="(834,106)" alignment="c" scale="1.6"><m>\mathrm{B}_3</m></label>
+                        <label at="lab-C" anchor="(1020,299)" alignment="c" scale="1.6"><m>\mathrm{C}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The graph of a function, a wavy curve above and below a horizontal axis, with a short horizontal tangent at each turning point: maxima A one, A two, A three, minima B one, B two, B three, and the point C where the curve flattens and rises on. Three parts.">
+                          <annotation ref="axis" text="The axis of x, a horizontal line across most of the figure. The curve crosses it four times, all between A two and C."/>
+                          <annotation ref="curve" text="The graph, from left to right through A one, B one, A two, B two, A three, B three and C. At each of these points it touches a short horizontal tangent.">
+                            <annotation ref="curve-main" text="The graph from its left end up to C, drawn heavy."/>
+                            <annotation ref="curve-end" text="The graph beyond C, drawn thinner, rising steeply to the upper right corner."/>
+                          </annotation>
+                          <annotation ref="turning" text="The points where the tangent is parallel to the axis, in order from left to right.">
+                            <annotation ref="A1" text="A one, a maximum, the highest crest as drawn, near the left.">
+                              <annotation ref="tan-A1" text="The horizontal tangent at A one."/>
+                              <annotation ref="lab-A1"/>
+                            </annotation>
+                            <annotation ref="B1" text="B one, a minimum, high above the axis: the curve is higher at B one than at A three.">
+                              <annotation ref="tan-B1" text="The horizontal tangent at B one."/>
+                              <annotation ref="lab-B1"/>
+                            </annotation>
+                            <annotation ref="A2" text="A two, a maximum, a little lower than A one as drawn.">
+                              <annotation ref="tan-A2" text="The horizontal tangent at A two."/>
+                              <annotation ref="lab-A2"/>
+                            </annotation>
+                            <annotation ref="B2" text="B two, a minimum, the lowest point, below the axis.">
+                              <annotation ref="tan-B2" text="The horizontal tangent at B two."/>
+                              <annotation ref="lab-B2"/>
+                            </annotation>
+                            <annotation ref="A3" text="A three, a maximum, lower than B one.">
+                              <annotation ref="tan-A3" text="The horizontal tangent at A three."/>
+                              <annotation ref="lab-A3"/>
+                            </annotation>
+                            <annotation ref="B3" text="B three, a minimum, a little below the axis as drawn.">
+                              <annotation ref="tan-B3" text="The horizontal tangent at B three."/>
+                              <annotation ref="lab-B3"/>
+                            </annotation>
+                            <annotation ref="C" text="C, neither a maximum nor a minimum: the tangent is horizontal, but the curve rises on both sides of it.">
+                              <annotation ref="tan-C" text="The horizontal tangent at C, running on to the right of C."/>
+                              <annotation ref="lab-C"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1600,8 +2076,47 @@
         <!-- Original: Fig. 48 (no caption printed), page 208 -->
         <figure xml:id="ch6-figure-48">
             <caption/>
-            <image source="ch6-figure-7" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-7.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y, with the points minus 1 and 1 marked on the axis of x. Two straight lines rise from minus 1 and from 1 to meet at the point P on the axis of y, forming a peak.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-7-diagram">
+                    <diagram dimensions="(571,358)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,571,358)">
+                        <definition>A=(22.8,48.2)</definition>
+                        <definition>B=(457,51.6)</definition>
+                        <definition>P=(237.2,257.5)</definition>
+                        <definition>O=(239.4,50)</definition>
+                        <polygon at="x-axis" points="(A,(240,49.9),B,(500,52.2),(553,50.8))" stroke="black" thickness="2"/>
+                        <line at="y-axis" endpoints="((236.5,340),(239.8,1))" thickness="2"/>
+                        <line at="left-side" endpoints="(A,P)" thickness="2"/>
+                        <line at="right-side" endpoints="(P,B)" thickness="2"/>
+                        <label at="lab-X" anchor="(540,32.5)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(252.5,328)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-O" anchor="(255.6,32.5)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-P" anchor="(252.5,271)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-minus-one" anchor="(31,29.4)" alignment="c"><m>-1</m></label>
+                        <label at="lab-one" anchor="(457.5,31)" alignment="c"><m>1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The graph of y equals one minus the square root of x squared: a peak made of two straight lines rising from minus one and from one on the axis of x to the point P on the axis of y. Two parts follow.">
+                          <annotation ref="axes" text="The axes O X and O Y, crossing at the origin O.">
+                            <annotation ref="x-axis" text="The axis of x, O X, running to the right. The graph meets it at minus one and at one.">
+                              <annotation ref="lab-X"/>
+                              <annotation ref="lab-O"/>
+                              <annotation ref="pt-minus-one" text="Minus one, the left end of the graph, on the axis of x."><annotation ref="lab-minus-one"/></annotation>
+                              <annotation ref="pt-one" text="One, the right end of the graph, on the axis of x."><annotation ref="lab-one"/></annotation>
+                            </annotation>
+                            <annotation ref="y-axis" text="The axis of y, O Y, running upward. The graph's peak P is on it."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="graph" text="The graph, two straight lines meeting at P with a corner. There is no definite tangent at P.">
+                            <annotation ref="left-side" text="The left line, from minus one up to P, slope plus one, for x negative."/>
+                            <annotation ref="pt-P" text="P, the peak, on the axis of y above O, where the two lines meet: the maximum, at x equals zero."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="right-side" text="The right line, from P down to one, slope minus one, for x positive."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1841,20 +2356,137 @@
                 <!-- Original: Figs. 49 a, 49 b, 49 c (three diagrams side by side, each captioned only with its label), page 211 -->
                 <figure xml:id="ch6-figure-49a">
                     <caption/>
-                    <image source="ch6-figure-8" width="30%">
+                    <image width="30%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-8.pdf, which stays beside it. -->
                         <description><p>Fig. 49 a. Axes in xi and eta with origin O, and vertical asymptotes at xi equals p, to the left of O, and xi equals q, to the right. The curve rises through O between the asymptotes, comes up from the axis on the left of p and goes up to the asymptote, and comes up from below on the right of q towards the axis.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-8-diagram">
+                            <diagram dimensions="(325,267)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,325,267)">
+                                <definition>O=(152,134)</definition>
+                                <line at="xi-axis" endpoints="((15,134.6),(295,133))" thickness="2.5"/>
+                                <line at="eta-axis" endpoints="((152,45),(152,223))" thickness="2.5"/>
+                                <line at="asym-p" endpoints="((84.6,52),(84.6,232))" thickness="2.5"/>
+                                <line at="asym-q" endpoints="((201,50),(201,223))" thickness="2.5"/>
+                                <spline at="branch-left" stroke="black" thickness="2.5"
+                                  points="((14,145.6),(25,148.8),(40,158.6),(55,174.8),(65,192.5),(75,219.4),(80.5,242))"/>
+                                <spline at="branch-middle" stroke="black" thickness="2.5"
+                                  points="((100.6,50.5),(105,64.3),(115,88.3),(125,106),(135,118.8),(145,127.8),O,(160,145.8),(170,163.5),(180,186.2),(190,217.5),(194,236))"/>
+                                <spline at="branch-right" stroke="black" thickness="2.5"
+                                  points="((207,19),(215,39.3),(225,60.6),(240,83.6),(255,98.3),(270,108.3),(285,115.8),(295,117.5))"/>
+                                <label at="lab-p" anchor="(101,153)" alignment="c"><m>p</m></label>
+                                <label at="lab-eta" anchor="(141,214)" alignment="c"><m>\eta</m></label>
+                                <label at="lab-O" anchor="(167,118)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-q" anchor="(217,145)" alignment="c"><m>q</m></label>
+                                <label at="lab-xi" anchor="(307,123)" alignment="c"><m>\xi</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Fig. 49 a: the graph of eta equals xi over the product of xi minus p and xi minus q, when p and q have opposite signs. Axes, two vertical asymptotes, and three branches of the curve.">
+                                  <annotation ref="axes" text="The axes, crossing at the origin O.">
+                                    <annotation ref="xi-axis" text="The axis of xi, horizontal."><annotation ref="lab-xi"/></annotation>
+                                    <annotation ref="eta-axis" text="The axis of eta, vertical."><annotation ref="lab-eta"/></annotation>
+                                    <annotation ref="origin" text="The origin O, where the axes cross; the middle branch passes through it."><annotation ref="lab-O"/></annotation>
+                                  </annotation>
+                                  <annotation ref="asymptotes" text="The two vertical asymptotes.">
+                                    <annotation ref="asym-p" text="The line xi equals p, to the left of O."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="asym-q" text="The line xi equals q, to the right of O."><annotation ref="lab-q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="branches" text="The three branches of the curve; none has a maximum or minimum.">
+                                    <annotation ref="branch-left" text="Left of p: the curve starts above the xi axis at the left edge and rises ever more steeply up beside the asymptote p, as drawn."/>
+                                    <annotation ref="branch-middle" text="Between p and q: the curve comes up from below beside p, rises through O, and goes up beside q."/>
+                                    <annotation ref="branch-right" text="Right of q: the curve comes up from far below beside q and rises towards the xi axis, staying below it."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch6-figure-49b">
                     <caption/>
-                    <image source="ch6-figure-9" width="30%">
+                    <image width="30%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-9.pdf, which stays beside it. -->
                         <description><p>Fig. 49 b. Axes in xi and eta with origin O, and vertical asymptotes at xi equals p and xi equals q, both to the right of O. To the left of p the curve comes from just below the axis, dips to a minimum below it, rises through O and goes up to the asymptote p; between p and q a branch hangs below the axis with a maximum; to the right of q the curve comes down from above towards the axis.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-9-diagram">
+                            <diagram dimensions="(383,283)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,383,283)">
+                                <definition>O=(158.7,138.7)</definition>
+                                <line at="xi-axis" endpoints="((43.5,139.4),(345,137.6))" thickness="2.5"/>
+                                <line at="eta-axis" endpoints="((158.6,10.8),(160,268))" thickness="2.5"/>
+                                <line at="p-line" endpoints="((210.6,15.6),(212.3,254.5))" thickness="2.5"/>
+                                <line at="q-line" endpoints="((252.5,12),(252.8,252))" thickness="2.5"/>
+
+                                <spline at="left-branch" stroke="black" thickness="2.5"
+                                  points="((8,130.5),(25,126.2),(40,120.2),(55,112.5),(70,108.2),(87,107.2),(100,108),(115,112),(130,118.8),(145,127.5),O,(170,153),(180,170.2),(191.2,200),(196.5,220),(200,240),(202,258.6))"/>
+                                <spline at="middle-branch" stroke="black" thickness="2.5"
+                                  points="((224,12.5),(224.2,35),(224.9,50),(227.2,60),(231.5,64.4),(237.2,60),(240.5,50),(241,35),(240.6,12.5))"/>
+                                <spline at="right-branch" stroke="black" thickness="2.5"
+                                  points="((264.4,268),(270,247),(275,231.8),(280,218.8),(290,200.2),(300,186),(310,175.2),(320,166.8),(330,161),(340,156),(350,152),(361,149.4))"/>
+
+                                <label at="lab-xi" anchor="(342,117.5)" alignment="c"><m>\xi</m></label>
+                                <label at="lab-eta" anchor="(147,259)" alignment="c"><m>\eta</m></label>
+                                <label at="lab-O" anchor="(174.4,127.3)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-p" anchor="(227.4,155.7)" alignment="c"><m>p</m></label>
+                                <label at="lab-q" anchor="(266,156.2)" alignment="c"><m>q</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figure 49 b: the graph of eta equals xi over the product of xi minus p and xi minus q, with p and q both positive. Axes, two vertical asymptotes at p and q, and the curve in three branches. Three parts.">
+                                  <annotation ref="axes" text="The axes, meeting at the origin O.">
+                                    <annotation ref="xi-axis" text="The axis of xi, horizontal."><annotation ref="lab-xi"/></annotation>
+                                    <annotation ref="eta-axis" text="The axis of eta, vertical, through O."><annotation ref="lab-eta"/></annotation>
+                                    <annotation ref="O" text="The origin O, where the axes cross; the curve passes through it."><annotation ref="lab-O"/></annotation>
+                                  </annotation>
+                                  <annotation ref="asymptotes" text="Two vertical asymptotes, both to the right of O.">
+                                    <annotation ref="p-line" text="The vertical line xi equals p, nearer O."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="q-line" text="The vertical line xi equals q, to the right of p as drawn."><annotation ref="lab-q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="curve" text="The curve, in three branches.">
+                                    <annotation ref="left-branch" text="Left of p: the curve comes in from the left just below the axis of xi, falls to a minimum below the axis, at xi equals minus root p q, rises through O and climbs up along the asymptote p."/>
+                                    <annotation ref="middle-branch" text="Between p and q: a branch wholly below the axis of xi, coming up from below beside p to a maximum, at xi equals root p q, and falling again beside q."/>
+                                    <annotation ref="right-branch" text="Right of q: the curve comes down from high beside q and falls towards the axis of xi, staying above it."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch6-figure-49c">
                     <caption/>
-                    <image source="ch6-figure-10" width="30%">
+                    <image width="30%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-10.pdf, which stays beside it. -->
                         <description><p>Fig. 49 c. Axes in xi and eta with origin O, and a single vertical asymptote at xi equals p to the right of O. To the left of p the curve comes from just below the axis, dips slightly, rises through O and goes up to the asymptote; to the right of p it comes down from above towards the axis.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-10-diagram">
+                            <diagram dimensions="(454,271)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,454,271)">
+                                <definition>O=(205.3,123.6)</definition>
+                                <line at="xi-axis" endpoints="((40.5,126.1),(428,120.6))" thickness="3"/>
+                                <line at="eta-axis" endpoints="((205.2,18),(206,230.4))" thickness="3"/>
+                                <line at="asymptote" endpoints="((300,18),(301,253.5))" thickness="3"/>
+                                <spline at="left-branch" stroke="black" thickness="3.5"
+                                  points="((14.4,116.8),(40,111.8),(70,104.2),(100,98.4),(125,98.1),(150,100.5),(170,105.5),(190,114),O,(220,135.2),(240,156.2),(260,189.8),(275,222.5),(286,256))"/>
+                                <spline at="right-branch" stroke="black" thickness="3.5"
+                                  points="((318,255.4),(321.5,240),(327.2,220),(334.5,200),(345.8,180),(360,163.8),(380,149),(400,140),(420,135.2),(435,134.2),(445.6,134.8))"/>
+                                <label at="lab-eta" anchor="(195.6,219)" alignment="c"><m>\eta</m></label>
+                                <label at="lab-O" anchor="(220.5,108)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-p" anchor="(312.5,106)" alignment="c"><m>p</m></label>
+                                <label at="lab-xi" anchor="(425,101)" alignment="c"><m>\xi</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figure 49 c: the graph of eta equals xi over the square of xi minus p, with p positive. Axes with origin O, one vertical asymptote at xi equals p, and the curve in two branches. Three parts.">
+                                  <annotation ref="axes" text="The axes, crossing at the origin O.">
+                                    <annotation ref="xi-axis" text="The axis of xi, horizontal."><annotation ref="lab-xi"/></annotation>
+                                    <annotation ref="eta-axis" text="The axis of eta, vertical, through O."><annotation ref="lab-eta"/></annotation>
+                                    <annotation ref="O" text="The origin O, where the axes cross. The curve passes through it."><annotation ref="lab-O"/></annotation>
+                                  </annotation>
+                                  <annotation ref="asymptote" text="The vertical asymptote at xi equals p, to the right of O."><annotation ref="lab-p"/></annotation>
+                                  <annotation ref="curve" text="The curve, in two branches either side of the asymptote.">
+                                    <annotation ref="left-branch" text="The left branch. It comes in from the far left just below the axis of xi, dips slightly to a lowest point as drawn, rises through O and climbs steeply up beside the asymptote."/>
+                                    <annotation ref="right-branch" text="The right branch. It comes down from high beside the asymptote and levels off above the axis of xi, approaching it to the right."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -1881,8 +2513,52 @@
                 <!-- Original: Fig. 50 (no caption printed), page 211 -->
                 <figure xml:id="ch6-figure-50">
                     <caption/>
-                    <image source="ch6-figure-11" width="30%">
+                    <image width="30%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-11.pdf, which stays beside it. -->
                         <description><p>Axes O X and O Y, with vertical asymptotes at x sub 1 and x sub 2 and a horizontal asymptote above the axis of x. To the left of x sub 1 and to the right of x sub 2 the curve lies above the horizontal asymptote, rising towards the vertical asymptotes; between x sub 1 and x sub 2 a branch hangs below the axis of x, with a maximum midway.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-11-diagram">
+                            <diagram dimensions="(350,321)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,350,321)">
+                                <definition>O=(56.8,161.5)</definition>
+                                <line at="x-axis" endpoints="((6,161.5),(311,161.3))" thickness="3"/>
+                                <line at="y-axis" endpoints="((56.8,40.2),(57.2,294.7))" thickness="3"/>
+                                <line at="asym-x1" endpoints="((116.2,40.8),(117.3,294.3))" thickness="3"/>
+                                <line at="asym-x2" endpoints="((229,37.3),(229.4,286))" thickness="3"/>
+                                <line at="asym-h" endpoints="((9,227.6),(332.5,226.9))" thickness="3"/>
+
+                                <spline at="left-branch" stroke="black" thickness="2.5"
+                                  points="((9,237.8),(30,236.9),(50,238.8),(70,245.2),(90,258),(100,269.5),(105,280),(108.6,290),(111,301.3))"/>
+                                <spline at="middle-branch" stroke="black" thickness="2.5"
+                                  points="((129,8),(130,30),(133.2,50),(137.2,70),(143.5,90),(153.2,110),(162,120.5),(170.5,124),(181.8,120.5),(191.2,110),(200,90),(204.8,70),(208.2,50),(210,30),(210.4,4))"/>
+                                <spline at="right-branch" stroke="black" thickness="2.5"
+                                  points="((237,299.8),(238.2,290),(241,280),(247,270),(256.5,260),(270,249.2),(290,241.5),(310,237.5),(332.5,236))"/>
+
+                                <label at="lab-O" anchor="(37,147)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-X" anchor="(305.6,147)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Y" anchor="(37,289)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-x1" anchor="(136,145)" alignment="c"><m>x_1</m></label>
+                                <label at="lab-x2" anchor="(248,145)" alignment="c"><m>x_2</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Graph of y equals (a x squared plus 2 b x plus c) over (A x squared plus 2 B x plus C) when a over A equals b over B and mu is positive: two vertical asymptotes at x one and x two, a horizontal asymptote above the axis of x, and three branches. Three parts.">
+                                  <annotation ref="axes" text="The axes, O X and O Y.">
+                                    <annotation ref="x-axis" text="The axis of x, O X."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="y-axis" text="The axis of y, O Y."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="asymptotes" text="The asymptotes: two vertical, one horizontal.">
+                                    <annotation ref="asym-x1" text="Vertical asymptote at x one, to the right of O Y as drawn."><annotation ref="lab-x1"/></annotation>
+                                    <annotation ref="asym-x2" text="Vertical asymptote at x two, further right."><annotation ref="lab-x2"/></annotation>
+                                    <annotation ref="asym-h" text="Horizontal asymptote y equals a over A, above the axis of x as drawn."/>
+                                  </annotation>
+                                  <annotation ref="branches" text="The three branches of the curve.">
+                                    <annotation ref="left-branch" text="Left branch, to the left of x one: above the horizontal asymptote, close to it at the far left, rising steeply towards the asymptote x one."/>
+                                    <annotation ref="middle-branch" text="Middle branch, between x one and x two, wholly below the axis of x: it rises from far below near x one to a maximum at x equals one half of x one plus x two, then falls far below near x two."/>
+                                    <annotation ref="right-branch" text="Right branch, to the right of x two: descending from high up near the asymptote x two towards the horizontal asymptote, staying above it."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -2059,14 +2735,84 @@
                 <!-- Original: Figs. 51 a, 51 b (two diagrams side by side, each captioned only with its label), page 213 -->
                 <figure xml:id="ch6-figure-51a">
                     <caption/>
-                    <image source="ch6-figure-12" width="35%">
+                    <image width="35%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-12.pdf, which stays beside it. -->
                         <description><p>Fig. 51 a. Axes through O. The parabolas y equals x squared, above, and y equals minus x squared, below, both touch the axis of x at O. A wavy curve oscillates between the two parabolas to the right of O, with ever smaller oscillations as it approaches O.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-12-diagram">
+                            <diagram dimensions="(500,583)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,500,583)">
+                                <definition>O=(225.6,276.2)</definition>
+                                <definition>T=(440,578)</definition>
+
+                                <line at="x-axis" endpoints="((15,274.2),(481,277.2))" thickness="3"/>
+                                <line at="y-axis" endpoints="((224.3,581),(226.1,1))" thickness="3"/>
+
+                                <spline at="upper-left" stroke="black" thickness="3"
+                                  points="((12,578),(20,539.2),(30,500.8),(40,470.5),(50,444.5),(70,397.2),(100,347.2),(130,314),(160,292.5),(190,280.5),(210,277.2),O)"/>
+                                <spline at="upper-right" stroke="black" thickness="3"
+                                  points="(O,(240,277.6),(260,281.5),(280,289),(300,300),(320,315),(340,333.5),(360,361),(380,394.8),(400,439.2),(412.5,472),(420,494),(426,508),(432,536),T)"/>
+                                <spline at="lower-left" stroke="black" thickness="3"
+                                  points="((15,8),(20,24.8),(30,57),(50,110.8),(70,155.8),(100,204),(130,237.2),(160,258.5),(190,270.5),(210,274.6),O)"/>
+                                <spline at="lower-right" stroke="black" thickness="3"
+                                  points="(O,(240,275.2),(260,270.5),(280,264),(300,254),(320,238),(340,218),(360,193.2),(380,156.8),(400,110.5),(420,53.2),(430,14))"/>
+
+                                <spline at="wavy" stroke="black" thickness="2.5"
+                                  points="(O,(240,276.6),(246,277.4),(250,276),(254,277.5),(257,279.6),(261,277),(266,272),(271,269.5),(275,271),(279,276),(282,284),(285,290),(288,291.5),(291,286),(294,276),(298,262),(304,252.5),(310,256),(315,266),(319,276),(325,296),(333,320),(342.5,334.8),(347,325),(352,300),(355.6,276),(360,250.5),(364,215),(367,190),(369.5,179.8),(372,184),(376,210),(380,232),(387,276),(390,292.8),(400,350.8),(410,409),(420,463.8),(427,508),T)"/>
+
+                                <label at="lab-O" anchor="(207.5,256.3)" alignment="c"><m>\mathrm{O}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figure 51 a. Axes crossing at O, the two parabolas y equals x squared and y equals minus x squared touching the axis of x at O, and a wavy curve oscillating between them to the right of O. Four parts.">
+                                  <annotation ref="axes" text="The axes of x and y, crossing at O.">
+                                    <annotation ref="x-axis" text="The axis of x, horizontal."/>
+                                    <annotation ref="y-axis" text="The axis of y, vertical."/>
+                                    <annotation ref="O" text="O, the origin, where the axes cross and where both parabolas and the wavy curve meet."><annotation ref="lab-O"/></annotation>
+                                  </annotation>
+                                  <annotation ref="upper" text="The upper curve, y equals x squared, above the axis of x on both sides, touching it at O.">
+                                    <annotation ref="upper-left" text="The left half of y equals x squared, falling to O."/>
+                                    <annotation ref="upper-right" text="The right half of y equals x squared, rising from O."/>
+                                  </annotation>
+                                  <annotation ref="lower" text="The lower curve, y equals minus x squared, below the axis of x on both sides, touching it at O.">
+                                    <annotation ref="lower-left" text="The left half of y equals minus x squared, rising to O."/>
+                                    <annotation ref="lower-right" text="The right half of y equals minus x squared, falling from O."/>
+                                  </annotation>
+                                  <annotation ref="wavy" text="The wavy curve, a single branch through O, oscillating between the two parabolas to the right of O, touching each in turn, with waves growing smaller towards O. At the top right it runs into the upper parabola as drawn."/>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch6-figure-51b">
                     <caption/>
-                    <image source="ch6-figure-13" width="35%">
+                    <image width="35%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-13.pdf, which stays beside it. -->
                         <description><p>Fig. 51 b. Axes through O. To the right of O a curve rising from O touches the axis of x there, and a wavy curve lying between it and the axis of x oscillates with ever smaller waves as it approaches O, never meeting the axis except at O.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-13-diagram">
+                            <diagram dimensions="(554,583)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,554,583)">
+                                <definition>O=(267.8,278)</definition>
+                                <polygon at="x-axis" points="((18,275.7),(150,276.8),O,(310,278.2),(400,280),(479,281))" stroke="black" thickness="4"/>
+                                <polygon at="y-axis" points="((264.8,564),(265.3,500),(266.5,400),O,(268.8,200),(269.8,100),(269.8,0))" stroke="black" thickness="4"/>
+                                <spline at="upper" points="(O,(290,279.5),(310,283),(330,290.5),(350,305),(370,322.5),(390,345),(410,377),(430,421),(440,463),(446,500),(450,540),(451,572))" stroke="black" thickness="4"/>
+                                <spline at="lower" points="(O,(300,278.6),(320,280.5),(340,284.5),(360,292.5),(380,303.5),(400,318.2),(420,335.2),(440,357.2),(460,387.2),(480,419.5),(500,463.5),(520,527),(531,569))" stroke="black" thickness="4"/>
+                                <spline at="wavy" points="((484,530.5),(477,500),(469.2,460),(464,420),(462,400),(459,387.5),(450,400),(441.8,420),(433,431),(428.5,400),(423.5,370),(417.2,350),(408,330),(404,322.5),(396,328),(386,337.5),(380,310),(376,302),(365.5,310),(362,314),(354.2,300),(351,290),(342,289),(339,296),(333,286),(329,282.5),(325,287.5),(316,281.5),(308,283),(300,279.8),O)" stroke="black" thickness="3"/>
+                                <label at="lab-O" anchor="(248,260.5)" alignment="c"><m>\mathrm{O}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Fig. 51 b. Axes crossing at O. To the right of O, two curves rise from O, both touching the axis of x there, and a wavy curve oscillates between them, with ever smaller waves as it approaches O. Four parts.">
+                                  <annotation ref="axes" text="The axes, crossing at O.">
+                                    <annotation ref="x-axis" text="The axis of x, horizontal."/>
+                                    <annotation ref="y-axis" text="The axis of y, vertical."/>
+                                    <annotation ref="origin" text="O, the origin, where the axes cross and where all three curves meet. The letter O is printed below and to the left of it."><annotation ref="lab-O"/></annotation>
+                                  </annotation>
+                                  <annotation ref="upper" text="The upper bounding curve, rising from O, where it touches the axis of x, and turning steeply upward to the right."/>
+                                  <annotation ref="lower" text="The lower bounding curve, rising from O, where it touches the axis of x, less steeply than the upper curve as drawn."/>
+                                  <annotation ref="wavy" text="The wavy curve, a single branch ending at O, oscillating between the upper and lower curves, touching each in turn, with waves that grow smaller towards O. Its top end, at the right, stops below the tops of the other two curves; the largest wave, at the right, rises to the upper curve and falls back to the lower."/>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -2124,8 +2870,54 @@
         <!-- Original: Fig. 52 (caption "Fig. 52." printed in roman, not small capitals), page 214 -->
         <figure xml:id="ch6-figure-52">
             <caption/>
-            <image source="ch6-figure-14" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-14.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y, with the points a and b marked on the axis of x, a to the left of O and b to the right. Vertical lines of heights phi of a and phi of b rise from a and b to the points A and B. A curve A P B joins A to B, dipping below the chord A B, which is also drawn.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-14-diagram">
+                    <diagram dimensions="(588,488)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,588,488)">
+                        <definition>A=(62.7,248)</definition>
+                        <definition>B=(407.5,440.5)</definition>
+                        <definition>Pa=(64.5,39.2)</definition>
+                        <definition>Pb=(409.5,44.3)</definition>
+                        <definition>O=(211.8,41.2)</definition>
+                        <line at="x-axis" endpoints="((10,36.6),(561,45))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="(O,(207.4,462))" thickness="2.5"/>
+                        <line at="ord-a" endpoints="(Pa,A)" thickness="2.5"/>
+                        <line at="ord-b" endpoints="(Pb,B)" thickness="2.5"/>
+                        <line at="chord" endpoints="(A,B)" thickness="2.5"/>
+                        <spline at="curve" points="(A,(80,244.8),(100,241.2),(120,239.8),(140,240.8),(160,243.2),(180,248.2),(200,253.8),(220,261.2),(240,270),(260,280.5),(280,292),(300,305.2),(320,320.8),(340,337.8),(360,358),(380,382.8),(395,405),(403,425),B)" stroke="black" thickness="2.5"/>
+                        <label at="lab-x" anchor="(554,20)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-y" anchor="(190,460)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-O" anchor="(212,20)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-a" anchor="(67,20)" alignment="c"><m>a</m></label>
+                        <label at="lab-b" anchor="(411,20)" alignment="c"><m>b</m></label>
+                        <label at="lab-A" anchor="(46,250)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(425,447)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-P" anchor="(272,273)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-phia" anchor="(128,146)" alignment="c"><m>\phi(a)</m></label>
+                        <label at="lab-phib" anchor="(466,266)" alignment="c"><m>\phi(b)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The mean value theorem. Axes O X and O Y; ordinates phi of a and phi of b rise from a and b on the axis of x to points A and B; a curve A P B joins A to B below the chord A B. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at O.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal, carrying a to the left of O and b to the right."><annotation ref="lab-x"/><annotation ref="lab-O"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical through O."><annotation ref="lab-y"/></annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="The two ordinates.">
+                            <annotation ref="ord-a" text="The ordinate at a, of height phi of a, rising from a on the axis of x to A."><annotation ref="lab-a"/><annotation ref="lab-phia"/></annotation>
+                            <annotation ref="ord-b" text="The ordinate at b, of height phi of b, rising from b on the axis of x to B, higher than A as drawn."><annotation ref="lab-b"/><annotation ref="lab-phib"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve A P B, from A to B. It dips a little below the level of A just after A as drawn, then rises ever more steeply to B, lying below the chord throughout. The letter P is printed just below the curve, between it and the axis of x, a little right of O Y, at a point where the tangent is parallel to the chord A B; no dot or tangent is drawn.">
+                            <annotation ref="lab-A"/>
+                            <annotation ref="lab-B"/>
+                            <annotation ref="lab-P"/>
+                          </annotation>
+                          <annotation ref="chord" text="The chord A B, a straight line from A up to B, above the curve."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -3572,14 +4364,105 @@
         <!-- Original: Figs. 53 and 53 a (side by side, each captioned only with its label), page 237 -->
         <figure xml:id="ch6-figure-53">
             <caption/>
-            <image source="ch6-figure-15" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-15.pdf, which stays beside it. -->
                 <description><p>A vertical axis through O and a horizontal axis with the points N sub 1, N and N prime marked. A rising curve starts at P sub 0 on the vertical axis and passes through P sub 1, P and P prime, which lie above N sub 1, N and N prime; the vertical lines N sub 1 P sub 1, N P and N prime P prime are drawn. A horizontal line through P meets N prime P prime at R.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-15-diagram">
+                    <diagram dimensions="(550,538)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,550,538)">
+                        <definition>O=(48,47)</definition>
+                        <definition>N1=(223,47)</definition>
+                        <definition>N=(367.5,46.5)</definition>
+                        <definition>Np=(454,46)</definition>
+                        <definition>P0=(48,294)</definition>
+                        <definition>P1=(223,326)</definition>
+                        <definition>P=(367.5,424)</definition>
+                        <definition>Pp=(455.5,523)</definition>
+                        <definition>R=(454.5,424)</definition>
+
+                        <line at="y-axis" endpoints="(O,(47.5,498))" thickness="2.5"/>
+                        <polygon at="x-axis" points="(O,(300,46.8),(460,46),(500,45.5),(534,44))" stroke="black" thickness="2.5"/>
+
+                        <definition>f(x)=294+32*((x-48)/175)^2.33</definition>
+                        <graph at="curve" function="f" domain="(48,455.5)" N="200" stroke="black" thickness="2.5"/>
+
+                        <line at="N1P1" endpoints="(N1,P1)" thickness="2.5"/>
+                        <line at="NP" endpoints="(N,P)" thickness="2.5"/>
+                        <line at="NpPp" endpoints="(Np,Pp)" thickness="2.5"/>
+                        <line at="PR" endpoints="(P,R)" thickness="2.5"/>
+
+                        <label at="lab-O" anchor="(45,28)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-N1" anchor="(225,28)" alignment="c"><m>\mathrm{N}_1</m></label>
+                        <label at="lab-N" anchor="(366,28)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-Np" anchor="(454,28)" alignment="c"><m>\mathrm{N}'</m></label>
+                        <label at="lab-P0" anchor="(32,290)" alignment="c"><m>\mathrm{P}_0</m></label>
+                        <label at="lab-P1" anchor="(243,313)" alignment="c"><m>\mathrm{P}_1</m></label>
+                        <label at="lab-P" anchor="(380,410)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Pp" anchor="(480,523)" alignment="c"><m>\mathrm{P}'</m></label>
+                        <label at="lab-R" anchor="(472,424)" alignment="c"><m>\mathrm{R}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 53: the graph of a continuous rising curve y equals phi of x over a horizontal axis, with three ordinates and a horizontal line PR, for the area under the curve. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at O.">
+                            <annotation ref="y-axis" text="The vertical axis through O. The curve starts on it at P nought."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="x-axis" text="The horizontal axis from O, carrying N one, N and N prime from left to right."/>
+                          </annotation>
+                          <annotation ref="curve" text="The curve y equals phi of x, rising more steeply to the right, from P nought through P one and P to P prime.">
+                            <annotation ref="P0" text="P nought, where the curve meets the vertical axis."><annotation ref="lab-P0"/></annotation>
+                            <annotation ref="P1" text="P one, on the curve above N one."><annotation ref="lab-P1"/></annotation>
+                            <annotation ref="P" text="P, the point x, y on the curve, above N."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="Pp" text="P prime, the point x plus h, y plus k, on the curve above N prime, where the curve ends."><annotation ref="lab-Pp"/></annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="The three vertical lines from the axis up to the curve.">
+                            <annotation ref="N1P1" text="The ordinate N one P one."><annotation ref="lab-N1"/></annotation>
+                            <annotation ref="NP" text="The ordinate N P, at x. With O, P and P nought it bounds the area O N P P nought."><annotation ref="lab-N"/></annotation>
+                            <annotation ref="NpPp" text="The ordinate N prime P prime, at x plus h. It passes through R."><annotation ref="lab-Np"/></annotation>
+                          </annotation>
+                          <annotation ref="PR" text="The horizontal line from P to R on N prime P prime. R P prime is k, and the curve between P and P prime bounds the area P R P prime above it.">
+                            <annotation ref="R" text="R, where the line through P meets N prime P prime, below P prime."><annotation ref="lab-R"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <figure xml:id="ch6-figure-53a">
             <caption/>
-            <image source="ch6-figure-16" width="18%">
+            <image width="18%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-16.pdf, which stays beside it. -->
                 <description><p>Fig. 53 a. A horizontal segment P R, with an arc from P to P prime that rises steeply, falls back and then wiggles with small oscillations before reaching P prime, above R.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-16-diagram">
+                    <diagram dimensions="(200,200)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,200,200)">
+                        <definition>P=(20,43)</definition>
+                        <definition>R=(138,43)</definition>
+                        <definition>Pp=(146,137.5)</definition>
+                        <line at="PR" endpoints="(P,R)" thickness="2.5"/>
+                        <spline at="arc" stroke="black" thickness="3.5"
+                          points="(P,(24,61),(32,94.5),(40,125),(48,153.5),(55,177),(59.5,184.5),(63,176),(65.5,160),(68,140),(69.2,118),(71.5,100.5),(76,104),(88,127.8),(96,145.5),(101.5,156.5),(102.5,140),(103.5,124),(110,132),(117.5,144),(120,126),(125.5,142),(128.8,125.8),(133,137),(136,130.5),(139.5,137),(142,133.5),Pp)"/>
+                        <label at="lab-P" anchor="(16,28)" alignment="c"><m>P</m></label>
+                        <label at="lab-R" anchor="(136,26)" alignment="c"><m>R</m></label>
+                        <label at="lab-Pp" anchor="(166,134)" alignment="c"><m>P'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 53 a: a horizontal segment P R and an arc from P to P prime that does not rise steadily. Three parts.">
+                          <annotation ref="P" text="P, the left end of the segment P R and the start of the arc.">
+                            <annotation ref="lab-P"/>
+                          </annotation>
+                          <annotation ref="PR" text="The horizontal segment P R, from P to R. R lies below P prime as drawn.">
+                            <annotation ref="lab-R"/>
+                          </annotation>
+                          <annotation ref="arc" text="The arc P P prime, from P. It rises steeply high above P prime, falls back below it, climbs again and ends in small oscillations at P prime.">
+                            <annotation ref="P" text="P, where the arc starts."/>
+                            <annotation ref="Pp" text="P prime, the end of the arc, high above R and a little to its right as drawn.">
+                              <annotation ref="lab-Pp"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -3752,8 +4635,50 @@
                 <!-- Original: Fig. 54 (no caption printed), page 240 -->
                 <figure xml:id="ch6-figure-54">
                     <caption/>
-                    <image source="ch6-figure-17" width="55%">
+                    <image width="55%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-17.pdf, which stays beside it. -->
                         <description><p>Axes O X and O Y. A single closed loop, elongated from lower left to upper right, crosses both axes; at its lower left end it comes to a point where it touches a straight line through O. A vertical line crosses the loop, meeting it at the point (x, y sub 1) above and (x, y sub 2) below.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch6-figure-17-diagram">
+                            <diagram dimensions="(842,700)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,842,700)">
+                                <definition>O=(370,283.5)</definition>
+                                <definition>T=(93,72.9)</definition>
+                                <definition>R=(664.5,495)</definition>
+                                <definition>P1=(517.2,682.5)</definition>
+                                <definition>P2=(518.5,116)</definition>
+                                <line at="x-axis" endpoints="((118,282.2),(821,286.2))" thickness="2"/>
+                                <line at="y-axis" endpoints="((370.2,34),(371,684))" thickness="2.5"/>
+                                <polygon at="tangent" points="((16,13.7),(370,285.3),(770,596.2))" stroke="black" thickness="2.5"/>
+                                <line at="ordinate" endpoints="(P2,P1)" thickness="2.5"/>
+                                <group at="loop">
+                                  <spline at="upper-arc" stroke="black" thickness="2.5" points="(T,(100,80.2),(110,89.8),(120,99.8),(160,142.2),(200,191.8),(240,252.2),(260,289.8),(280,338.2),(300,395.8),(340,489.5),(380,557.5),(420,608.2),(460,648.5),(500,674.8),P1,(540,686.5),(560,687),(580,682.2),(600,672.2),(620,655),(631.2,640),(641.2,620),(648.8,600),(656.2,570),(662,540),R)"/>
+                                  <spline at="lower-arc" stroke="black" thickness="2.5" points="(R,(663.8,460),(659.2,420),(652.2,380),(641.5,340),(628.2,300),(601.8,240),(554.2,160),P2,(500,95.5),(480,78),(460,63),(440,52),(420,43),(400,37),(380,33.8),(360,34.5),(340,40),(320,51),(300,74.5),(280,99.2),(260,112.5),(240,119.8),(220,121.2),(200,119.8),(180,115),(160,108.2),(140,99.8),(120,89),(110,82.5),T)"/>
+                                </group>
+                                <label at="lab-Y" anchor="(387,671)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-O" anchor="(388,266)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-X" anchor="(812,268)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-P1" anchor="(564,642)" alignment="c"><m>(x,\ y_1)</m></label>
+                                <label at="lab-P2" anchor="(568,98)" alignment="c"><m>(x,\ y_2)</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figure 54. Axes O X and O Y, a single closed loop crossing both axes and coming to a point at its lower left, where it touches a straight line through O, and an ordinate meeting the loop at x comma y one and x comma y two. Four parts.">
+                                  <annotation ref="axes" text="The axes, crossing at O.">
+                                    <annotation ref="x-axis" text="The axis O X, horizontal."><annotation ref="lab-X"/><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="y-axis" text="The axis O Y, vertical, drawn from the bottom of the loop to above its top."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="loop" text="The curve, a single loop, elongated from lower left to upper right, crossing both axes. It has two branches, y one above and y two below, which meet at the point at its lower left and at its rightmost point. The curve lies between the lines x equals minus a and x equals a, which are not drawn: the point at the lower left is on the first, the rightmost point on the second.">
+                                    <annotation ref="upper-arc" text="The upper branch, y one: from the point at the lower left up through the top of the loop and round to the rightmost point. It carries x comma y one."/>
+                                    <annotation ref="lower-arc" text="The lower branch, y two: from the rightmost point down through x comma y two, along the bottom of the loop, and up to the point at the lower left, with a bulge upward on the left as drawn."/>
+                                  </annotation>
+                                  <annotation ref="tangent" text="A straight line through O, rising to the right. It touches the loop at the point at its lower left and crosses the loop again on its right side as drawn."/>
+                                  <annotation ref="ordinate" text="A vertical line, an ordinate to the right of O Y, running from the lower part of the loop to the upper.">
+                                    <annotation ref="P1" text="Its upper end, on the loop: x comma y one."><annotation ref="lab-P1"/></annotation>
+                                    <annotation ref="P2" text="Its lower end, on the loop: x comma y two."><annotation ref="lab-P2"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>

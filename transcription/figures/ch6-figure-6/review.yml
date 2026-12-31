@@ -1,0 +1,9 @@
+figure: ch6-figure-6
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of tan-C"
+    scan_shows: "The horizontal tangent at C reaches about equally far on both sides of C (x about 920 to 1132, with C near x = 1030). The heavy curve comes up onto it from the left, and the thin curve leaves it to the right."
+    redraw_shows: "The tangent is drawn correctly, from 920 to 1132. But the annotation says 'running on to the right of C', which suggests it lies only or mainly to the right. 'Extending on both sides of C' would match the drawing."
+    confidence: low
+summary: "The redraw matches the scan closely. All seven tangents and labels, the axis, the four axis crossings between A2 and C, B2 and B3 below the axis, and the thinner stroke beyond C all agree. The only finding is a small wording point in one annotation."

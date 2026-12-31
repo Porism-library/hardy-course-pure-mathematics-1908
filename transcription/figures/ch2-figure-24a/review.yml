@@ -1,0 +1,21 @@
+figure: ch2-figure-24a
+findings:
+  - kind: style
+    severity: minor
+    where: "the horizontal diameter of the third circle, from about x = 321 to the right side at x = 342"
+    scan_shows: "The diameter is solid from the left side to about x = 321, then broken into three or four short dashes up to the right side (just above where the front arc of the third circle comes up to meet it). This may be a deliberate change to a dashed line or just worn printing; it is hard to tell."
+    redraw_shows: "The diameter is one solid line all the way to x = 342.5."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "segment O q, near its lower end, y = 237 to 247"
+    scan_shows: "The stroke from O (190.6, 278) is straighter and steeper. It reaches the rod PQ at about (178.5, 246), roughly 9 units above the front arc, and from there it runs down along the rod to q."
+    redraw_shows: "A single straight segment from O to q at (177.9, 236.6), so it meets the rod only at q, a few units lower than in the scan."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "label q, at about (166, 215)"
+    scan_shows: "The italic q is centred at about y = 221, just under the front arc and left of the rod."
+    redraw_shows: "q is centred at y = 215, about 6 units lower. It is still on the same side and still reads clearly as q."
+    confidence: medium
+summary: "The redraw is faithful. Every line, label, crossing and incidence matches the scan, and the annotations are correct and complete for the text. The only differences are small: possibly dashed ink on the right end of the diameter, where O q meets the rod, and the height of the q label."

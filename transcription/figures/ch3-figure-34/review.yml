@@ -1,0 +1,9 @@
+figure: ch3-figure-34
+findings:
+  - kind: place
+    severity: minor
+    where: "the inner circle where the steep line crosses it at P four, near (247, 102)"
+    scan_shows: "The inner circle has a small step at the crossing. Just right of the steep line it sits about 2 units higher than it does on the left, and it bulges slightly outward toward P four. This looks like a flaw in the engraving, not something meant to be read."
+    redraw_shows: "A smooth, true circle through the crossing."
+    confidence: low
+summary: "The redraw matches the scan: the two concentric circles, the axis, the line to P and the two lines through the centre all lie in place, meet at the same points and end where the scan's end. The labels P, P1 to P4, phi, r and rho are correct and on the correct sides, and the annotations are accurate and complete. The only difference is a small engraving flaw in the inner circle near P4, which the redraw smooths out."

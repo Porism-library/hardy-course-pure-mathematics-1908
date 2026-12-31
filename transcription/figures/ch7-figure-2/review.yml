@@ -1,0 +1,9 @@
+figure: ch7-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of x-axis"
+    scan_shows: "The horizontal axis runs from O and stops at M1, the foot of the vertical M1P2. It does not go past M1."
+    redraw_shows: "The drawn axis correctly stops at M1, but the annotation says 'from O through M, M prime and M one', which suggests it goes on past M1. 'from O to M one, through M and M prime' would be accurate."
+    confidence: medium
+summary: "Every line, point and label of the scan is in place, within a line's width: P′ lies on OP₁, P₂ lies on OP produced and stands directly above P₁ and M₁, and PP₁ is horizontal. Nothing is added. The one finding is a small wording issue in the x-axis annotation."

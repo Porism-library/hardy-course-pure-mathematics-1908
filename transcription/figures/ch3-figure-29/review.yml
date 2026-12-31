@@ -1,0 +1,9 @@
+figure: ch3-figure-29
+findings:
+  - kind: style
+    severity: minor
+    where: "the four arrowheads, on OB near (102, 274), OC near (151, 208), OD near (339, 152), OA near (276, 44)"
+    scan_shows: "Open, line-drawn arrowheads: two thin barbs in a V meeting on the line, with the line going on through them unbroken."
+    redraw_shows: "Solid filled triangular arrowheads (PreFigure's default). They sit in the same places and point the same way, so only a side-by-side look shows the difference."
+    confidence: high
+summary: "Faithful. All five vertices, six sides, four arrowheads (placed and pointing as in the scan, each within about a unit) and labels O, A, B, C, D match the scan, and so does the heavier stroke on OD beyond its arrow. The annotations correctly state the similarity COB ~ AOD and which sides correspond. The only difference: the scan's arrowheads are open barbs and the redraw's are filled."

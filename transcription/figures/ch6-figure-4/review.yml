@@ -1,0 +1,27 @@
+figure: ch6-figure-4
+findings:
+  - kind: annotation
+    severity: minor
+    where: "curve-a and curve-b annotations"
+    scan_shows: "In (a) and (b) the curve passes through P from one side of the vertical tangent to the other: it crosses the tangent at P, which is a point of inflexion."
+    redraw_shows: "The annotation says the curve 'touches the vertical line at P'. A listener may take 'touches' to mean the curve stays on one side, as it does in (c) and (d). Saying 'crosses its vertical tangent at P' would be clearer."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation refs origin, Pa, Pb, Pc, Pd"
+    scan_shows: "n/a"
+    redraw_shows: "These refs name only <definition> points. No drawn element has at=\"origin\", \"Pa\" and so on, so these stops may highlight nothing except their attached labels. The text they speak is correct. A point element at each of them would fix it. I am not sure the renderer actually treats these refs as empty."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "curve d near its lower end, about (838,180) to Q at (828,169)"
+    scan_shows: "The lower branch runs smoothly into the lower-left Q."
+    redraw_shows: "The spline has a small visible corner at about (838,180) just before Q, because the control points there change direction abruptly."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "curve a just above P, about y = 330 to 380"
+    scan_shows: "The upper branch peels away from the tangent smoothly."
+    redraw_shows: "The redraw bends slightly unevenly, with a faint corner near (257,360). Only a side-by-side look shows it."
+    confidence: low
+summary: "Every line, curve, point and label of the four panels and the axes is present and in place. The crossings, the side each label sits on, and the sense of each curve all match the scan. The findings are only small smoothness flaws in two splines and minor wording and ref issues in the annotations."

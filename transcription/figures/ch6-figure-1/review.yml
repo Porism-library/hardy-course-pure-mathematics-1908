@@ -1,0 +1,9 @@
+figure: ch6-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"P\" under fixed-point"
+    scan_shows: "No dot is printed at P; P is only a labelled place on the curve."
+    redraw_shows: "The annotation tree has a node ref=\"P\", but no element in diagram.xml has at=\"P\". P exists only as a <definition>, so the node may attach only to lab-P or have no graphic to highlight. The text it speaks is correct. Doubtful: the tool listed it as [P + lab-P] and gave no error."
+    confidence: low
+summary: "The redraw matches the scan closely. The axes, the curve (with the same ends and bend), the three verticals, PR, both chords (above the curve), the tangent PT (below the curve, starting at P), the ψ arc and all 13 labels are in place and drawn the same way. The annotations are correct and complete for the text. The only note is a doubtful annotation reference to P, which has no drawn element."

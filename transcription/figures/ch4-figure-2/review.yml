@@ -1,0 +1,15 @@
+figure: ch4-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "curve A just above its top dot A5, near (432-440, 436-452)"
+    scan_shows: "A small break in curve A right above the dot at A5: the last short piece of the curve (about 15 units long) stands apart from the dot. This is probably a printing flaw, not something meant to be seen."
+    redraw_shows: "Curve A runs through A5 with no break, up to (439.4, 453.4)."
+    confidence: low
+  - kind: missing
+    severity: minor
+    where: "under the x axis at x = 107, above the label 1"
+    scan_shows: "A faint dotted mark just under the axis, below the foot of the vertical segment, like the parts of the ticks at 2 and 3 that hang below the axis. It may only be a speck of ink."
+    redraw_shows: "The vertical segment stops at the x axis and nothing is drawn under it."
+    confidence: low
+summary: "The redraw is faithful. The axes, the ticks at 2 and 3, the labels 0 to 3, the vertical segment to the common point, curves A, B and C, all twelve dots, and the labels A, B, C match the scan in place, shape and how they meet, and the annotations are correct. The only differences are two tiny ones that may be printing flaws: a break in A above its top dot, and a faint mark under the axis at 1."

@@ -1,0 +1,15 @@
+figure: ch3-figure-25
+findings:
+  - kind: style
+    severity: minor
+    where: "all four arrowheads: PQ near (285, 397), RS near (585, 366), OA near (377, 168), OB near (84, 39)"
+    scan_shows: "Open arrowheads drawn as two thin barbs (a '>' shape) set on the line, no filled triangle"
+    redraw_shows: "Solid filled triangular arrowheads, noticeably heavier than the scan's thin barbs. They sit in the right places and point the right way; only the style differs."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"O\""
+    scan_shows: "The origin O, where the axes meet and OA and OB start"
+    redraw_shows: "The annotation refers to \"O\", but in diagram.xml O is only a <definition> point, not a drawn element with at=\"O\". `./fig annotations` lists the stop as [O + lab-O], so it may resolve to the label alone. Check that the ref does not dangle or highlight nothing."
+    confidence: low
+summary: "Faithful redraw. All lines, crossings, endpoints, arrow positions and directions, and labels match the scan, including P lying left of OY with PQ crossing the axis, as printed. The only differences are filled arrowheads where the scan has open barbs, and a possibly dangling annotation ref for O."

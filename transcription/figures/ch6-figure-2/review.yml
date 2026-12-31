@@ -1,0 +1,21 @@
+figure: ch6-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "the vertical line from P to x0, x = 252, y 38 to 170"
+    scan_shows: "The ordinate is drawn slightly lighter than the axes and the line A P."
+    redraw_shows: "The ordinate has the same thickness (2.5) as the axes and the left line."
+    confidence: low
+  - kind: style
+    severity: minor
+    where: "the two segments of the curve, A P and P E"
+    scan_shows: "Both strokes taper: A P gets heavier towards P, and P E is about as heavy as A P at P, growing clearly heavier towards its upper end near (315, 262)."
+    redraw_shows: "Each stroke has a single weight: A P is 2.5 throughout and P E is 4 throughout, so P E looks heavier than in the scan right at P."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotations dash-alpha and dash-beta"
+    scan_shows: "The horizontal lines through the foot of A P and through P are printed as short dashes."
+    redraw_shows: "The annotations call them 'dotted' horizontal lines. That matches the transcription's description, but the print shows dashes; 'dashed' would match what a sighted reader sees."
+    confidence: medium
+summary: "Every line, arc, label, endpoint and incidence of the scan is in the redraw and in the right place, and the annotation tree covers everything the text uses (alpha, beta, P, x0, the two slopes). The only differences are small stroke-weight details and the word 'dotted' for lines printed as dashes."

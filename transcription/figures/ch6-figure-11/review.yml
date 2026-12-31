@@ -1,0 +1,9 @@
+figure: ch6-figure-11
+findings:
+  - kind: place
+    severity: minor
+    where: "right branch, near its upper end, around x = 243-250, y = 265-280"
+    scan_shows: "a smooth, evenly bending arc from the top near x two down towards the horizontal asymptote"
+    redraw_shows: "the spline goes through the same points but shows a slight elbow there, a steeper stretch and then a sharper turn, where the scan bends evenly; the overlay is black, so it lies on the scan's ink"
+    confidence: low
+summary: "The redraw is faithful. All axes, asymptotes, the three branches, their crossings and end points, and the labels O, X, Y, x_1, x_2 match the scan, and the annotations are correct and complete. The only possible difference is a slight unevenness in the right branch's bend near its top."

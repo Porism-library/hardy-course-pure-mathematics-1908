@@ -769,8 +769,62 @@
                 <!-- Original: Fig. 37 (no caption printed) -->
                 <figure xml:id="ch5-figure-37">
                     <caption/>
-                    <image source="ch5-figure-37" width="44%">
+                    <image width="44%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-37.pdf, which stays beside it. -->
                         <description><p>A right-angled triangle O N P, with O at the left, N on the base line below P, and the right angle at N. The base line runs on from O through N to A and T. A circular arc with centre O runs from P down to A, and the straight line P T joins P to the point T on the base, beyond A.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch5-figure-37-diagram">
+                            <diagram dimensions="(542,300)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,542,300)">
+                                <definition>O=(38.5,43.6)</definition>
+                                <definition>P=(400.6,250.2)</definition>
+                                <definition>N=(400.6,43.6)</definition>
+                                <definition>A=(453.7,43.6)</definition>
+                                <definition>T=(505.6,43.6)</definition>
+
+                                <group at="base">
+                                  <line at="ON" endpoints="(O,N)" thickness="3"/>
+                                  <line at="NA" endpoints="(N,A)" thickness="3"/>
+                                  <line at="AT" endpoints="(A,T)" thickness="3"/>
+                                </group>
+                                <spline at="OP" points="(O,(130,93.4),(300,189.2),(390,242.4),P)" stroke="black" thickness="3"/>
+                                <line at="PN" endpoints="(P,N)" thickness="2.5"/>
+                                <spline at="arc" points="(P,(413.3,225),(420.4,210),(424.4,200),(427.4,190),(430.3,180),(440,150),(446.9,125),(451,100),(453.3,75),A)" stroke="black" thickness="3"/>
+                                <line at="PT" endpoints="(P,T)" thickness="3"/>
+
+                                <label at="lab-O" anchor="(36,26.5)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-P" anchor="(407,267)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-N" anchor="(400.5,25.3)" alignment="c"><m>\mathrm{N}</m></label>
+                                <label at="lab-A" anchor="(450.6,25)" alignment="c"><m>\mathrm{A}</m></label>
+                                <label at="lab-T" anchor="(503.5,25.5)" alignment="c"><m>\mathrm{T}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="The circular measure of an angle. A right-angled triangle O N P, the circular arc A P with centre O, and the tangent P T to the arc at P, meeting the base line at T. O P is 1 and the angle A O P is x. Six parts.">
+                                  <annotation ref="base" text="The base line from O to the right, carrying in turn O, N, A and T.">
+                                    <annotation ref="O" text="O, at the left end of the base line, the centre of the arc and the vertex of the angle x."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="N" text="N, on the base line directly below P, the foot of P N. O N is cos x."><annotation ref="lab-N"/></annotation>
+                                    <annotation ref="A" text="A, on the base line beyond N, where the arc from P comes down to the base."><annotation ref="lab-A"/></annotation>
+                                    <annotation ref="T" text="T, on the base line beyond A, where P T meets it. O T is sec x."><annotation ref="lab-T"/></annotation>
+                                  </annotation>
+                                  <annotation ref="OP" text="The radius O P, of length 1, rising from O to P at the top. The angle A O P between it and the base line is x.">
+                                    <annotation ref="P" text="P, at the top, where O P, P N, the arc and P T all meet."><annotation ref="lab-P"/></annotation>
+                                  </annotation>
+                                  <annotation ref="PN" text="The vertical P N, from P down to N, at right angles to the base line. P N is sin x."/>
+                                  <annotation ref="arc" text="The arc A P of the circle with centre O and radius O P, from P curving down to A. Its length is x."/>
+                                  <annotation ref="PT" text="The straight line P T, from P down to T on the base line. It touches the arc at P, at right angles to O P, so the angle O P T is right; below P it runs just outside the arc. P T is tan x."/>
+                                  <annotation ref="small" text="The small parts of the text, near A: the segments N A and A T of the base line, the chord P A (not drawn), and the triangle P N T, with sides P N, N T and P T.">
+                                    <annotation ref="NA" text="The segment N A of the base line, between the foot N and A."/>
+                                    <annotation ref="AT" text="The segment A T of the base line, between A and T."/>
+                                    <annotation ref="PNT" text="The triangle P N T, made of the vertical P N, the base line from N to T, and the tangent P T. Its right angle is at N.">
+                                      <annotation ref="PN" text="Its side P N, sin x."/>
+                                      <annotation ref="NA" text="Its side N T along the base, first N A."/>
+                                      <annotation ref="AT" text="Then A T, up to T, where P T meets the base."/>
+                                      <annotation ref="PT" text="Its side P T, tan x, the tangent at P."/>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -883,12 +937,84 @@
         <!-- Original: Fig. 38 (no caption printed), printed in the middle of the paragraph above, between "if its" and "graph" -->
         <figure xml:id="ch5-figure-38">
             <caption/>
-            <image source="ch5-figure-38" width="89%">
+            <image width="89%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-38.pdf, which stays beside it. -->
                 <description>
                     <p>Axes with the origin 0, the y-axis marked Y and the x-axis marked X. Points marked on the x-axis from left to right: ξ′, 0, ξ″, ξ sub 1, ξ sub 2, ξ.</p>
                     <p>A heavy unbroken curve C runs across the whole figure: it rises in a straight line to a sharp corner just right of the y-axis, falls, and then levels off to the right. A vertical line joins the axis at ξ to the curve C.</p>
                     <p>A thinner curve C′ is drawn in three pieces, each labelled C′. The first piece ends above ξ′; there the curve jumps down and runs on, falling, as far as ξ″, where it jumps down again; the third piece rises from ξ″ and goes on rising to the right. Broken vertical lines are drawn at ξ′ and ξ″, where C′ jumps, and at ξ sub 1 and ξ sub 2, between which C′ is unbroken.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch5-figure-38-diagram">
+                    <diagram dimensions="(1088,446)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1088,446)">
+                        <definition>K1=(164,207.9)</definition>
+                        <definition>K2=(450,332.5)</definition>
+                        <definition>P=(871,196.8)</definition>
+                        <definition>J1=(164,303.5)</definition>
+                        <definition>J2=(164,253.5)</definition>
+                        <definition>J3=(519.5,161)</definition>
+                        <definition>J4=(520,85)</definition>
+                        <definition>Q1=(602,148)</definition>
+                        <definition>Q2=(735,292.5)</definition>
+
+                        <line at="x-axis" endpoints="((44,38.5),(1034,44.2))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="((372,40),(372,437))" thickness="2.5"/>
+
+                        <group at="C">
+                          <spline points="((37,203),(60,198.5),(100,196.2),(140,200.6),K1)" stroke="black" thickness="6.5"/>
+                          <line endpoints="(K1,K2)" thickness="6.5"/>
+                          <spline points="(K2,(480,295),(520,256),(560,218.2),(600,191.2),(640,173.8),(680,168.2),(720,170),(780,179),(840,190),(900,199.5),(940,201.8),(972,201.8))" stroke="black" thickness="6.5"/>
+                        </group>
+
+                        <spline at="Cp1" points="((10,289.5),(60,288.5),(100,291.8),(140,296.8),J1)" stroke="black" thickness="2.5"/>
+                        <spline at="Cp2" points="(J2,(200,252.5),(260,249),(300,243.2),(340,235.2),(380,226),(420,213),(460,197.2),(500,174.8),J3)" stroke="black" thickness="2.5"/>
+                        <spline at="Cp3" points="(J4,(540,96.8),(560,110.2),(580,127),Q1,(620,168.5),(660,217.2),(700,262),Q2,(760,312.2),(800,335),(840,353),(880,369),(920,382.5),(960,394.2),(990,401))" stroke="black" thickness="2.5"/>
+
+                        <line at="ord-xi1" endpoints="((164,39),J1)" thickness="2.5" dash="11 5"/>
+                        <line at="ord-xi2" endpoints="((519.5,40),(519.5,405))" thickness="2.5" dash="11 5"/>
+                        <line at="ord-xi-1" endpoints="((602,41.8),Q1)" thickness="2.5" dash="11 5"/>
+                        <line at="ord-xi-2" endpoints="((735,42.3),Q2)" thickness="2.5" dash="11 5"/>
+                        <line at="ord-xi" endpoints="((871,43.5),P)" thickness="2.5"/>
+
+                        <label at="lab-Y" anchor="(389,426)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-X" anchor="(1037,23)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-O" anchor="(373,21)" alignment="c"><m>0</m></label>
+                        <label at="lab-xi1" anchor="(167,17)" alignment="c"><m>\xi'</m></label>
+                        <label at="lab-xi2" anchor="(522,19)" alignment="c"><m>\xi''</m></label>
+                        <label at="lab-xi-1" anchor="(604,16)" alignment="c"><m>\xi_1</m></label>
+                        <label at="lab-xi-2" anchor="(739,17)" alignment="c"><m>\xi_2</m></label>
+                        <label at="lab-xi" anchor="(871,21)" alignment="c"><m>\xi</m></label>
+                        <label at="lab-C" anchor="(992,208)" alignment="c"><m>C</m></label>
+                        <label at="lab-Cp1" anchor="(85,307)" alignment="c"><m>C'</m></label>
+                        <label at="lab-Cp2" anchor="(272,211)" alignment="c"><m>C'</m></label>
+                        <label at="lab-Cp3" anchor="(874,397)" alignment="c"><m>C'</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Fig. 38: two curves over the axes, a heavy unbroken curve C, which the text calls continuous, and a thin curve C prime in three pieces, which it calls discontinuous. Four parts: the axes, C, C prime, and the ordinates.">
+                          <annotation ref="axes" text="The axes, origin 0.">
+                            <annotation ref="x-axis" text="The axis of x, marked X. Marked on it from left to right: xi prime, 0, xi double prime, xi one, xi two, xi."><annotation ref="lab-X"/><annotation ref="lab-O"/></annotation>
+                            <annotation ref="y-axis" text="The axis of y, marked Y, through 0."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="C" text="The heavy curve C, unbroken across the figure. From the left it dips a little, rises in a straight line to a sharp corner just right of the y axis, falls, and levels off to the right, where the ordinate at xi meets it.">
+                            <annotation ref="lab-C"/>
+                          </annotation>
+                          <annotation ref="C-prime" text="The thin curve C prime, in three pieces, each marked C prime. It jumps down at xi prime and at xi double prime.">
+                            <annotation ref="Cp1" text="First piece of C prime, rising slightly, ending above xi prime."><annotation ref="lab-Cp1"/></annotation>
+                            <annotation ref="Cp2" text="Second piece, starting lower above xi prime and falling, crossing C, as far as xi double prime."><annotation ref="lab-Cp2"/></annotation>
+                            <annotation ref="Cp3" text="Third piece, starting lower again above xi double prime and rising to the right, unbroken from xi one to xi two, crossing C."><annotation ref="lab-Cp3"/></annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="Ordinates from the x axis: broken lines at xi prime, xi double prime, xi one and xi two, and an unbroken one at xi.">
+                            <annotation ref="ord-xi1" text="Broken ordinate at xi prime, up to the end of the first piece of C prime, where C prime jumps."><annotation ref="lab-xi1"/></annotation>
+                            <annotation ref="ord-xi2" text="Broken ordinate at xi double prime, where C prime jumps, running up above C."><annotation ref="lab-xi2"/></annotation>
+                            <annotation ref="ord-xi-1" text="Broken ordinate at xi one, up to the third piece of C prime."><annotation ref="lab-xi-1"/></annotation>
+                            <annotation ref="ord-xi-2" text="Broken ordinate at xi two, up to the third piece of C prime."><annotation ref="lab-xi-2"/></annotation>
+                            <annotation ref="ord-xi" text="Unbroken ordinate at xi, from the axis up to C, at the point the text calls P (not lettered)."><annotation ref="lab-xi"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -961,10 +1087,63 @@
         <!-- Original: Fig. 39 (no caption printed), printed in the middle of the paragraph above, after "these two lines." -->
         <figure xml:id="ch5-figure-39">
             <caption/>
-            <image source="ch5-figure-39" width="88%">
+            <image width="88%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-39.pdf, which stays beside it. -->
                 <description>
                     <p>Axes with the origin 0, the y-axis marked Y and the x-axis marked X. A straight line rises from left to right; P is a point on it, with a vertical line from P down to the x-axis and a horizontal line through P. Two broken horizontal lines lie above and below the horizontal line through P, labelled y = φ(ξ) + ϵ and y = φ(ξ) − ϵ. Two vertical lines stand on the x-axis at ξ − η and ξ + η, on either side of the foot of the vertical through P; between them the rising line stays between the two broken lines.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch5-figure-39-diagram">
+                    <diagram dimensions="(1075,425)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1075,425)">
+                        <definition>P=(637.5,273)</definition>
+                        <definition>Q=(592.5,254.2)</definition>
+
+                        <line at="x-axis" endpoints="((14,37),(854,41))" thickness="4"/>
+                        <line at="y-axis" endpoints="((222,38.5),(219,409))" thickness="4"/>
+                        <label at="lab-X" anchor="(856,22)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(199,399)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-O" anchor="(225,21)" alignment="c"><m>0</m></label>
+
+                        <line at="curve" endpoints="((271,119.8),(845.5,360.2))" thickness="4"/>
+                        <line at="horizontal" endpoints="((15,270.6),(846,273.6))" thickness="4"/>
+                        <label at="lab-P" anchor="(642,258)" alignment="c"><m>\mathrm{P}</m></label>
+                        <line at="ordinate" endpoints="((592,39.5),Q)" thickness="3.5"/>
+
+                        <line at="upper" endpoints="((16,311.2),(852,315.2))" thickness="4" dash="11 5"/>
+                        <label at="lab-upper" anchor="(944,316)" alignment="c"><m>y=\phi(\xi)+\epsilon</m></label>
+                        <line at="lower" endpoints="((13,222.2),(855,227))" thickness="4" dash="11 5"/>
+                        <label at="lab-lower" anchor="(951,227)" alignment="c"><m>y=\phi(\xi)-\epsilon</m></label>
+
+                        <line at="left-strip" endpoints="((554,39.3),(553,411.5))" thickness="2.5"/>
+                        <label at="lab-left-strip" anchor="(543,17)" alignment="c"><m>\xi-\eta</m></label>
+                        <line at="right-strip" endpoints="((686.2,40),(684.5,413))" thickness="4"/>
+                        <label at="lab-right-strip" anchor="(688,17)" alignment="c"><m>\xi+\eta</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Axes, and a straight rising line standing for the curve, with a point P on it. Two broken horizontal lines y equals phi of xi plus and minus epsilon, and two vertical lines at xi minus eta and xi plus eta, cutting off a strip. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at 0.">
+                            <annotation ref="x-axis" text="The x-axis, X, along the bottom."><annotation ref="lab-X"/><annotation ref="lab-O"/></annotation>
+                            <annotation ref="y-axis" text="The y-axis, Y, near the left, rising from 0."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve-group" text="The curve, drawn as a straight line rising from left to right, and the point P on it.">
+                            <annotation ref="curve" text="The curve, a straight line rising from lower left to upper right. It crosses the lower broken line left of the strip and the upper broken line right of it, as drawn."/>
+                            <annotation ref="P" text="P, on the curve, where the solid horizontal line crosses it. No dot is printed there."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="horizontal" text="A solid horizontal line through P, at height phi of xi, the whole width of the figure."/>
+                            <annotation ref="ordinate" text="A vertical line from the curve down to the x-axis, between the two vertical lines; as drawn it stands a little left of P."/>
+                          </annotation>
+                          <annotation ref="band" text="The two broken horizontal lines, one above and one below the line through P, at equal distances as drawn.">
+                            <annotation ref="upper" text="The upper broken line, y equals phi of xi plus epsilon."><annotation ref="lab-upper"/></annotation>
+                            <annotation ref="lower" text="The lower broken line, y equals phi of xi minus epsilon."><annotation ref="lab-lower"/></annotation>
+                          </annotation>
+                          <annotation ref="strip" text="Two vertical lines standing on the x-axis, cutting off a vertical strip. The part of the curve inside the strip lies between the two broken lines.">
+                            <annotation ref="left-strip" text="The left vertical line, at xi minus eta. It meets the curve above the lower broken line."><annotation ref="lab-left-strip"/></annotation>
+                            <annotation ref="right-strip" text="The right vertical line, at xi plus eta. It meets the curve below the upper broken line."><annotation ref="lab-right-strip"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1288,14 +1467,113 @@
         <sidebyside widths="44% 47%" valign="bottom">
             <figure xml:id="ch5-figure-40">
                 <caption/>
-                <image source="ch5-figure-40">
+                <image>
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-40.pdf, which stays beside it. -->
                     <description><p>Two horizontal lines, a lower and an upper, and two vertical lines at x sub 0 and x sub 1 on a base line, forming a rectangle. A curve rises from the lower left corner to a point about two thirds of the way up, just short of a broken vertical line in the middle; there it breaks, starts again lower down just to the right of the broken line, and rises to the upper right corner above x sub 1.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch5-figure-40-diagram">
+                        <diagram dimensions="(538,462)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,538,462)">
+                            <definition>P0=(62,188.5)</definition>
+                            <definition>Q=(276,348)</definition>
+                            <definition>R=(280,282)</definition>
+                            <definition>P1=(476.5,441)</definition>
+                            <line at="base" endpoints="((16,48.2),(530,50.2))" thickness="2.5"/>
+                            <line at="lower" endpoints="((10,187.2),(525,189.7))" thickness="2.5"/>
+                            <line at="upper" endpoints="((14,438.5),(527,441.6))" thickness="2.5"/>
+                            <line at="ord0" endpoints="((62.8,48.2),(61.2,438.5))" thickness="2"/>
+                            <line at="ord1" endpoints="((478,50),(476.3,441.3))" thickness="2.5"/>
+                            <line at="mid" endpoints="((281.5,49),(279.5,440))" thickness="2.5" dash="11 4"/>
+                            <spline at="left-piece" points="(P0,(80,207),(100,227),(130,254),(160,278),(190,299),(220,317.5),(250,335),Q)" stroke="black" thickness="5.5"/>
+                            <spline at="right-piece" points="(R,(310,299),(340,318.5),(370,341),(400,365),(430,392),(460,423.5),P1)" stroke="black" thickness="5.5"/>
+                            <label at="lab-x0" anchor="(65,24)" alignment="c" scale="1.8"><m>x_0</m></label>
+                            <label at="lab-x1" anchor="(478,24)" alignment="c" scale="1.8"><m>x_1</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 40: the graph of a discontinuous function phi of x that still takes every value between phi of x nought and phi of x one. A frame of lines, then the graph in two pieces.">
+                              <annotation ref="frame" text="The frame: a base line, two horizontal lines, and two verticals at x nought and x one.">
+                                <annotation ref="base" text="The base line, along the bottom."/>
+                                <annotation ref="ord0" text="The vertical at x nought, on the left, from the base line up to the upper horizontal line."><annotation ref="lab-x0"/></annotation>
+                                <annotation ref="ord1" text="The vertical at x one, on the right, from the base line up to the upper horizontal line."><annotation ref="lab-x1"/></annotation>
+                                <annotation ref="lower" text="The lower horizontal line, at the height phi of x nought, where the graph begins."/>
+                                <annotation ref="upper" text="The upper horizontal line, at the height phi of x one, where the graph ends."/>
+                                <annotation ref="mid" text="A broken vertical line between the two, a little right of the middle as drawn, where the graph jumps down."/>
+                              </annotation>
+                              <annotation ref="graph" text="The graph of phi of x, rising throughout but broken at the broken vertical.">
+                                <annotation ref="left-piece" text="The left piece, rising from the lower left corner, above x nought on the lower line, to about two thirds of the way up, ending at the broken vertical."/>
+                                <annotation ref="right-piece" text="The right piece, starting at the broken vertical lower down than the left piece ended, and rising to the upper right corner, above x one on the upper line."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <figure xml:id="ch5-figure-41">
                 <caption/>
-                <image source="ch5-figure-41">
+                <image>
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-41.pdf, which stays beside it. -->
                     <description><p>A unit square with O at the lower left, B at the middle of the base, 1 at the lower right, A at the middle of the left side, E at the middle of the right side, D at the middle of the top and F at the upper right corner. Broken lines join A to E and B to D, crossing at C. Two straight segments, both falling from left to right, are drawn: one from A to B and one from D to E. Heavy dots mark the points O, C and F.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch5-figure-41-diagram">
+                        <diagram dimensions="(571,550)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,571,550)">
+                            <definition>O=(43.5,45.7)</definition>
+                            <definition>B=(279.3,46.4)</definition>
+                            <definition>P1=(522.8,47)</definition>
+                            <definition>E=(521.8,278.6)</definition>
+                            <definition>F=(522,505)</definition>
+                            <definition>D=(276,504.4)</definition>
+                            <definition>Q=(40.2,503.5)</definition>
+                            <definition>A=(41,274.4)</definition>
+                            <definition>C=(277.7,276.3)</definition>
+
+                            <polygon at="square" points="(O,B,P1,E,F,D,Q,A)" closed="yes" stroke="black" thickness="2"/>
+
+                            <line at="AE" endpoints="(A,E)" thickness="3" dash="11 5"/>
+                            <line at="BD" endpoints="(B,D)" thickness="2.5" dash="12 4"/>
+
+                            <line at="AB" endpoints="(A,B)" thickness="5"/>
+                            <line at="DE" endpoints="(D,E)" thickness="5"/>
+
+                            <point at="O" p="O" size="8" fill="black"/>
+                            <point at="C" p="C" size="8.5" fill="black"/>
+                            <point at="F" p="F" size="8.5" fill="black"/>
+
+                            <label at="lab-O" anchor="(44,22)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-B" anchor="(279,25)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-1" anchor="(522,25)" alignment="c"><m>1</m></label>
+                            <label at="lab-A" anchor="(23,272)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-C" anchor="(298,262)" alignment="c"><m>\mathrm{C}</m></label>
+                            <label at="lab-E" anchor="(539,270)" alignment="c"><m>\mathrm{E}</m></label>
+                            <label at="lab-D" anchor="(278,526)" alignment="c"><m>\mathrm{D}</m></label>
+                            <label at="lab-F" anchor="(544,505)" alignment="c"><m>\mathrm{F}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Figure 41. The graph of a function phi of x from x equals 0 to x equals 1, drawn in a unit square: two falling segments and three heavy dots. The graph includes O, C and F but not A, B, D, E. Four parts.">
+                              <annotation ref="frame" text="The square and its construction lines.">
+                                <annotation ref="square" text="The unit square, O at the lower left and F at the upper right. B is the middle of the base, 1 its right end, A the middle of the left side, E the middle of the right side, D the middle of the top.">
+                                  <annotation ref="lab-1"/>
+                                </annotation>
+                                <annotation ref="AE" text="A broken horizontal line from A to E, at height one half, through C."/>
+                                <annotation ref="BD" text="A broken vertical line from B to D, at x equals one half, through C."/>
+                              </annotation>
+                              <annotation ref="AB" text="The segment from A down to B, the graph for x between 0 and one half, where phi of x equals one half minus x. Its ends A and B are not on the graph.">
+                                <annotation ref="A" text="A, the middle of the left side, at height one half: not on the graph."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="B" text="B, the middle of the base, at x equals one half: not on the graph."><annotation ref="lab-B"/></annotation>
+                              </annotation>
+                              <annotation ref="DE" text="The segment from D down to E, the graph for x between one half and 1, where phi of x equals three halves minus x. Its ends D and E are not on the graph.">
+                                <annotation ref="D" text="D, the middle of the top: not on the graph."><annotation ref="lab-D"/></annotation>
+                                <annotation ref="E" text="E, the middle of the right side: not on the graph."><annotation ref="lab-E"/></annotation>
+                              </annotation>
+                              <annotation ref="dots" text="The three heavy dots, the points of the graph at x equals 0, one half and 1, where phi is discontinuous.">
+                                <annotation ref="O" text="O, the lower left corner, a heavy dot: phi of 0 equals 0."><annotation ref="lab-O"/></annotation>
+                                <annotation ref="C" text="C, a heavy dot where the two broken lines cross: phi of one half equals one half."><annotation ref="lab-C"/></annotation>
+                                <annotation ref="F" text="F, the upper right corner, a heavy dot: phi of 1 equals 1."><annotation ref="lab-F"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </sidebyside>

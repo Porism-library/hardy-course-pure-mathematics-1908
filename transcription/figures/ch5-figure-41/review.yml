@@ -1,0 +1,9 @@
+figure: ch5-figure-41
+findings:
+  - kind: label
+    severity: minor
+    where: "label E, right of the point E (521.8, 278.6)"
+    scan_shows: "The E is centred about level with the point E and the broken line A E (centre near y = 280), its bottom just under the line."
+    redraw_shows: "The E is anchored at y = 270, about 10 units low, so it sits mostly below the broken line. It is still on the right of E and cannot be mistaken for another point."
+    confidence: medium
+summary: "Faithful redraw. The square, both broken lines crossing at C, the heavy segments A B and D E, the dots at O, C and F, all eight labels and the annotation tree match the scan and the text. The only difference is the E label, which sits about 10 units lower than in the scan."

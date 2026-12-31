@@ -1,0 +1,3 @@
+figure: ch4-figure-1
+findings: []
+summary: "The redraw is faithful. It has the axes, five ticks with 1, 2, 3, the solid line y = l between the two dashed lines (with the scan's slight slope), the line at N, and nine points with the same positions, the same relative sizes and the same side of each line (the point at N sits on that line, and it and the later points lie between the dashed lines). The labels and the annotation tree match the scan and the text."

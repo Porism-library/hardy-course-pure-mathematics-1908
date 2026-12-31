@@ -1,0 +1,15 @@
+figure: ch3-figure-30
+findings:
+  - kind: style
+    severity: minor
+    where: "the line O P, from O to about x = 130"
+    scan_shows: "The line O P is printed thinner near O, about half the weight of the axes. It gradually gets as heavy as the rest of the figure by about x = 130 to 150, so it tapers into the corner at O."
+    redraw_shows: "O P has one uniform weight (thickness 2), the same as the axes, all the way into O."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation refs P, theta, x-seg (and the groups axes, coordinates)"
+    scan_shows: "(n/a) The point P, the angle theta and the segment x are things the text speaks of."
+    redraw_shows: "The annotations point to refs 'P', 'theta' and 'x-seg', but no element in diagram.xml has those handles. P is only a <definition>, the angle has no arc, and the segment x is part of the line OX. The tree still walks correctly (./fig annotations lists all 10 stops). But those stops may have nothing to highlight on screen, and a stricter PreFigure build may warn about them."
+    confidence: low
+summary: "The redraw matches the scan: same axes, line O P, perpendicular from P (sticking up slightly above P as in the scan), the same ends, and every label in place with the right characters. The annotations are correct and complete for the text. The only things I found are a small stroke-weight taper near O and annotation refs that point to nothing drawn."

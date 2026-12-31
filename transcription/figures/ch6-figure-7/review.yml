@@ -1,0 +1,9 @@
+figure: ch6-figure-7
+findings:
+  - kind: topology
+    severity: minor
+    where: "the axis of x just right of the point 1, near x = 458, y = 51"
+    scan_shows: "A small white break in the axis of x right where the right line comes down at 1. The part of the axis beyond it, out to X, sits about a unit higher than the part to its left. This looks like a printing flaw, not a drawn feature."
+    redraw_shows: "The axis is one unbroken polyline through B = (457,51.6), with the same small step up beyond it. There is no break."
+    confidence: low
+summary: "Faithful. The axes, the two lines of the peak, where they meet at P on the axis of y, their ends at -1 and 1, and all six labels (X, Y, O, P, -1, 1) match the scan within a line's width. The annotations are correct and complete in the text's terms. The only difference is a tiny break in the scan's axis at 1, which is probably a printing flaw."

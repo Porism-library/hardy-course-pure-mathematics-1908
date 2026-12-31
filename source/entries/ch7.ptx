@@ -596,8 +596,67 @@
         <!-- Original: Fig. 55 (no caption printed), page 259, set beside the text at the right -->
         <figure xml:id="ch7-figure-55">
             <caption/>
-            <image source="ch7-figure-1" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-1.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY. Two curves, labelled y = φ(x) and y = f(x), rise from left to right and touch at a point P. Ordinates are drawn at the abscissae ξ, through P, and ξ + h; the second meets the curve y = φ(x) at Q and the curve y = f(x) at R, below Q.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-1-diagram">
+                    <diagram dimensions="(454,429)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,454,429)">
+                        <definition>O=(40.8,42.8)</definition>
+                        <definition>P=(168,178.5)</definition>
+                        <definition>Q=(255,318)</definition>
+                        <definition>R=(255,261)</definition>
+                        <definition>A=(168,42.8)</definition>
+                        <definition>B=(255,42.8)</definition>
+
+                        <line at="x-axis" endpoints="(O,(383.5,42.8))" thickness="3"/>
+                        <line at="y-axis" endpoints="(O,(40.8,406))" thickness="3"/>
+
+                        <spline at="phi" stroke="black" thickness="3.5"
+                          points="((73,135.5),(90,139),(110,145),(125,149.5),(140,158.8),(155,169.3),P,(190,196.8),(200,209.8),(220,240.2),(240,278.5),Q,(262,340),(267,360),(271.2,380),(273.8,393))"/>
+                        <spline at="f" stroke="black" thickness="3.5"
+                          points="((77,119),(100,132.5),(125,149),(140,158.8),(155,169.3),P,(190,196.8),(200,204.5),(230,232.8),R,(280,292.2),(300,321.8),(311.5,347.5))"/>
+
+                        <line at="ord-xi" endpoints="(A,P)" thickness="3"/>
+                        <line at="ord-xi-h" endpoints="(B,Q)" thickness="3"/>
+
+                        <label at="lab-O" anchor="(47,27.5)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(394.5,22.5)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(26,392)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-xi" anchor="(165,20)" alignment="c"><m>\xi</m></label>
+                        <label at="lab-xi-h" anchor="(261,20)" alignment="c"><m>\xi+h</m></label>
+                        <label at="lab-P" anchor="(155,147.5)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(240.5,326.5)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-R" anchor="(272,250)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-phi" anchor="(281,392.5)" alignment="e"><m>y=\phi\,(x)</m></label>
+                        <label at="lab-f" anchor="(318,341)" alignment="e"><m>y=f\,(x)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y with two rising curves, y equals phi of x and y equals f of x, touching at P. Ordinates at xi through P and at xi plus h through Q and R. Three parts.">
+                          <annotation ref="axes" text="The axes, meeting at O.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curves" text="The two curves, touching at P.">
+                            <annotation ref="phi" text="The curve y equals phi of x, the steeper on the right. As drawn it runs together with the other curve on either side of P. It carries P and Q.">
+                              <annotation ref="lab-phi"/>
+                              <annotation ref="P" text="P, where the two curves touch, at x equals xi."><annotation ref="lab-P"/></annotation>
+                              <annotation ref="Q" text="Q, on y equals phi of x, at x equals xi plus h."><annotation ref="lab-Q"/></annotation>
+                            </annotation>
+                            <annotation ref="f" text="The curve y equals f of x, the flatter on the right. It carries P and R.">
+                              <annotation ref="lab-f"/>
+                              <annotation ref="P" text="P, where the two curves touch."/>
+                              <annotation ref="R" text="R, on y equals f of x, at x equals xi plus h, below Q."><annotation ref="lab-R"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="The two ordinates. Q R is the difference phi of xi plus h minus f of xi plus h.">
+                            <annotation ref="ord-xi" text="The ordinate at xi, from the axis up to P."><annotation ref="lab-xi"/></annotation>
+                            <annotation ref="ord-xi-h" text="The ordinate at xi plus h, from the axis up through R to Q."><annotation ref="lab-xi-h"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -922,8 +981,69 @@
                 <!-- Original: Fig. 56 (no caption printed), page 264, set at the right of the text -->
                 <figure xml:id="ch7-figure-56">
                     <caption/>
-                    <image source="ch7-figure-2" width="35%">
+                    <image width="35%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-2.pdf, which stays beside it. -->
                         <description><p>From the origin O, two lines run up to the right: OP, and a less steep line through P′ to P₁. The line OP is produced to P₂. From P a horizontal line runs to P₁, and P₂ stands vertically above P₁, which stands above M₁ on the horizontal axis. Perpendiculars drop from P to M and from P′ to M′ on the axis, and a short segment joins P to P′.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch7-figure-2-diagram">
+                            <diagram dimensions="(521,500)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,521,500)">
+                                <definition>O=(23.2,44)</definition>
+                                <definition>P=(327,325.3)</definition>
+                                <definition>P1=(459.3,325.8)</definition>
+                                <definition>P2=(459.3,448.8)</definition>
+                                <definition>Pp=(365.3,265.3)</definition>
+                                <definition>M=(327,44)</definition>
+                                <definition>Mp=(365.3,44)</definition>
+                                <definition>M1=(459.3,44)</definition>
+
+                                <line at="x-axis" endpoints="(O,M1)" thickness="2.5"/>
+                                <line at="y-axis" endpoints="(O,(23.2,487))" thickness="2.5"/>
+                                <line at="OP2" endpoints="(O,P2)" thickness="2.5"/>
+                                <line at="OP1" endpoints="(O,P1)" thickness="2.5"/>
+                                <line at="PP1" endpoints="(P,P1)" thickness="2.5"/>
+                                <line at="M1P2" endpoints="(M1,P2)" thickness="2.5"/>
+                                <line at="PM" endpoints="(P,M)" thickness="2.5"/>
+                                <line at="PpMp" endpoints="(Pp,Mp)" thickness="2.5"/>
+                                <line at="PPp" endpoints="(P,Pp)" thickness="2.5"/>
+
+                                <label at="lab-O" anchor="(23,30)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-P" anchor="(325,343)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-P1" anchor="(482,322)" alignment="c"><m>\mathrm{P}_1</m></label>
+                                <label at="lab-P2" anchor="(482,456)" alignment="c"><m>\mathrm{P}_2</m></label>
+                                <label at="lab-Pp" anchor="(382,254)" alignment="c"><m>\mathrm{P}'</m></label>
+                                <label at="lab-M" anchor="(327,22)" alignment="c"><m>\mathrm{M}</m></label>
+                                <label at="lab-Mp" anchor="(369,22)" alignment="c"><m>\mathrm{M}'</m></label>
+                                <label at="lab-M1" anchor="(469,22)" alignment="c"><m>\mathrm{M}_1</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Axes from the origin O, and a point P with its ordinate PM. P is moved two ways: along the horizontal through P to P one, and outward along OP produced to P two, both above M one. Four parts.">
+                                  <annotation ref="axes" text="The axes, meeting at the origin O.">
+                                    <annotation ref="O" text="The origin O, where the axes meet and both slanting lines start."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="y-axis" text="The vertical axis, rising from O."/>
+                                    <annotation ref="x-axis" text="The horizontal axis, from O through M, M prime and M one."/>
+                                  </annotation>
+                                  <annotation ref="OP2" text="The line from O through P, produced to P two. O P is r; P P two is the increment delta capital r, with theta kept constant.">
+                                    <annotation ref="P" text="P, the point x, y or r, theta.">
+                                      <annotation ref="lab-P"/>
+                                    </annotation>
+                                    <annotation ref="PM" text="The ordinate P M, from P down to M on the horizontal axis."><annotation ref="lab-M"/></annotation>
+                                    <annotation ref="P2" text="P two, at the end of O P produced, vertically above P one and M one."><annotation ref="lab-P2"/></annotation>
+                                  </annotation>
+                                  <annotation ref="change-x" text="Increasing x by M M one with y kept constant brings P to P one.">
+                                    <annotation ref="PP1" text="The horizontal segment P P one, of length M M one, delta x."/>
+                                    <annotation ref="P1" text="P one, level with P, on the vertical line from M one up to P two."><annotation ref="lab-P1"/></annotation>
+                                    <annotation ref="M1P2" text="The vertical line from M one on the horizontal axis up through P one to P two."><annotation ref="lab-M1"/></annotation>
+                                  </annotation>
+                                  <annotation ref="OP1" text="The line O P one, less steep than O P. On it O P prime equals O P, and P prime P one is delta r.">
+                                    <annotation ref="Pp" text="P prime, on O P one, with O P prime equal to O P."><annotation ref="lab-Pp"/></annotation>
+                                    <annotation ref="PPp" text="The short segment joining P to P prime."/>
+                                    <annotation ref="PpMp" text="The perpendicular from P prime down to M prime on the horizontal axis."><annotation ref="lab-Mp"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>

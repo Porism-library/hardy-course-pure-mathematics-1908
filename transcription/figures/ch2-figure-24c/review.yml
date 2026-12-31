@@ -1,0 +1,9 @@
+figure: ch2-figure-24c
+findings:
+  - kind: missing
+    severity: minor
+    where: "inside the top ellipse, just right of the top of the inside line at x = 149, near (153, 271)"
+    scan_shows: "a tiny short horizontal dash about 2 units long beside the top end of the inside line at x = 149; most likely a printing speck, not part of the drawing"
+    redraw_shows: "nothing there"
+    confidence: low
+summary: "Faithful. The outline matches the scan in place and shape: the whole top ellipse, the sides curving inward, and only the near half of the bottom rim. Both shading sets match line for line: 35 inside lines and 17 outside lines on the right half, each at the scan's x and stopping where the scan's stop. The annotations count and describe them correctly. The one doubtful mark is probably a printing speck."

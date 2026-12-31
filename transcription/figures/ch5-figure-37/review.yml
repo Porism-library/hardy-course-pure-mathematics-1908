@@ -1,0 +1,9 @@
+figure: ch5-figure-37
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of PT (and the arc), between P and about (424, 200)"
+    scan_shows: "The arc leaves P lying along the line P T and only separates from it at about (423, 199), as the redraw does too: for that stretch the two are drawn as one stroke."
+    redraw_shows: "The PT annotation says the line 'touches the arc at P' and 'below P it runs just outside the arc', which is true of the geometry but does not tell a listener that, in the picture, arc and P T share a single stroke from P down to about a fifth of the way to the base. This is a matter of wording, not a wrong statement."
+    confidence: low
+summary: "The redraw matches the scan closely: O, N, A, T on the base line, the radius O P, the vertical P N, the arc from P to A that runs along P T before parting from it near (424, 200), and P T ending at T. All labels are correct and on the correct sides. The annotations are accurate and cover every part the text uses; one wording note only."

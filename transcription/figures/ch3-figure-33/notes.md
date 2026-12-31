@@ -1,0 +1,8 @@
+# ch3-figure-33 (Fig. 33)
+
+- Circle: from the row/column samples, the leftmost point is x 63.0 and the rightmost x 583.8 at y 250, and the top is y 511.8 at x 325. That gives centre (323.4, 251.3) and radius 260.5. It also fits the bottom runs (x 250, y 1.2). The lowest part of the circle runs below the foot of the crop (between about x 250 and x 395), and the redraw is cut off in the same way.
+- Line: measured from its left end (12.5, 345) to A4 (455, 476.9), where it stops at the circle (zoom `a4`). It crosses the circle at A3 = (91.9, 368.1) (zoom `left`). The slope, 0.298, agrees with the column samples to within about a unit.
+- No dots are printed at A1 to A4, so none are drawn. Their annotation refs are groups that light up only the label.
+- O: the text puts O at the middle point of A3A4, which would be about (273.4, 422.5). The scan prints a small solid dot (about 2.5 units across) just above the line at (253.3, 421.2), directly over the letter O (zoom `o`). Following the review, I take this dot as the point O and drew it there as `<point at="O">`, size 1. I used the printed place rather than the true midpoint: it is about 20 units left of the midpoint and 3 units above the line's centre, and I did not move it to tidy it.
+- Labels are printed as upright sans capitals with upright digit subscripts. I set them as `\mathrm{A}_n` and `\mathrm{O}`. The digits are clear in the zooms: 1, 2, 3, 4.
+- Stroke widths are about 2.5 units for both the circle and the line. On the right, the scan's circle is a little heavier and slightly uneven in places; I drew it as a plain circle.

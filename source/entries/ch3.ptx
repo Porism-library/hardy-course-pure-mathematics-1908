@@ -65,8 +65,84 @@
         <!-- Original: Fig. 25 (no caption printed), PDF 87, printed between "in the plane" and "(such as OX, OY in Fig. 25)" -->
         <figure xml:id="ch3-figure-25">
             <caption/>
-            <image source="ch3-figure-25" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-25.pdf, which stays beside it. -->
                 <description><p>Coordinate axes OX and OY meeting at O. Three equal parallel segments, each with an arrow pointing up and to the right: PQ, with P on the axis OY; RS, to the right of it; and OA, starting at O. A shorter segment OB runs from O down and to the left, with its arrow pointing towards B.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-25-diagram">
+                    <diagram dimensions="(808,479)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,808,479)">
+                        <definition>O=(158.5,72.5)</definition>
+                        <definition>Xend=(570.6,75.3)</definition>
+                        <definition>Ytop=(157.5,447.8)</definition>
+                        <definition>P=(93.5,311.9)</definition>
+                        <definition>Q=(402.3,448)</definition>
+                        <definition>Pm=(285.6,396.5)</definition>
+                        <definition>R=(401.3,285.4)</definition>
+                        <definition>S=(751.9,438)</definition>
+                        <definition>Rm=(586,366)</definition>
+                        <definition>A=(476.5,211.9)</definition>
+                        <definition>Am=(378.1,167.5)</definition>
+                        <definition>B=(23.8,12)</definition>
+                        <definition>Bm=(83,38.5)</definition>
+
+                        <line at="OX" endpoints="(O,Xend)" thickness="2.5"/>
+                        <line at="OY" endpoints="(O,Ytop)" thickness="2.5"/>
+                        <label at="lab-O" anchor="(166,55)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(564.6,60)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(175.6,439)" alignment="c"><m>\mathrm{Y}</m></label>
+
+                        <group at="PQ">
+                          <line endpoints="(P,Pm)" thickness="2.5" arrows="1" arrow-width="8"/>
+                          <line endpoints="(Pm,Q)" thickness="2.5"/>
+                        </group>
+                        <label at="lab-P" anchor="(81,310)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(418.8,446.5)" alignment="c"><m>\mathrm{Q}</m></label>
+
+                        <group at="RS">
+                          <line endpoints="(R,Rm)" thickness="2" arrows="1" arrow-width="8"/>
+                          <line endpoints="(Rm,S)" thickness="2"/>
+                        </group>
+                        <label at="lab-R" anchor="(386,279)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-S" anchor="(764,440)" alignment="c"><m>\mathrm{S}</m></label>
+
+                        <group at="OA">
+                          <line endpoints="(O,Am)" thickness="2.5" arrows="1" arrow-width="8"/>
+                          <line endpoints="(Am,A)" thickness="2.5"/>
+                        </group>
+                        <label at="lab-A" anchor="(493.8,215.6)" alignment="c"><m>\mathrm{A}</m></label>
+
+                        <group at="OB">
+                          <line endpoints="(O,Bm)" thickness="2.5" arrows="1" arrow-width="8"/>
+                          <line endpoints="(Bm,B)" thickness="2.5"/>
+                        </group>
+                        <label at="lab-B" anchor="(28,8)" alignment="s"><m>\mathrm{B}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Coordinate axes O X and O Y, three equal parallel displacements P Q, R S and O A, each with an arrow pointing up and to the right, and a shorter displacement O B pointing down and to the left. Five parts.">
+                          <annotation ref="axes" text="The coordinate axes, meeting at O.">
+                            <annotation ref="O" text="O, the origin, where the axes meet; O A and O B start here."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="OX" text="The axis O X, horizontal, running right from O."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="OY" text="The axis O Y, vertical, running up from O. The line P Q crosses it as drawn."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="PQ" text="The displacement P Q, from P at the upper left, left of the axis O Y, up and to the right to Q; its arrow points towards Q.">
+                            <annotation ref="lab-P"/>
+                            <annotation ref="lab-Q"/>
+                          </annotation>
+                          <annotation ref="RS" text="The displacement R S, to the right of P Q, equal and parallel to it, from R up to S; its arrow points towards S.">
+                            <annotation ref="lab-R"/>
+                            <annotation ref="lab-S"/>
+                          </annotation>
+                          <annotation ref="OA" text="The displacement O A, from O, equal and parallel to P Q and in the same sense; its arrow points towards A. x and y are the coordinates of A.">
+                            <annotation ref="lab-A"/>
+                          </annotation>
+                          <annotation ref="OB" text="A shorter segment O B, from O down and to the left, in the opposite direction to O A as drawn; its arrow points towards B, at the bottom left corner, where the label is cut off.">
+                            <annotation ref="lab-B"/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>
@@ -152,8 +228,98 @@
         <!-- Original: Fig. 26 (no caption printed), PDF 89, printed between "the result" and "of the successive application" -->
         <figure xml:id="ch3-figure-26">
             <caption/>
-            <image source="ch3-figure-26" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-26.pdf, which stays beside it. -->
                 <description><p>Axes meeting at O. Arrows PQ and OA are equal and parallel, pointing up and to the right; arrows QQ sub 1, P prime Q prime and OB are equal and parallel, pointing down and to the right. Dotted lines complete the parallelogram O A C B and join P to Q sub 2 and Q sub 2 to Q sub 1, so that P Q Q sub 1 Q sub 2 is a parallelogram too.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-26-diagram">
+                    <diagram dimensions="(729,729)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,729,729)">
+                        <definition>O=(45,199)</definition>
+                        <definition>A=(299,348.5)</definition>
+                        <definition>B=(155.5,19)</definition>
+                        <definition>C=(409.5,172.5)</definition>
+                        <definition>P=(222.5,539)</definition>
+                        <definition>Q=(467.5,683)</definition>
+                        <definition>Q1=(571.5,502)</definition>
+                        <definition>Q2=(326.5,357)</definition>
+                        <definition>Pp=(587,686)</definition>
+                        <definition>Qp=(684.5,517.5)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="(O,(546.5,197.5))" thickness="2"/>
+                          <line at="y-axis" endpoints="(O,(45,623))" thickness="2"/>
+                        </group>
+
+                        <group at="OA">
+                          <line endpoints="(O,(186,281.8))" thickness="2" arrows="1" arrow-width="6"/>
+                          <line endpoints="((186,281.8),A)" thickness="2"/>
+                        </group>
+                        <group at="OB">
+                          <line endpoints="(O,(100,109.4))" thickness="2" arrows="1" arrow-width="6"/>
+                          <line endpoints="((100,109.4),B)" thickness="2"/>
+                        </group>
+                        <line at="AC" endpoints="(A,C)" thickness="2" dash="5 6"/>
+                        <line at="BC" endpoints="(B,C)" thickness="2" dash="5 6"/>
+
+                        <group at="PQ">
+                          <line endpoints="(P,(362.5,621.3))" thickness="2" arrows="1" arrow-width="6"/>
+                          <line endpoints="((362.5,621.3),Q)" thickness="2"/>
+                        </group>
+                        <group at="QQ1">
+                          <line endpoints="(Q,(527.5,578.6))" thickness="2" arrows="1" arrow-width="6"/>
+                          <line endpoints="((527.5,578.6),Q1)" thickness="2"/>
+                        </group>
+                        <group at="PpQp">
+                          <line endpoints="(Pp,(645,586))" thickness="2" arrows="1" arrow-width="6"/>
+                          <line endpoints="((645,586),Qp)" thickness="2"/>
+                        </group>
+                        <line at="PQ2" endpoints="(P,Q2)" thickness="2" dash="5 6"/>
+                        <line at="Q2Q1" endpoints="(Q2,Q1)" thickness="2" dash="5 6"/>
+
+                        <label at="lab-O" anchor="(30,189)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-A" anchor="(301.5,365)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(137.5,7)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-C" anchor="(424,160.5)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-P" anchor="(206,532.5)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(482.5,693)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-Q1" anchor="(591,485)" alignment="c"><m>\mathrm{Q}_1</m></label>
+                        <label at="lab-Q2" anchor="(340,390)" alignment="c"><m>\mathrm{Q}_2</m></label>
+                        <label at="lab-Pp" anchor="(612.5,696.5)" alignment="c"><m>\mathrm{P}'</m></label>
+                        <label at="lab-Qp" anchor="(700,501.5)" alignment="c"><m>\mathrm{Q}'</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Addition of displacements. Axes meet at O. Arrow P Q is equal and parallel to arrow O A; arrows Q Q one, P prime Q prime and O B are equal and parallel. Dotted lines complete the parallelograms O A C B and P Q Q one Q two. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at O: the horizontal axis to the right, the vertical axis upward.">
+                            <annotation ref="origin-O" text="O, the origin, where the axes meet; O A and O B start here."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="x-axis" text="The horizontal axis, from O to the right, as drawn passing close above C."/>
+                            <annotation ref="y-axis" text="The vertical axis, from O upward."/>
+                          </annotation>
+                          <annotation ref="given" text="The two given displacements, P Q and P prime Q prime.">
+                            <annotation ref="PQ" text="Arrow P Q, from P up and to the right to Q.">
+                              <annotation ref="lab-P"/>
+                              <annotation ref="lab-Q"/>
+                            </annotation>
+                            <annotation ref="PpQp" text="Arrow P prime Q prime, apart at the upper right, pointing down and to the right.">
+                              <annotation ref="lab-Pp"/>
+                              <annotation ref="lab-Qp"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="successive" text="The successive displacements from P: first to Q, then to Q one, with the parallelogram P Q Q one Q two.">
+                            <annotation ref="QQ1" text="Arrow Q Q one, equal and parallel to P prime Q prime, from Q down and to the right to Q one."><annotation ref="lab-Q1"/></annotation>
+                            <annotation ref="PQ2" text="Dotted line P Q two, equal and parallel to P prime Q prime, from P down to Q two."><annotation ref="lab-Q2"/></annotation>
+                            <annotation ref="Q2Q1" text="Dotted line Q two Q one, equal and parallel to P Q, closing the parallelogram."/>
+                          </annotation>
+                          <annotation ref="origin" text="The same displacements from O: O A equal and parallel to P Q, O B equal and parallel to P prime Q prime, and the parallelogram O A C B.">
+                            <annotation ref="OA" text="Arrow O A, from O up and to the right to A."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="OB" text="Arrow O B, from O down and to the right to B."><annotation ref="lab-B"/></annotation>
+                            <annotation ref="AC" text="Dotted line A C, parallel to O B, crossing the horizontal axis just above C."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="BC" text="Dotted line B C, parallel to O A, completing the parallelogram O A C B."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -302,8 +468,70 @@
                 <!-- Original: Fig. 27 (no caption printed), PDF 91, set at the right of the exercise and the first lines of its hint -->
                 <figure xml:id="ch3-figure-27">
                     <caption/>
-                    <image source="ch3-figure-27" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-27.pdf, which stays beside it. -->
                         <description><p>Parallelogram ABCD, with A at lower left, B at lower right, C at upper right and D at upper left, and the diagonal AC. Through an inside point Q, the line RQS runs parallel to AB, with R on AD and S on BC, and the line TQU runs parallel to AD, with T on AB and U on DC.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch3-figure-27-diagram">
+                            <diagram dimensions="(625,400)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,625,400)">
+                                <definition>A=(18.5,36)</definition>
+                                <definition>B=(432,38.8)</definition>
+                                <definition>C=(585.5,354.4)</definition>
+                                <definition>D=(171.5,352)</definition>
+                                <definition>T=(138.5,37.5)</definition>
+                                <definition>U=(289.8,352.4)</definition>
+                                <definition>R=(115,236)</definition>
+                                <definition>S=(527.5,238.6)</definition>
+                                <definition>Q=(235.1,237.2)</definition>
+
+                                <line at="AB" endpoints="(A,B)" thickness="2"/>
+                                <line at="BC" endpoints="(B,(579,343))" thickness="2"/>
+                                <line at="DC" endpoints="(D,C)" thickness="2"/>
+                                <line at="AD" endpoints="(A,D)" thickness="2"/>
+                                <line at="AC" endpoints="((22.5,38.8),C)" thickness="2"/>
+                                <line at="RS" endpoints="(R,S)" thickness="2"/>
+                                <line at="TU" endpoints="(T,U)" thickness="2"/>
+
+                                <label at="lab-A" anchor="(17.5,17)" alignment="c"><m>\mathrm{A}</m></label>
+                                <label at="lab-B" anchor="(435,18)" alignment="c"><m>\mathrm{B}</m></label>
+                                <label at="lab-C" anchor="(598,358)" alignment="c"><m>\mathrm{C}</m></label>
+                                <label at="lab-D" anchor="(160,366)" alignment="c"><m>\mathrm{D}</m></label>
+                                <label at="lab-T" anchor="(138,17)" alignment="c"><m>\mathrm{T}</m></label>
+                                <label at="lab-U" anchor="(292,368)" alignment="c"><m>\mathrm{U}</m></label>
+                                <label at="lab-R" anchor="(98,240)" alignment="c"><m>\mathrm{R}</m></label>
+                                <label at="lab-S" anchor="(546,236)" alignment="c"><m>\mathrm{S}</m></label>
+                                <label at="lab-Q" anchor="(262,254)" alignment="c"><m>\mathrm{Q}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Parallelogram A B C D with its diagonal A C, and two lines through an inside point Q parallel to the sides: R Q S parallel to A B, and T Q U parallel to A D. The lines R U and T S are not drawn. Three parts.">
+                                  <annotation ref="parallelogram" text="The parallelogram A B C D: A lower left, B lower right, C upper right, D upper left.">
+                                    <annotation ref="A" text="A, the lower left corner."><annotation ref="lab-A"/></annotation>
+                                    <annotation ref="AB" text="Side A B, along the bottom. It carries T."/>
+                                    <annotation ref="B" text="B, the lower right corner."><annotation ref="lab-B"/></annotation>
+                                    <annotation ref="BC" text="Side B C, on the right. It carries S. As drawn it stops a little short of C."/>
+                                    <annotation ref="C" text="C, the upper right corner."><annotation ref="lab-C"/></annotation>
+                                    <annotation ref="DC" text="Side D C, along the top. It carries U."/>
+                                    <annotation ref="D" text="D, the upper left corner."><annotation ref="lab-D"/></annotation>
+                                    <annotation ref="AD" text="Side A D, on the left. It carries R."/>
+                                  </annotation>
+                                  <annotation ref="AC" text="The diagonal A C, from the lower left corner to the upper right. It crosses T U below Q and R S to the right of Q."/>
+                                  <annotation ref="parallels" text="The two lines through Q parallel to the sides.">
+                                    <annotation ref="Q" text="Q, the point inside the parallelogram where the two parallels cross."><annotation ref="lab-Q"/></annotation>
+                                    <annotation ref="RS" text="The line R Q S, parallel to A B, from R on A D through Q to S on B C.">
+                                      <annotation ref="R" text="R, on side A D."><annotation ref="lab-R"/></annotation>
+                                      <annotation ref="Q" text="Q, on R S."/>
+                                      <annotation ref="S" text="S, on side B C."><annotation ref="lab-S"/></annotation>
+                                    </annotation>
+                                    <annotation ref="TU" text="The line T Q U, parallel to A D, from T on A B through Q to U on D C.">
+                                      <annotation ref="T" text="T, on side A B."><annotation ref="lab-T"/></annotation>
+                                      <annotation ref="Q" text="Q, on T U."/>
+                                      <annotation ref="U" text="U, on side D C."><annotation ref="lab-U"/></annotation>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -443,8 +671,72 @@
         <!-- Original: Fig. 28 (no caption printed), PDF 93, at the foot of the page after "OB/OA = OD/OC," -->
         <figure xml:id="ch3-figure-28">
             <caption/>
-            <image source="ch3-figure-28" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-28.pdf, which stays beside it. -->
                 <description><p>Two triangles with a common vertex O at lower left. Triangle OAB has OA along the horizontal and B far to the right and a little higher. Triangle OCD, similar to it, has OC rising to the right at about forty-five degrees and D high above C. Arrows mark OA, OB, OC and OD. A dotted line from C runs to D prime, level with C, and a dotted line joins O to D prime, giving the second triangle OCD prime.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-28-diagram">
+                    <diagram dimensions="(917,667)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,917,667)">
+                        <definition>O=(32.2,34.8)</definition>
+                        <definition>A=(475.6,36.2)</definition>
+                        <definition>B=(872.5,255.3)</definition>
+                        <definition>C=(277.5,278.5)</definition>
+                        <definition>D=(292.5,621)</definition>
+                        <definition>Dp=(640,282.2)</definition>
+                        <definition>TA=(316.2,35.7)</definition>
+                        <definition>TB=(416.9,135.7)</definition>
+                        <definition>TC=(186.2,187.8)</definition>
+                        <definition>TD=(149.4,299)</definition>
+
+                        <group at="OA">
+                          <line endpoints="(O,TA)" thickness="2.5" arrows="1" arrow-width="12" arrow-angles="(24,32)"/>
+                          <line endpoints="(TA,A)" thickness="2.5"/>
+                        </group>
+                        <group at="OB">
+                          <line endpoints="(O,TB)" thickness="2" arrows="1" arrow-width="12" arrow-angles="(24,32)"/>
+                          <line endpoints="(TB,B)" thickness="2"/>
+                        </group>
+                        <line at="AB" endpoints="(A,B)" thickness="2.5"/>
+                        <group at="OC">
+                          <line endpoints="(O,TC)" thickness="2" arrows="1" arrow-width="12" arrow-angles="(24,32)"/>
+                          <line endpoints="(TC,C)" thickness="2"/>
+                        </group>
+                        <group at="OD">
+                          <line endpoints="(O,TD)" thickness="2.5" arrows="1" arrow-width="12" arrow-angles="(24,32)"/>
+                          <line endpoints="(TD,D)" thickness="2.5"/>
+                        </group>
+                        <line at="CD" endpoints="(C,D)" thickness="2"/>
+                        <line at="CDp" endpoints="(C,Dp)" thickness="2" dash="9 5"/>
+                        <line at="ODp" endpoints="(O,Dp)" thickness="2" dash="9 5"/>
+
+                        <label at="lab-O" anchor="(34,17.5)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-A" anchor="(478.8,20)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(887.5,256.5)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-C" anchor="(287,261.5)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-D" anchor="(297.5,643.5)" alignment="c"><m>\mathrm{D}</m></label>
+                        <label at="lab-Dp" anchor="(662,284)" alignment="c"><m>\mathrm{D}'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two similar triangles with a common vertex O at lower left: O A B, flat along the bottom, and O C D, standing up, with a second dotted triangle O C D prime. Arrows mark O A, O B, O C and O D. Four parts.">
+                          <annotation ref="O" text="The point O, the common vertex at lower left, from which O A, O B, O C, O D and the dotted line to D prime all start."><annotation ref="lab-O"/></annotation>
+                          <annotation ref="triangle-OAB" text="The triangle O A B.">
+                            <annotation ref="OA" text="O A, horizontal along the bottom, with an arrow pointing from O towards A."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="OB" text="O B, from O to B far to the right and a little higher, with an arrow pointing from O towards B."><annotation ref="lab-B"/></annotation>
+                            <annotation ref="AB" text="A B, the third side, rising from A to B."/>
+                          </annotation>
+                          <annotation ref="triangle-OCD" text="The triangle O C D, similar to O A B in the same sense, the angles corresponding in the order written.">
+                            <annotation ref="OC" text="O C, rising to the right at about forty-five degrees, with an arrow pointing from O towards C."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="OD" text="O D, rising steeply to D high above C, with an arrow pointing from O towards D."><annotation ref="lab-D"/></annotation>
+                            <annotation ref="CD" text="C D, the third side, running almost straight up from C to D."/>
+                          </annotation>
+                          <annotation ref="triangle-OCDp" text="The second triangle O C D prime on O C, drawn dotted: the other triangle on O C similar to O A B, not in the same sense.">
+                            <annotation ref="CDp" text="A dotted line from C to D prime, level with C, as drawn."><annotation ref="lab-Dp"/></annotation>
+                            <annotation ref="ODp" text="A dotted line from O to D prime."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -628,8 +920,65 @@
             <!-- Original: Fig. 29 (no caption printed), PDF 97, set at the right of Examples (1) and (2) -->
             <figure xml:id="ch3-figure-29">
                 <caption/>
-                <image source="ch3-figure-29" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-29.pdf, which stays beside it. -->
                     <description><p>Two triangles with a common vertex O at lower left. Triangle COB: OC rises steeply to the right to C, OB rises more steeply and further to B, and BC joins them. Triangle AOD: OA runs along the horizontal to A, OD rises gently to D at the right, and AD joins them. Arrows mark OB, OC, OD and OA.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="ch3-figure-29-diagram">
+                        <diagram dimensions="(588,521)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,588,521)">
+                            <definition>O=(27.5,43)</definition>
+                            <definition>A=(412,44)</definition>
+                            <definition>B=(169.5,480.5)</definition>
+                            <definition>C=(216,288)</definition>
+                            <definition>D=(542.5,222.5)</definition>
+                            <definition>MB=(102,273.5)</definition>
+                            <definition>MC=(151.5,208)</definition>
+                            <definition>MD=(339.5,152.5)</definition>
+                            <definition>MA=(275.5,44)</definition>
+
+                            <group at="OB">
+                              <line endpoints="(O,MB)" thickness="2" arrows="1" arrow-width="7"/>
+                              <line endpoints="(MB,B)" thickness="2"/>
+                            </group>
+                            <group at="OC">
+                              <line endpoints="(O,MC)" thickness="2" arrows="1" arrow-width="7"/>
+                              <line endpoints="(MC,C)" thickness="2"/>
+                            </group>
+                            <line at="BC" endpoints="(B,C)" thickness="2"/>
+
+                            <group at="OD">
+                              <line endpoints="(O,MD)" thickness="2" arrows="1" arrow-width="7"/>
+                              <line endpoints="(MD,D)" thickness="2.5"/>
+                            </group>
+                            <group at="OA">
+                              <line endpoints="(O,MA)" thickness="2" arrows="1" arrow-width="7"/>
+                              <line endpoints="(MA,A)" thickness="2"/>
+                            </group>
+                            <line at="AD" endpoints="(A,D)" thickness="2"/>
+
+                            <label at="lab-O" anchor="(29,27)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-A" anchor="(415,23)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-B" anchor="(174,495.5)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-C" anchor="(224,270.5)" alignment="c"><m>\mathrm{C}</m></label>
+                            <label at="lab-D" anchor="(557,221)" alignment="c"><m>\mathrm{D}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Two triangles with a common vertex O at lower left: triangle C O B, and triangle A O D, similar to it. The arrows mark the displacements O B, O C, O D and O A. Three parts.">
+                              <annotation ref="O" text="The common vertex O, at lower left, from which all four arrowed sides start."><annotation ref="lab-O"/></annotation>
+                              <annotation ref="triangle-COB" text="Triangle C O B, the upper, steep triangle.">
+                                <annotation ref="OB" text="O B, the displacement to be divided, with an arrow pointing from O towards B. B is the top vertex, the highest point of the figure."><annotation ref="lab-B"/></annotation>
+                                <annotation ref="OC" text="O C, the divisor, with an arrow pointing from O towards C. It is less steep and shorter than O B as drawn."><annotation ref="lab-C"/></annotation>
+                                <annotation ref="BC" text="B C, the third side, running down from B to C."/>
+                              </annotation>
+                              <annotation ref="triangle-AOD" text="Triangle A O D, similar to triangle C O B, lying along the bottom and to the right.">
+                                <annotation ref="OA" text="O A, horizontal along the bottom, with an arrow pointing from O towards A. It corresponds to O C."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="OD" text="O D, D being the point to be found, rising gently to D at the right, with an arrow pointing from O towards D. It corresponds to O B."><annotation ref="lab-D"/></annotation>
+                                <annotation ref="AD" text="A D, the third side, rising from A up to D. It corresponds to C B."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -894,8 +1243,47 @@
         <!-- Original: Fig. 30 (no caption printed), PDF 102, set at the right of the opening lines of the page -->
         <figure xml:id="ch3-figure-30">
             <caption/>
-            <image source="ch3-figure-30" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-30.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY. A line of length r runs from O to the point P, making the angle theta with OX. A perpendicular of length y drops from P to OX, and the segment of OX from O to its foot is marked x.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-30-diagram">
+                    <diagram dimensions="(617,492)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,617,492)">
+                        <definition>O=(44.4,46.5)</definition>
+                        <definition>P=(497.3,309.5)</definition>
+                        <definition>N=(496.6,45.8)</definition>
+                        <line at="OX" endpoints="(O,(592.5,45.4))" thickness="2"/>
+                        <line at="OY" endpoints="(O,(46.8,472))" thickness="2"/>
+                        <line at="OP" endpoints="(O,P)" thickness="2"/>
+                        <line at="PN" endpoints="((497.6,312),N)" thickness="2"/>
+                        <label at="lab-O" anchor="(48,26)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(590,22)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(29,468)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-P" anchor="(500,333)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-r" anchor="(268,193)" alignment="c"><m>r</m></label>
+                        <label at="lab-theta" anchor="(148,73)" alignment="c"><m>\theta</m></label>
+                        <label at="lab-x" anchor="(285,26)" alignment="c"><m>x</m></label>
+                        <label at="lab-y" anchor="(512,158)" alignment="c"><m>y</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The Argand diagram: axes O X and O Y, a point P joined to O by a line of length r at angle theta to O X, and the perpendicular y from P to O X, whose foot cuts off x. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at the origin O.">
+                            <annotation ref="OX" text="The axis O X, running right from O."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                            <annotation ref="OY" text="The axis O Y, running up from O."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="P" text="The point P, at the upper right corner of the triangle: the point x, y, with polar coordinates r, theta."><annotation ref="lab-P"/></annotation>
+                          <annotation ref="OP" text="The line O P, of length r, the modulus, making the angle theta with O X.">
+                            <annotation ref="lab-r"/>
+                            <annotation ref="theta" text="The angle theta, the amplitude, at O between O X and O P."><annotation ref="lab-theta"/></annotation>
+                          </annotation>
+                          <annotation ref="coordinates" text="The cartesian coordinates of P.">
+                            <annotation ref="PN" text="The perpendicular from P down to O X, of length y, the imaginary part."><annotation ref="lab-y"/></annotation>
+                            <annotation ref="x-seg" text="The segment of O X from O to the foot of the perpendicular, of length x, the real part."><annotation ref="lab-x"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1022,8 +1410,99 @@
         <!-- Original: Fig. 31 (no caption printed), PDF 104 -->
         <figure xml:id="ch3-figure-31">
             <caption/>
-            <image source="ch3-figure-31" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-31.pdf, which stays beside it. -->
                 <description><p>Axes crossing at O. Segments run from O to points P, P prime, P double prime, P triple prime, P with superscript (iv) and P with superscript (v), in various directions. Starting from P, a broken line of arrows runs P to Q, Q to R, R to S, S to T and T to U, each segment equal and parallel to one of the segments from O.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-31-diagram">
+                    <diagram dimensions="(917,592)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,917,592)">
+                        <definition>O=(306,218)</definition>
+                        <definition>P=(508,306.5)</definition>
+                        <definition>P1=(386,374.5)</definition>
+                        <definition>P2=(433.5,36)</definition>
+                        <definition>P3=(32,34)</definition>
+                        <definition>P4=(570,525.8)</definition>
+                        <definition>P5=(404.5,161.5)</definition>
+                        <definition>Q=(580,459.5)</definition>
+                        <definition>R=(755,267)</definition>
+                        <definition>S=(450.5,89)</definition>
+                        <definition>T=(751,434.5)</definition>
+                        <definition>U=(858,400.5)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="(O,(817,219.5))" thickness="2.5"/>
+                          <line at="y-axis" endpoints="(O,(304.3,582))" thickness="2.5"/>
+                        </group>
+                        <label at="lab-O" anchor="(302,196.5)" alignment="c" scale="2"><m>\mathrm{O}</m></label>
+
+                        <group at="OP">
+                          <line endpoints="(O,(450,281.1))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((450,281.1),P)" thickness="2.5"/>
+                        </group>
+                        <line at="OP1" endpoints="(O,P1)" thickness="2.5"/>
+                        <line at="OP2" endpoints="(O,P2)" thickness="2.5"/>
+                        <line at="OP3" endpoints="(O,P3)" thickness="2.5"/>
+                        <line at="OP4" endpoints="(O,P4)" thickness="2.5"/>
+                        <line at="OP5" endpoints="(O,P5)" thickness="2.5"/>
+
+                        <group at="PQ">
+                          <line endpoints="(P,(550.7,397.2))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((550.7,397.2),Q)" thickness="2.5"/>
+                        </group>
+                        <group at="QR">
+                          <line endpoints="(Q,(676.2,353.7))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((676.2,353.7),R)" thickness="2.5"/>
+                        </group>
+                        <group at="RS">
+                          <line endpoints="(R,(584.5,167.3))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((584.5,167.3),S)" thickness="2.5"/>
+                        </group>
+                        <group at="ST">
+                          <line endpoints="(S,(629.2,294.5))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((629.2,294.5),T)" thickness="2.5"/>
+                        </group>
+                        <group at="TU">
+                          <line endpoints="(T,(826.2,410.6))" thickness="2.5" arrows="1" arrow-angles="(30,40)" arrow-width="7"/>
+                          <line endpoints="((826.2,410.6),U)" thickness="2.5"/>
+                        </group>
+
+                        <label at="lab-P" anchor="(522.6,295.2)" alignment="c" scale="2"><m>P</m></label>
+                        <label at="lab-P1" anchor="(395.4,394.3)" alignment="c" scale="2"><m>P'</m></label>
+                        <label at="lab-P2" anchor="(449.9,18.9)" alignment="c" scale="2"><m>P''</m></label>
+                        <label at="lab-P3" anchor="(45.8,14.4)" alignment="c" scale="2"><m>P'''</m></label>
+                        <label at="lab-P4" anchor="(604.6,533)" alignment="c" scale="2"><m>P^{(\mathrm{IV})}</m></label>
+                        <label at="lab-P5" anchor="(435.5,159.3)" alignment="c" scale="2"><m>P^{(\mathrm{V})}</m></label>
+                        <label at="lab-Q" anchor="(587.4,473.4)" alignment="c" scale="2"><m>Q</m></label>
+                        <label at="lab-R" anchor="(771.3,263.6)" alignment="c" scale="2"><m>R</m></label>
+                        <label at="lab-S" anchor="(454.4,74.5)" alignment="c" scale="2"><m>S</m></label>
+                        <label at="lab-T" anchor="(755.3,451.6)" alignment="c" scale="2"><m>T</m></label>
+                        <label at="lab-U" anchor="(879.1,400)" alignment="c" scale="2"><m>U</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The sum of several complex quantities as displacements. From the origin O, six segments run to P, P prime, P double prime, P triple prime, P four and P five. From P a broken line of arrowed segments runs through Q, R, S and T to U. Three parts.">
+                          <annotation ref="axes" text="The axes, crossing at O: a horizontal axis running right from O and a vertical axis running up from O.">
+                            <annotation ref="lab-O"/>
+                          </annotation>
+                          <annotation ref="spokes" text="The six displacements from O, one for each complex quantity.">
+                            <annotation ref="OP" text="O P, up and to the right, with an arrowhead pointing towards P. It is also the first segment of the broken line O P Q R and so on to U."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="OP1" text="O P prime, steeply up and to the right."><annotation ref="lab-P1"/></annotation>
+                            <annotation ref="OP2" text="O P double prime, steeply down and to the right."><annotation ref="lab-P2"/></annotation>
+                            <annotation ref="OP3" text="O P triple prime, down and to the left."><annotation ref="lab-P3"/></annotation>
+                            <annotation ref="OP4" text="O P four, printed P with superscript four in roman numerals, the longest as drawn, up and to the right between O P prime and O P."><annotation ref="lab-P4"/></annotation>
+                            <annotation ref="OP5" text="O P five, printed P with five in roman numerals, short, down and to the right."><annotation ref="lab-P5"/></annotation>
+                          </annotation>
+                          <annotation ref="chain" text="The broken line from P to U, each segment arrowed in the direction of travel. The text has each drawn equal and parallel to one of the segments from O; as engraved, the match is only rough.">
+                            <annotation ref="PQ" text="P Q, standing for O P prime: equal and parallel to it in the text."><annotation ref="lab-Q"/></annotation>
+                            <annotation ref="QR" text="Q R, standing for O P double prime. It crosses S T, with its arrowhead at the crossing."><annotation ref="lab-R"/></annotation>
+                            <annotation ref="RS" text="R S, standing for O P triple prime, crossing the horizontal axis."><annotation ref="lab-S"/></annotation>
+                            <annotation ref="ST" text="S T, standing for O P four, crossing the horizontal axis and Q R."><annotation ref="lab-T"/></annotation>
+                            <annotation ref="TU" text="T U, standing for O P five. U is the end of the broken line; no segment O U is drawn."><annotation ref="lab-U"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1444,8 +1923,76 @@
                 <!-- Original: Fig. 32 (no caption printed), PDF 110, set at the right of the text of Ex. 19. In this copy a reader has drawn heavy ink strokes near P and B; they are not part of the book. -->
                 <figure xml:id="ch3-figure-32">
                     <caption/>
-                    <image source="ch3-figure-32" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-32.pdf, which stays beside it. -->
                         <description><p>Two equal circles cross at the points A, on the left, and B, on the right, joined by the chord AB. The point P lies on the upper circle and is joined to A and B. P prime lies on the small arc AB of the lower circle, above the chord, and P sub 1 prime on the small arc AB of the upper circle, below it; both are joined to A and B by dotted lines. P sub 1 lies at the bottom of the lower circle and is joined to A and B by dotted lines.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch3-figure-32-diagram">
+                            <diagram dimensions="(596,838)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,596,838)">
+                                <definition>A=(75.6,433.9)</definition>
+                                <definition>B=(442,437)</definition>
+                                <definition>P=(441,730)</definition>
+                                <definition>Pp=(313,518.6)</definition>
+                                <definition>P1p=(258,346.8)</definition>
+                                <definition>P1=(157,79)</definition>
+
+                                <circle at="upper-circle" center="(257.5,582.3)" radius="235.5" stroke="black" thickness="2"/>
+                                <circle at="lower-circle" center="(260.4,289.6)" radius="235" stroke="black" thickness="2"/>
+                                <line at="AB" endpoints="(A,B)" thickness="2"/>
+
+                                <line at="PA" endpoints="(P,A)" thickness="1.5"/>
+                                <line at="PB" endpoints="(P,B)" thickness="1.5"/>
+
+                                <line at="PpA" endpoints="(Pp,A)" thickness="1.5" dash="6 4.5"/>
+                                <line at="PpB" endpoints="(Pp,B)" thickness="1.5" dash="6 4.5"/>
+                                <line at="P1pA" endpoints="(P1p,A)" thickness="1.5" dash="6 4.5"/>
+                                <line at="P1pB" endpoints="(P1p,B)" thickness="1.5" dash="6 4.5"/>
+                                <line at="P1A" endpoints="(P1,A)" thickness="2.5" dash="6 4.5"/>
+                                <polygon at="P1B" points="(P1,(235,171),B)" stroke="black" thickness="2.5" dash="6 4.5"/>
+
+                                <label at="lab-A" anchor="(52,435)" alignment="c"><m>\mathrm{A}</m></label>
+                                <label at="lab-B" anchor="(467,434)" alignment="c"><m>\mathrm{B}</m></label>
+                                <label at="lab-P" anchor="(451,745)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-Pp" anchor="(328,537)" alignment="c"><m>\mathrm{P}'</m></label>
+                                <label at="lab-P1p" anchor="(268,327)" alignment="c"><m>\mathrm{P}_1'</m></label>
+                                <label at="lab-P1" anchor="(160,60)" alignment="c"><m>\mathrm{P}_1</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Two equal circles, one above the other, crossing at A on the left and B on the right, joined by the chord A B. Four points, P, P prime, P one prime and P one, each joined to A and B. Four parts.">
+                                  <annotation ref="AB" text="The chord A B, joining the two points where the circles cross.">
+                                    <annotation ref="A" text="A, the left crossing of the circles."><annotation ref="lab-A"/></annotation>
+                                    <annotation ref="B" text="B, the right crossing of the circles."><annotation ref="lab-B"/></annotation>
+                                  </annotation>
+                                  <annotation ref="circles" text="The two equal circles through A and B.">
+                                    <annotation ref="upper-circle" text="The upper circle. Its large arc above A B carries P; its small arc below the chord carries P one prime."/>
+                                    <annotation ref="lower-circle" text="The lower circle. Its small arc above the chord carries P prime; its large arc below carries P one."/>
+                                  </annotation>
+                                  <annotation ref="angle-P" text="P on the upper arc A P B, joined to A and B by full lines; the angle A P B is theta.">
+                                    <annotation ref="P" text="P, on the upper circle, directly above B as drawn."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="PA" text="The line P A."/>
+                                    <annotation ref="PB" text="The line P B, upright as drawn."/>
+                                  </annotation>
+                                  <annotation ref="other-arcs" text="The other three arcs, each with a point joined to A and B by dotted lines.">
+                                    <annotation ref="angle-Pp" text="P prime, on the small arc A B of the lower circle, above the chord.">
+                                      <annotation ref="Pp" text="P prime, on the lower circle."><annotation ref="lab-Pp"/></annotation>
+                                      <annotation ref="PpA" text="Dotted line P prime A."/>
+                                      <annotation ref="PpB" text="Dotted line P prime B."/>
+                                    </annotation>
+                                    <annotation ref="angle-P1" text="P one, on the large arc of the lower circle below the chord, low and to the left as drawn.">
+                                      <annotation ref="P1" text="P one, on the lower circle."><annotation ref="lab-P1"/></annotation>
+                                      <annotation ref="P1A" text="Dotted line P one A."/>
+                                      <annotation ref="P1B" text="Dotted line P one B."/>
+                                    </annotation>
+                                    <annotation ref="angle-P1p" text="P one prime, on the small arc A B of the upper circle, below the chord.">
+                                      <annotation ref="P1p" text="P one prime, on the upper circle."><annotation ref="lab-P1p"/></annotation>
+                                      <annotation ref="P1pA" text="Dotted line P one prime A."/>
+                                      <annotation ref="P1pB" text="Dotted line P one prime B."/>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -1660,8 +2207,41 @@
                 <!-- Original: Fig. 33 (no caption printed), PDF 113, set at the right of the next lines -->
                 <figure xml:id="ch3-figure-33">
                     <caption/>
-                    <image source="ch3-figure-33" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-33.pdf, which stays beside it. -->
                         <description><p>A circle with four points on it: A sub 1 at the upper left, A sub 4 at the upper right, A sub 3 on the left a little below A sub 1, and A sub 2 at the lower left. A straight line runs through A sub 3 and A sub 4, extended beyond A sub 3, and O is marked on it at the middle of the chord A sub 3 A sub 4.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch3-figure-33-diagram">
+                            <diagram dimensions="(638,533)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,638,533)">
+                                <definition>C=(323.4,251.3)</definition>
+                                <definition>A3=(91.9,368.1)</definition>
+                                <definition>A4=(455,476.9)</definition>
+                                <definition>E=(12.5,345)</definition>
+                                <definition>O=(253.3,421.2)</definition>
+                                <circle at="circle" center="C" radius="260.5" stroke="black" thickness="2.5"/>
+                                <line at="line" endpoints="(E,A4)" thickness="2.5"/>
+                                <point at="O" p="O" size="1" fill="black"/>
+                                <label at="lab-A1" anchor="(147,473)" alignment="c"><m>\mathrm{A}_1</m></label>
+                                <label at="lab-A2" anchor="(123,62)" alignment="c"><m>\mathrm{A}_2</m></label>
+                                <label at="lab-A3" anchor="(108,347)" alignment="c"><m>\mathrm{A}_3</m></label>
+                                <label at="lab-A4" anchor="(475,504)" alignment="c"><m>\mathrm{A}_4</m></label>
+                                <label at="lab-O" anchor="(260.5,400.5)" alignment="c"><m>\mathrm{O}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="A circle with four points on it, A one, A two, A three, A four, and a straight line through A three and A four with O at the middle of the chord A three A four. A one and A two are separated on the circle by A three and A four. Two parts.">
+                                  <annotation ref="circle" text="The circle, its lowest part cut off at the foot of the figure. Going round it from the top left against the clock: A one, A three, A two, then A four at the upper right.">
+                                    <annotation ref="A1" text="A one, on the circle at the upper left, above A three."><annotation ref="lab-A1"/></annotation>
+                                    <annotation ref="A2" text="A two, on the circle at the lower left."><annotation ref="lab-A2"/></annotation>
+                                  </annotation>
+                                  <annotation ref="line" text="The straight line through A three and A four, ending at A four and extended to the left beyond A three. The chord A three A four lies on it.">
+                                    <annotation ref="A3" text="A three, where the line meets the circle on the left, a little below A one."><annotation ref="lab-A3"/></annotation>
+                                    <annotation ref="O" text="O, the middle point of the chord A three A four, marked by a small dot on the line with its letter just below."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="A4" text="A four, where the line meets the circle at the upper right; the line ends here."><annotation ref="lab-A4"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>
@@ -2109,8 +2689,53 @@
         <!-- Original: Fig. 34 (no caption printed), PDF 119, set at the right of the paragraph -->
         <figure xml:id="ch3-figure-34">
             <caption/>
-            <image source="ch3-figure-34" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-34.pdf, which stays beside it. -->
                 <description><p>Two concentric circles about the origin, the inner of radius r and the outer of radius rho, with the real axis through their centre. A line at the angle phi to the axis meets the outer circle at P. Four points P sub 1, P sub 2, P sub 3 and P sub 4 lie on the inner circle at right angles to one another, P sub 1 a little above the axis on the right, on two perpendicular lines through the centre.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-34-diagram">
+                    <diagram dimensions="(458,438)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,458,438)">
+                        <definition>O=(216,202)</definition>
+                        <definition>R1=103.2</definition>
+                        <definition>R2=156.3</definition>
+                        <line at="axis" endpoints="((17,202),(448,202))" thickness="2"/>
+                        <circle at="inner" center="O" radius="R1" stroke="black" thickness="1.8"/>
+                        <circle at="outer" center="O" radius="R2" stroke="black" thickness="1.8"/>
+                        <line at="radius-P" endpoints="(O,(367.5,377.5))" thickness="1.8"/>
+                        <line at="line-13" endpoints="((23,161.2),(420,245.2))" thickness="1.8"/>
+                        <line at="line-24" endpoints="((150.8,418),(275.5,3))" thickness="1.8"/>
+                        <label at="lab-P" anchor="(340,323)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-P1" anchor="(331,247.5)" alignment="c"><m>\mathrm{P}_1</m></label>
+                        <label at="lab-P2" anchor="(175,274)" alignment="c"><m>\mathrm{P}_2</m></label>
+                        <label at="lab-P3" anchor="(140,160)" alignment="c"><m>\mathrm{P}_3</m></label>
+                        <label at="lab-P4" anchor="(267,90)" alignment="c"><m>\mathrm{P}_4</m></label>
+                        <label at="lab-phi" anchor="(248,220)" alignment="c"><m>\phi</m></label>
+                        <label at="lab-r" anchor="(332,189)" alignment="c"><m>r</m></label>
+                        <label at="lab-rho" anchor="(386,187.5)" alignment="c"><m>\rho</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The four fourth roots of a complex number on the Argand diagram: two circles about the origin, the real axis, a line to the point P at angle phi, and two perpendicular lines through the origin carrying P one to P four. Four parts.">
+                          <annotation ref="axis" text="The real axis, horizontal through the common centre of the circles."/>
+                          <annotation ref="outer" text="The outer circle, of radius rho, about the origin. The line at angle phi meets it at P."><annotation ref="lab-rho"/></annotation>
+                          <annotation ref="radius-P" text="The line from the origin at the angle phi above the real axis, through P on the outer circle, representing a.">
+                            <annotation ref="lab-phi"/>
+                            <annotation ref="lab-P"/>
+                          </annotation>
+                          <annotation ref="roots" text="The roots: the inner circle and the two perpendicular lines through the origin that meet it at P one, P two, P three and P four.">
+                            <annotation ref="inner" text="The inner circle, of radius r, about the origin. P one, P two, P three and P four lie on it, a right angle apart."><annotation ref="lab-r"/></annotation>
+                            <annotation ref="line-13" text="A line through the origin, a little above the real axis on the right, as drawn. It meets the inner circle at P one on the right and P three on the left.">
+                              <annotation ref="lab-P1"/>
+                              <annotation ref="lab-P3"/>
+                            </annotation>
+                            <annotation ref="line-24" text="A line through the origin at right angles to the first, steep. It meets the inner circle at P two above and P four below.">
+                              <annotation ref="lab-P2"/>
+                              <annotation ref="lab-P4"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

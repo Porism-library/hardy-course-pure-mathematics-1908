@@ -3335,8 +3335,74 @@
                 </figure>
                 <figure xml:id="ch2-figure-23">
                     <caption/>
-                    <image source="ch2-figure-23" width="35%">
+                    <image width="35%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-23.pdf, which stays beside it. -->
                         <description><p>Axes OX, OY, OZ in perspective and a line OL through O making the angle alpha with OZ. A point P on OL, with C its projection on OZ at height z, and P prime its projection on the plane XOY; the coordinates x and y of P prime are marked along lines parallel to OX and OY.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch2-figure-23-diagram">
+                            <diagram dimensions="(458,492)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,458,492)">
+                                <definition>O=(134,200.8)</definition>
+                                <definition>Ztop=(132.8,477)</definition>
+                                <definition>Yend=(430,201.5)</definition>
+                                <definition>Xend=(23.5,49.5)</definition>
+                                <definition>Lend=(287,462)</definition>
+                                <definition>C=(133,437)</definition>
+                                <definition>P=(211.5,335)</definition>
+                                <definition>Pp=(211.5,101.5)</definition>
+                                <definition>Q=(62,101.5)</definition>
+                                <definition>Pend=(242,64)</definition>
+
+                                <line at="OZ" endpoints="(O,Ztop)" thickness="2"/>
+                                <line at="OY" endpoints="(O,Yend)" thickness="2"/>
+                                <line at="OX" endpoints="(O,Xend)" thickness="2"/>
+                                <line at="OL" endpoints="(O,Lend)" thickness="2"/>
+                                <line at="CP" endpoints="(C,P)" thickness="2"/>
+                                <line at="PPp" endpoints="(P,Pp)" thickness="2"/>
+                                <line at="OPp" endpoints="(O,Pend)" thickness="2"/>
+                                <line at="QPp" endpoints="(Q,Pp)" thickness="2"/>
+
+                                <label at="lab-Z" anchor="(149,468)" alignment="c"><m>\mathrm{Z}</m></label>
+                                <label at="lab-C" anchor="(116,433)" alignment="c"><m>\mathrm{C}</m></label>
+                                <label at="lab-L" anchor="(296,447)" alignment="c"><m>\mathrm{L}</m></label>
+                                <label at="lab-P" anchor="(229,329)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-O" anchor="(113,207)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-Y" anchor="(436,188)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-X" anchor="(31,38)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Pp" anchor="(201,92)" alignment="c"><m>\mathrm{P}'</m></label>
+                                <label at="lab-z" anchor="(122,325)" alignment="c"><m>z</m></label>
+                                <label at="lab-alpha" anchor="(157,305)" alignment="c"><m>\alpha</m></label>
+                                <label at="lab-x" anchor="(89,162)" alignment="c"><m>x</m></label>
+                                <label at="lab-y" anchor="(132,89)" alignment="c"><m>y</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Axes O X, O Y, O Z drawn in perspective from O, a line O L through O making the angle alpha with O Z, a point P on O L, its projection C on O Z, and its projection P prime on the plane X O Y. Four parts.">
+                                  <annotation ref="axes" text="The three axes, meeting at O.">
+                                    <annotation ref="O" text="The origin O, where the three axes and the line O L meet."><annotation ref="lab-O"/></annotation>
+                                    <annotation ref="OX" text="The axis O X, drawn slanting down to the left from O."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="OY" text="The axis O Y, drawn horizontal to the right from O."><annotation ref="lab-Y"/></annotation>
+                                    <annotation ref="OZ" text="The axis O Z, vertical upward from O. It carries C."><annotation ref="lab-Z"/></annotation>
+                                  </annotation>
+                                  <annotation ref="OL" text="The line O L through O, rising to the right, making the angle alpha with O Z. It carries P.">
+                                    <annotation ref="lab-L"/>
+                                    <annotation ref="alpha" text="The angle alpha, between O Z and O L, marked inside it above O."><annotation ref="lab-alpha"/></annotation>
+                                    <annotation ref="P" text="The point P on O L."><annotation ref="lab-P"/></annotation>
+                                  </annotation>
+                                  <annotation ref="z-group" text="The height of P: the segment from C on O Z to P, and the length z, from O to C, marked along O Z.">
+                                    <annotation ref="C" text="C on O Z, the projection of P on O Z, above the height of P on the page because of the perspective."><annotation ref="lab-C"/></annotation>
+                                    <annotation ref="CP" text="The segment from C down to P, parallel to the line O P prime as drawn."/>
+                                    <annotation ref="z" text="The length z, from O to C along O Z."><annotation ref="lab-z"/></annotation>
+                                  </annotation>
+                                  <annotation ref="projection" text="The projection P prime of P on the plane X O Y, and its coordinates x and y.">
+                                    <annotation ref="PPp" text="The vertical segment from P down to P prime."/>
+                                    <annotation ref="Pp" text="P prime, below P in the plane X O Y."><annotation ref="lab-Pp"/></annotation>
+                                    <annotation ref="OPp" text="The line from O through P prime, running on a little beyond it."/>
+                                    <annotation ref="x" text="The coordinate x of P prime, marked along O X from O to where the line through P prime parallel to O Y meets O X."><annotation ref="lab-x"/></annotation>
+                                    <annotation ref="QPp" text="The segment from O X to P prime, parallel to O Y, of length y."><annotation ref="lab-y"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -3418,20 +3484,245 @@
                     <sidebyside widths="30% 30% 30%">
                         <figure xml:id="ch2-figure-24a">
                             <caption/>
-                            <image source="ch2-figure-24a">
+                            <image>
+                                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-24a.pdf, which stays beside it. -->
                                 <description><p>A right circular cylinder with a vertical rod PQ on its surface, from P on the top circle to Q on the bottom circle. A third circle, partly dotted, goes round the cylinder between them, with centre O on the axis; q is the point where PQ crosses it, and Q prime is a point on it. The rod has been turned about P so that its end lies at Q prime, and O is joined to q and to Q prime.</p></description>
+                                <prefigure xmlns="https://prefigure.org" label="ch2-figure-24a-diagram">
+                                    <diagram dimensions="(354,533)" margins="(0,0,0,0)">
+                                      <coordinates bbox="(0,0,354,533)">
+                                        <definition>P=(177.5,437)</definition>
+                                        <definition>Q=(178.3,37)</definition>
+                                        <definition>q=(177.9,236.6)</definition>
+                                        <definition>O=(190.5,278)</definition>
+                                        <definition>Qp=(312.8,259.4)</definition>
+
+                                        <ellipse at="top-circle" center="(177.2,477.8)" axes="(165.3,41)" stroke="black" thickness="2"/>
+                                        <spline at="bottom-circle" points="((12,77),(16,86),(30,92.5),(50,101),(90,112),(130,117.8),(177,120.2),(230,119.2),(270,113.8),(310,104.5),(330,96),(340,88),(342.5,80),(340,73.2),(330,66.5),(310,57.5),(270,46.2),(230,39.2),(177,37),(130,38.5),(90,43.2),(50,52),(30,57.5),(16,66),(12,77))" stroke="black" thickness="2"/>
+                                        <line at="left-side" endpoints="((12,477.8),(12,78.6))" thickness="1.5"/>
+                                        <line at="right-side" endpoints="((342.5,477.8),(342.5,78.6))" thickness="1.5"/>
+
+                                        <group at="third-circle">
+                                          <spline at="third-front" points="((12,277.5),(13.5,270),(20,264.7),(30,259.8),(50,252.2),(70,247),(90,243),(110,239.5),(130,237.5),(150,236.8),q,(200,237),(230,239.2),(250,242.2),(270,246),(290,251.2),Qp,(330,265.5),(342.5,279))" stroke="black" thickness="2"/>
+                                          <spline at="third-back" points="((12,277.5),(20,286.5),(30,292.2),(50,300),(90,310),(130,316.5),(170,318.5),(200,317.5),(250,312.8),(280,307.8),(300,302.5),(320,296),(330,291.5),(342.5,279))" stroke="black" thickness="1.8" dash="6 4.5"/>
+                                        </group>
+                                        <line at="diameter" endpoints="((12,277.5),(342.5,279.2))" thickness="1.5"/>
+
+                                        <line at="rod" endpoints="(P,Q)" thickness="1.5"/>
+                                        <line at="rod-turned" endpoints="(P,Qp)" thickness="1.5"/>
+                                        <line at="Oq" endpoints="(O,q)" thickness="1.3"/>
+                                        <line at="OQp" endpoints="(O,Qp)" thickness="1.3"/>
+
+                                        <label at="lab-P" anchor="(162,418)" alignment="c"><m>\mathrm{P}</m></label>
+                                        <label at="lab-Q" anchor="(178,20)" alignment="c"><m>\mathrm{Q}</m></label>
+                                        <label at="lab-q" anchor="(166,215)" alignment="c"><m>q</m></label>
+                                        <label at="lab-O" anchor="(195.6,294.4)" alignment="c"><m>\mathrm{O}</m></label>
+                                        <label at="lab-Qp" anchor="(321,245)" alignment="c"><m>\mathrm{Q}'</m></label>
+                                      </coordinates>
+                                      <annotations>
+                                        <annotation ref="figure" text="A right circular cylinder seen from the side, with a vertical rod P Q on its front from the top circle to the bottom circle, a third circle round it between them, and the rod turned about P so that its end lies on the third circle at Q prime. Four parts.">
+                                          <annotation ref="cylinder" text="The cylinder: two circular rods, its top and bottom sections, a distance l apart, joined by its two sides.">
+                                            <annotation ref="top-circle" text="The top circle, drawn as an ellipse. It carries P at its front."/>
+                                            <annotation ref="bottom-circle" text="The bottom circle, drawn as an ellipse. It carries Q at its front."/>
+                                            <annotation ref="left-side" text="The left side of the cylinder."/>
+                                            <annotation ref="right-side" text="The right side of the cylinder."/>
+                                          </annotation>
+                                          <annotation ref="rod" text="The rod P Q, a vertical segment of length l on the front of the cylinder, from P on the top circle to Q on the bottom circle. It crosses the third circle at q.">
+                                            <annotation ref="P" text="P, the upper end of the rod, on the top circle."><annotation ref="lab-P"/></annotation>
+                                            <annotation ref="q" text="q, where the rod P Q crosses the front of the third circle."><annotation ref="lab-q"/></annotation>
+                                            <annotation ref="Q" text="Q, the lower end of the rod, on the bottom circle."><annotation ref="lab-Q"/></annotation>
+                                          </annotation>
+                                          <annotation ref="third-group" text="The third circular rod, of the same radius, placed round the cylinder between the top and bottom circles, with its centre O.">
+                                            <annotation ref="third-circle" text="The third circle, drawn as an ellipse: its front half solid, through q and Q prime; its back half dotted."/>
+                                            <annotation ref="diameter" text="A horizontal diameter of the third circle, across the cylinder, through O."/>
+                                            <annotation ref="O" text="O, the centre of the third circle, on the diameter."><annotation ref="lab-O"/></annotation>
+                                          </annotation>
+                                          <annotation ref="turned" text="The rod turned about P until its end Q is fastened to the third circle at Q prime, with O joined to q and to Q prime; the angle q O Q prime is alpha.">
+                                            <annotation ref="rod-turned" text="The turned rod P Q prime, from P down to the right to Q prime."/>
+                                            <annotation ref="Qp" text="Q prime, on the front of the third circle, to the right of q, where the turned rod ends."><annotation ref="lab-Qp"/></annotation>
+                                            <annotation ref="Oq" text="The segment O q, from the centre O to q."/>
+                                            <annotation ref="OQp" text="The segment O Q prime, from the centre O to Q prime."/>
+                                          </annotation>
+                                        </annotation>
+                                      </annotations>
+                                    </diagram>
+                                </prefigure>
                             </image>
                         </figure>
                         <figure xml:id="ch2-figure-24b">
                             <caption/>
-                            <image source="ch2-figure-24b">
+                            <image>
+                                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-24b.pdf, which stays beside it. -->
                                 <description><p>A short cylinder-like band whose surface is drawn as a number of parallel slanting straight lines joining its top and bottom circles, those behind dotted.</p></description>
+                                <prefigure xmlns="https://prefigure.org" label="ch2-figure-24b-diagram">
+                                    <diagram dimensions="(354,292)" margins="(0,0,0,0)">
+                                      <coordinates bbox="(0,0,354,292)">
+                                        <definition>TL=(10.4,234.5)</definition>
+                                        <definition>TR=(342.5,234)</definition>
+                                        <definition>BL=(10.1,42)</definition>
+                                        <definition>BR=(343,42)</definition>
+
+                                        <group at="top-rim">
+                                          <spline at="top-back" stroke="black" thickness="1.8" points="(TL,(12.5,244),(18.2,248),(26.2,252),(36.2,256),(48,260),(61.8,264),(83.5,268),(113,272),(176,275.8),(238.8,272),(268,268),(286.8,264),(301,260),(314,256),(324,252),(331.2,248),(336.5,244),(340,240),TR)"/>
+                                          <spline at="top-front" stroke="black" thickness="1.5" points="(TL,(13.5,229.5),(20,223),(30,218),(40,214),(50,211),(65,206.8),(80,203),(100,198.8),(130,194.8),(180,192.6),(220,193.2),(250,195.5),(270,198.5),(290,202.8),(305,207),(320,213.2),(330,218.2),(336,224),TR)"/>
+                                        </group>
+                                        <group at="bottom-rim">
+                                          <spline at="bottom-back" stroke="black" thickness="1.8" points="(BL,(16.8,48),(23,52),(33,56),(44.8,60),(56.5,64),(72,68),(91.5,72),(118.5,76),(150,79),(185,80),(220,79),(250.8,76),(276,72),(295.2,68),(309.5,64),(320.5,60),(330.5,56),(336.5,52),(341.5,48),BR)"/>
+                                          <spline at="bottom-front" stroke="black" thickness="1.8" points="(BL,(12.5,34),(20.8,26),(29,22),(38,18),(51.2,14),(68,10),(87,6),(112,2),(135,0.7),(185,0.2),(225,0.8),(245.8,2),(269,6),(286.2,10),(301.8,14),(313,18),(322,22),(329.2,26),(334.8,30),(339.5,34),(341.8,38),BR)"/>
+                                        </group>
+                                        <line at="side-left" endpoints="(TL,BL)" thickness="1.5"/>
+                                        <line at="side-right" endpoints="(TR,BR)" thickness="1.8"/>
+
+                                        <line at="rod-1" endpoints="((11,234),(116.3,2))" thickness="1.4"/>
+                                        <line at="rod-2" endpoints="((67.5,204.5),(241.3,2.2))" thickness="1.4"/>
+                                        <line at="rod-3" endpoints="((176,193.5),(298.3,14))" thickness="1.4"/>
+                                        <line at="rod-4" endpoints="((287.5,202.5),BR)" thickness="1.4"/>
+
+                                        <group at="rod-5">
+                                          <line endpoints="((27.1,252),(30,190))" thickness="1.6" dash="6 4"/>
+                                          <line endpoints="((30,190),(41,17.5))" thickness="1.4"/>
+                                        </group>
+                                        <group at="rod-6">
+                                          <line endpoints="((47.8,259.4),(35.6,186))" thickness="1.6" dash="6 4"/>
+                                          <line endpoints="((35.6,186),(12,47.5))" thickness="1.4"/>
+                                        </group>
+                                        <group at="rod-7">
+                                          <line endpoints="((323.6,214),(323.2,180))" thickness="1.4"/>
+                                          <line endpoints="((323.2,180),(321.9,60))" thickness="1.6" dash="6 4"/>
+                                        </group>
+                                        <group at="rod-8">
+                                          <line endpoints="((342,234),(322.7,181))" thickness="1.4"/>
+                                          <line endpoints="((322.7,181),(283,71.5))" thickness="1.6" dash="6 4"/>
+                                        </group>
+                                      </coordinates>
+                                      <annotations>
+                                        <annotation ref="figure" text="Figure 24 b: the ruled surface obtained when every rod of the cylinder is turned about its upper end. A band between two equal circles, top and bottom, made of slanting straight rods, some partly dotted. Three parts.">
+                                          <annotation ref="rims" text="The outline: the top and bottom circles, drawn as ellipses, and the two vertical sides of the band.">
+                                            <annotation ref="top-rim" text="The top circle, seen from above as an ellipse.">
+                                              <annotation ref="top-back" text="The far half of the top circle."/>
+                                              <annotation ref="top-front" text="The near half of the top circle."/>
+                                            </annotation>
+                                            <annotation ref="bottom-rim" text="The bottom circle, an ellipse of the same width.">
+                                              <annotation ref="bottom-back" text="The far half of the bottom circle."/>
+                                              <annotation ref="bottom-front" text="The near half of the bottom circle."/>
+                                            </annotation>
+                                            <annotation ref="side-left" text="The left side, a vertical line joining the left ends of the two circles."/>
+                                            <annotation ref="side-right" text="The right side, a vertical line joining the right ends of the two circles."/>
+                                          </annotation>
+                                          <annotation ref="front-rods" text="Four solid rods across the front, all slanting the same way, down and to the right, from the near half of the top circle to the near half of the bottom circle.">
+                                            <annotation ref="rod-1" text="The first rod, from the left end of the top circle down to the bottom circle."/>
+                                            <annotation ref="rod-2" text="The second rod, from the top circle left of centre down to the bottom circle."/>
+                                            <annotation ref="rod-3" text="The third rod, from the middle of the top circle down to the bottom circle on the right."/>
+                                            <annotation ref="rod-4" text="The fourth rod, from the top circle on the right down to the right end of the bottom circle."/>
+                                          </annotation>
+                                          <annotation ref="edge-rods" text="Four rods near the two sides, each drawn partly dotted. Each pair crosses.">
+                                            <annotation ref="rod-5" text="On the left: a rod from the far half of the top circle, dotted at first, then solid, almost vertically down to the near half of the bottom circle."/>
+                                            <annotation ref="rod-6" text="On the left: a rod from the far half of the top circle, dotted at first, then solid, down and to the left to the left end of the bottom circle. It crosses the previous rod."/>
+                                            <annotation ref="rod-7" text="On the right: a rod from the near half of the top circle, solid at first, then dotted, almost vertically down to the far half of the bottom circle."/>
+                                            <annotation ref="rod-8" text="On the right: a rod from the right end of the top circle, solid at first, then dotted, down and to the left to the far half of the bottom circle. It crosses the previous rod where both turn dotted."/>
+                                          </annotation>
+                                        </annotation>
+                                      </annotations>
+                                    </diagram>
+                                </prefigure>
                             </image>
                         </figure>
                         <figure xml:id="ch2-figure-24c">
                             <caption/>
-                            <image source="ch2-figure-24c">
+                            <image>
+                                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-24c.pdf, which stays beside it. -->
                                 <description><p>A napkin ring: a short band, narrower at its middle than at its rims, shaded with fine vertical lines.</p></description>
+                                <prefigure xmlns="https://prefigure.org" label="ch2-figure-24c-diagram">
+                                    <diagram dimensions="(358,283)" margins="(0,0,0,0)">
+                                      <coordinates bbox="(0,0,358,283)">
+                                        <definition>TL=(12.5,237)</definition>
+                                        <definition>TR=(348.8,236.8)</definition>
+                                        <definition>BL=(12,50)</definition>
+                                        <definition>BR=(345.5,41)</definition>
+
+                                        <group at="top-rim">
+                                          <spline at="top-back" stroke="black" thickness="1.8" points="(TL,(16,243.8),(24,250),(40,257.8),(60,265),(80,270),(110,275.7),(140,278.5),(170,280),(200,279.2),(230,277.7),(260,274),(280,270.5),(300,265.8),(320,259.8),(336,251.2),(344,244.8),TR)"/>
+                                          <spline at="top-front" stroke="black" thickness="1.8" points="(TL,(16,229),(24,223),(40,215.2),(60,209),(80,204),(100,200.5),(130,197.2),(170,195.5),(200,196),(230,198),(260,202.2),(280,206),(300,211),(320,218),(336,225),(344,231.2),TR)"/>
+                                        </group>
+                                        <spline at="left-side" stroke="black" thickness="1.8" points="(TL,(14.8,222),(17.2,204),(19,174),(20,140),(19,108),(17.2,84),(14.8,66),(13,54),BL)"/>
+                                        <spline at="right-side" stroke="black" thickness="1.8" points="(TR,(347.5,228),(346,216),(344.5,204),(342,180),(340.8,150),(340.5,126),(341.5,96),(342.8,72),(344.5,54),BR)"/>
+                                        <spline at="bottom-rim" stroke="black" thickness="2.2" points="(BL,(16,41.8),(20,36.8),(28,31.8),(36,27.8),(48,22.8),(64,18.5),(80,14.8),(100,10),(120,7.2),(140,5.2),(160,4),(190,3.4),(220,4),(240,5.8),(260,8.5),(280,12),(300,17.2),(320,23.2),(336,30.5),BR)"/>
+
+                                        <group at="inside-lines">
+                                          <line thickness="1.5" endpoints="((20,242.4),(20,231.1))"/>
+                                          <line thickness="1.5" endpoints="((25,245.8),(25,229.9))"/>
+                                          <line thickness="1.5" endpoints="((31.3,245.8),(31.3,225.5))"/>
+                                          <line thickness="1.5" endpoints="((35,248.9),(35,227.4))"/>
+                                          <line thickness="1.5" endpoints="((40,249.5),(40,221.8))"/>
+                                          <line thickness="1.5" endpoints="((44.8,252.4),(44.8,221.5))"/>
+                                          <line thickness="1.5" endpoints="((49.8,254),(49.8,218.3))"/>
+                                          <line thickness="1.5" endpoints="((55.6,256.5),(55.6,218))"/>
+                                          <line thickness="1.5" endpoints="((61.2,257.4),(61.2,214.5))"/>
+                                          <line thickness="1.5" endpoints="((65.9,260.3),(65.9,214))"/>
+                                          <line thickness="1.5" endpoints="((71.5,260.3),(71.5,214.3))"/>
+                                          <line thickness="1.5" endpoints="((77.7,263.3),(77.7,215.3))"/>
+                                          <line thickness="1.5" endpoints="((84.3,264.5),(84.3,212))"/>
+                                          <line thickness="1.5" endpoints="((90.9,267.4),(90.9,208.3))"/>
+                                          <line thickness="1.5" endpoints="((101.4,266.8),(101.4,207.8))"/>
+                                          <line thickness="1.5" endpoints="((113.3,270.8),(113.3,207))"/>
+                                          <line thickness="1.5" endpoints="((126.9,271.8),(126.9,204.9))"/>
+                                          <line thickness="1.5" endpoints="((149,271.8),(149,203))"/>
+                                          <line thickness="1.5" endpoints="((174,273.3),(174,203.6))"/>
+                                          <line thickness="1.5" endpoints="((198.9,273),(198.9,200.5))"/>
+                                          <line thickness="1.5" endpoints="((216,271.8),(216,201.5))"/>
+                                          <line thickness="1.5" endpoints="((231.4,270.5),(231.4,202.4))"/>
+                                          <line thickness="1.5" endpoints="((246.3,272),(246.3,204.9))"/>
+                                          <line thickness="1.5" endpoints="((260.3,268),(260.3,208.6))"/>
+                                          <line thickness="1.5" endpoints="((272.6,267.4),(272.6,212))"/>
+                                          <line thickness="1.5" endpoints="((283.3,267),(283.3,213.3))"/>
+                                          <line thickness="1.5" endpoints="((293.5,260.8),(293.5,214.9))"/>
+                                          <line thickness="1.5" endpoints="((301.1,259.3),(301.1,217.4))"/>
+                                          <line thickness="1.5" endpoints="((308.3,258),(308.3,217.4))"/>
+                                          <line thickness="1.5" endpoints="((314.3,255.5),(314.3,222.4))"/>
+                                          <line thickness="1.5" endpoints="((320.1,250.3),(320.1,224.3))"/>
+                                          <line thickness="1.5" endpoints="((325.5,249.9),(325.5,227.4))"/>
+                                          <line thickness="1.5" endpoints="((331.2,245.5),(331.2,229.3))"/>
+                                          <line thickness="1.5" endpoints="((336.9,247),(336.9,231.8))"/>
+                                          <line thickness="1.5" endpoints="((342.3,239.3),(342.3,234))"/>
+                                        </group>
+
+                                        <group at="outside-lines">
+                                          <line thickness="1.5" endpoints="((150.8,7.8),(151,190.5))"/>
+                                          <line thickness="1.5" endpoints="((173.8,16),(173.2,186.5))"/>
+                                          <line thickness="1.5" endpoints="((198.7,16.3),(197.9,188.5))"/>
+                                          <line thickness="1.5" endpoints="((217,16.3),(216,185.6))"/>
+                                          <line thickness="1.5" endpoints="((232,18.3),(231.4,183))"/>
+                                          <line thickness="1.5" endpoints="((246.8,12.8),(245.8,193.4))"/>
+                                          <line thickness="1.5" endpoints="((259.2,24.6),(258.8,193.1))"/>
+                                          <line thickness="1.5" endpoints="((271.3,23.6),(270.8,195.3))"/>
+                                          <line thickness="1.5" endpoints="((283.2,20),(282.9,195.5))"/>
+                                          <line thickness="1.5" endpoints="((293.5,22.9),(292.2,202.9))"/>
+                                          <line thickness="1.5" endpoints="((301.1,26.1),(300.6,204.5))"/>
+                                          <line thickness="1.5" endpoints="((308.2,31.4),(307.4,205.8))"/>
+                                          <line thickness="1.5" endpoints="((315.2,35.1),(314.5,209.8))"/>
+                                          <line thickness="1.5" endpoints="((322.1,37),(321,209.2))"/>
+                                          <line thickness="1.5" endpoints="((328.3,41),(327.1,212.8))"/>
+                                          <line thickness="1.5" endpoints="((334,43.6),(333,216.7))"/>
+                                          <line thickness="1.5" endpoints="((338.8,45.6),(337.5,219))"/>
+                                        </group>
+                                      </coordinates>
+
+                                      <annotations>
+                                        <annotation ref="figure" text="Figure 24 c: a table-napkin ring, a short wide band seen slightly from above, narrower at its middle than at its rims, shaded with vertical lines. Three parts: the outline, the shading inside, and the shading outside.">
+                                          <annotation ref="outline" text="The outline of the band.">
+                                            <annotation ref="top-rim" text="The top rim, an ellipse seen in perspective, drawn whole.">
+                                              <annotation ref="top-back" text="The far half of the top rim."/>
+                                              <annotation ref="top-front" text="The near half of the top rim."/>
+                                            </annotation>
+                                            <annotation ref="left-side" text="The left side of the band, curving slightly inward toward the middle, from the top rim down to the bottom rim."/>
+                                            <annotation ref="right-side" text="The right side of the band, likewise curving slightly inward toward the middle."/>
+                                            <annotation ref="bottom-rim" text="The bottom rim, only its near half drawn, a curve from the foot of the left side to the foot of the right side."/>
+                                          </annotation>
+                                          <annotation ref="inside-lines" text="Thirty-five vertical lines inside the top ellipse, showing the inner surface of the far side of the band; closer together toward the left and right ends."/>
+                                          <annotation ref="outside-lines" text="Seventeen vertical lines on the right half of the near face, between the near half of the top rim and the bottom rim, closer together toward the right side. The left half is left blank."/>
+                                        </annotation>
+                                      </annotations>
+                                    </diagram>
+                                </prefigure>
                             </image>
                         </figure>
                     </sidebyside>

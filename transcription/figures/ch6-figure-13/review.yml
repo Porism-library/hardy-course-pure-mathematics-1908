@@ -1,0 +1,15 @@
+figure: ch6-figure-13
+findings:
+  - kind: place
+    severity: minor
+    where: "the upper curve between y = 400 and y = 440 (about x = 415 to 432), just below the peak of the largest wave"
+    scan_shows: "The upper curve bends smoothly and evenly. At y = 420 it passes through about x = 425.5, and the wavy curve's rising stroke joins it from the left there."
+    redraw_shows: "The spline point (430,421) puts the upper curve about 4 units to the right of the scan at y = 420, which leaves the red strip in the overlay. The curve also shows a slight crease where it steepens above (430,421). It is back on the scan's line by y = 450."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the upper curve near x = 330 and near x = 390"
+    scan_shows: "The upper curve passes through about (330, 294) and (390, 341)."
+    redraw_shows: "The upper curve passes through (330, 290.5) and (390, 345). That is 3 to 4 units below the scan at x = 330 and about 4 units above it at x = 390, roughly one line's width. The waves still touch it in the same places."
+    confidence: medium
+summary: "Every part of the scan is in the redraw: both axes, the two curves from O, the wavy curve and its waves, the end points and the label O. Nothing is added, and every touching and meeting is the same as in the scan. The only differences are two small, line-width shifts of the upper curve (near y = 420, and near x = 330 and x = 390). The annotations match the drawing. The transcription's description says there is one curve and that the wavy curve lies between it and the axis, but the scan shows two curves; the annotation follows the scan, which is correct."

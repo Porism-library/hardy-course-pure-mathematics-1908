@@ -1,0 +1,9 @@
+figure: ch6-figure-17
+findings:
+  - kind: place
+    severity: minor
+    where: "top of the loop at the ordinate's upper end, P1 near (517, 682)"
+    scan_shows: "The loop's top runs as one smooth arc through the ordinate's upper end, with no change of direction there."
+    redraw_shows: "The spline is forced through P1 and seems to bend slightly more sharply there: steeper to the left, flatter to the right, which looks like a faint corner at the foot of the ordinate. It is visible only at full size; the overlay is black along it."
+    confidence: low
+summary: "The redraw is faithful. The axes, the loop with its cusp touching the line through O at the lower left, that line, the ordinate with its ends on the loop, all five labels and the annotation tree match the scan and the text. The only finding is a doubtful faint corner in the loop at the ordinate's upper end."

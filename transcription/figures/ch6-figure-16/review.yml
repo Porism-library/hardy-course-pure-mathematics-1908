@@ -1,0 +1,3 @@
+figure: ch6-figure-16
+findings: []
+summary: "The redraw matches the scan. The segment P R and the arc from P run where the printed ones do: the arc peaks near (59,184), drops to about (71,101), climbs to about (102,157), then makes the same number of shrinking oscillations and ends at P' (146,137). The labels P, R and P' sit on the same sides, and the annotations correctly state the incidences the text relies on: P starts the arc, P' ends it, and R lies below P'. The small speck near (45,24) in the crop is a printing blemish, not part of the figure."

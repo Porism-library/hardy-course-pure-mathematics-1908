@@ -1,0 +1,9 @@
+figure: ch5-figure-39
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the band group: upper broken line near y = 313, solid line through P near y = 272, lower broken line near y = 225"
+    scan_shows: "The upper broken line is about 41 units above the solid line through P and the lower one is about 47 units below it. The gaps are close but not equal."
+    redraw_shows: "The redraw places the lines as the scan does, but the band annotation says they are 'at equal distances as drawn'. 'One above and one below the line through P' would be accurate. The text means the distances to be equal (phi of xi plus and minus epsilon), so this is close to harmless."
+    confidence: low
+summary: "Every line, the dashing, the stroke weights (thin left strip line and ordinate), the crossings and all labels match the scan within a line's width. The only finding is a small claim of equal spacing in one annotation."

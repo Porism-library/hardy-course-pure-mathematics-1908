@@ -1,0 +1,15 @@
+figure: ch3-figure-32
+findings:
+  - kind: missing
+    severity: minor
+    where: "top of the upper circle, near (245, 818)"
+    scan_shows: "A small round blob of ink sitting on the upper circle at its top. Nothing in the text refers to it. It looks like an ink spot or a reader's mark rather than a printed point, but the job note mentions reader marks only near P and B."
+    redraw_shows: "No dot there; the circle is plain."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "groups angle-Pp, angle-P1, angle-P1p"
+    scan_shows: "The text gives the amplitudes on the other three arcs as pi minus theta at P', minus theta at P_1 and minus pi plus theta at P_1', just as it gives theta for APB."
+    redraw_shows: "The angle-P group says the angle APB is theta, but the other three groups do not give their values (pi minus theta, minus theta, minus pi plus theta), so a listener cannot match each arc to its equation from the tree alone. Every point and incidence the text uses is stated correctly."
+    confidence: medium
+summary: "The redraw is faithful. Both circles, the chord AB, the full lines PA and PB, and all six dashed lines (heavier for P_1) match the scan in place, style and incidence, and all six labels are correct. The slight bend in P_1B follows the printed line. The hand-drawn heavy strokes near P and B and the thin pencil line through the right side are correctly left out. The two remaining points, an unexplained ink blob and angle values missing from the annotations, are both minor."

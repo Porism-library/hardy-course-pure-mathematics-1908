@@ -1,0 +1,9 @@
+figure: ch6-figure-8
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"origin\" (the origin O, at (152,134))"
+    scan_shows: "The origin O where the axes cross, labelled O below and to the right of the crossing."
+    redraw_shows: "The annotation tree has a node ref=\"origin\", but diagram.xml has no element with at=\"origin\" (O is only a <definition>). The node is read correctly with lab-O as its child, but there may be nothing to highlight for the node itself. Doubtful: this may be harmless if the build accepts a ref with no matching element."
+    confidence: low
+summary: "The redraw matches the scan closely. Both axes, both asymptotes, all three branches (their ends, how much they bend, the middle branch passing through O) and all five labels are where the scan has them, and the annotations describe the figure as printed. The only finding is a possible dangling annotation ref for the origin."

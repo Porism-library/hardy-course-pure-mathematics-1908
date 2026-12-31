@@ -1,0 +1,9 @@
+figure: ch7-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the left ends of the two curves, x = 73 to 125"
+    scan_shows: "Left of about x = 125 the curves come apart again. y = phi(x) is the flatter, upper branch (ending near (73,135)) and y = f(x) is the steeper, lower one (ending near (77,119)), so phi lies above f on both sides of the stretch where they touch."
+    redraw_shows: "The drawing has this right (phi starts at (73,135.5), above f at (77,119)). The annotation for phi says only that it 'runs together with the other curve on either side of P'. It never says the curves part again at the left with phi above, which is what being tangent, not crossing, looks like."
+    confidence: low
+summary: "The redraw is faithful. Axes, both curves (where they start and end, the stretch where they run together around P, how they part at each end), both ordinates, P, Q and R, and every label match the scan within a line's width. The only finding is a low-confidence, minor gap in the annotation about how the curves part at the far left."

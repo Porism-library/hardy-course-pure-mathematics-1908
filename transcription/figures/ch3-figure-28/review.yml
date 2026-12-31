@@ -1,0 +1,15 @@
+figure: ch3-figure-28
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the group triangle O C D prime"
+    scan_shows: "The text says two triangles, O C D and O C D prime, can be described on O C, so O C is a side of both."
+    redraw_shows: "The triangle O C D prime group holds only the two dotted lines C D prime and O D prime. O C is reachable only inside triangle O C D, so a listener walking the O C D prime group never hears about its third side. The side should be listed or mentioned there too."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the four arrowheads, at about (316,36), (417,136), (186,188), (149,299)"
+    scan_shows: "Small, thin open barbs, slightly curved, about 12 to 15 units long, drawn thinner than the shafts."
+    redraw_shows: "Open barbs in the same places, pointing the same way, but somewhat larger and as heavy as the shafts, especially on O A and O D. Only a side-by-side look shows it."
+    confidence: medium
+summary: "The redraw matches the scan closely: every line, dash style, arrowhead position and direction, label and incidence agrees, and the stroke weights follow the scan. The only differences are a grouping detail in the annotations (O C is not listed under triangle O C D prime) and arrowheads that are slightly heavier than the printed ones."

@@ -1,0 +1,9 @@
+figure: ch3-figure-26
+findings:
+  - kind: style
+    severity: minor
+    where: "the mid-line arrowheads on O A (near (186,282)), O B (near (100,109)), P Q (near (362,621)), Q Q1 (near (527,579)) and P'Q' (near (645,586))"
+    scan_shows: "open, barbed V arrowheads: two thin curved strokes, about 15 units long, flaring back from the tip with nothing filled in"
+    redraw_shows: "small filled triangular arrowheads at the same places, pointing the same ways"
+    confidence: high
+summary: "Every line, dotted line, arrow and label matches the scan in place, direction and incidence. That includes A C crossing the horizontal axis just above C at x ≈ 392, the gap between A and Q2, and both parallelograms. The annotations are correct and complete. The only difference is that the arrowheads are filled triangles where the scan has open barbs."

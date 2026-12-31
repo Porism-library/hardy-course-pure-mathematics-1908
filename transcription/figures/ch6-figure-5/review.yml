@@ -1,0 +1,3 @@
+figure: ch6-figure-5
+findings: []
+summary: "The redraw matches the scan everywhere it was checked: the two curves start together at the foot of O Y, the tangents P'T' and PT start at P' and P, P' and P sit on their ordinates and on P'L, the second rectangle has its left corner on phi and its right corner on f, PT crosses the top line between the two upper ordinates, and the line ends agree to within a line's width. The labels and annotations are right, and the annotation tree states every incidence the text uses (angles LP'T' and LPT, P' above x, P above 2x)."

@@ -1,0 +1,9 @@
+figure: ch3-figure-33
+findings:
+  - kind: place
+    severity: minor
+    where: "the circle's lower left arc, past A2, around x = 140-170, y = 35-60"
+    scan_shows: "The printed circle is a little flattened here: at y = 50 its arc is at about x = 154."
+    redraw_shows: "The redrawn true circle is at about x = 158 at y = 50. That is roughly 4 units outside the printed arc, a little over one line width (thin red/blue fringe in the overlay). Elsewhere it matches within a line width."
+    confidence: low
+summary: "Faithful. The circle, the line ending at A4 and extended past A3, the crossing at A3, O's dot (just above the line and left of the true midpoint, as printed) and all five labels match the scan. The annotations are correct and complete against the text. The only difference is a slight deviation on the lower left arc, which comes from the printed circle not being quite round."

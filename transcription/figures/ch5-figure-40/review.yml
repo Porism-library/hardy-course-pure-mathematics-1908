@@ -1,0 +1,9 @@
+figure: ch5-figure-40
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the base line, near (5, 48)"
+    scan_shows: "The base line begins at about x = 5 (the zoom shows ink from x of about 5, with a slight downturn at the very end)."
+    redraw_shows: "The base line begins at x = 16, about 11 units short of the scan's left end (red in the overlay at the far left of the bottom line)."
+    confidence: medium
+summary: "Faithful redraw: frame, broken vertical (dashed, about x = 280), the two heavy pieces of the graph with the jump from (276, 348) down to (280, 282), the corners at both ends and the x_0, x_1 labels all match the scan. The annotations are correct. The only difference is that the base line's left end stops about 11 units short."

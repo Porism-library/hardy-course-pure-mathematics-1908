@@ -525,8 +525,105 @@
         <!-- Original: Fig. 35 (no caption printed), page 119 -->
         <figure xml:id="ch4-figure-35">
             <caption/>
-            <image source="ch4-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-1.pdf, which stays beside it. -->
                 <description><p>Axes O X and O Y. Points of the graph of phi of n are plotted above n equals 1, 2, 3 and further integers. A solid horizontal line y equals l is drawn between two dashed lines labelled y equals l plus delta and y equals l minus delta. A vertical line is drawn at N; the point of the graph on this line and all points to its right lie between the dashed lines, while some earlier points lie outside them.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch4-figure-1-diagram">
+                    <diagram dimensions="(1004,521)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1004,521)">
+                        <definition>O=(50,39)</definition>
+                        <definition>XEND=(882,38.3)</definition>
+                        <definition>YEND=(50,496)</definition>
+                        <definition>NB=(556,38.5)</definition>
+                        <definition>NT=(556,502)</definition>
+                        <definition>P1=(137.5,243)</definition>
+                        <definition>P2=(221,448)</definition>
+                        <definition>P3=(302,295)</definition>
+                        <definition>P4=(398,399)</definition>
+                        <definition>P5=(472,313)</definition>
+                        <definition>P6=(556,337)</definition>
+                        <definition>P7=(638,337)</definition>
+                        <definition>P8=(705.5,357)</definition>
+                        <definition>P9=(783,338.5)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="(O,XEND)" thickness="2.5"/>
+                          <line at="y-axis" endpoints="(O,YEND)" thickness="2.5"/>
+                          <label at="lab-O" anchor="(52,20)" alignment="c" scale="1.8"><m>\mathrm{O}</m></label>
+                          <label at="lab-X" anchor="(904,43)" alignment="c" scale="1.8"><m>\mathrm{X}</m></label>
+                          <label at="lab-Y" anchor="(35,481)" alignment="c" scale="1.8"><m>\mathrm{Y}</m></label>
+                        </group>
+
+                        <group at="ticks">
+                          <line at="tick-1" endpoints="((134.5,32),(134.5,50))" thickness="1.5"/>
+                          <line at="tick-2" endpoints="((219.5,32),(219.5,50))" thickness="1.5"/>
+                          <line at="tick-3" endpoints="((304,32),(304,50))" thickness="1.5"/>
+                          <line at="tick-4" endpoints="((386.5,32),(386.5,50))" thickness="1.5"/>
+                          <line at="tick-5" endpoints="((471,32),(471,48))" thickness="1.5"/>
+                          <label at="lab-1" anchor="(135,17)" alignment="c" scale="1.8"><m>1</m></label>
+                          <label at="lab-2" anchor="(220,17)" alignment="c" scale="1.8"><m>2</m></label>
+                          <label at="lab-3" anchor="(304,15)" alignment="c" scale="1.8"><m>3</m></label>
+                        </group>
+
+                        <line at="line-l" endpoints="((51,350.5),(882,350.2))" thickness="2"/>
+                        <line at="line-upper" endpoints="((51,379),(884,374.8))" thickness="2" dash="6 4.5"/>
+                        <line at="line-lower" endpoints="((51,327),(881,323.2))" thickness="2" dash="6 4.5"/>
+                        <label at="lab-upper" anchor="(893,376)" alignment="e" scale="1.2"><m>y=l+\delta</m></label>
+                        <label at="lab-lower" anchor="(887,325)" alignment="e" scale="1.2"><m>y=l-\delta</m></label>
+
+                        <line at="line-N" endpoints="(NB,NT)" thickness="2"/>
+                        <label at="lab-N" anchor="(556,18)" alignment="c" scale="1.8"><m>\mathrm{N}</m></label>
+
+                        <point at="P1" p="P1" size="4" fill="black"/>
+                        <point at="P2" p="P2" size="5" fill="black"/>
+                        <point at="P3" p="P3" size="3.5" fill="black"/>
+                        <point at="P4" p="P4" size="3" fill="black"/>
+                        <point at="P5" p="P5" size="3" fill="black"/>
+                        <point at="P6" p="P6" size="5" fill="black"/>
+                        <point at="P7" p="P7" size="3.5" fill="black"/>
+                        <point at="P8" p="P8" size="3.5" fill="black"/>
+                        <point at="P9" p="P9" size="4" fill="black"/>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The graph of phi of n as separate points above n equals 1, 2, 3 and on, with the line y equals l between the dashed lines y equals l plus delta and y equals l minus delta, and the line x equals N. Five parts.">
+                          <annotation ref="axes" text="Axes O X and O Y, meeting at O at the lower left.">
+                            <annotation ref="lab-O"/>
+                            <annotation ref="x-axis" text="The axis O X, horizontal."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                            <annotation ref="ticks" text="Five short tick marks on O X at equal spacing as drawn, the first three numbered 1, 2, 3.">
+                              <annotation ref="tick-1" text="Tick at n equals 1."><annotation ref="lab-1"/></annotation>
+                              <annotation ref="tick-2" text="Tick at n equals 2."><annotation ref="lab-2"/></annotation>
+                              <annotation ref="tick-3" text="Tick at n equals 3."><annotation ref="lab-3"/></annotation>
+                              <annotation ref="tick-4" text="Fourth tick, unnumbered."/>
+                              <annotation ref="tick-5" text="Fifth tick, unnumbered."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="bands" text="Three parallel horizontal lines across the figure: y equals l, with y equals l plus delta above it and y equals l minus delta below it, at distance delta.">
+                            <annotation ref="line-upper" text="The dashed line y equals l plus delta."><annotation ref="lab-upper"/></annotation>
+                            <annotation ref="line-l" text="The solid line y equals l, midway between the dashed lines. It is not labelled."/>
+                            <annotation ref="line-lower" text="The dashed line y equals l minus delta."><annotation ref="lab-lower"/></annotation>
+                          </annotation>
+                          <annotation ref="line-N" text="The vertical line x equals N, rising from the point N on O X past all three horizontal lines.">
+                            <annotation ref="lab-N"/>
+                          </annotation>
+                          <annotation ref="early-points" text="Five points of the graph left of the line x equals N, scattered above and below the dashed lines as drawn.">
+                            <annotation ref="P1" text="Point above n equals 1, well below the dashed lines."/>
+                            <annotation ref="P2" text="Point above n equals 2, well above the dashed lines."/>
+                            <annotation ref="P3" text="Point above n equals 3, below the dashed lines."/>
+                            <annotation ref="P4" text="Fourth point, above the dashed lines."/>
+                            <annotation ref="P5" text="Fifth point, just below the lower dashed line."/>
+                          </annotation>
+                          <annotation ref="late-points" text="The point of the graph on the line x equals N and the points to the right of it, all between the dashed lines.">
+                            <annotation ref="P6" text="The point on the line x equals N, between the dashed lines, below y equals l."/>
+                            <annotation ref="P7" text="Next point, below y equals l, between the dashed lines."/>
+                            <annotation ref="P8" text="Next point, above y equals l, between the dashed lines."/>
+                            <annotation ref="P9" text="Last point drawn, below y equals l, between the dashed lines."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>
@@ -683,8 +780,99 @@
                 <!-- Original: Fig. 36 (no caption printed), page 122 -->
                 <figure xml:id="ch4-figure-36">
                     <caption/>
-                    <image source="ch4-figure-2" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-2.pdf, which stays beside it. -->
                         <description><p>Axes with the abscissae 0, 1, 2, 3 marked. From the point above 1 three curves start: A rises ever more steeply, C is a horizontal line, and B falls slowly towards the axis. Dots mark the points of each curve above the integers 2, 3, 4 and 5.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch4-figure-2-diagram">
+                            <diagram dimensions="(579,483)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,579,483)">
+                                <definition>O=(28,40.3)</definition>
+                                <definition>P=(107,124.8)</definition>
+                                <definition>A2=(190,178.5)</definition>
+                                <definition>A3=(270,240)</definition>
+                                <definition>A4=(350.5,325.2)</definition>
+                                <definition>A5=(429,431)</definition>
+                                <definition>B2=(190.5,93.2)</definition>
+                                <definition>B3=(270.5,73.5)</definition>
+                                <definition>B4=(350.5,61.5)</definition>
+                                <definition>B5=(428.5,57.8)</definition>
+                                <definition>C2=(190.5,124.8)</definition>
+                                <definition>C3=(271,124.8)</definition>
+                                <definition>C4=(350,124.8)</definition>
+                                <definition>C5=(430,124.8)</definition>
+
+                                <group at="axes">
+                                  <line at="x-axis" endpoints="((27,40.3),(462.5,40.3))" thickness="2.5"/>
+                                  <line at="y-axis" endpoints="((28,40.3),(28,392))" thickness="2.5"/>
+                                </group>
+                                <line at="ordinate" endpoints="((106.8,40.3),P)" thickness="2"/>
+                                <line at="tick-2" endpoints="((190.4,34),(190.4,46))" thickness="1.5"/>
+                                <line at="tick-3" endpoints="((271.3,34),(271.3,46))" thickness="1.5"/>
+                                <label at="lab-0" anchor="(30.2,21.3)" alignment="c"><m>0</m></label>
+                                <label at="lab-1" anchor="(106,21.3)" alignment="c"><m>1</m></label>
+                                <label at="lab-2" anchor="(191.3,21.3)" alignment="c"><m>2</m></label>
+                                <label at="lab-3" anchor="(271.5,21.3)" alignment="c"><m>3</m></label>
+
+                                <spline at="A" stroke="black" thickness="2.5"
+                                  points="(P,(150,150),A2,(230,207.2),A3,(310,281.5),A4,(390,376.8),A5,(439.4,453.4))"/>
+                                <line at="C" endpoints="(P,(536,124.8))" thickness="2.5"/>
+                                <spline at="B" stroke="black" thickness="2.5"
+                                  points="(P,(150,106.8),B2,(230,83.5),B3,(310,67.2),B4,(390,59.5),B5,(470,58.5),(510,60.6))"/>
+
+                                <point at="A2" p="A2" size="4.2" fill="black"/>
+                                <point at="A3" p="A3" size="4.2" fill="black"/>
+                                <point at="A4" p="A4" size="4.2" fill="black"/>
+                                <point at="A5" p="A5" size="4.2" fill="black"/>
+                                <point at="C2" p="C2" size="3.2" fill="black"/>
+                                <point at="C3" p="C3" size="3.2" fill="black"/>
+                                <point at="C4" p="C4" size="3.2" fill="black"/>
+                                <point at="C5" p="C5" size="3.2" fill="black"/>
+                                <point at="B2" p="B2" size="3.6" fill="black"/>
+                                <point at="B3" p="B3" size="3.6" fill="black"/>
+                                <point at="B4" p="B4" size="3.6" fill="black"/>
+                                <point at="B5" p="B5" size="3.6" fill="black"/>
+
+                                <label at="lab-A" anchor="(457,458)" alignment="c"><m>A</m></label>
+                                <label at="lab-B" anchor="(526,59.4)" alignment="c"><m>B</m></label>
+                                <label at="lab-C" anchor="(549.4,123.8)" alignment="c"><m>C</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Graphs of y equals x to the k for whole-number x. From one point above x equals 1, curve A rises ever more steeply, line C runs parallel to the x axis, and curve B falls slowly towards the axis. Each carries dots above 2, 3, 4 and 5. Five parts.">
+                                  <annotation ref="axes" text="The axes, with origin 0 at the lower left. The x axis is marked 0, 1, 2 and 3.">
+                                    <annotation ref="x-axis" text="The x axis, marked 0, 1, 2, 3, with short ticks at 2 and 3.">
+                                      <annotation ref="lab-0"/>
+                                      <annotation ref="lab-1"/>
+                                      <annotation ref="tick-2" text="Tick at 2."><annotation ref="lab-2"/></annotation>
+                                      <annotation ref="tick-3" text="Tick at 3."><annotation ref="lab-3"/></annotation>
+                                    </annotation>
+                                    <annotation ref="y-axis" text="The y axis, rising from 0."/>
+                                  </annotation>
+                                  <annotation ref="ordinate" text="A vertical segment from 1 on the x axis up to the point where the three curves A, B and C begin."/>
+                                  <annotation ref="A" text="Curve A, the form of y equals x to the k for k positive. It starts at the common point above 1 and rises ever more steeply up to the right.">
+                                    <annotation ref="lab-A"/>
+                                    <annotation ref="A2" text="Dot on A above 2."/>
+                                    <annotation ref="A3" text="Dot on A above 3."/>
+                                    <annotation ref="A4" text="Dot on A above 4, as drawn."/>
+                                    <annotation ref="A5" text="Dot on A above 5, as drawn, near its upper end."/>
+                                  </annotation>
+                                  <annotation ref="C" text="Line C, the form for k equal to 0: a straight line parallel to the x axis, starting at the common point above 1.">
+                                    <annotation ref="lab-C"/>
+                                    <annotation ref="C2" text="Dot on C above 2."/>
+                                    <annotation ref="C3" text="Dot on C above 3."/>
+                                    <annotation ref="C4" text="Dot on C above 4, as drawn."/>
+                                    <annotation ref="C5" text="Dot on C above 5, as drawn."/>
+                                  </annotation>
+                                  <annotation ref="B" text="Curve B, the form for k negative. It starts at the common point above 1 and falls ever more slowly towards the x axis; past the last dot it runs nearly level, as drawn, without reaching the axis.">
+                                    <annotation ref="lab-B"/>
+                                    <annotation ref="B2" text="Dot on B above 2."/>
+                                    <annotation ref="B3" text="Dot on B above 3."/>
+                                    <annotation ref="B4" text="Dot on B above 4, as drawn."/>
+                                    <annotation ref="B5" text="Dot on B above 5, as drawn."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>

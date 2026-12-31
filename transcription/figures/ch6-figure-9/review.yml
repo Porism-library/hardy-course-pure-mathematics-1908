@@ -1,0 +1,9 @@
+figure: ch6-figure-9
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"O\" (the origin)"
+    scan_shows: "The origin O, where the axes cross and the left branch passes through."
+    redraw_shows: "The annotation points at O, which in diagram.xml is only a <definition> (O=(158.7,138.7)), not a drawn element with at=\"O\". The stop is listed in ./fig annotations as [O + lab-O], so the label is highlighted and the text is right, but there may be no point graphic for the ref to highlight. Doubtful: check that the build does not warn about an unresolved ref. A small invisible <point at=\"O\"> would make it certain."
+    confidence: low
+summary: "The redraw is faithful. Axes, the asymptotes at p and q, all three branches (the minimum near x = 87, the curve through O, the arch between p and q peaking at y = 64) and the labels xi, eta, O, p and q all sit within a unit or two of the scan's. The only doubt is whether the annotation ref to O, which is a bare definition, resolves to anything."

@@ -2,7 +2,7 @@
 # Written by porism-worker's figures job; the catalog reads it.  A figure is settled
 # when it is redrawn, or after 2 jobs without a redraw that passed its review.
 count: 94
-settled: 40
+settled: 80
 figures:
   appendix-1-figure-1:
     entry: appendix-1
@@ -841,156 +841,832 @@ figures:
     note: "The redraw matches the scan line for line. The axes, both nappes and their ellipses, the diameter, OP, CP, PP' and OP' are all where the scan has them. P lies on the upper ellipse, the right generator crosses PP' as in the scan, and every label matches. The only finding is a minor grouping choice: the label C is filed under CP."
   ch2-figure-23:
     entry: ch2
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.58
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.9
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: All eight segments (OX, OY, OZ, OL, CP, PP', OP' running past P', and the y-segment from OX to P') sit where the scan's lines are, end where they end, and meet at O, C, P and P' as printed. All twelve labels (Z, C, L, P, O, Y, X, P', italic z, alpha, x, y) are on the correct side of their parts, and the annotation tree states the text's incidences (C on OZ, P on OL, P' below P, x along OX, y parallel to OY) correctly.
   ch2-figure-24a:
     entry: ch2
     original: Fig. 24 a, b, c (no captions beyond "Fig. 24 a." and so on), three drawings side by side
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.78
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.957
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw is faithful. Every line, label, crossing and incidence matches the scan, and the annotations are correct and complete for the text. The only differences are small: possibly dashed ink on the right end of the diameter, where O q meets the rod, and the height of the q label.'
   ch2-figure-24b:
     entry: ch2
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 1.0
+      redraw_ink_matched: 0.983
+      renderer: rsvg-convert
+    note: "Faithful. Zoomed checks of both edges, the bottom rim and rod 1 show that every line in the scan is drawn and lands within about a unit of the scan's ink. That covers both ellipses, both sides, the four solid front rods and the four partly dotted edge rods. On rods 5 to 8 the switch between dotted and solid falls where the scan's does: 5 and 6 stay dotted down to about y = 190, and 7 and 8 turn dotted where they cross at about y = 180. The crossings and where rods end match the scan, and the ann"
   ch2-figure-24c:
     entry: ch2
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.82
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 1.0
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. The outline matches the scan in place and shape: the whole top ellipse, the sides curving inward, and only the near half of the bottom rim. Both shading sets match line for line: 35 inside lines and 17 outside lines on the right half, each at the scan's x and stopping where the scan's stop. The annotations count and describe them correctly. The one doubtful mark is probably a printing speck."
   ch3-figure-25:
     entry: ch3
     original: Fig. 25 (no caption printed), PDF 87, printed between "in the plane" and "(such as OX, OY in Fig. 25)"
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.67
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.925
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful redraw. All lines, crossings, endpoints, arrow positions and directions, and labels match the scan, including P lying left of OY with PQ crossing the axis, as printed. The only differences are filled arrowheads where the scan has open barbs, and a possibly dangling annotation ref for O.
   ch3-figure-26:
     entry: ch3
     original: Fig. 26 (no caption printed), PDF 89, printed between "the result" and "of the successive application"
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.68
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.879
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: Every line, dotted line, arrow and label matches the scan in place, direction and incidence. That includes A C crossing the horizontal axis just above C at x ≈ 392, the gap between A and Q2, and both parallelograms. The annotations are correct and complete. The only difference is that the arrowheads are filled triangles where the scan has open barbs.
   ch3-figure-27:
     entry: ch3
     original: Fig. 27 (no caption printed), PDF 91, set at the right of the exercise and the first lines of its hint
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.6
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.921
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: 'The redraw is faithful. All seven lines (AB, BC, DC, AD, AC, RS, TU) and all nine labels match the scan in position and incidence. This includes BC stopping just short of C and AC starting just off A, as printed. The annotations correctly state every incidence the exercise and hint rely on: R on AD, S on BC, T on AB, U on DC, Q on both parallels, and RU and TS not drawn.'
   ch3-figure-28:
     entry: ch3
     original: Fig. 28 (no caption printed), PDF 93, at the foot of the page after "OB/OA = OD/OC,"
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.8
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.945
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: every line, dash style, arrowhead position and direction, label and incidence agrees, and the stroke weights follow the scan. The only differences are a grouping detail in the annotations (O C is not listed under triangle O C D prime) and arrowheads that are slightly heavier than the printed ones.'
   ch3-figure-29:
     entry: ch3
     original: Fig. 29 (no caption printed), PDF 97, set at the right of Examples (1) and (2)
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.62
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.936
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "Faithful. All five vertices, six sides, four arrowheads (placed and pointing as in the scan, each within about a unit) and labels O, A, B, C, D match the scan, and so does the heavier stroke on OD beyond its arrow. The annotations correctly state the similarity COB ~ AOD and which sides correspond. The only difference: the scan's arrowheads are open barbs and the redraw's are filled."
   ch3-figure-30:
     entry: ch3
     original: Fig. 30 (no caption printed), PDF 102, set at the right of the opening lines of the page
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.45
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.923
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan: same axes, line O P, perpendicular from P (sticking up slightly above P as in the scan), the same ends, and every label in place with the right characters. The annotations are correct and complete for the text. The only things I found are a small stroke-weight taper near O and annotation refs that point to nothing drawn.'
   ch3-figure-31:
     entry: ch3
     original: Fig. 31 (no caption printed), PDF 104
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.55
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of OP3 (O P triple prime)
+          what: "scan shows: O P(IV) is the longest segment from O (about 405 units, O to (570,526)); O P''' is shorter (about 330 units, O to (32,34)). redraw shows: The geometry matches the scan, but the annotation calls O P triple prime 'the longest', which is false both in the redraw and in the scan. It should drop 'the longest' or give that to O P four."
+    match:
+      scan_ink_matched: 0.981
+      redraw_ink_matched: 0.973
+      renderer: rsvg-convert
+    note: "Every segment, arrowhead (on OP, PQ, QR at its crossing with ST, RS, ST, TU), crossing and label matches the scan to within a line's width, and the annotations are correct. The only findings are two small annotation issues: group refs with no matching element, and a wording gap in OP5."
   ch3-figure-32:
     entry: ch3
     original: Fig. 32 (no caption printed), PDF 110, set at the right of the text of Ex. 19. In this copy a reader has drawn heavy ink strokes near P and B; they are not part of the book.
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.808
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. Both circles, the chord AB, the full lines PA and PB, and all six dashed lines (heavier for P_1) match the scan in place, style and incidence, and all six labels are correct. The slight bend in P_1B follows the printed line. The hand-drawn heavy strokes near P and B and the thin pencil line through the right side are correctly left out. The two remaining points, an unexplained ink blob and angle values missing from the annotations, are both minor.
   ch3-figure-33:
     entry: ch3
     original: Fig. 33 (no caption printed), PDF 113, set at the right of the next lines
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.86
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: the point O on the line, scan mark at about (253, 421)
+          what: 'scan shows: A small solid dot printed just above the line A3 A4 at about x = 253, y = 421, right over the letter O. The line looks slightly notched beside it. It reads as the mark for the point O. (It might also be a speck of ink, but its place over the O label suggests it is the point.) redraw shows: No dot or mark at all on the line near O. Only the letter O floats below the line, and the point '
+    match:
+      scan_ink_matched: 0.9
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: Faithful. The circle, the line ending at A4 and extended past A3, the crossing at A3, O's dot (just above the line and left of the true midpoint, as printed) and all five labels match the scan. The annotations are correct and complete against the text. The only difference is a slight deviation on the lower left arc, which comes from the printed circle not being quite round.
   ch3-figure-34:
     entry: ch3
     original: Fig. 34 (no caption printed), PDF 119, set at the right of the paragraph
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.64
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.945
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: the two concentric circles, the axis, the line to P and the two lines through the centre all lie in place, meet at the same points and end where the scan's end. The labels P, P1 to P4, phi, r and rho are correct and on the correct sides, and the annotations are accurate and complete. The only difference is a small engraving flaw in the inner circle near P4, which the redraw smooths out."
   ch4-figure-1:
     entry: ch4
     original: Fig. 35 (no caption printed), page 119
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.8
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.977
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: The redraw is faithful. It has the axes, five ticks with 1, 2, 3, the solid line y = l between the two dashed lines (with the scan's slight slope), the line at N, and nine points with the same positions, the same relative sizes and the same side of each line (the point at N sits on that line, and it and the later points lie between the dashed lines). The labels and the annotation tree match the scan and the text.
   ch4-figure-2:
     entry: ch4
     original: Fig. 36 (no caption printed), page 122
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.61
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.943
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw is faithful. The axes, the ticks at 2 and 3, the labels 0 to 3, the vertical segment to the common point, curves A, B and C, all twelve dots, and the labels A, B, C match the scan in place, shape and how they meet, and the annotations are correct. The only differences are two tiny ones that may be printing flaws: a break in A above its top dot, and a faint mark under the axis at 1.'
   ch5-figure-37:
     entry: ch5
     original: Fig. 37 (no caption printed)
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.17
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: the line P T (and P), annotations
+          what: "scan shows: The text says PT = tan x and OT = sec x with OP = 1, which holds only because P T is the tangent to the circle at P, at right angles to O P. In the scan, the arc leaves P along P T and merges with it. redraw shows: The annotations call P T just 'the straight line P T ... outside the arc'. They never say that P T touches the arc at P, or that P T is at right angles to O P (the angle O P"
+    match:
+      scan_ink_matched: 0.919
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: O, N, A, T on the base line, the radius O P, the vertical P N, the arc from P to A that runs along P T before parting from it near (424, 200), and P T ending at T. All labels are correct and on the correct sides. The annotations are accurate and cover every part the text uses; one wording note only.'
   ch5-figure-38:
     entry: ch5
     original: Fig. 38 (no caption printed), printed in the middle of the paragraph above, between "if its" and "graph"
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.57
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.943
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: The redraw is faithful. Both curves, the corner of C at (450, 332), the two downward jumps of C prime at xi prime and xi double prime, the five ordinates (four dashed and the solid one at xi), their ends and crossings, and all twelve labels match the scan. The annotations state the parts and incidences the text uses, P included, correctly.
   ch5-figure-39:
     entry: ch5
     original: Fig. 39 (no caption printed), printed in the middle of the paragraph above, after "these two lines."
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.57
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.91
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Every line, the dashing, the stroke weights (thin left strip line and ordinate), the crossings and all labels match the scan within a line's width. The only finding is a small claim of equal spacing in one annotation.
   ch5-figure-40:
     entry: ch5
     original: Figs. 40 and 41 (no captions printed), side by side
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.55
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.998
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "Faithful redraw: frame, broken vertical (dashed, about x = 280), the two heavy pieces of the graph with the jump from (276, 348) down to (280, 282), the corners at both ends and the x_0, x_1 labels all match the scan. The annotations are correct. The only difference is that the base line's left end stops about 11 units short."
   ch5-figure-41:
     entry: ch5
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.59
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.958
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Faithful redraw. The square, both broken lines crossing at C, the heavy segments A B and D E, the dots at O, C and F, all eight labels and the annotation tree match the scan and the text. The only difference is the E label, which sits about 10 units lower than in the scan.
   ch6-figure-1:
     entry: ch6
     original: Fig. 42 (no caption printed), page 186
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.905
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. The axes, the curve (with the same ends and bend), the three verticals, PR, both chords (above the curve), the tangent PT (below the curve, starting at P), the ψ arc and all 13 labels are in place and drawn the same way. The annotations are correct and complete for the text. The only note is a doubtful annotation reference to P, which has no drawn element.
   ch6-figure-2:
     entry: ch6
     original: Fig. 43 (no caption printed), page 188
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.46
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.911
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Every line, arc, label, endpoint and incidence of the scan is in the redraw and in the right place, and the annotation tree covers everything the text uses (alpha, beta, P, x0, the two slopes). The only differences are small stroke-weight details and the word 'dotted' for lines printed as dashes.
   ch6-figure-3:
     entry: ch6
     original: Fig. 44 (no caption printed), page 189
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.43
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.877
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "I found nothing to fix. The axes, both rectangles, the segment P P', the point R on M'P', all ten labels and the corners (O, P, P', R, and the feet of the uprights at M and M') match the scan to within a line's width. The annotations correctly state every incidence the text uses: R on N P and M'P', R P' equal to N N', and the triangle P R P'."
   ch6-figure-4:
     entry: ch6
     original: Fig. 45 (no caption printed), page 191
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.89
+    review:
+      findings: 4
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.862
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Every line, curve, point and label of the four panels and the axes is present and in place. The crossings, the side each label sits on, and the sense of each curve all match the scan. The findings are only small smoothness flaws in two splines and minor wording and ref issues in the annotations.
   ch6-figure-5:
     entry: ch6
     original: Fig. 46 (no caption printed), page 193
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.86
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.895
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: "The redraw matches the scan everywhere it was checked: the two curves start together at the foot of O Y, the tangents P'T' and PT start at P' and P, P' and P sit on their ordinates and on P'L, the second rectangle has its left corner on phi and its right corner on f, PT crosses the top line between the two upper ordinates, and the line ends agree to within a line's width. The labels and annotations are right, and the annotation tree states every incidence the text uses (angles LP'T' and LPT, P' "
   ch6-figure-6:
     entry: ch6
     original: Fig. 47 (no caption printed), page 206
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.65
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.988
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. All seven tangents and labels, the axis, the four axis crossings between A2 and C, B2 and B3 below the axis, and the thinner stroke beyond C all agree. The only finding is a small wording point in one annotation.
   ch6-figure-7:
     entry: ch6
     original: Fig. 48 (no caption printed), page 208
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.47
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.929
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Faithful. The axes, the two lines of the peak, where they meet at P on the axis of y, their ends at -1 and 1, and all six labels (X, Y, O, P, -1, 1) match the scan within a line's width. The annotations are correct and complete in the text's terms. The only difference is a tiny break in the scan's axis at 1, which is probably a printing flaw.
   ch6-figure-8:
     entry: ch6
     original: Figs. 49 a, 49 b, 49 c (three diagrams side by side, each captioned only with its label), page 211
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.41
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.942
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. Both axes, both asymptotes, all three branches (their ends, how much they bend, the middle branch passing through O) and all five labels are where the scan has them, and the annotations describe the figure as printed. The only finding is a possible dangling annotation ref for the origin.
   ch6-figure-9:
     entry: ch6
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.49
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.948
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. Axes, the asymptotes at p and q, all three branches (the minimum near x = 87, the curve through O, the arch between p and q peaking at y = 64) and the labels xi, eta, O, p and q all sit within a unit or two of the scan's. The only doubt is whether the annotation ref to O, which is a bare definition, resolves to anything.
   ch6-figure-10:
     entry: ch6
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.52
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.956
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan. The axes (with the xi-axis's slight tilt), the asymptote at p, both branches, where each ends, the crossing at O and all four labels (eta, O, p, xi) are in place. The annotations are correct and match the text's eta = xi/(xi-p)^2.
   ch6-figure-11:
     entry: ch6
     original: Fig. 50 (no caption printed), page 211
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.54
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.942
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. All axes, asymptotes, the three branches, their crossings and end points, and the labels O, X, Y, x_1, x_2 match the scan, and the annotations are correct and complete. The only possible difference is a slight unevenness in the right branch's bend near its top.
   ch6-figure-12:
     entry: ch6
     original: Figs. 51 a, 51 b (two diagrams side by side, each captioned only with its label), page 213
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.99
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'Faithful: both parabolas, the axes, the label O, and the wavy curve with its touchings (upper at x≈257, 288, 342; lower at x≈271, 304, 369) and its merge into the upper parabola near (426, 508) all match the scan, and the annotations are correct. The one difference is a slight corner in the upper-right parabola near (426, 508).'
   ch6-figure-13:
     entry: ch6
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.67
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.984
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Every part of the scan is in the redraw: both axes, the two curves from O, the wavy curve and its waves, the end points and the label O. Nothing is added, and every touching and meeting is the same as in the scan. The only differences are two small, line-width shifts of the upper curve (near y = 420, and near x = 330 and x = 390). The annotations match the drawing. The transcription's description says there is one curve and that the wavy curve lies between it and the axis, but the scan shows two"
   ch6-figure-14:
     entry: ch6
     original: Fig. 52 (caption "Fig. 52." printed in roman, not small capitals), page 214
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.73
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of the curve A P B, the sentence about the letter P (label near x = 272, y = 273)
+          what: "scan shows: The letter P is printed just below and to the right of the curve, around x = 262-276, y = 258-281. Its top nearly touches the curve, which passes over it at about y = 285. The redraw puts P in the same place, also below the curve. redraw shows: The annotation says 'The letter P is printed above the curve, a little right of O Y'. That is wrong: P is printed below the curve, in the regio"
+    match:
+      scan_ink_matched: 0.868
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "The axes, the two ordinates, the chord AB and the curve APB all sit on the scan's ink. The curve dips just after A and joins the ordinate at b just below B, as in the scan. The labels X, Y, O, a, b, A, B, P, phi(a) and phi(b) match the scan and the text in character and position. The annotations are correct and state what the text relies on: the curve lies below the chord, P is where the tangent is parallel to AB, and A and B are the tops of the ordinates."
   ch6-figure-15:
     entry: ch6
     original: Figs. 53 and 53 a (side by side, each captioned only with its label), page 237
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.9
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the curve around P, x = 340 to 400, y = 395 to 450
+          what: "scan shows: The curve runs smoothly through P, convex (bending upward) and getting steadily steeper, with no corner. It is the arc that 'rises steadily' from P to P', which the text relies on for (area PRP') < hk. redraw shows: The spline steepens just before P (slope about 1.04 from x = 350 to P), then flattens just after it (about 0.82 from P to x = 390), then steepens again. This leaves a visib"
+    match:
+      scan_ink_matched: 0.912
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axes, curve, three ordinates, P R and all nine labels match the scan in place, shape and how they meet; I checked the curve at several x values and it lies within about 3 units of the scan. The only finding is a minor grouping choice in the annotations.
   ch6-figure-16:
     entry: ch6
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.42
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.903
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan. The segment P R and the arc from P run where the printed ones do: the arc peaks near (59,184), drops to about (71,101), climbs to about (102,157), then makes the same number of shrinking oscillations and ends at P' (146,137). The labels P, R and P' sit on the same sides, and the annotations correctly state the incidences the text relies on: P starts the arc, P' ends it, and R lies below P'. The small speck near (45,24) in the crop is a printing blemish, not part of t"
   ch6-figure-17:
     entry: ch6
     original: Fig. 54 (no caption printed), page 240
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.45
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: the cusp at the lower left of the loop, near (95, 77)
+          what: "scan shows: The loop's two branches close into a point that lies on the straight line through O (line centre about y = 75 at x = 95). The upper branch comes in from above the line, the lower branch from below it, and both run into the line tangentially, so the line passes between them all the way to the point. redraw shows: The cusp T = (95, 77) sits about 4.6 units above the redrawn line, whose c"
+    match:
+      scan_ink_matched: 0.948
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axes, the loop with its cusp touching the line through O at the lower left, that line, the ordinate with its ends on the loop, all five labels and the annotation tree match the scan and the text. The only finding is a doubtful faint corner in the loop at the ordinate's upper end.
   ch7-figure-1:
     entry: ch7
     original: Fig. 55 (no caption printed), page 259, set beside the text at the right
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.69
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.827
+      redraw_ink_matched: 0.986
+      renderer: rsvg-convert
+    note: The redraw is faithful. Axes, both curves (where they start and end, the stretch where they run together around P, how they part at each end), both ordinates, P, Q and R, and every label match the scan within a line's width. The only finding is a low-confidence, minor gap in the annotation about how the curves part at the far left.
   ch7-figure-2:
     entry: ch7
     original: Fig. 56 (no caption printed), page 264, set at the right of the text
-    status: crop
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-31'
+      worker: porism-worker 2026.12.30.1751+g91c4143
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.6
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.901
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "Every line, point and label of the scan is in place, within a line's width: P′ lies on OP₁, P₂ lies on OP produced and stands directly above P₁ and M₁, and PP₁ is horizontal. Nothing is added. The one finding is a small wording issue in the x-axis annotation."
   ch7-figure-3:
     entry: ch7
     original: Fig. 57 (no caption printed), page 271, set at the right of the text

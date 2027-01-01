@@ -1,0 +1,15 @@
+figure: ch8-figure-65
+findings:
+  - kind: place
+    severity: minor
+    where: "the thin ordinate of peak 1, top end near x = 240, y = 200-210"
+    scan_shows: "the thin ordinate stops at about y = 201, leaving a clear white gap below the inner corner of the thick apex (about y = 208)"
+    redraw_shows: "the ordinate runs up to y = 205, so it all but meets the inner corner of the apex and the gap can hardly be seen"
+    confidence: low
+  - kind: style
+    severity: minor
+    where: "the dashed unit line, x = 47 to about 150"
+    scan_shows: "near O Y the dashes are short and unevenly spaced, almost dots; further right they lengthen to regular dashes"
+    redraw_shows: "evenly spaced dashes of one length (10 5) along the whole line"
+    confidence: medium
+summary: "Faithful redraw: the axes, the thick graph with three narrowing peaks and their thin ordinates, the dashed line at height one, and the labels 0, 1, 2, 3, X, Y all match the scan in place and topology. The two findings are side-by-side details only, and the annotations are correct."

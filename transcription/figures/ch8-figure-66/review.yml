@@ -1,0 +1,15 @@
+figure: ch8-figure-66
+findings:
+  - kind: style
+    severity: minor
+    where: "top of the dashed arc through P prime, about y = 280 to 316, x = 440 to 452"
+    scan_shows: "the top two or three dashes are longer and a little heavier than the rest of the arc (possibly just uneven printing)"
+    redraw_shows: "even dashes (dash=\"7 4\") along the whole arc"
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "figure annotation and the circle-Q / P annotations"
+    scan_shows: "the letter P stands just left of the dashed inner arc with no dot marking it. The text says the smaller circle is drawn 'so as to include P inside it'"
+    redraw_shows: "the overview calls it 'a smaller dashed arc through P' and puts point P on the arc, while the circle-Q annotation says 'drawn so as to include P'. 'Through' and 'inside' do not quite agree, though the printed letter does mark the arc. Nothing the reader needs is missing."
+    confidence: low
+summary: "Faithful redraw. The axis, the full arc and both dashed arcs match the scan in place, shape, ends and crossings, and all seven labels (O, Q, A, Q′, X, P, P′) are correct and on the right sides. The only differences are a possible dash-weight variation at the top of the P′ arc and slightly loose wording about P in the annotations."

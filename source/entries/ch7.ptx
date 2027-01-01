@@ -1534,8 +1534,52 @@
         <!-- Original: Fig. 57 (no caption printed), page 271, set at the right of the text -->
         <figure xml:id="ch7-figure-57">
             <caption/>
-            <image source="ch7-figure-3" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-3.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY. A curve rises gently from left to right, crossing the axis OY. Ordinates are drawn from p and q on the axis OX to the points P and Q of the curve, Q to the right of P, so bounding the region PpqQ under the arc PQ.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-3-diagram">
+                    <diagram dimensions="(592,454)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,592,454)">
+                        <definition>O=(134.5,46)</definition>
+                        <definition>p=(280.2,46)</definition>
+                        <definition>q=(432.6,46)</definition>
+                        <definition>P=(278.3,309.8)</definition>
+                        <definition>Q=(430.5,402.8)</definition>
+                        <definition>C0=(132.9,241.6)</definition>
+                        <line at="OX" endpoints="(O,(563.5,46))" thickness="3"/>
+                        <line at="OY" endpoints="(O,(131.3,452))" thickness="3"/>
+                        <spline at="curve" points="((9,201.5),(50,213.5),(90,226.2),C0,(170,257.2),(210,275.2),(250,295),P,(320,332.8),(360,356.2),(400,381.8),Q,(443.5,414))" stroke="black" thickness="4"/>
+                        <line at="Pp" endpoints="(p,P)" thickness="2.5"/>
+                        <line at="Qq" endpoints="(q,Q)" thickness="2.5"/>
+                        <label at="lab-O" anchor="(137,27)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(559,27)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(115,440)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-p" anchor="(277,24)" alignment="c"><m>p</m></label>
+                        <label at="lab-q" anchor="(430,24)" alignment="c"><m>q</m></label>
+                        <label at="lab-P" anchor="(270,331)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(423,423)" alignment="c"><m>\mathrm{Q}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y, the curve of a continuous function f of x rising gently from left to right, and the ordinates p P and q Q bounding the region P p q Q under the arc P Q. Four parts.">
+                          <annotation ref="axes" text="The axes, meeting at the origin O.">
+                            <annotation ref="O" text="O, the origin."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="OX" text="The axis O X, running right from O. It carries p and then q."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="OY" text="The axis O Y, running up from O."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve of f of x, rising gently from left to right and crossing O Y. It carries P and then Q.">
+                            <annotation ref="P" text="P, on the curve above p."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="Q" text="Q, on the curve above q, to the right of P."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          <annotation ref="Pp" text="The ordinate p P, from p on O X up to P on the curve. O p is a.">
+                            <annotation ref="p" text="p, on O X, at distance a from O."><annotation ref="lab-p"/></annotation>
+                          </annotation>
+                          <annotation ref="Qq" text="The ordinate q Q, from q on O X up to Q on the curve. O q is x, which varies.">
+                            <annotation ref="q" text="q, on O X to the right of p, at distance x from O."><annotation ref="lab-q"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1572,20 +1616,405 @@
             <sidebyside widths="30% 30% 30%">
                 <figure xml:id="ch7-figure-58a">
                     <caption/>
-                    <image source="ch7-figure-4">
+                    <image>
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-4.pdf, which stays beside it. -->
                         <description><p>Axes OX and OY. Above the segment pq of the axis OX an increasing arc runs from P to Q. The rectangle pQ, with base pq and height that of Q, is outlined with a thick line; the lower rectangle Pq, with height that of P, is shaded.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch7-figure-4-diagram">
+                            <diagram dimensions="(358,517)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,358,517)">
+                                <definition>O=(35.5,53)</definition>
+                                <definition>p=(121,53)</definition>
+                                <definition>q=(290,53)</definition>
+                                <definition>P=(123,222.5)</definition>
+                                <definition>Q=(288,382)</definition>
+
+                                <!-- axes -->
+                                <line at="axis-y" endpoints="((35.5,51.5),(35,494.5))" thickness="2"/>
+                                <line at="axis-x" endpoints="((35.5,53),(332,53))" thickness="2"/>
+                                <label at="lab-O" anchor="(39,35.6)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-X" anchor="(330.6,34.4)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Y" anchor="(16.2,496.4)" alignment="c"><m>\mathrm{Y}</m></label>
+
+                                <!-- outer rectangle pQ, thick -->
+                                <polygon at="outer" points="((121,53),(121,382.8),(290,382.8),(290,53))" closed="yes" thickness="6" stroke="black"/>
+                                <label at="lab-p" anchor="(123,28.8)" alignment="c"><m>p</m></label>
+                                <label at="lab-q" anchor="(289.4,32.5)" alignment="c"><m>q</m></label>
+
+                                <!-- inner rectangle Pq: its top side and the hatching -->
+                                <line at="inner-top" endpoints="((121,217.6),(290,217.6))" thickness="2.5"/>
+                                <group at="hatching">
+                                  <line endpoints="((121,205.8),(132.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,199.2),(138.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,192.8),(145.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,187.8),(150.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,182),(156,217))" thickness="1.3"/>
+                                  <line endpoints="((121,176.2),(161.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,170.8),(167.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,164.2),(173.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,157.2),(180.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,150),(188,217))" thickness="1.3"/>
+                                  <line endpoints="((121,143.8),(194.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,136.2),(201.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,128.8),(209.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,121.3),(216.7,217))" thickness="1.3"/>
+                                  <line endpoints="((121,115),(223,217))" thickness="1.3"/>
+                                  <line endpoints="((121,107.5),(230.5,217))" thickness="1.3"/>
+                                  <line endpoints="((121,100.8),(237.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,93.8),(244.2,217))" thickness="1.3"/>
+                                  <line endpoints="((121,86.5),(251.5,217))" thickness="1.3"/>
+                                  <line endpoints="((121,79.3),(258.7,217))" thickness="1.3"/>
+                                  <line endpoints="((121,71.5),(266.5,217))" thickness="1.3"/>
+                                  <line endpoints="((121,63.2),(274.8,217))" thickness="1.3"/>
+                                  <line endpoints="((121,55.5),(282.5,217))" thickness="1.3"/>
+                                  <line endpoints="((126,54),(289,217))" thickness="1.3"/>
+                                  <line endpoints="((133.8,54),(289,209.2))" thickness="1.3"/>
+                                  <line endpoints="((142.2,54),(289,200.8))" thickness="1.3"/>
+                                  <line endpoints="((148.8,54),(289,194.2))" thickness="1.3"/>
+                                  <line endpoints="((155.8,54),(289,187.2))" thickness="1.3"/>
+                                  <line endpoints="((162.2,54),(289,180.8))" thickness="1.3"/>
+                                  <line endpoints="((170.2,54),(289,172.8))" thickness="1.3"/>
+                                  <line endpoints="((177.8,54),(289,165.2))" thickness="1.3"/>
+                                  <line endpoints="((184.8,54),(289,158.2))" thickness="1.3"/>
+                                  <line endpoints="((192,54),(289,151))" thickness="1.3"/>
+                                  <line endpoints="((199,54),(289,144))" thickness="1.3"/>
+                                  <line endpoints="((205.2,54),(289,137.8))" thickness="1.3"/>
+                                  <line endpoints="((212.2,54),(289,130.8))" thickness="1.3"/>
+                                  <line endpoints="((218.6,54),(289,124.4))" thickness="1.3"/>
+                                  <line endpoints="((226,54),(289,117))" thickness="1.3"/>
+                                  <line endpoints="((232.9,54),(289,110.1))" thickness="1.3"/>
+                                  <line endpoints="((240.6,54),(289,102.4))" thickness="1.3"/>
+                                  <line endpoints="((246.9,54),(289,96.1))" thickness="1.3"/>
+                                  <line endpoints="((253.3,54),(289,89.7))" thickness="1.3"/>
+                                  <line endpoints="((260.6,54),(289,82.4))" thickness="1.3"/>
+                                  <line endpoints="((267.2,54),(289,75.8))" thickness="1.3"/>
+                                  <line endpoints="((273.5,54),(289,69.5))" thickness="1.3"/>
+                                  <line endpoints="((279,54),(289,64))" thickness="1.3"/>
+                                </group>
+
+                                <!-- the arc PQ -->
+                                <spline at="arc" points="(P,(130,227.2),(150,244.2),(170,262),(190,280.2),(210,299.5),(230,319),(250,339.8),(270,361.8),Q)" thickness="2.5" stroke="black"/>
+                                <label at="lab-P" anchor="(101.9,216.2)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-Q" anchor="(296.2,403)" alignment="c"><m>\mathrm{Q}</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Figure 58a. Axes O X and O Y. Above the segment p q of O X an increasing arc runs from P to Q. The outer rectangle p Q is outlined thick; the inner rectangle P q is shaded. Four parts.">
+                                  <annotation ref="axes" text="The axes of coordinates, meeting at O, lower left.">
+                                    <annotation ref="lab-O"/>
+                                    <annotation ref="axis-x" text="The axis O X, horizontal, carrying p and q."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="axis-y" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="arc" text="The arc P Q of the curve, rising steadily from P, above p, to Q, above q.">
+                                    <annotation ref="P" text="P, the point of the curve with abscissa O p, that is a. It lies on the left side of the outer rectangle."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="Q" text="Q, the point of the curve with abscissa O q, that is b. It is the upper right corner of the outer rectangle."><annotation ref="lab-Q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="outer" text="The outer rectangle p Q, bounded by a thick line: base p q on the axis O X, height that of Q. It includes the region P p q Q.">
+                                    <annotation ref="p" text="p, on O X below P: the lower left corner of both rectangles."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="q" text="q, on O X below Q: the lower right corner of both rectangles."><annotation ref="lab-q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="inner" text="The inner rectangle P q, shaded: base p q, height that of P, drawn just below P. It is included in the region P p q Q.">
+                                    <annotation ref="inner-top" text="The top side of the inner rectangle, a thin line parallel to O X at the height of P, as drawn a little below P."/>
+                                    <annotation ref="hatching" text="The shading: thin parallel lines slanting up to the right, filling the inner rectangle."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch7-figure-58b">
                     <caption/>
-                    <image source="ch7-figure-5">
+                    <image>
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-5.pdf, which stays beside it. -->
                         <description><p>The same arc PQ, with pq bisected at m and the ordinate mM drawn. Two outer rectangles, pM and mQ, form a thick-outlined staircase above the arc; the two inner rectangles Pm and Mq below the arc are shaded.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch7-figure-5-diagram">
+                            <diagram dimensions="(354,517)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,354,517)">
+                                <definition>p=(111.5,53)</definition>
+                                <definition>m=(197,53)</definition>
+                                <definition>q=(281,53)</definition>
+                                <definition>P=(111.5,219.5)</definition>
+                                <definition>M=(197,300)</definition>
+                                <definition>Q=(281,382)</definition>
+                                <definition>pM=(111.5,300)</definition>
+                                <definition>qP=(281,219.5)</definition>
+                                <definition>qM=(281,300)</definition>
+                                <definition>mQ=(197,382)</definition>
+                                <definition>pQ=(111.5,382)</definition>
+
+                                <define-shapes>
+                                  <rectangle at="shape-Pm" lower-left="(111.5,53)" dimensions="(85.5,166.5)"/>
+                                  <rectangle at="shape-Mq" lower-left="(197,53)" dimensions="(84,247)"/>
+                                </define-shapes>
+
+                                <line at="axis-x" endpoints="((36,53),(331,53))" thickness="2"/>
+                                <line at="axis-y" endpoints="((36.5,53),(36.5,511))" thickness="2"/>
+
+                                <group at="inner-Pm">
+                                  <line endpoints="(P,qP)" thickness="2"/>
+                                  <clip shape="shape-Pm">
+                                    <line endpoints="((100,189.1),(210,301.3))" thickness="1.4"/>
+                                    <line endpoints="((100,184.6),(210,296.8))" thickness="1.4"/>
+                                    <line endpoints="((100,178.6),(210,290.8))" thickness="1.4"/>
+                                    <line endpoints="((100,173.8),(210,286))" thickness="1.4"/>
+                                    <line endpoints="((100,167.8),(210,280))" thickness="1.4"/>
+                                    <line endpoints="((100,161.4),(210,273.6))" thickness="1.4"/>
+                                    <line endpoints="((100,155.1),(210,267.3))" thickness="1.4"/>
+                                    <line endpoints="((100,148.1),(210,260.3))" thickness="1.4"/>
+                                    <line endpoints="((100,141.8),(210,254))" thickness="1.4"/>
+                                    <line endpoints="((100,134.6),(210,246.8))" thickness="1.4"/>
+                                    <line endpoints="((100,128.8),(210,241))" thickness="1.4"/>
+                                    <line endpoints="((100,122.8),(210,235))" thickness="1.4"/>
+                                    <line endpoints="((100,116.4),(210,228.6))" thickness="1.4"/>
+                                    <line endpoints="((100,109.8),(210,222))" thickness="1.4"/>
+                                    <line endpoints="((100,102.8),(210,215))" thickness="1.4"/>
+                                    <line endpoints="((100,96.1),(210,208.3))" thickness="1.4"/>
+                                    <line endpoints="((100,88.6),(210,200.8))" thickness="1.4"/>
+                                    <line endpoints="((100,81.6),(210,193.8))" thickness="1.4"/>
+                                    <line endpoints="((100,74.1),(210,186.3))" thickness="1.4"/>
+                                    <line endpoints="((100,67.4),(210,179.6))" thickness="1.4"/>
+                                    <line endpoints="((100,59.6),(210,171.8))" thickness="1.4"/>
+                                    <line endpoints="((100,53.1),(210,165.3))" thickness="1.4"/>
+                                    <line endpoints="((100,45.6),(210,157.8))" thickness="1.4"/>
+                                    <line endpoints="((100,38.1),(210,150.3))" thickness="1.4"/>
+                                    <line endpoints="((100,30.2),(210,142.4))" thickness="1.4"/>
+                                    <line endpoints="((100,23.2),(210,135.4))" thickness="1.4"/>
+                                    <line endpoints="((100,15.4),(210,127.6))" thickness="1.4"/>
+                                    <line endpoints="((100,8.7),(210,120.9))" thickness="1.4"/>
+                                    <line endpoints="((100,1.7),(210,113.9))" thickness="1.4"/>
+                                    <line endpoints="((100,-5.6),(210,106.6))" thickness="1.4"/>
+                                    <line endpoints="((100,-12.6),(210,99.6))" thickness="1.4"/>
+                                    <line endpoints="((100,-19),(210,93.2))" thickness="1.4"/>
+                                    <line endpoints="((100,-27.3),(210,84.9))" thickness="1.4"/>
+                                    <line endpoints="((100,-34.3),(210,77.9))" thickness="1.4"/>
+                                  </clip>
+                                </group>
+
+                                <group at="inner-Mq">
+                                  <line endpoints="(M,qM)" thickness="2"/>
+                                  <clip shape="shape-Mq">
+                                    <line endpoints="((190,282),(290,382))" thickness="1.4"/>
+                                    <line endpoints="((190,276),(290,376))" thickness="1.4"/>
+                                    <line endpoints="((190,270.8),(290,370.8))" thickness="1.4"/>
+                                    <line endpoints="((190,265.2),(290,365.2))" thickness="1.4"/>
+                                    <line endpoints="((190,259.5),(290,359.5))" thickness="1.4"/>
+                                    <line endpoints="((190,252.8),(290,352.8))" thickness="1.4"/>
+                                    <line endpoints="((190,244.8),(290,344.8))" thickness="1.4"/>
+                                    <line endpoints="((190,239.8),(290,339.8))" thickness="1.4"/>
+                                    <line endpoints="((190,233.2),(290,333.2))" thickness="1.4"/>
+                                    <line endpoints="((190,227.2),(290,327.2))" thickness="1.4"/>
+                                    <line endpoints="((190,221),(290,321))" thickness="1.4"/>
+                                    <line endpoints="((190,214.8),(290,314.8))" thickness="1.4"/>
+                                    <line endpoints="((190,208.8),(290,308.8))" thickness="1.4"/>
+                                    <line endpoints="((190,201.5),(290,301.5))" thickness="1.4"/>
+                                    <line endpoints="((190,195),(290,295))" thickness="1.4"/>
+                                    <line endpoints="((190,188),(290,288))" thickness="1.4"/>
+                                    <line endpoints="((190,181),(290,281))" thickness="1.4"/>
+                                    <line endpoints="((190,174),(290,274))" thickness="1.4"/>
+                                    <line endpoints="((190,166.5),(290,266.5))" thickness="1.4"/>
+                                    <line endpoints="((190,159.5),(290,259.5))" thickness="1.4"/>
+                                    <line endpoints="((190,152),(290,252))" thickness="1.4"/>
+                                    <line endpoints="((190,145),(290,245))" thickness="1.4"/>
+                                    <line endpoints="((190,138),(290,238))" thickness="1.4"/>
+                                    <line endpoints="((190,130.8),(290,230.8))" thickness="1.4"/>
+                                    <line endpoints="((190,123),(290,223))" thickness="1.4"/>
+                                    <line endpoints="((190,115.5),(290,215.5))" thickness="1.4"/>
+                                    <line endpoints="((190,108),(290,208))" thickness="1.4"/>
+                                    <line endpoints="((190,101),(290,201))" thickness="1.4"/>
+                                    <line endpoints="((190,94.2),(290,194.2))" thickness="1.4"/>
+                                    <line endpoints="((190,87),(290,187))" thickness="1.4"/>
+                                    <line endpoints="((190,80),(290,180))" thickness="1.4"/>
+                                    <line endpoints="((190,73),(290,173))" thickness="1.4"/>
+                                    <line endpoints="((190,65.2),(290,165.2))" thickness="1.4"/>
+                                    <line endpoints="((190,58.2),(290,158.2))" thickness="1.4"/>
+                                    <line endpoints="((190,51.8),(290,151.8))" thickness="1.4"/>
+                                    <line endpoints="((190,44.5),(290,144.5))" thickness="1.4"/>
+                                    <line endpoints="((190,38),(290,138))" thickness="1.4"/>
+                                    <line endpoints="((190,31.8),(290,131.8))" thickness="1.4"/>
+                                    <line endpoints="((190,24.2),(290,124.2))" thickness="1.4"/>
+                                    <line endpoints="((190,16.8),(290,116.8))" thickness="1.4"/>
+                                    <line endpoints="((190,9.8),(290,109.8))" thickness="1.4"/>
+                                    <line endpoints="((190,3),(290,103))" thickness="1.4"/>
+                                    <line endpoints="((190,-3.2),(290,96.8))" thickness="1.4"/>
+                                    <line endpoints="((190,-10.5),(290,89.5))" thickness="1.4"/>
+                                    <line endpoints="((190,-17.8),(290,82.2))" thickness="1.4"/>
+                                  </clip>
+                                </group>
+
+                                <line at="ordinate" endpoints="(m,M)" thickness="2"/>
+
+                                <group at="upper-lines">
+                                  <line endpoints="(pM,pQ)" thickness="2"/>
+                                  <line endpoints="(pQ,mQ)" thickness="2"/>
+                                </group>
+
+                                <polygon at="outer" points="(p,pM,M,mQ,Q,q)" closed="yes" stroke="black" thickness="6.5"/>
+
+                                <spline at="arc" points="(P,(135,240.5),(164,265.5),M,(230,330),(257,357.5),Q)" stroke="black" thickness="2"/>
+
+                                <label at="lab-Y" anchor="(20,497)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-X" anchor="(323,35)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-O" anchor="(37,35)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-p" anchor="(109,30)" alignment="c"><m>p</m></label>
+                                <label at="lab-m" anchor="(195,37)" alignment="c"><m>m</m></label>
+                                <label at="lab-q" anchor="(283,30)" alignment="c"><m>q</m></label>
+                                <label at="lab-P" anchor="(91,216)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-M" anchor="(172,323)" alignment="c"><m>\mathrm{M}</m></label>
+                                <label at="lab-Q" anchor="(287,404)" alignment="c"><m>\mathrm{Q}</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Figure 58 b. Axes O X and O Y, and an increasing arc from P to Q above the segment p q, which is bisected at m, with the ordinate m M. Two thick-outlined outer rectangles form a staircase above the arc; two shaded inner rectangles lie below it. Five parts.">
+                                  <annotation ref="axes" text="The axes, meeting at O.">
+                                    <annotation ref="lab-O"/>
+                                    <annotation ref="axis-x" text="The axis O X, horizontal, carrying p, m and q in that order."><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="axis-y" text="The axis O Y, vertical."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="arc" text="The arc P Q, rising from P, above p, through M to Q, above q. It bends slightly upward as drawn.">
+                                    <annotation ref="P" text="P, the left end of the arc, directly above p."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="M" text="M, on the arc directly above m, the top of the ordinate m M."><annotation ref="lab-M"/></annotation>
+                                    <annotation ref="Q" text="Q, the right end of the arc, directly above q."><annotation ref="lab-Q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="bisection" text="The bisection of p q at m, and the ordinate m M.">
+                                    <annotation ref="p" text="p, on O X below P."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="m" text="m, on O X, the midpoint of p q."><annotation ref="lab-m"/></annotation>
+                                    <annotation ref="q" text="q, on O X below Q."><annotation ref="lab-q"/></annotation>
+                                    <annotation ref="ordinate" text="The ordinate m M, a thin line parallel to O Y from m up to M on the arc, continued above M as part of the thick outline."/>
+                                  </annotation>
+                                  <annotation ref="outer" text="The outer rectangles p M and m Q, bounded together by one thick stepped line: up from p to the height of M, across to M, up to the height of Q, across to above q, down to q, and back along p q. The arc lies inside it."/>
+                                  <annotation ref="inner" text="The shaded inner rectangles P m and M q, below the arc, and the thin lines between them and the outer rectangles.">
+                                    <annotation ref="inner-Pm" text="The inner rectangle P m, on p m, up to the height of P, shaded. The line through P parallel to O X runs on across to q."/>
+                                    <annotation ref="inner-Mq" text="The inner rectangle M q, on m q, up to the height of M, shaded; its left side is the ordinate m M."/>
+                                    <annotation ref="upper-lines" text="Thin lines parallel to the axes above the outer rectangle p M: the height of Q carried left to above p, and the line p P carried up to it."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <figure xml:id="ch7-figure-58c">
                     <caption/>
-                    <image source="ch7-figure-6">
+                    <image>
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-6.pdf, which stays beside it. -->
                         <description><p>The same arc PQ, with pq divided into four equal parts. Four outer rectangles form a finer thick-outlined staircase above the arc, and four shaded inner rectangles lie below it.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch7-figure-6-diagram">
+                            <diagram dimensions="(362,517)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,362,517)">
+                                <definition>O=(38.5,52.5)</definition>
+                                <definition>p=(118,52.5)</definition>
+                                <definition>m=(209,52.5)</definition>
+                                <definition>q=(291,52.5)</definition>
+                                <definition>P=(118,217.5)</definition>
+                                <definition>M=(209,298.5)</definition>
+                                <definition>Q=(291,384.5)</definition>
+
+                                <define-shapes>
+                                  <rectangle at="in1-shape" lower-left="(118,52.5)" dimensions="(45,165)"/>
+                                  <rectangle at="in2-shape" lower-left="(163,52.5)" dimensions="(46,205.5)"/>
+                                  <rectangle at="in3-shape" lower-left="(209,52.5)" dimensions="(37.5,246)"/>
+                                  <rectangle at="in4-shape" lower-left="(246.5,52.5)" dimensions="(44.5,285)"/>
+                                </define-shapes>
+
+                                <group at="axes">
+                                  <line at="axis-x" endpoints="(O,(331,52.5))" thickness="2"/>
+                                  <line at="axis-y" endpoints="(O,(38.5,498))" thickness="2"/>
+                                </group>
+
+                                <group at="inner">
+                                  <group at="in1">
+                                    <clip shape="in1-shape">
+                                      <repeat parameter="k=0..78">
+                                        <line endpoints="((118,6*k-124.2),(291,6*k+48.8))" thickness="1"/>
+                                      </repeat>
+                                    </clip>
+                                  </group>
+                                  <group at="in2">
+                                    <clip shape="in2-shape">
+                                      <repeat parameter="k=0..78">
+                                        <line endpoints="((118,6*k-124.2),(291,6*k+48.8))" thickness="1"/>
+                                      </repeat>
+                                    </clip>
+                                  </group>
+                                  <group at="in3">
+                                    <clip shape="in3-shape">
+                                      <repeat parameter="k=0..78">
+                                        <line endpoints="((118,6*k-124.2),(291,6*k+48.8))" thickness="1"/>
+                                      </repeat>
+                                    </clip>
+                                  </group>
+                                  <group at="in4">
+                                    <clip shape="in4-shape">
+                                      <repeat parameter="k=0..78">
+                                        <line endpoints="((118,6*k-124.2),(291,6*k+48.8))" thickness="1"/>
+                                      </repeat>
+                                    </clip>
+                                  </group>
+                                </group>
+
+                                <group at="ordinates">
+                                  <line endpoints="((163,52.5),(163,258))" thickness="2"/>
+                                  <line endpoints="(m,M)" thickness="2"/>
+                                  <line endpoints="((246.5,52.5),(246.5,337.5))" thickness="2"/>
+                                  <line endpoints="((118,258),(118,384.5))" thickness="2"/>
+                                  <line endpoints="((209,337.5),(209,384.5))" thickness="2"/>
+                                </group>
+
+                                <group at="parallels">
+                                  <line endpoints="(P,(291,218))" thickness="2"/>
+                                  <line endpoints="((163,258),(291,258))" thickness="2"/>
+                                  <line endpoints="((118,298.5),(163,298.5))" thickness="2"/>
+                                  <line endpoints="(M,(291,298.5))" thickness="2"/>
+                                  <line endpoints="((246.5,337.5),(291,337.5))" thickness="2"/>
+                                  <line endpoints="((118,384.5),(246.5,384.5))" thickness="2"/>
+                                </group>
+
+                                <polygon at="outer" points="(p,(118,258),(163,258),(163,298.5),(209,298.5),(209,337.5),(246.5,337.5),(246.5,384.5),Q,q)" closed="yes" stroke="black" thickness="6"/>
+
+                                <spline at="arc" points="(P,(140,237),(170,262.5),(200,290),(230,319.2),(260,350.2),Q)" stroke="black" thickness="2"/>
+
+                                <label at="lab-O" anchor="(40,35)" alignment="c"><m>\mathrm{O}</m></label>
+                                <label at="lab-X" anchor="(327,34)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-Y" anchor="(20,490)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-p" anchor="(120,33)" alignment="c"><m>p</m></label>
+                                <label at="lab-m" anchor="(208,35)" alignment="c"><m>m</m></label>
+                                <label at="lab-q" anchor="(290,33)" alignment="c"><m>q</m></label>
+                                <label at="lab-P" anchor="(101,211)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-M" anchor="(187,321)" alignment="c"><m>\mathrm{M}</m></label>
+                                <label at="lab-Q" anchor="(296,404)" alignment="c"><m>\mathrm{Q}</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Figure 58 c. The increasing arc P Q above the segment p q of the axis O X, with p q divided into four parts. Four outer rectangles form a thick staircase above the arc; four shaded inner rectangles lie below it. Six parts.">
+                                  <annotation ref="axes" text="The axes, meeting at O.">
+                                    <annotation ref="axis-x" text="The axis O X, horizontal, carrying p, m and q from left to right."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                                    <annotation ref="axis-y" text="The axis O Y, vertical, rising from O."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="arc" text="The arc P Q, rising steadily from P to Q, nearly straight as drawn.">
+                                    <annotation ref="P" text="P, the lower end of the arc, above p."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="M" text="M, on the arc above m."><annotation ref="lab-M"/></annotation>
+                                    <annotation ref="Q" text="Q, the upper end of the arc, above q."><annotation ref="lab-Q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="abscissae" text="The points of division on O X.">
+                                    <annotation ref="p" text="p, the foot of the ordinate through P."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="m" text="m, the middle point of p q, the foot of the ordinate m M. The halves p m and m q are each bisected again by unlabelled ordinates."><annotation ref="lab-m"/></annotation>
+                                    <annotation ref="q" text="q, the foot of the ordinate through Q."><annotation ref="lab-q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="outer" text="The four outer rectangles, bounded by a thick line: a staircase rising from p, each step as high as the arc at the right end of its quarter of p q, so that the step corners lie on the arc; it ends at Q and comes down to q. They include the region P p q Q."/>
+                                  <annotation ref="inner" text="The four shaded inner rectangles, standing on p q below the arc. They are included by the region P p q Q.">
+                                    <annotation ref="in1" text="The first inner rectangle, over the first quarter of p q, as high as P."/>
+                                    <annotation ref="in2" text="The second, over the second quarter, as high as the arc at its left end."/>
+                                    <annotation ref="in3" text="The third, over the third quarter, from m, as high as M."/>
+                                    <annotation ref="in4" text="The fourth, over the last quarter, ending at q, as high as the arc at its left end."/>
+                                  </annotation>
+                                  <annotation ref="construction" text="The thin construction lines: ordinates at the points of division, and parallels to O X through the points where they meet the arc, completing the rectangle p Q.">
+                                    <annotation ref="ordinates" text="The thin ordinates, parallel to O Y."/>
+                                    <annotation ref="parallels" text="The thin parallels to O X, at the heights of P, of the arc at each point of division, and of Q."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </sidebyside>
@@ -1669,8 +2098,97 @@
         <!-- Original: Fig. 59 (no caption printed), page 273, set at the right of the text -->
         <figure xml:id="ch7-figure-59">
             <caption/>
-            <image source="ch7-figure-7" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-7.pdf, which stays beside it. -->
                 <description><p>An increasing arc from P to Q above a base pq. The base is divided into seven parts of unequal breadth; over each part an outer rectangle reaches up to the arc's right-hand end and a shaded inner rectangle up to its left-hand end, so that the outer rectangles form a staircase above the arc and the inner ones a shaded staircase below it.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-7-diagram">
+                    <diagram dimensions="(450,588)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,450,588)">
+                        <definition>B=38.5</definition>
+                        <definition>X0=27</definition>
+                        <definition>X1=101.5</definition>
+                        <definition>X2=147.5</definition>
+                        <definition>X3=180.5</definition>
+                        <definition>X4=240</definition>
+                        <definition>X5=280</definition>
+                        <definition>X6=322</definition>
+                        <definition>X7=383</definition>
+                        <definition>X8=428.2</definition>
+                        <definition>H0=258</definition>
+                        <definition>H1=303</definition>
+                        <definition>H2=332</definition>
+                        <definition>H3=355.2</definition>
+                        <definition>H4=396.7</definition>
+                        <definition>H5=424.2</definition>
+                        <definition>H6=456.7</definition>
+                        <definition>H7=504.2</definition>
+                        <definition>H8=542.2</definition>
+                        <definition>P=(X0,H0)</definition>
+                        <definition>Q=(X8,H8)</definition>
+
+                        <define-shapes>
+                          <polygon at="stair-shape" closed="yes" points="((X0,B),(X0,H0),(X1,H0),(X1,H1),(X2,H1),(X2,H2),(X3,H2),(X3,H3),(X4,H3),(X4,H4),(X5,H4),(X5,H5),(X6,H5),(X6,H6),(X7,H6),(X7,H7),(X8,H7),(X8,B))"/>
+                        </define-shapes>
+
+                        <group at="hatching">
+                          <clip shape="stair-shape">
+                            <repeat parameter="k=0..130">
+                              <line endpoints="((-569.2+7.6*k,0),(-569.2+7.6*k+588,588))" thickness="1"/>
+                            </repeat>
+                          </clip>
+                        </group>
+
+                        <group at="outer">
+                          <polygon at="outer-1" closed="yes" points="((X0,B),(X0,H1),(X1,H1),(X1,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-2" closed="yes" points="((X1,B),(X1,H2),(X2,H2),(X2,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-3" closed="yes" points="((X2,B),(X2,H3),(X3,H3),(X3,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-4" closed="yes" points="((X3,B),(X3,H4),(X4,H4),(X4,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-5" closed="yes" points="((X4,B),(X4,H5),(X5,H5),(X5,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-6" closed="yes" points="((X5,B),(X5,H6),(X6,H6),(X6,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-7" closed="yes" points="((X6,B),(X6,H7),(X7,H7),(X7,B))" stroke="black" thickness="2"/>
+                          <polygon at="outer-8" closed="yes" points="((X7,B),(X7,H8),(X8,H8),(X8,B))" stroke="black" thickness="2"/>
+                        </group>
+
+                        <group at="inner-tops">
+                          <line endpoints="((X0,H0),(X1,H0))" thickness="2"/>
+                          <line endpoints="((X1,H1),(X2,H1))" thickness="2"/>
+                          <line endpoints="((X2,H2),(X3,H2))" thickness="2"/>
+                          <line endpoints="((X3,H3),(X4,H3))" thickness="2"/>
+                          <line endpoints="((X4,H4),(X5,H4))" thickness="2"/>
+                          <line endpoints="((X5,H5),(X6,H5))" thickness="2"/>
+                          <line endpoints="((X6,H6),(X7,H6))" thickness="2"/>
+                          <line endpoints="((X7,H7),(X8,H7))" thickness="2"/>
+                        </group>
+
+                        <line at="base" endpoints="((X0,B),(X8,B))" thickness="2"/>
+
+                        <spline at="arc" points="(P,(X1,H1),(X2,H2),(X3,H3),(X4,H4),(X5,H5),(X6,H6),(X7,H7),Q)" stroke="black" thickness="2"/>
+
+                        <label at="lab-P" anchor="(10,253)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Q" anchor="(429,561)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-p" anchor="(25,19)" alignment="c"><m>p</m></label>
+                        <label at="lab-q" anchor="(427,20)" alignment="c"><m>q</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="An increasing arc from P to Q above a base p q, the base cut into eight parts of unequal breadth, with an outer rectangle and a shaded inner rectangle over each part. Four parts.">
+                          <annotation ref="base" text="The base p q, the bottom edge of all the rectangles, divided into eight parts of unequal breadth as drawn.">
+                            <annotation ref="p-end" text="p, the left end of the base, below P."><annotation ref="lab-p"/></annotation>
+                            <annotation ref="q-end" text="q, the right end of the base, below Q."><annotation ref="lab-q"/></annotation>
+                          </annotation>
+                          <annotation ref="arc" text="The arc from P to Q, rising all the way. It passes through the top corners where each outer rectangle meets the next inner one.">
+                            <annotation ref="P-end" text="P, the left end of the arc, at the top of the first inner rectangle."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="Q-end" text="Q, the right end of the arc, at the top of the last outer rectangle."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          <annotation ref="outer" text="The outer rectangles, one over each part, each reaching up to the height of the arc at the right end of its part. Together they form a staircase above the arc, of total area capital sigma sub nu."/>
+                          <annotation ref="inner" text="The inner rectangles, shaded with diagonal hatching, one over each part, each reaching up to the height of the arc at the left end of its part. Together they form a staircase below the arc, of total area small sigma sub nu.">
+                            <annotation ref="inner-tops" text="The tops of the inner rectangles, each at the height of the arc at the left end of its part."/>
+                            <annotation ref="hatching" text="The diagonal hatching that fills the inner rectangles."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1742,8 +2260,75 @@
         <!-- Original: Fig. 60 (no caption printed), page 274, set at the right of the text -->
         <figure xml:id="ch7-figure-60">
             <caption/>
-            <image source="ch7-figure-8" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-8.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY. An increasing curve starts at P below the axis OX, crosses the axis at R, and rises to Q above it. The ordinate from p on the axis down to P, and the ordinate from q up to Q, close the regions PpR below the axis and RqQ above it.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-8-diagram">
+                    <diagram dimensions="(500,454)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,500,454)">
+                        <definition>O=(47.6,139.3)</definition>
+                        <definition>p=(124.5,139.3)</definition>
+                        <definition>q=(430,139.3)</definition>
+                        <definition>P=(124.5,46)</definition>
+                        <definition>R=(182.6,139.3)</definition>
+                        <definition>Q=(430,378.5)</definition>
+
+                        <line at="axis-x" endpoints="((47.6,139.3),(480.5,139.3))" thickness="2.5"/>
+                        <line at="axis-y" endpoints="((47.6,51),(47.2,445))" thickness="2"/>
+                        <line at="ord-p" endpoints="(p,P)" thickness="2"/>
+                        <line at="ord-q" endpoints="(q,Q)" thickness="2"/>
+
+                        <spline at="curve" stroke="black" thickness="2.5"
+                          points="(P,(140,72.2),(160,105.2),R,(200,163),(230,201.2),(260,235),(300,275.5),(340,311.5),(380,343.2),(410,364.2),Q)"/>
+
+                        <label at="lab-O" anchor="(29,136)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(480,121)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(31,436)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-p" anchor="(126,151)" alignment="c"><m>p</m></label>
+                        <label at="lab-q" anchor="(430,118)" alignment="c"><m>q</m></label>
+                        <label at="lab-P" anchor="(125,31)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-R" anchor="(198,122)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-Q" anchor="(433,395)" alignment="c"><m>\mathrm{Q}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 60. Axes O X and O Y, and an increasing curve from P below the axis O X, through R on the axis, up to Q above it, with the ordinates p P and q Q. Three parts.">
+                          <annotation ref="axes" text="The axes, meeting at O.">
+                            <annotation ref="axis-x" text="The axis O X, horizontal, from O to the right. It carries p, R and q in that order.">
+                              <annotation ref="lab-O"/>
+                              <annotation ref="lab-X"/>
+                            </annotation>
+                            <annotation ref="axis-y" text="The axis O Y, vertical through O, continuing below O nearly as far down as P, as drawn.">
+                              <annotation ref="lab-Y"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve y equals f of x, rising steadily from P to Q, steep at P and flatter towards Q. Along the arc P R it lies below the axis, so f of x is negative there.">
+                            <annotation ref="P" text="P, the lower end of the curve, below the axis, at the foot of the ordinate from p.">
+                              <annotation ref="lab-P"/>
+                            </annotation>
+                            <annotation ref="R" text="R, where the curve crosses the axis O X and f of x changes sign.">
+                              <annotation ref="lab-R"/>
+                            </annotation>
+                            <annotation ref="Q" text="Q, the upper end of the curve, above the axis, at the top of the ordinate from q.">
+                              <annotation ref="lab-Q"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="The two ordinates, closing the region P p q Q: P p R below the axis, R q Q above it.">
+                            <annotation ref="ord-p" text="The ordinate from p on the axis down to P. With the arc P R it closes the region P p R, below the axis.">
+                              <annotation ref="p" text="p, on the axis O X, left of R.">
+                                <annotation ref="lab-p"/>
+                              </annotation>
+                            </annotation>
+                            <annotation ref="ord-q" text="The ordinate from q on the axis up to Q. With the arc R Q it closes the region R q Q, above the axis.">
+                              <annotation ref="q" text="q, on the axis O X, right of R.">
+                                <annotation ref="lab-q"/>
+                              </annotation>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1756,8 +2341,108 @@
         <!-- Original: Fig. 61 (no caption printed), page 275 -->
         <figure xml:id="ch7-figure-61">
             <caption/>
-            <image source="ch7-figure-9" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-9.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY, with ordinates at p, r, s, t and q. Two curves are drawn over pq. The upper one falls from P to R, rises to a peak at S, falls to T and rises again to Q. The lower one falls from P, crosses below the axis to R under r, rises across the axis to S, falls gently to T and rises a little to Q.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-9-diagram">
+                    <diagram dimensions="(800,500)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,800,500)">
+                        <definition>O=(48,90)</definition>
+                        <definition>p=(162,90.2)</definition>
+                        <definition>r=(289,91)</definition>
+                        <definition>s=(431,91.4)</definition>
+                        <definition>t=(608.8,92.2)</definition>
+                        <definition>q=(678,92.8)</definition>
+                        <definition>P1=(160,409)</definition>
+                        <definition>R1=(287,342)</definition>
+                        <definition>S1=(430.5,419.5)</definition>
+                        <definition>T1=(607.8,302.5)</definition>
+                        <definition>Q1=(678,347)</definition>
+                        <definition>P2=(161.5,214)</definition>
+                        <definition>R2=(289,43.5)</definition>
+                        <definition>S2=(431,206.5)</definition>
+                        <definition>T2=(608.5,169)</definition>
+                        <definition>Q2=(677.5,187)</definition>
+
+                        <line at="x-axis" endpoints="((48,90),(768,93))" thickness="3"/>
+                        <line at="y-axis" endpoints="((48,90),(46.2,484))" thickness="3"/>
+
+                        <group at="ordinates">
+                          <line at="ord-p" endpoints="(p,P1)" thickness="3"/>
+                          <line at="ord-r" endpoints="(R2,R1)" thickness="3"/>
+                          <line at="ord-s" endpoints="(s,S1)" thickness="3"/>
+                          <line at="ord-t" endpoints="(t,T1)" thickness="3"/>
+                          <line at="ord-q" endpoints="(q,Q1)" thickness="3"/>
+                        </group>
+
+                        <group at="upper">
+                          <spline at="upper-PS" stroke="black" thickness="3" points="(P1,(180,389),(210,366),(240,350.5),R1,(320,346),(360,363),(400,391.5),S1)"/>
+                          <spline at="upper-SQ" stroke="black" thickness="3" points="(S1,(460,382.2),(500,344.2),(540,319),(580,304.5),T1,(640,309.8),(655.5,320),(668.5,332),Q1)"/>
+                        </group>
+                        <group at="lower">
+                          <spline at="lower-PS" stroke="black" thickness="3" points="(P2,(170,175),(190,124),(220,79),(250,53),R2,(320,50),(350,75),(380,113),(410,164.5),S2)"/>
+                          <spline at="lower-SQ" stroke="black" thickness="3" points="(S2,(460,195.5),(500,182.2),(560,170.5),T2,(640,174),Q2)"/>
+                        </group>
+
+                        <label at="lab-O" anchor="(50,74)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(765,77)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(30,472)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-p" anchor="(162,75)" alignment="c"><m>p</m></label>
+                        <label at="lab-r" anchor="(297,77)" alignment="c"><m>r</m></label>
+                        <label at="lab-s" anchor="(431,76)" alignment="c"><m>s</m></label>
+                        <label at="lab-t" anchor="(608,76)" alignment="c"><m>t</m></label>
+                        <label at="lab-q" anchor="(678,76)" alignment="c"><m>q</m></label>
+                        <label at="lab-P1" anchor="(163,432)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-R1" anchor="(289,363)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-S1" anchor="(429,434)" alignment="c"><m>\mathrm{S}</m></label>
+                        <label at="lab-T1" anchor="(607,320)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-Q1" anchor="(688,362)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-P2" anchor="(146,207)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-R2" anchor="(291,25)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-S2" anchor="(416,211)" alignment="c"><m>\mathrm{S}</m></label>
+                        <label at="lab-T2" anchor="(591,183)" alignment="c"><m>\mathrm{T}</m></label>
+                        <label at="lab-Q2" anchor="(693,186)" alignment="c"><m>\mathrm{Q}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 61. Axes O X and O Y, with ordinates at p, r, s, t and q. Two curves from P to Q, each made of arcs that rise or fall steadily, are drawn over p q. Four parts.">
+                          <annotation ref="axes" text="The axes.">
+                            <annotation ref="x-axis" text="The axis O X, horizontal, carrying p, r, s, t and q from left to right."><annotation ref="lab-O"/><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, up from O."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="ordinates" text="Five ordinates, at p, r, s, t and q, dividing p q into the pieces p r, r s, s t and t q.">
+                            <annotation ref="ord-p" text="The ordinate at p, up to the upper P, passing the lower P."><annotation ref="lab-p"/></annotation>
+                            <annotation ref="ord-r" text="The ordinate at r, from the lower R below the axis up to the upper R."><annotation ref="lab-r"/></annotation>
+                            <annotation ref="ord-s" text="The ordinate at s, up to the upper S, passing the lower S."><annotation ref="lab-s"/></annotation>
+                            <annotation ref="ord-t" text="The ordinate at t, up to the upper T, passing the lower T."><annotation ref="lab-t"/></annotation>
+                            <annotation ref="ord-q" text="The ordinate at q, up to the upper Q, passing the lower Q."><annotation ref="lab-q"/></annotation>
+                          </annotation>
+                          <annotation ref="upper" text="The upper curve, wholly above the axis: it falls from P to R, rises to a sharp peak at S, falls to T and rises again to Q.">
+                            <annotation ref="upper-PS" text="The arc from P through R to S: falling from P to R, above r, about its lowest point as drawn, then rising to S.">
+                              <annotation ref="P1" text="P, on the ordinate at p."><annotation ref="lab-P1"/></annotation>
+                              <annotation ref="R1" text="R, on the ordinate at r."><annotation ref="lab-R1"/></annotation>
+                            </annotation>
+                            <annotation ref="upper-SQ" text="The arc from S through T to Q: falling from the peak S to T, above t, about its lowest point as drawn, then rising more steeply to Q.">
+                              <annotation ref="S1" text="S, the peak, a corner on the ordinate at s."><annotation ref="lab-S1"/></annotation>
+                              <annotation ref="T1" text="T, on the ordinate at t."><annotation ref="lab-T1"/></annotation>
+                              <annotation ref="Q1" text="Q, the end, on the ordinate at q."><annotation ref="lab-Q1"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="lower" text="The lower curve, which changes sign: it falls from P, crosses below the axis to R under r, rises back across the axis to a corner at S, falls gently to T and rises a little to Q.">
+                            <annotation ref="lower-PS" text="The arc from P through R to S, crossing the axis between p and r and again between r and s.">
+                              <annotation ref="P2" text="P, on the ordinate at p, above the axis."><annotation ref="lab-P2"/></annotation>
+                              <annotation ref="R2" text="R, below the axis, about the lowest point as drawn, at the foot of the ordinate at r."><annotation ref="lab-R2"/></annotation>
+                            </annotation>
+                            <annotation ref="lower-SQ" text="The arc from S through T to Q, above the axis.">
+                              <annotation ref="S2" text="S, a corner on the ordinate at s."><annotation ref="lab-S2"/></annotation>
+                              <annotation ref="T2" text="T, on the ordinate at t, about the lowest point of this arc as drawn."><annotation ref="lab-T2"/></annotation>
+                              <annotation ref="Q2" text="Q, the end, on the ordinate at q."><annotation ref="lab-Q2"/></annotation>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1776,8 +2461,89 @@
         <!-- Original: Fig. 62 (no caption printed), page 275, set between "bounded by dotted lines" and "and subtract" -->
         <figure xml:id="ch7-figure-62">
             <caption/>
-            <image source="ch7-figure-10" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-10.pdf, which stays beside it. -->
                 <description><p>A long closed oval, tilted up to the right, drawn with a thick line across a pair of axes; it extends both above and below the horizontal axis. Dotted lines mark out sub-regions inside the oval: one bounded by the upper arc and a horizontal line just above the axis, and one bounded by the lower arc and a horizontal line just below it. Two small slivers between the oval and short vertical lines, one at the far left below the axis and one at the far right above it, are shaded.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-10-diagram">
+                    <diagram dimensions="(1092,546)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1092,546)">
+                        <definition>L1=(85.3,251.2)</definition>
+                        <definition>L2=(85.5,122)</definition>
+                        <definition>X1=(192,251.9)</definition>
+                        <definition>R1=(990,253.6)</definition>
+                        <definition>R2=(990,378)</definition>
+                        <definition>X2=(868,253.4)</definition>
+
+                        <define-shapes>
+                          <polygon at="left-region" closed="yes" points="(L1,L2,(90,133),(93,145),(98,160),(112,180),(130,200),(152,220),(176,240),X1)"/>
+                          <polygon at="right-region" closed="yes" points="(R1,R2,(983,360),(970,340),(953,320),(931,300),(905,280),(877,260),X2)"/>
+                        </define-shapes>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="((17,250.5),(1069,253.7))" thickness="2.3"/>
+                          <line at="y-axis" endpoints="((558.3,0),(557.6,535))" thickness="2.3"/>
+                        </group>
+
+                        <group at="dotted">
+                          <group at="upper-region">
+                            <line at="upper-chord" endpoints="((232,262.8),(978,264.3))" thickness="2" dash="6 4"/>
+                            <polygon at="upper-side" points="((978,264.3),(978,360))" stroke="black" thickness="2" dash="6 4"/>
+                            <spline at="upper-arc" points="((978,360),(977,382),(972,405),(960,422.8),(940,434.5),(900,445.5),(860,449),(800,445.5),(720,435.5),(640,420),(560,401),(480,377),(400,348.8),(320,311),(260,281),(232,262.8))" stroke="black" thickness="2" dash="6 4"/>
+                          </group>
+                          <group at="lower-region">
+                            <line at="lower-chord" endpoints="((97,240.2),(824,242.5))" thickness="2" dash="6 4"/>
+                            <spline at="lower-arc" points="((97,240.2),(97.5,180),(98.5,125),(104.5,103.5),(117.5,87.5),(137.6,76.8),(160.6,69.5),(204,65),(260,65.5),(320,70.2),(380,80.5),(440,90.8),(500,106),(560,124.8),(620,148.2),(680,172.8),(740,199.5),(800,231.2),(824,242.5))" stroke="black" thickness="2" dash="6 4"/>
+                          </group>
+                        </group>
+
+                        <group at="shaded">
+                          <group at="left-shading">
+                            <clip shape="left-region">
+                              <repeat parameter="k=0..24">
+                                <line endpoints="((90+7*k,260),(90+7*k-83,44))" thickness="1.2"/>
+                              </repeat>
+                            </clip>
+                            <line at="left-ordinate" endpoints="(L1,L2)" thickness="1.8"/>
+                          </group>
+                          <group at="right-shading">
+                            <clip shape="right-region">
+                              <repeat parameter="k=0..30">
+                                <line endpoints="((760+8*k,140),(760+8*k+240,380))" thickness="1.2"/>
+                              </repeat>
+                            </clip>
+                            <line at="right-ordinate" endpoints="(R1,R2)" thickness="1.8"/>
+                          </group>
+                        </group>
+
+                        <spline at="oval" closed="yes" stroke="black" thickness="5" points="((88.3,121),(90,133),(93,145),(98,160),(112,180),(130,200),(152,220),(176,240),(200,254.5),(240,281.2),(300,314.5),(360,344.8),(420,369.5),(480,390.8),(540,407.8),(600,423.5),(660,435.8),(720,446.8),(780,455.8),(840,460.2),(880,461.2),(920,454.5),(950,444),(975,426),(986,405),(989,385),(983,360),(970,340),(953,320),(931,300),(905,280),(877,260),(860,248.2),(820,224),(780,202.8),(740,184.5),(700,167),(660,149.8),(620,133.5),(580,118),(540,104.2),(500,92),(460,81.8),(420,73.2),(380,65.2),(340,59.2),(300,54.5),(260,52.2),(220,52.2),(180,53.5),(150,58),(125,67),(108,79),(99,90),(94,100),(90.5,110),(88.3,121))"/>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 62: a long closed curve tilted up to the right, crossing the axis of x twice. Two regions bounded by dotted lines, one above and one below the axis, each run a little outside the curve at one end, into a shaded sliver. Four parts follow.">
+                          <annotation ref="axes" text="The axes.">
+                            <annotation ref="x-axis" text="The axis of x, horizontal, crossing the closed curve twice."/>
+                            <annotation ref="y-axis" text="The axis of y, vertical, through the middle of the curve."/>
+                          </annotation>
+                          <annotation ref="oval" text="The closed curve, drawn thick: a long oval tilted up to the right, partly above and partly below the axis of x. Its rounded left end lies below the axis, its rounded right end above."/>
+                          <annotation ref="dotted" text="The two regions bounded by dotted lines, whose areas are added. Each lies mostly inside the oval, but one end of each runs out past the oval and takes in one of the shaded slivers.">
+                            <annotation ref="upper-region" text="The upper dotted region, above the axis: between a dotted horizontal line just above the axis and a dotted curve just inside the upper arc of the oval. At the right it is closed by a short dotted vertical that stands outside the oval, in the right shaded sliver, so the region takes in most of that sliver.">
+                              <annotation ref="upper-chord" text="The dotted horizontal line just above the axis. It crosses the oval near the right end and runs on, through the right shaded sliver, to the dotted vertical."/>
+                              <annotation ref="upper-side" text="The short dotted vertical at the right end, outside the oval inside the right shaded sliver. It rises from the dotted horizontal line and meets the oval's right end at its top, where the dotted curve begins."/>
+                              <annotation ref="upper-arc" text="The dotted curve, just inside the upper arc of the oval, from the top of the dotted vertical round to the left end of the dotted horizontal line."/>
+                            </annotation>
+                            <annotation ref="lower-region" text="The lower dotted region, below the axis: between a dotted horizontal line just below the axis and a dotted curve just inside the lower arc of the oval. At the left the dotted curve runs down outside the oval, in the left shaded sliver, so the region takes in most of that sliver.">
+                              <annotation ref="lower-chord" text="The dotted horizontal line just below the axis. It starts at the left, outside the oval in the left shaded sliver, crosses the oval, and ends on the dotted curve near the oval's right crossing of the axis."/>
+                              <annotation ref="lower-arc" text="The dotted curve. From the left end of the dotted horizontal line it runs straight down, outside the oval in the left shaded sliver, meets the oval near its left end, and then runs along just inside the lower arc of the oval."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="shaded" text="The two shaded slivers, whose areas are subtracted. Each lies outside the oval, and most of each lies within one of the dotted regions.">
+                            <annotation ref="left-shading" text="The shaded sliver at the far left, below the axis: between the axis, the oval's arc, and a vertical line from the axis down to the oval's left end, which it meets along the tangent there. Most of it lies within the lower dotted region."/>
+                            <annotation ref="right-shading" text="The shaded sliver at the far right, above the axis: between the axis, the oval's arc, and a vertical line from the axis up to the oval's right end. Most of it lies within the upper dotted region."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>
@@ -1796,8 +2562,77 @@
         <!-- Original: Fig. 63 (no caption printed), page 276 -->
         <figure xml:id="ch7-figure-63">
             <caption/>
-            <image source="ch7-figure-11" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-11.pdf, which stays beside it. -->
                 <description><p>A chord AB, with the tangents AT and BT meeting at T above it, and the arc ACB of the circle between them, C its middle point. The tangent at C meets AT at D and BT at E. The chords AC and CB are drawn; F and G are the middle points of the arcs AC and CB, and the tangents at F and G meet AT at H, DE at I and J, and BT at K. Chords join A, F, C, G and B.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-11-diagram">
+                    <diagram dimensions="(1029,471)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1029,471)">
+                        <definition>A=(20.5,39)</definition>
+                        <definition>B=(998,38)</definition>
+                        <definition>T=(511,433)</definition>
+                        <definition>C=(509.8,215)</definition>
+                        <definition>D=(239.7,215)</definition>
+                        <definition>E=(780.9,215)</definition>
+                        <definition>F=(250.6,169.9)</definition>
+                        <definition>G=(752,176.5)</definition>
+                        <definition>H=(129.6,126.4)</definition>
+                        <definition>I=(376.3,215)</definition>
+                        <definition>J=(647.6,215)</definition>
+                        <definition>K=(890.6,124.6)</definition>
+
+                        <line at="AB" endpoints="(A,B)" thickness="3.5"/>
+                        <line at="AT" endpoints="(A,T)" thickness="3.5"/>
+                        <line at="BT" endpoints="(T,(1003,34.5))" thickness="3.5"/>
+                        <arc at="arc" center="(509.8,-552.3)" radius="767.3" range="(50.29,129.47)" degrees="yes" stroke="black" thickness="3"/>
+                        <line at="DE" endpoints="((237.5,215),(783.5,215))" thickness="3.5"/>
+                        <line at="AC" endpoints="(A,C)" thickness="3"/>
+                        <line at="CB" endpoints="(C,B)" thickness="3"/>
+                        <line at="HI" endpoints="(H,I)" thickness="3"/>
+                        <line at="JK" endpoints="(J,K)" thickness="3"/>
+                        <line at="AF" endpoints="(A,F)" thickness="3"/>
+                        <line at="FC" endpoints="(F,C)" thickness="3"/>
+                        <line at="CG" endpoints="(C,G)" thickness="3"/>
+                        <line at="GB" endpoints="(G,B)" thickness="3"/>
+
+                        <label at="lab-A" anchor="(23,17)" alignment="c"><m>A</m></label>
+                        <label at="lab-B" anchor="(1002,11)" alignment="c"><m>B</m></label>
+                        <label at="lab-T" anchor="(510,449)" alignment="c"><m>T</m></label>
+                        <label at="lab-C" anchor="(511,196)" alignment="c"><m>C</m></label>
+                        <label at="lab-D" anchor="(229,229)" alignment="c"><m>D</m></label>
+                        <label at="lab-E" anchor="(797,228)" alignment="c"><m>E</m></label>
+                        <label at="lab-F" anchor="(257,145)" alignment="c"><m>F</m></label>
+                        <label at="lab-G" anchor="(748,151)" alignment="c"><m>G</m></label>
+                        <label at="lab-H" anchor="(115,138)" alignment="c"><m>H</m></label>
+                        <label at="lab-I" anchor="(378,237)" alignment="c"><m>I</m></label>
+                        <label at="lab-J" anchor="(649,234)" alignment="c"><m>J</m></label>
+                        <label at="lab-K" anchor="(903,138)" alignment="c"><m>K</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="An arc A C B of a circle, C its middle point, with the chord A B, the tangents A T and B T, and two stages of inscribed chords and circumscribed tangents. Three parts.">
+                          <annotation ref="stage-zero" text="The first stage: the arc, its chord A B, and the tangents at A and B meeting at T.">
+                            <annotation ref="arc" text="The arc A C B of the circle, bulging upward, through A, F, C, G and B."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="AB" text="The chord A B, along the bottom, of length s nought."><annotation ref="lab-A"/><annotation ref="lab-B"/></annotation>
+                            <annotation ref="AT" text="The tangent at A, rising to T. It carries H and D, in that order from A."><annotation ref="lab-T"/></annotation>
+                            <annotation ref="BT" text="The tangent at B, rising to T. It carries K and E, in that order from B."/>
+                          </annotation>
+                          <annotation ref="stage-one" text="The second stage: the chords A C and C B, and the tangent at C.">
+                            <annotation ref="AC" text="The chord A C."/>
+                            <annotation ref="CB" text="The chord C B."/>
+                            <annotation ref="DE" text="The tangent at C, horizontal, meeting A T at D and B T at E. It carries D, I, C, J and E, in that order."><annotation ref="lab-D"/><annotation ref="lab-E"/></annotation>
+                          </annotation>
+                          <annotation ref="stage-two" text="The third stage: F and G, the middle points of the arcs A C and C B, the chords through them, and their tangents.">
+                            <annotation ref="AF" text="The chord A F."><annotation ref="lab-F"/></annotation>
+                            <annotation ref="FC" text="The chord F C."/>
+                            <annotation ref="CG" text="The chord C G."><annotation ref="lab-G"/></annotation>
+                            <annotation ref="GB" text="The chord G B."/>
+                            <annotation ref="HI" text="The tangent H F I at F, from H on A T to I on the tangent at C."><annotation ref="lab-H"/><annotation ref="lab-I"/></annotation>
+                            <annotation ref="JK" text="The tangent J G K at G, from J on the tangent at C to K on B T."><annotation ref="lab-J"/><annotation ref="lab-K"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

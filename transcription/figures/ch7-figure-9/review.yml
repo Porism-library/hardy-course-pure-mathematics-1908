@@ -1,0 +1,9 @@
+figure: ch7-figure-9
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, groups 'upper' and 'lower'"
+    scan_shows: "The text after the figure works with the four regions PprR, RrsS, SstT, TtqQ, i.e. with the four arcs PR, RS, ST, TQ of the curve, each of which rises or falls steadily."
+    redraw_shows: "Each curve is split into two arcs, P-through-R-to-S and S-through-T-to-Q, so a listener cannot step to the arc PR or RS (or ST, TQ) on its own, and the regions PprR etc. are not named anywhere. The ordinates node does name the pieces pr, rs, st, tq, and every boundary point and ordinate can be found, so the regions can be pieced together; grouping by the four monotone arcs would match the text better."
+    confidence: medium
+summary: "Geometry, topology and labels agree with the scan throughout: the overlay is black everywhere except the label type, and close-ups at lower P, lower R (ordinate r carried down to it), lower S and upper T-Q match. The only finding is a minor annotation grouping: arcs split P–S and S–Q where the text uses the four regions PprR, RrsS, SstT, TtqQ."

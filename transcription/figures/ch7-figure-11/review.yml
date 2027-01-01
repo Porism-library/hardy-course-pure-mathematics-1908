@@ -1,0 +1,15 @@
+figure: ch7-figure-11
+findings:
+  - kind: place
+    severity: minor
+    where: "the tangent J G K, between G (x = 752) and K (x = 890)"
+    scan_shows: "The tangent at G leaves G a little less steeply. It lies about y = 145.6 at x = 840 and meets B T at about (888, 128.5). This is also where the overlay shows red along G to K."
+    redraw_shows: "The line from J (647.6, 215) to K (890.6, 124.6) falls a little more steeply. It lies about y = 143.4 at x = 840 and really meets B T at about (892.7, 123.8). So K and the end of the tangent sit about 4 to 5 units lower and to the right along B T. Nothing crosses differently, and G still lies on the line."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the annotations of the chords and tangents"
+    scan_shows: "The text names s_0 = AB, s_1 = AC+CB, S_0 = AT+TB, S_1 = AD+DE+EB, s_2 = AF+FC+CG+GB and S_2 = AH+HI+IJ+JK+KB."
+    redraw_shows: "Only the chord A B is tied to a length ('of length s nought'). The groups for the later stages never say which sums they make up (s one, S nought, S one, s two, S two). Nothing stated is wrong, but the annotations mention a length for A B alone."
+    confidence: medium
+summary: "The redraw is faithful. All 12 straight lines and the arc are present, in place, and meet at the same points, and all 12 labels match the text. There are two minor findings: the end of the tangent J G K at K sits slightly low along B T, and only the chord A B has its length named in the annotations."

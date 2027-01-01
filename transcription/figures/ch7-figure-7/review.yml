@@ -1,0 +1,15 @@
+figure: ch7-figure-7
+findings:
+  - kind: annotation
+    severity: minor
+    where: "top-level figure annotation"
+    scan_shows: "n/a (annotation wording)"
+    redraw_shows: "The figure text ends 'with an outer rectangle and a shaded inner rectangle over each part. Four parts.' It means the four child groups (base, arc, outer, inner). Coming right after 'eight parts of unequal breadth', a listener may hear it as a second, conflicting count of the base's parts. Something like 'Four groups follow.' would be clearer, or the phrase could be dropped."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the left side of the last column (outer-8, the left side of the last inner rectangle), x = 383"
+    scan_shows: "The vertical line stands at about x = 380.5-381 (zoom at 8 px/unit)."
+    redraw_shows: "It stands at x = 383, about 2 units to the right. That is roughly a line's width and shows only side by side."
+    confidence: low
+summary: "The redraw is faithful. Nine vertical lines make eight columns, with matching outer and inner heights, hatching only in the inner staircase, an arc from P at the first inner top through each step corner to Q at the last outer corner, and labels P, Q, p, q in place. Note that the transcription's description says 'seven parts', but the scan and the redraw both show eight; the description should be corrected, not the redraw. The only other issues are a confusing 'Four parts.' in the top annotation and a roughly 2-unit offset of one vertical line."

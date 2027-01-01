@@ -764,8 +764,155 @@
                 <!-- Original: Fig. 64 (no caption beyond the label), page 307 -->
                 <figure xml:id="ch8-figure-64">
                     <caption/>
-                    <image source="ch8-figure-64" width="70%">
+                    <image width="70%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-64.pdf, which stays beside it. -->
                         <description><p>Axes OX and OY. A decreasing curve runs from P above the abscissa 1 down to Q above the abscissa n, with the points p and q on the axis below P and Q. Over each unit interval from 1 to 2, 2 to 3, and so on (with a gap in the middle of the figure, up to the interval from n minus 1 to n) stand two rectangles: an exterior one, bounded by a thick line, whose height is the value of the curve at the left end of the interval, and a shaded interior one whose height is its value at the right end.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="ch8-figure-64-diagram">
+                            <diagram dimensions="(1283,742)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,1283,742)">
+                                <definition>P=(204,665)</definition>
+                                <definition>Q=(1103,278.3)</definition>
+                                <definition>p=(204,57.5)</definition>
+                                <definition>q=(1103,56)</definition>
+                                <definition>C2=(361,552.5)</definition>
+                                <definition>C3=(495,480.5)</definition>
+                                <definition>C4=(646,405.5)</definition>
+                                <definition>Cn1=(954,307.8)</definition>
+                                <definition>s=1.33</definition>
+                                <definition>L=700</definition>
+
+                                <define-shapes>
+                                  <rectangle at="boxA" lower-left="(204,57)" dimensions="(157,496)"/>
+                                  <rectangle at="boxB" lower-left="(361,57)" dimensions="(134,423.5)"/>
+                                  <rectangle at="boxC" lower-left="(495,57)" dimensions="(151,349)"/>
+                                  <rectangle at="boxD" lower-left="(646,57)" dimensions="(58,294)"/>
+                                  <rectangle at="boxE" lower-left="(912,57)" dimensions="(42,247.5)"/>
+                                  <rectangle at="boxF" lower-left="(954,57)" dimensions="(149,221.3)"/>
+                                </define-shapes>
+
+                                <!-- axes -->
+                                <group at="axes">
+                                  <line at="x-axis" endpoints="((46.5,58.8),(1259,54.2))" thickness="2"/>
+                                  <line at="y-axis" endpoints="((46.5,58.8),(50.2,717))" thickness="2"/>
+                                </group>
+
+                                <!-- hatching of the interior rectangles -->
+                                <group at="hatching">
+                                <group at="hatch-A">
+                                  <clip shape="boxA">
+                                    <repeat parameter="k=-40..40">
+                                      <line endpoints="((282+10.3*k-L/s,300-L),(282+10.3*k+L/s,300+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                <group at="hatch-B">
+                                  <clip shape="boxB">
+                                    <repeat parameter="k=-40..40">
+                                      <line endpoints="((379.8+10*k-L/s,300-L),(379.8+10*k+L/s,300+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                <group at="hatch-C">
+                                  <clip shape="boxC">
+                                    <repeat parameter="k=-40..40">
+                                      <line endpoints="((525+10.4*k-L/s,300-L),(525+10.4*k+L/s,300+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                <group at="hatch-D">
+                                  <clip shape="boxD">
+                                    <repeat parameter="k=-30..30">
+                                      <line endpoints="((668+10.7*k-L/s,300-L),(668+10.7*k+L/s,300+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                <group at="hatch-E">
+                                  <clip shape="boxE">
+                                    <repeat parameter="k=-30..30">
+                                      <line endpoints="((930.5+12*k-L/s,200-L),(930.5+12*k+L/s,200+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                <group at="hatch-F">
+                                  <clip shape="boxF">
+                                    <repeat parameter="k=-40..40">
+                                      <line endpoints="((1009.2+11*k-L/s,200-L),(1009.2+11*k+L/s,200+L))" thickness="1.6"/>
+                                    </repeat>
+                                  </clip>
+                                </group>
+                                </group>
+
+                                <!-- interior rectangles: thin tops and sides -->
+                                <group at="interior-lines">
+                                  <line at="top-A" endpoints="((204,553),C2)" thickness="2"/>
+                                  <line at="top-B" endpoints="((361,480.5),C3)" thickness="2"/>
+                                  <line at="top-C" endpoints="((495,406),(646,406))" thickness="2"/>
+                                  <line at="top-D" endpoints="((646,351),(704,351))" thickness="2"/>
+                                  <line at="top-E" endpoints="((912,304.5),(954,304.5))" thickness="2"/>
+                                  <line at="top-F" endpoints="((954,278.3),Q)" thickness="2"/>
+                                  <line at="ord-2" endpoints="((361,57),C2)" thickness="2"/>
+                                  <line at="ord-3" endpoints="((495,57),C3)" thickness="2"/>
+                                  <line at="ord-4" endpoints="((646,57),C4)" thickness="2"/>
+                                  <line at="ord-n1" endpoints="((954,56),Cn1)" thickness="2"/>
+                                </group>
+
+                                <!-- exterior rectangles: thick outline -->
+                                <group at="exterior-lines">
+                                  <polygon at="thick-left" points="((204,57.5),P,(361,665),(361,552.5),(495,552.5),(495,480.5),(646,480.5),(646,405.5),(712,405.5))" stroke="black" thickness="6"/>
+                                  <polygon at="thick-right" points="((954,340),(954,308.5),(1103.5,308.5),(1103.5,56))" stroke="black" thickness="6"/>
+                                  <line at="thick-base" endpoints="((204,57.5),(1103.5,56))" thickness="6"/>
+                                </group>
+
+                                <!-- the curve -->
+                                <spline at="curve-left" points="(P,(250,630),(300,594.5),C2,(425,517),C3,(575,438),C4,(705.4,380.6))" stroke="black" thickness="2"/>
+                                <spline at="curve-right" points="((911.7,317.3),Cn1,(1025,292),Q)" stroke="black" thickness="2"/>
+
+                                <!-- labels -->
+                                <label at="lab-Y" anchor="(34,719)" alignment="c"><m>\mathrm{Y}</m></label>
+                                <label at="lab-X" anchor="(1250.6,38)" alignment="c"><m>\mathrm{X}</m></label>
+                                <label at="lab-O" anchor="(47,38)" alignment="c"><m>\mathbf{0}</m></label>
+                                <label at="lab-1" anchor="(203,36)" alignment="c"><m>\mathbf{1}</m></label>
+                                <label at="lab-2" anchor="(361,38)" alignment="c"><m>\mathbf{2}</m></label>
+                                <label at="lab-3" anchor="(495.6,38)" alignment="c"><m>\mathbf{3}</m></label>
+                                <label at="lab-n1" anchor="(967,35.8)" alignment="c"><m>n-\mathbf{1}</m></label>
+                                <label at="lab-n" anchor="(1108,36)" alignment="c"><m>n</m></label>
+                                <label at="lab-P" anchor="(187,664)" alignment="c"><m>\mathrm{P}</m></label>
+                                <label at="lab-Q" anchor="(1119.5,273)" alignment="c"><m>\mathrm{Q}</m></label>
+                                <label at="lab-p" anchor="(183.6,75.4)" alignment="c"><m>p</m></label>
+                                <label at="lab-q" anchor="(1117.8,70.5)" alignment="c"><m>q</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="The integral test. Axes O X and O Y. A decreasing curve runs from P above the abscissa 1 down to Q above the abscissa n. Over each unit interval stand an exterior rectangle, outlined thick, and a shaded interior rectangle; the middle of the figure is left out. Four parts.">
+                                  <annotation ref="axes" text="The axes. O X runs along the bottom, O Y up the left side.">
+                                    <annotation ref="x-axis" text="The axis O X, marked 0, 1, 2, 3, then after a gap n minus 1 and n.">
+                                      <annotation ref="lab-X"/>
+                                      <annotation ref="lab-O"/>
+                                      <annotation ref="lab-1"/>
+                                      <annotation ref="lab-2"/>
+                                      <annotation ref="lab-3"/>
+                                      <annotation ref="lab-n1"/>
+                                      <annotation ref="lab-n"/>
+                                    </annotation>
+                                    <annotation ref="y-axis" text="The axis O Y."><annotation ref="lab-Y"/></annotation>
+                                  </annotation>
+                                  <annotation ref="curve" text="The curve y equals phi of x, decreasing, from P to Q. It is drawn in two pieces, with a gap in the middle of the figure. The area P p q Q under it, down to the axis, is Phi of n.">
+                                    <annotation ref="P" text="P, the point of the curve above the abscissa 1, at the top left corner of the first exterior rectangle."><annotation ref="lab-P"/></annotation>
+                                    <annotation ref="curve-left" text="The left piece of the curve, from P down through the ordinates at 2, 3 and 4, each time at the top right corner of an interior rectangle, which is also the top left corner of the next exterior rectangle, and on a little beyond abscissa 4."/>
+                                    <annotation ref="curve-right" text="The right piece of the curve, from a little before abscissa n minus 1, through the top left corner of the exterior rectangle over n minus 1 to n, down to Q."/>
+                                    <annotation ref="Q" text="Q, the point of the curve above the abscissa n, at the top right corner of the last interior rectangle."><annotation ref="lab-Q"/></annotation>
+                                    <annotation ref="p" text="p, on the axis below P, at the abscissa 1."><annotation ref="lab-p"/></annotation>
+                                    <annotation ref="q" text="q, on the axis below Q, at the abscissa n."><annotation ref="lab-q"/></annotation>
+                                  </annotation>
+                                  <annotation ref="exterior-lines" text="The exterior rectangles, bounded by a thick line: over each interval, as high as the curve at the left end. The thick line climbs from p up to P, then steps down over 2, 3 and 4 and stops a little beyond 4; it resumes with a short stub above n minus 1, runs across to above n and down to q, and runs along the axis from p to q. Their areas sum to phi of 1 plus up to phi of n minus 1."/>
+                                  <annotation ref="interior-group" text="The interior rectangles, shaded with slanting lines: over each interval, as high as the curve at the right end, so each lies under the curve. Their areas sum to phi of 2 plus up to phi of n.">
+                                    <annotation ref="interior-lines" text="Thin lines: the tops of the interior rectangles and the ordinates at 2, 3, 4 and n minus 1 that separate them. The last shaded rectangle on the left and the first on the right are cut off by the gap."/>
+                                    <annotation ref="hatching" text="The shading of slanting parallel lines inside every interior rectangle."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
             </exercise>
@@ -1117,8 +1264,87 @@
         <!-- Original: Fig. 65 (no caption beyond the label), page 312; printed between "corresponding to the" and "points x = 1, 2, 3, ..." -->
         <figure xml:id="ch8-figure-65">
             <caption/>
-            <image source="ch8-figure-65" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-65.pdf, which stays beside it. -->
                 <description><p>Axes OX and OY, with 0, 1, 2 and 3 marked on OX. The graph, drawn with a thick line, lies along the axis except for three narrow triangular peaks, each of height unity, standing on the points 1, 2 and 3, and growing narrower from one to the next. A dashed horizontal line is drawn at the height of the peaks.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-65-diagram">
+                    <diagram dimensions="(733,396)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,733,396)">
+                        <definition>O=(47,38)</definition>
+                        <definition>A1=(191.5,38)</definition>
+                        <definition>T1=(241.3,216.5)</definition>
+                        <definition>B1=(291,38.5)</definition>
+                        <definition>A2=(408.3,39)</definition>
+                        <definition>T2=(431.6,217)</definition>
+                        <definition>B2=(455.5,39.5)</definition>
+                        <definition>A3=(607.6,39.2)</definition>
+                        <definition>T3=(622.3,218)</definition>
+                        <definition>B3=(638.8,38.8)</definition>
+
+                        <group at="axes">
+                          <line at="axis-y" endpoints="((46.5,36),(46.5,378.5))" thickness="1.5"/>
+                          <line at="axis-x" endpoints="(A1,B3)" thickness="1.2"/>
+                        </group>
+
+                        <line at="unit-line" endpoints="((47,215.7),(683,218.2))" thickness="2.2" dash="10 5"/>
+
+                        <group at="graph">
+                          <polygon at="base" stroke="black" thickness="5" points="((44.5,38.2),(120,38.3),A1)"/>
+                          <group at="peak-1">
+                            <line endpoints="(A1,T1)" thickness="5"/>
+                            <line endpoints="(T1,B1)" thickness="5"/>
+                            <line endpoints="((240.2,38),(240.2,205))" thickness="1.3"/>
+                          </group>
+                          <polygon stroke="black" thickness="5" points="(B1,(350,38.8),A2)"/>
+                          <group at="peak-2">
+                            <line endpoints="(A2,T2)" thickness="5"/>
+                            <line endpoints="(T2,B2)" thickness="5"/>
+                            <line endpoints="((431.5,38.5),(431.5,205))" thickness="1.3"/>
+                          </group>
+                          <polygon stroke="black" thickness="5" points="(B2,(530,40),A3)"/>
+                          <group at="peak-3">
+                            <line endpoints="(A3,T3)" thickness="5"/>
+                            <line endpoints="(T3,B3)" thickness="5"/>
+                            <line endpoints="((622.2,38.5),(622.2,208))" thickness="1.3"/>
+                          </group>
+                          <polygon stroke="black" thickness="5" points="(B3,(696,38.5))"/>
+                        </group>
+
+                        <label at="lab-O" anchor="(45,22)" alignment="c" scale="2"><m>0</m></label>
+                        <label at="lab-1" anchor="(240,18)" alignment="c" scale="2"><m>1</m></label>
+                        <label at="lab-2" anchor="(433,18)" alignment="c" scale="2"><m>2</m></label>
+                        <label at="lab-3" anchor="(620,21)" alignment="c" scale="2"><m>3</m></label>
+                        <label at="lab-X" anchor="(696,16)" alignment="c" scale="2"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(30,372)" alignment="c" scale="2"><m>\mathrm{Y}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Graph of a positive function phi of x, drawn as a thick line along the axis O X with three triangular peaks of height one over the points 1, 2 and 3, each narrower than the last. Three parts.">
+                          <annotation ref="axes" text="The axes, O X horizontal and O Y vertical, meeting at O.">
+                            <annotation ref="axis-x" text="The axis O X. Under the peaks it shows as a thin line; elsewhere the thick graph covers it. Marked 0, 1, 2, 3 as drawn.">
+                              <annotation ref="lab-O"/>
+                              <annotation ref="lab-X"/>
+                            </annotation>
+                            <annotation ref="axis-y" text="The axis O Y, rising from O.">
+                              <annotation ref="lab-Y"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="graph" text="The thick line, the graph of phi of x: zero along the axis, except for a triangular peak of height one standing on each of the points x equals 1, 2, 3. The peak at x equals n has breadth 2 over n plus 1 squared, so the peaks narrow.">
+                            <annotation ref="base" text="From O the graph runs along the axis to the foot of the first peak; between the peaks, and after the third as far as X, it lies along the axis again."/>
+                            <annotation ref="peak-1" text="The peak over x equals 1, the widest, with a thin ordinate from its top down to the axis.">
+                              <annotation ref="lab-1"/>
+                            </annotation>
+                            <annotation ref="peak-2" text="The peak over x equals 2, narrower, with its thin ordinate.">
+                              <annotation ref="lab-2"/>
+                            </annotation>
+                            <annotation ref="peak-3" text="The peak over x equals 3, the narrowest drawn, with its thin ordinate.">
+                              <annotation ref="lab-3"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="unit-line" text="A dashed horizontal line from O Y at height one, touching the tops of all three peaks."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <!-- small type ends -->
@@ -2494,8 +2720,63 @@
         <!-- Original: Fig. 66 (no caption beyond the label), page 332; set beside the text at the right -->
         <figure xml:id="ch8-figure-66">
             <caption/>
-            <image source="ch8-figure-66" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-66.pdf, which stays beside it. -->
                 <description><p>A horizontal line OX. A circular arc drawn in a full line, centred at O, cuts OX at A. Inside it a dashed arc through P cuts OX at Q; outside it a dashed arc through P prime cuts OX at Q prime.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-66-diagram">
+                    <diagram dimensions="(583,417)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,583,417)">
+                        <definition>O=(26,156.2)</definition>
+                        <definition>Q=(356,153.8)</definition>
+                        <definition>A=(398,153.5)</definition>
+                        <definition>Qp=(468,153.2)</definition>
+                        <definition>P=(337,270)</definition>
+                        <definition>Pp=(446,300)</definition>
+
+                        <line at="OX" endpoints="(O,(557,153))" thickness="2.2"/>
+
+                        <spline at="circle-A" stroke="black" thickness="2"
+                          points="((321,394),(336.2,370),(347.8,350),(358.5,330),(367.5,310),(375,290),(381.2,270),(387.5,250),(391.8,230),(394.5,210),(396.5,190),A,(397.2,130),(395.2,110),(392.8,90),(388.5,70),(383.8,50),(377,30),(373.5,20))"/>
+
+                        <spline at="circle-Q" stroke="black" thickness="2.2" dash="7 4"
+                          points="((324,298),(328.8,290),(333,280),P,(340.8,260),(343.5,250),(346,240),(350.2,220),(353.2,200),(355.5,180),Q,(355.5,130),(353.5,110),(351.5,100),(349.5,90))"/>
+
+                        <spline at="circle-Qp" stroke="black" thickness="2.2" dash="7 4"
+                          points="((439.5,316),(442.2,310),Pp,(451.5,280),(454,270),(458.5,250),(462.8,230),(465,210),(466.2,190),(467.5,170),Qp,(467.2,130),(466,110),(464.8,100),(464.2,90))"/>
+
+                        <label at="lab-O" anchor="(31,138)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(549,138)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-A" anchor="(411,138)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-Q" anchor="(336,138)" alignment="c"><m>\mathrm{Q}</m></label>
+                        <label at="lab-Qp" anchor="(490,138)" alignment="c"><m>\mathrm{Q}'</m></label>
+                        <label at="lab-P" anchor="(316,262)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-Pp" anchor="(467,326)" alignment="c"><m>\mathrm{P}'</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The circle of convergence of a power series. A horizontal line O X, a full arc of the circle about O through A, a smaller dashed arc through P and Q inside it, and a larger dashed arc through P prime and Q prime outside it. Four parts.">
+                          <annotation ref="OX" text="The line O X, the positive real axis, from O at the left to X at the right. Along it, in order: O, Q, A, Q prime.">
+                            <annotation ref="lab-O"/>
+                            <annotation ref="lab-X"/>
+                            <annotation ref="Q" text="Q, where the dashed inner arc cuts O A."/>
+                            <annotation ref="A" text="A, where the full arc cuts O X."/>
+                            <annotation ref="Qp" text="Q prime, where the dashed outer arc cuts O X, beyond A."/>
+                          </annotation>
+                          <annotation ref="circle-A" text="The full arc, part of the circle centred at O through A, of radius R, drawn from above the line to below it.">
+                            <annotation ref="A" text="A, at x equals R, on the arc and on O X."><annotation ref="lab-A"/></annotation>
+                          </annotation>
+                          <annotation ref="circle-Q" text="The dashed arc inside the full one, part of a circle centred at O of radius less than R, drawn so as to include P, and cutting O A in Q.">
+                            <annotation ref="P" text="P, any point inside the circle of radius R; its letter stands just left of this arc, above the line."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="Q" text="Q, where this arc cuts O A, left of A."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          <annotation ref="circle-Qp" text="The dashed arc outside the full one, part of a circle centred at O through P prime, cutting O X at Q prime.">
+                            <annotation ref="Pp" text="P prime, a point outside the circle of radius R, on this arc above the line."><annotation ref="lab-Pp"/></annotation>
+                            <annotation ref="Qp" text="Q prime, where this arc cuts O X, right of A."><annotation ref="lab-Qp"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

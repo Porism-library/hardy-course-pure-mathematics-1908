@@ -1,0 +1,21 @@
+figure: ch7-figure-5
+findings:
+  - kind: missing
+    severity: minor
+    where: "left of the axis OY at the height of P, x = 33-36, y = 220"
+    scan_shows: "a short stub, about 3 units long, on the left of OY exactly at the height of P, like a tick marking f(a). It may be a printing speck."
+    redraw_shows: "no tick; OY is plain there"
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "top of the axis OY, y = 500-511"
+    scan_shows: "OY ends at about y = 502"
+    redraw_shows: "OY runs up to y = 511, about 9 units higher (blue in the overlay)"
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the arc PQ where it passes through M, x = 185-215"
+    scan_shows: "the arc passes through the corner at M as an almost straight, smooth line with the same slope on both sides"
+    redraw_shows: "the spline's slope drops from about 1.05 coming into M to about 0.91 leaving it, so there is a slight bend and a faint S shape between P and Q; it is visible only side by side"
+    confidence: low
+summary: "All lines, the thick stepped outline, both hatched inner rectangles, the arc through P, M and Q, and all nine labels match the scan. The annotations are correct. The only differences are minor: a possible tick on OY at the height of P, OY drawn slightly too tall, and a faint bend in the arc at M."

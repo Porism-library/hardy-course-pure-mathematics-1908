@@ -1,0 +1,11 @@
+# Fig. 64 (ch8-figure-64): notes
+
+Measured with `sample 25`, `sample 50 --rows` and zooms of the corners, the gap ends and the labels.
+
+- Ordinates at x = 204 (1), 361 (2), 495 (3), 646 (4), 954 (n−1) and 1103.5 (n). The axis runs from (46.5, 58.8) to (1259, 54.2), tilting slightly downward as printed. The y-axis runs from x 46.5 to 50.2 and reaches y 717.
+- The thick outline is about 6 units wide and the thin lines about 2. It is drawn as printed: a staircase from p up to P = (204, 665), with steps at 552.5, 480.5 and 405.5, and the last step running out to x 712. After the gap it resumes with a short thick stub above n−1 (y 308–340), runs across at y 308.5 and down the ordinate at n to the axis. The thick base from 1 to n lies over the axis. Below the outline the ordinates at 2, 3, 4 and n−1 are thin.
+- The tops of the interior rectangles are 553, 480.5, 406 and 351, the last cut off at x 704. After the gap they are 304.5 (starting at x 912) and 278.3 (ending at Q). The cut-off rectangles have no side line at the gap; their hatching just stops.
+- The curve is a spline traced through the printed runs. It passes through P, the step corners at 2, 3, 4 and n−1, and Q = (1103, 278.3). The text fixes these points: each exterior rectangle is as high as the curve at the left end of its interval, and each interior one as high as the curve at the right end.
+- Hatching: one `<repeat>` of parallel lines per interior rectangle, clipped to the rectangle with `<clip>`. The slope is 1.33 and the spacing 10–12 units, fitted to each rectangle. In the scan the hatching is hand-ruled: its spacing widens upward (about 9 units near the axis, about 12 near the top in the first rectangle). The redraw uses a uniform spacing, so individual hatch lines do not coincide with the scan's, though the density and slope match.
+- Labels: upright Y, X, P and Q; italic p, q, n and n−1; the numerals 0, 1, 2, 3 are bold, and so is the 1 in n−1. The redraw's labels are set smaller than the scan's type. I left the size unchanged.
+- The annotations call the curve y = φ(x) and the area PpqQ Φ(n), following the text. P, Q, p and q have no dots in the original, so none are drawn; their annotations hold only their labels.

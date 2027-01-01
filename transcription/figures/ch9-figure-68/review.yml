@@ -1,0 +1,15 @@
+figure: ch9-figure-68
+findings:
+  - kind: style
+    severity: minor
+    where: "the curve, just left of the point 1 (near x = 345, y = 115) and near x = 440, y = 194"
+    scan_shows: "The curve is one smooth arc: no corners where it crosses OY or where it turns upward between x = 400 and x = 480."
+    redraw_shows: "The spline has slight corners at these points, so the curve looks like a few joined pieces (most visible just left of U and around (440,194)). It still lies on the scan's ink."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the axis OY, near y = 200"
+    scan_shows: "OY is a smooth line, a little slanted, running from O up to about y = 391."
+    redraw_shows: "OY is drawn as a polyline with a visible bend near (355,200). Its position still matches the scan."
+    confidence: low
+summary: "Faithful: axes, curve, the crossing at 1, the labels O, X, Y and 1, and the annotations all match the scan and the text. The only differences are small corners in the drawn curve and in the OY polyline, which only a side-by-side look shows."

@@ -1,0 +1,9 @@
+figure: ch8-figure-64
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations curve-left, exterior-lines, interior-lines: 'abscissa 4' / 'ordinates at 2, 3, 4'"
+    scan_shows: "The axis is marked only 0, 1, 2, 3, n-1, n; the fourth ordinate (x = 646) carries no label, and the text never names it."
+    redraw_shows: "The annotations talk about 'abscissa 4' and 'the ordinate at 4' as though it were marked. That is a fair inference from the unit intervals, but a listener walking the axis labels will not find a 4. It could say 'the next ordinate' or 'the unlabelled ordinate after 3'."
+    confidence: low
+summary: "The redraw is faithful. Every part lines up with the scan within a line's width: the thick exterior outline with its stubs past the fourth ordinate and above n-1, the thin interior tops and ordinates, the hatching cut off ragged at the gap, the two pieces of the curve through each stepped corner to P and Q, and all labels. The only finding is a minor wording point in the annotations."

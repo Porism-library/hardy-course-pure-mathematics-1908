@@ -1,0 +1,3 @@
+figure: ch9-figure-67
+findings: []
+summary: "The redraw matches the scan. The axes, with their ends and their crossing at O (about 239.8, 213.5), are in place. The curve lies on the scan's ink along its whole length: it meets the bottom edge at x about 259, is at x about 267 when y = 80, and crosses OX at 1 (x about 341). The labels O, 1, X and Y are the same characters on the same sides, there are no added ticks or dots, and the annotations correctly state the incidences the text uses: the curve stays right of OY, crosses OX at 1, and lies below OX to the left of 1."

@@ -101,8 +101,37 @@
         <!-- Original: Fig. 67, printed in the middle of the paragraph above, after "the slope of" -->
         <figure xml:id="ch9-figure-67">
             <caption/>
-            <image source="ch9-figure-67" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch9-figure-67.pdf, which stays beside it. -->
                 <description><p>Graph of log x. Axes OX and OY cross at O; the point 1 is marked on OX. The curve rises steeply from far down near the negative y-axis, just to the right of it, crosses the x-axis at 1, and then flattens out, rising ever more slowly to the right.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch9-figure-67-diagram">
+                    <diagram dimensions="(625,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,625,450)">
+                        <definition>O=(239.8,213.5)</definition>
+                        <definition>U=(341,213.5)</definition>
+                        <line at="x-axis" endpoints="((25,213.5),(573,213.8))" thickness="2.5"/>
+                        <line at="y-axis" endpoints="((240,8),(237.5,431))" thickness="2.5"/>
+                        <spline at="curve" stroke="black" thickness="3"
+                          points="((259.5,0),(261.2,40),(263.2,60),(266.8,80),(271.5,100),(278.5,120),(286.2,140),(297,160),(309.5,180),(327.5,200),U,(360,227),(380,241),(410,257),(450,273.8),(500,288.8),(550,298.5),(608.5,307.5))"/>
+                        <label at="lab-O" anchor="(228.1,196.9)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-1" anchor="(346.9,196.2)" alignment="c"><m>1</m></label>
+                        <label at="lab-X" anchor="(569.4,197.5)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(254.4,421.9)" alignment="c"><m>\mathrm{Y}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The graph of log x: axes O X and O Y, and the curve y equals log x, which rises very steeply close to the right of O Y, crosses O X at 1, and then flattens out. Two parts.">
+                          <annotation ref="axes" text="The axes, crossing at O.">
+                            <annotation ref="O" text="O, the origin, where the axes cross."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="x-axis" text="The axis O X, horizontal, running right to X. The point 1 is marked on it to the right of O."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, running up to Y and down below O X."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve y equals log x, lying wholly to the right of O Y. It comes up from the bottom of the figure close to O Y, almost vertically, and bends to the right, rising ever more slowly.">
+                            <annotation ref="U" text="The point 1 on O X, where the curve crosses the axis, since log 1 is 0. To the left of 1 the curve lies below O X, to the right above it."><annotation ref="lab-1"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -511,8 +540,36 @@
         <!-- Original: Fig. 68, printed after the paragraph above -->
         <figure xml:id="ch9-figure-68">
             <caption/>
-            <image source="ch9-figure-68" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch9-figure-68.pdf, which stays beside it. -->
                 <description><p>Graph of the exponential function. Axes OX and OY cross at O; the point 1 is marked on OY. The curve comes in from the far left just above the x-axis, rises slowly, crosses the y-axis at 1, and then climbs ever more steeply to the upper right.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch9-figure-68-diagram">
+                    <diagram dimensions="(717,429)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,717,429)">
+                        <definition>O=(357.3,50.0)</definition>
+                        <definition>U=(356.2,119.5)</definition>
+                        <line at="x-axis" endpoints="((16.5,47.3),(678,51))" thickness="3"/>
+                        <polygon at="y-axis" points="(O,(356.5,100),(355.2,200),(352.8,300),(350.5,391))" stroke="black" thickness="3"/>
+                        <spline at="curve" points="((21,63.5),(60,63),(100,63.8),(140,65.5),(180,69.8),(220,75.8),(260,85.8),(300,97.8),(340,112.2),U,(380,134),(400,149.5),(420,169.5),(440,194.2),(460,227.8),(480,270.8),(500,324.2),(511.8,360),(525,404))" stroke="black" thickness="3"/>
+                        <label at="lab-O" anchor="(359.4,31.9)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-X" anchor="(673,34.4)" alignment="c"><m>\mathrm{X}</m></label>
+                        <label at="lab-Y" anchor="(368.8,384.4)" alignment="c"><m>\mathrm{Y}</m></label>
+                        <label at="lab-1" anchor="(343.8,131.9)" alignment="c"><m>1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 68: the graph of the exponential function e to the y. Axes O X and O Y meet at O; the curve crosses O Y at the point 1 and rises ever more steeply. Two parts: the axes and the curve.">
+                          <annotation ref="axes" text="The axes, crossing at O.">
+                            <annotation ref="O" text="O, the origin, where the axes cross. The label O is printed just below it."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="x-axis" text="The axis O X, horizontal, running from far left of O to X on the right."><annotation ref="lab-X"/></annotation>
+                            <annotation ref="y-axis" text="The axis O Y, vertical, rising from O to Y. The curve crosses it at the point 1."><annotation ref="lab-Y"/></annotation>
+                          </annotation>
+                          <annotation ref="curve" text="The curve of e to the y. It comes in from the far left just above O X, rises slowly, crosses O Y at 1, and climbs ever more steeply to the upper right. It stays above O X throughout.">
+                            <annotation ref="U" text="The point 1 on O Y, where the curve crosses it: e to the y equals 1 when y is 0."><annotation ref="lab-1"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

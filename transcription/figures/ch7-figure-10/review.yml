@@ -1,0 +1,15 @@
+figure: ch7-figure-10
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the upper dotted chord, where the upper dotted arc meets it, near (225, 263)"
+    scan_shows: "The first dot of the upper dotted chord and the corner where the upper dotted arc comes down to meet it are at about x = 224-226."
+    redraw_shows: "The corner is at x = 232, about 7 units to the right: slightly more than a line's width, visible only side by side."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "upper-side annotation (the short dotted vertical at x = 978)"
+    scan_shows: "The dotted vertical rises from the upper dotted chord and crosses the oval at about y = 352. That is partway up the oval's nearly vertical right end, which goes on rising to about y = 405. Above the crossing the dotted line carries on as the dotted curve inside the oval."
+    redraw_shows: "The geometry matches the scan, but the annotation says the vertical 'meets the oval's right end at its top'. A listener could take that to mean the top of the right end (about y = 405) or the top of the oval itself. Something like 'crosses the oval partway up its right end, where the dotted curve begins inside it' would be accurate."
+    confidence: medium
+summary: "The redraw is faithful. The oval, axes, both dotted regions (with the ends that run outside the oval), both hatched slivers and their ordinates, and every crossing match the scan within about a line's width. The only differences are a dotted corner about 7 units off and one loosely worded annotation."

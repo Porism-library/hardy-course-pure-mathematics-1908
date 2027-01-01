@@ -1,0 +1,9 @@
+figure: ch7-figure-6
+findings:
+  - kind: place
+    severity: minor
+    where: "lower end of the arc, near P, x = 118..122, y = 217..223"
+    scan_shows: "The arc leaves the thick left side of the outer rectangle about 4-5 units above the thin parallel through P (at about (120.5, 222.5)), so it starts just above the corner of the first inner rectangle, with a small gap."
+    redraw_shows: "The arc starts exactly at the corner (118, 217.5), where the parallel through P meets the ordinate at p."
+    confidence: medium
+summary: "I found one minor difference: in the scan the arc starts a few units above the corner at P, and in the redraw it starts exactly at that corner. Everything else matches the scan: the axes, the four ordinates, the parallels, the thick four-step staircase, the hatching of the four inner rectangles (including the cell above M's level over the last quarter), all nine labels, and the annotations."
